@@ -31,16 +31,20 @@ Priority order:
    record back, and the site shows the passed date as "N days ago" until someone does.
 2. Anything `confidence: "projected"` or `"unverified"` whose `typical_month` has now arrived.
 3. Anything whose `last_verified` is more than 60 days old.
-4. **DOD CDMRP BCRP** every run. As of 2026-09-10 FY27 is still unappropriated (no FY27
-   number on Grants.gov). The FY26 Breakthrough L1/L2 and Clinical Research Extension
-   round-2 dates (LOI 2026-11-04, application 2026-11-18) are confirmed on the CDMRP page
-   and Grants.gov. Check `cdmrp.health.mil/funding/bcrp` and Grants.gov.
+4. **DOD CDMRP BCRP** every run. As of 2026-11-25 FY27 is still unappropriated (no FY27
+   number on Grants.gov). Every FY26 deadline has passed: the CDMRP page says "The application
+   submission deadlines for FY26 funding opportunities have passed", and the round-2
+   Breakthrough L1/L2 and Clinical Research Extension notices (application 2026-11-18) are
+   closed. Check `cdmrp.health.mil/funding/bcrp` and Grants.gov.
 5. **CPRIT** every run at `cprit.texas.gov/funding-opportunities`. FY27 Cycle 2
    academic-research RFAs accept applications 2026-09-16 to 2026-12-08 in the new grants
    management platform: the listing was revised 2026-11-12 to extend the window from
    2026-11-18, and the 9/16/26 RFA PDFs still print the old date, so read the listing or the
-   platform's opportunity page, not the PDF alone. Recruitment RFAs close monthly on the 20th
-   (next 2026-11-20). No
+   platform's opportunity page, not the PDF alone. The recruitment RFAs' 2026-11-20 receipt
+   date has passed; revised recruitment RFAs were posted 2026-11-21 to 11-23 and the old RRS,
+   RFT and REI PDF addresses return 404. As of 2026-11-25 the next receipt date is unsettled
+   (reads gave 2027-01-17, 2027-01-20 and later dates), so the four recruitment records hold
+   no next deadline until two reads of the revised RFAs agree. No
    IIRA cycle is posted; the FY2028 IIRA cycle is expected around January 2027 with an April
    deadline.
 
