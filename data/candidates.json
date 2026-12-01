@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-25",
+ "generated": "2026-12-01",
  "candidates": [
   {
    "id": "bslmc-macdonald-research-fund",
@@ -6088,7 +6088,7 @@
     "active": false,
     "eligible_plausible": true,
     "duplicate_of": null,
-    "reason": "The CMS page and the simpler.grants.gov listing were both fetched today and agree on the seat, the 36-month duration, the institution types and the degree requirement. The finder's claim that the forecast was never converted to a NOFO holds up. One correction: the listing shows a 2026-05-13 update, but it still gives no dates. The program is marked inactive because nothing is open or scheduled for 2026-27, and there is no reliable recurring cycle to cite. I could not confirm the 2023 awardee list on the fetched page summary. There is no duplicate in grants.json; the only related sponsor text found was NIMHD. The PI is plausibly eligible as an MD at an institution of higher education, but whether the PI has a sufficient equity research record is unconfirmed, hence needs-check."
+    "reason": "I fetched the CMS primary page with curl and confirmed the program description, eligibility, the \"NOFO will be announced\" language and the 2023 awardees. Through the Grants.gov API I confirmed that CMS-2L2-25-001 is still only a forecast, unchanged since 2024-07-25 and with no dates, and that the FY23 cycle was archived. No 2026-27 NOFO exists, and the history shows irregular cycles (2016-era seat holders, then FY23). For those reasons I marked the program not active and the deadline not-posted. The PI is an MD at a private IHE, so the degree and institution rules are met. Whether the PI has the required prior disparities research could not be confirmed, so the verdict is needs-check. No track or career-stage gate is stated. The only possible duplicate is the held SEER-Medicare record (nci-seer-medicare-linked-data-project-specific-requests), which is a different mechanism (NCI linked registry data with no funded seat), so it is not a duplicate. I did not read the HEDAP FAQ or flyer PDFs."
    },
    "record": {
     "id": "cms-omh-hedap-vrdc-seat",
@@ -6098,42 +6098,45 @@
     "url": "https://www.cms.gov/priorities/health-equity/grants-awards/data-access-program",
     "status": "active",
     "first_seen": "2026-09-23",
-    "last_verified": "2026-09-23",
+    "last_verified": "2026-12-01",
     "retired_on": null,
     "retired_reason": null,
     "category": "government",
     "tier": "early-career",
     "focus": [
-     "computational",
-     "equity"
+     "equity",
+     "computational"
     ],
     "breast_specific": false,
     "er_her2_fit": "low",
     "award_usd": 90000,
-    "award_text": "An in-kind seat in the CMS Chronic Conditions Warehouse Virtual Research Data Center (VRDC) for up to 36 months, with direct access to approved restricted Medicare/Medicaid/CHIP files. Grants.gov lists an award ceiling of $90,000 and 6 expected seats. It gives data access, not cash for salary or research costs.",
+    "award_text": "Funded \"seat\" (one individual user) in the CMS CCW Virtual Research Data Center for up to 36 months; Grants.gov award ceiling $90,000 (FY23 and FY25 forecast). FY23 total $270,000 for 3 seats; the FY25 forecast lists 6 seats. Pays for data access, not salary or project costs.",
     "duration_years": 3,
-    "indirects": "Not applicable: the award is an in-kind data-access seat with no cost sharing.",
+    "indirects": "Not stated; the award funds VRDC seat access rather than a research budget, so effectively none. Cost sharing not required.",
     "loi_deadline": null,
     "full_deadline": null,
     "next_deadline": null,
-    "deadline_status": "forecast",
-    "cycle": "unknown",
-    "typical_month": "unknown; the FY2025 forecast has had no estimated post date since July 2024",
+    "deadline_status": "not-posted",
+    "cycle": "one-time",
+    "typical_month": "June-August (FY23 cycle: posted 2023-06-29, due 2023-08-15); irregular",
     "verdict": "needs-check",
     "flags": [
-     "forecast-only-no-NOFO",
-     "in-kind-data-not-cash",
+     "no-open-NOFO",
+     "stale-forecast-FY25-never-posted",
+     "irregular-cycle",
+     "equity-framing-at-risk-under-current-federal-priorities",
+     "data-access-not-cash",
      "requires-prior-disparities-research-record",
-     "status-stale-since-FY2025"
+     "watch-item"
     ],
     "track_gate": null,
     "career_cap": null,
     "limited_submission": false,
-    "eligibility": "Applicants must be researchers at a public or private institution of higher education or at a 501(c)(3) nonprofit. They need a doctorate or master's degree in health services research, social sciences, epidemiology, medicine, law or a related field, plus evidence of having designed and conducted health disparities or health equity research. Projects must study disparities among Medicare, Medicaid or CHIP enrollees in underserved populations, such as racial and ethnic minorities, people with disabilities, LGBTQ+ people, rural residents or people with limited English proficiency.",
-    "notes": "HEDAP is run by the CMS Office of Minority Health. It gives selected researchers a funded seat in the CMS VRDC for up to 36 months to study health disparities using restricted Medicare, Medicaid and CHIP data. It fits the PI's real-world-data and equity angles: for example, disparities in breast cancer treatment patterns, CDK4/6 inhibitor or ADC uptake, or endocrine therapy adherence among Medicare enrollees. A VRDC seat normally costs a lot, so the award has real value, but it is in-kind data access with no salary or project funds. The trap is status. The current opportunity, CMS-2L2-25-001, is a FY2025 forecast first posted in July 2024. It was last touched on Grants.gov on 2026-05-13 and still has no estimated post date or due date, so a NOFO may never appear. Eligibility also requires a demonstrated record of disparities or equity research, so the PI would need prior equity publications or a co-investigator who has them. Next steps: subscribe to Grants.gov notifications for CMS-2L2-25-001, email HEResearch@cms.hhs.gov to ask whether a FY2026 or FY2027 NOFO is planned, and check whether BCM or a Texas Medical Center partner already holds VRDC access that could replace this route.",
+    "eligibility": "Applicants must be at public or state-controlled institutions of higher education, private institutions of higher education, or 501(c)(3) nonprofits. Researchers must hold a doctorate or master's degree in health services research, social sciences, epidemiology, medicine, law or a related field. They must also show evidence of having designed and conducted research in health disparities or health equity. Projects must study disparities among Medicare, Medicaid and CHIP enrollees.",
+    "notes": "HEDAP is a CMS Office of Minority Health grant. It pays for one researcher's \"seat\" in the CMS Chronic Conditions Warehouse Virtual Research Data Center for up to 36 months, with a $90,000 ceiling, and gives direct access to research-identifiable Medicare, Medicaid and CHIP files. For the PI, it could support equity-focused real-world studies of breast cancer treatment, such as endocrine therapy adherence or uptake of HER2-directed therapy and ADCs among Medicaid, dual-eligible and rural enrollees. The Medicaid data is something the SEER-Medicare route does not offer. The catch is that the program is effectively dormant. The last competed cycle was FY23 (due 2023-08-15). The FY25 forecast (CMS-2L2-25-001, posted 2024-07-25) has no dates and has not been updated or turned into a NOFO in more than two years. Its explicit health-equity, LGBTQ+ and intersectionality framing makes a revival uncertain. The award covers only data access, with no salary or analyst support, so the PI would still need separate funding for programming effort. Eligibility also requires a documented record of disparities research. The PI should treat this as a watch item: sign up for the CMS OMH listserv, check go.cms.gov/hedap and Grants.gov each quarter, and meanwhile keep the SEER-Medicare or a standard ResDAC VRDC request as the working route.",
     "confidence": "verified",
-    "evidence": "CMS primary page, fetched 2026-09-23: \"a 'seat' in the CMS Virtual Research Data Center (VRDC) for a period of up to 36 months\". It also says \"A notice of funding opportunity (NOFO) will be announced for researchers to apply\", which establishes that no application window is open. Degree requirement from the same page: \"doctorate or master's degree in health services research, social sciences, epidemiology, medicine, law or other related scientific/medical fields\". The simpler.grants.gov listing for CMS-2L2-25-001 shows Status Forecasted, Forecast Posted July 25, 2024, Last Updated May 13, 2026, Estimated Post Date and Application Due Date \"Not yet available\", Award Ceiling $90,000, and 6 expected seats.",
-    "fit": 48
+    "evidence": "CMS page: \"Selected researchers will receive a 'seat' in the CMS Virtual Research Data Center (VRDC) for a period of up to 36 months.\" This establishes the award form and duration. \"Researchers must hold a doctorate or master's degree in health services research, social sciences, epidemiology, medicine, law or other related scientific/medical fields. You must have evidence of having designed and conducted research in health disparities or health equity.\" This establishes eligibility. \"A notice of funding opportunity (NOFO) will be announced for researchers to apply.\" This shows no open call. Only 2023 awardees are listed. Grants.gov CMS-2L2-25-001 is in status \"forecasted\", posted Jul 25, 2024, last updated Jul 25, 2024, FY2025, awardCeiling 90000, with no estimated posting, due or award dates: \"provides funding for six (6) 'seats'... VRDC seat access will be funded for a period of 36 months each, based on the availability of funds.\" The prior cycle, CMS-2L2-23-001, is archived; it was posted 2023-06-29, due 2023-08-15, with $270,000 in total for 3 seats.",
+    "fit": 38
    }
   },
   {
@@ -12880,7 +12883,7 @@
   },
   {
    "id": "hope-foundation-virtual-grant-writing-workshop",
-   "decision": "pending",
+   "decision": "promoted",
    "provides": "training + biostatistical support (no funding)",
    "provenance": {
     "lens": "consortia",
@@ -12945,11 +12948,12 @@
     "confidence": "verified",
     "evidence": "Primary page (rendered 2026-11-25): \"Application Coming Soon / Applications for this program are coming soon.\" (not open). \"Key Dates / Application deadline: May 1 / Next course start: TBA\" (no year stated). \"These are offered without cost to members of SWOG and other National Clinical Trials Network groups.\" (free, no award). \"This virtual course is designed for early stage investigators preparing for future grant submissions, including career development awards (i.e., K awards, K equivalents) and pilot/research grants (i.e., R03, R21, etc.).\" \"Investigators will participate in bi-weekly sessions over a 6-week period, including didactic lectures on grantsmanship and biostatistics, peer review sessions ... as well as access to biostatistical support. Before starting the course, participants will need to provide the grant mechanism and grant deadline, as well as the working title for their proposal.\" Eligibility: \"Applicants must be faculty members at a SWOG institution OR at a member institution within the National Clinical Trials Network (NCTN). Clinical Instructor/Lecturer appointments are also eligible to apply. Applicants must be actively preparing a grant (CDA or Pilot/Research) for submission within 2026-27.\" Form fields include \"SWOG/NCTN Member Institution ID\" and \"Are you an individual SWOG member?\"",
     "fit": 24
-   }
+   },
+   "promoted_on": "2026-12-01"
   },
   {
    "id": "nam-scholars-diagnostic-excellence",
-   "decision": "pending",
+   "decision": "promoted",
    "provides": "funding",
    "provenance": {
     "lens": "physician-scientist",
@@ -13016,7 +13020,8 @@
     "confidence": "verified",
     "evidence": "Applicant Information page (rendered 2026-11-25): \"IMPORTANT 2027 DATES / January 5 Call for Applications Opens ... February 17 at 3:00pm ET Applications Due / March 24 Finalists Notification / April 7 at 3:00pm ET Finalists' Video Submissions Due / May 12 Scholars Notification / June 22-23 Scholars' Orientation & Annual Symposium in DC\" (establishes the 2027 cycle and deadline). \"The program seeks exceptional mid-career individuals who: Have earned a doctoral degree* in a relevant discipline and completed all post-graduate training ... * MD, DO, PhD, DNP, DrPH, etc.\" and \"this program is limited to U.S. applicants who are affiliated with U.S.-based institutions and are U.S. citizens or permanent residents\" (eligibility). Program page: \"Up to 10 scholars will be selected ... to participate in this one-year, part-time remote experience\"; \"Each scholar receives a grant of $35,000 that can be used towards salary offset, support for specific research efforts related to diagnostic excellence, and various program-related activities ... Indirect costs are allowed.\"; \"each scholar receives up to $5,000 to cover domestic travel expenses\" (award). FAQ page: \"Are there any career seniority limits for applicants? No.\" and \"Indirect costs are inclusive within the $35,000 grant.\" (no cap; indirects). Program page: \"Funded by the Gordon and Betty Moore Foundation, with additional funding from the Coordinating Center for Diagnostic Excellence (CODEX) at the University of California, San Francisco\" (funder).",
     "fit": 46
-   }
+   },
+   "promoted_on": "2026-12-01"
   },
   {
    "id": "asci-young-physician-scientist-award-2",
@@ -13155,7 +13160,7 @@
   },
   {
    "id": "nih-nci-administrative-supplements-existing-grants",
-   "decision": "pending",
+   "decision": "promoted",
    "provides": "funding",
    "provenance": {
     "lens": "federal-adjacent",
@@ -13222,7 +13227,8 @@
     "confidence": "verified",
     "evidence": "From the PA-26-001 full announcement (simpler.grants.gov attachment):\n- Identity and status: \"PA-26-001: Administrative Supplements to Existing NIH Grants and Cooperative Agreements (Parent Admin Supp Clinical Trial Optional)\"; \"Reissue of PA-20-272\"; \"Posted Date November 26, 2025\"; \"Open Date (Earliest Submission Date) December 01, 2025\"; \"Expiration Date November 30, 2028\"; \"National Cancer Institute ( NCI )\" is listed among the participating components.\n- Deadlines: \"Due dates may vary by awarding IC. See Administrative Supplements on the NIH Grants & Funding site for IC-specific information including any special due dates.\"\n- Purpose and scope: \"to provide additional funding to a currently funded grant to meet increased costs that are within the scope of the peer-reviewed and approved project, but that were unforeseen when the new or competing renewal application was awarded.\" \"Potential indicators of a change of scope include but are not limited to: Change in the specific aims approved at the time of award\".\n- Funds and prior contact: \"There is no guarantee that funds are available from the awarding IC or for any specific grant. Therefore, prior to submission, applicants must discuss potential requests with the awarding ICO grants and program officials.\"\n- Budget: \"Application budgets are limited to no more than the amount of the current parent award and must reflect the actual needs of the proposed project.\"\n- Period: \"The project and budget periods must be within the currently approved project period for the existing parent award. Administrative supplements are not permitted during a no-cost extension and will be considered only in rare situations\".\n- Who may apply: \"Individual(s) must be a PD(s)/PI(s) on an active grant or cooperative agreement\"; \"Do not use this administrative supplement application to add, delete, or change the PDs/PIs listed on the parent award.\"\n- Number of applications: \"Applicant organizations may submit more than one application, if each is sufficiently distinct\".\n- Indirects: NIH will \"use the institution's current F&A rate; i.e., the rate in effect when the new funding is provided.\"\n- Review: \"Administrative supplements do not require peer review.\"",
     "fit": 42
-   }
+   },
+   "promoted_on": "2026-12-01"
   },
   {
    "id": "nci-paul-calabresi-career-development-award-clinical",
@@ -13296,7 +13302,7 @@
   },
   {
    "id": "nih-lasker-scholars-clinical-research-scholar-s-program",
-   "decision": "pending",
+   "decision": "promoted",
    "provides": "funding",
    "provenance": {
     "lens": "federal-adjacent",
@@ -13364,11 +13370,12 @@
     "confidence": "verified",
     "evidence": "Title: \"PAR-27-076: Lasker Clinical Research Scholar's Program (Si2/R00 Clinical Trial Optional)\". Participating organisations include \"National Cancer Institute ( NCI )\"; contacts list \"NCI Center for Cancer Research NCICCRJobOpp@mail.nih.gov\".\nDates: \"Posted Date August 31, 2026\"; \"Open Date (Earliest Submission Date) October 06, 2026\"; due dates \"November 06, 2026\", \"July 09, 2027\", \"July 07, 2028\"; \"Expiration Date July 08, 2028\"; \"All applications are due by 5:00 PM local time of applicant organization.\"\nStructure: \"In the first phase, Lasker Scholars will receive appointments for up to 5-7 years as tenure-track investigators within the NIH Intramural Research Program with independent research budgets. In the second phase, successful scholars will receive up to 3 years of NIH support for their research at an extramural research institute, or can remain as an investigator within the intramural program.\"\nRelocation and employment: \"a process that includes being hired as a full-time employee at the NIH\".\nBudget: \"For the extramural phase (R00) applicants can request direct costs of up to $499,000 per year. This amount includes salaries, fringe benefits, and research costs.\" and \"Indirect costs will be reimbursed at the extramural sponsoring institution's indirect cost rate.\" Elsewhere: \"For each budget period of the R00 phase, usually project years 6-8, a total requested amount up to $499,000 is allowed.\"\nEligibility: \"Eligible applicants include physicians, dentists and nurses (including MD, MD/PhD, DO, DDS, DMD, RN/PhD, or equivalent clinical doctoral degree from an accredited domestic or foreign institution) who have a professional license to practice clinically in the U.S. The program is intended for investigators at the early stages of their independent careers. Applicants will generally have completed or be completing a post-residency clinical fellowship, and will have demonstrated sufficient patient-oriented research experience to qualify for a tenure-track level appointment. Tenured applicants are not eligible. Applicants do not have to be U.S. citizens or permanent residents\".\nNot limited submission: \"Applicant organizations may submit more than one application, provided that each application is scientifically distinct.\"\nRelinquishment: \"the previous NIH award must be relinquished prior to accepting the Lasker appointment.\"\nR00 transition: \"Successfully completed at least five years in the NIH intramural research program; Been offered, and have accepted, a full-time tenure-track or tenured position at an extramural sponsoring institution/organization.\"",
     "fit": 38
-   }
+   },
+   "promoted_on": "2026-12-01"
   },
   {
    "id": "aim-ahead-schare-training-program-cohort-2",
-   "decision": "pending",
+   "decision": "promoted",
    "provides": "data",
    "provenance": {
     "lens": "federal-adjacent",
@@ -13436,7 +13443,8 @@
     "confidence": "verified",
     "evidence": "Announcement page (dated 23 November 2026): \"Application Release: November 23, 2026 / Application Deadline: December 18, 2026, at 11:59 p.m. ET / Award Notifications: January 11, 2027 / Program Start: January 19, 2027 / Program End: June 30, 2027\" (dates). \"*Although no stipend is provided for this program, trainees will receive $300 in cloud computing credits.\" (award). \"Please note: Former AIM-AHEAD program awardees are not eligible for this program.\" Full Call for Applications (aim-ahead.net/aim-ahead-schare-training-program-cfa-cohort-2): \"Applications are now open for Cohort 2\"; \"Funding Cycle 2026 - 2027\"; \"Stipend: No stipend is provided; however, trainees will receive $300 in cloud credits.\"; \"Project Period January 19, 2027 to June 30, 2027\"; \"Candidates must be U.S. citizens, permanent residents, or non-citizen U.S. nationals.\"; \"Individuals on temporary visas (F1, J1, H1, etc.) are not eligible. Former AIM-AHEAD awardees are not eligible.\"; \"Applicants can be post-baccalaureate or graduate students, healthcare providers, medical students or residents, allied health trainees, informaticists, software engineers, administrators, early-career investigators, or early-career employees of non-academic institutions\" (who may apply); \"For applicants who hold faculty positions (assistant, associate, or full professor), only one letter is required, from the department chair or equivalent.\" (faculty are contemplated); \"Work on the program an average of at least 8 hours per week\"; \"a cohort of 25\"; \"Data Usage Agreement N/A\".",
     "fit": 30
-   }
+   },
+   "promoted_on": "2026-12-01"
   },
   {
    "id": "bcm-caroline-wiess-law-scholars",
@@ -13504,6 +13512,341 @@
     "confidence": "unverified",
     "evidence": "\"Since 2009, the Caroline Wiess Law Scholar award has facilitated the recruitment and retention of young physician-scientists who have the potential to translate scientific discoveries into effective clinical applications.\" (purpose; the only eligibility language). \"The award funds researchers for $1 million over three years, with the expectation that the scientists will then have obtained sufficient funding to continue their work.\" (amount and duration). \"Jennifer E. Posey, M.D., Ph.D., assistant professor of molecular & human genetics, was appointed in 2020.\" (most recent appointment listed). \"Leonid Metelitsa, M.D., professor of pediatrics – oncology and a member of the Dan L Duncan Comprehensive Cancer Center, was appointed in 2010 and served through 2013.\" (the one MD-only scholar; cancer center precedent). \"Sean McGuire, M.D., Ph.D, assistant professor of molecular & cellular biology and a member of the Dan L Duncan Comprehensive Cancer Center, was appointed the first Scholar in 2009.\" (first appointment).",
     "fit": 30
+   }
+  },
+  {
+   "id": "bcm-wiess-law-scholars-caroline-scholar-award-young-2",
+   "decision": "reject",
+   "provides": "funding",
+   "provenance": {
+    "lens": "bcm-internal",
+    "found_on": "2026-12-01",
+    "run": "discovery",
+    "finder_summary": "This is BCM's largest internal physician-scientist award ($1M over 3 years). Several past scholars were Duncan Cancer Center members, and it is a retention route. If it still operates, a DLDCCC breast oncologist with a translational ER+/HER2+ and ctDNA program could be put forward by department or center leadership.",
+    "proven": "Has made awards. The page lists seven scholars appointed 2009 to 2020 (2009, 2010, 2014 x2, 2018, 2019, 2020), four of them Duncan Cancer Center members (e.g., appointees in 2009, 2010 and 2014). No appointment after 2020 is listed or found by search, so it is not confirmed to be making awards now and should be checked with the Office of Research before anyone puts effort in."
+   },
+   "verification": {
+    "real": true,
+    "active": false,
+    "eligible_plausible": true,
+    "duplicate_of": "bcm-wiess-law-scholars-caroline-scholar-award-young",
+    "reason": "Repeat of rejected candidate bcm-wiess-law-scholars-caroline-scholar-award-young (same program, same sponsor page). Shares its URL with candidate(s) bcm-caroline-wiess-law-scholar, bcm-wiess-law-scholars-caroline-scholar-award-young, bcm-wiess-law-caroline-scholars-program, bcm-caroline-wiess-law-scholars under a different program name; step 3 checks it is a distinct call before promoting. I fetched the primary page with curl and read the full text. It confirms the award amount, duration, purpose and a list of 7 scholars (2009–2020), so the program is real. No deadline, call, nomination process or eligibility rules are published, so deadline_status is not-posted and dates are null. I marked active false because nothing shows an appointment after 2020, and with no posted cycle the program is not reliably recurring; whether it is truly dormant could not be confirmed. Eligibility for an MD assistant professor in faculty year 7 or later is plausible but not certain, given the \"young\" wording. I set limited_submission true because selection is institutional. No held record in grants.json mentions Wiess Law, so there is no duplicate."
+   },
+   "record": {
+    "id": "bcm-wiess-law-scholars-caroline-scholar-award-young-2",
+    "sponsor": "BCM Wiess Law Scholars",
+    "sponsor_full": "Baylor College of Medicine - Caroline Wiess Law Scholar award (endowed by the estate of Caroline Wiess Law)",
+    "program": "Caroline Wiess Law Scholar award for young physician-scientists (recruitment and retention)",
+    "url": "https://www.bcm.edu/research/baylor-research/faculty-recognition/wiess-law-scholars",
+    "status": "active",
+    "first_seen": "2026-12-01",
+    "last_verified": "2026-12-01",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "institutional",
+    "tier": "program-large",
+    "focus": [
+     "career-development",
+     "translational"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "medium",
+    "award_usd": 1000000,
+    "award_text": "$1 million over three years (internal BCM endowed award; per page, scholars are then expected to have obtained enough external funding to continue)",
+    "duration_years": 3,
+    "indirects": "Not stated; internal endowed award, so indirects are presumably not applicable.",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "not-posted",
+    "cycle": "unknown",
+    "typical_month": "none published (institutional selection, irregular; appointments listed 2009, 2010, 2014, 2018, 2019, 2020)",
+    "verdict": "needs-check",
+    "flags": [
+     "no-public-call",
+     "institutional-nomination-only",
+     "no-appointment-since-2020",
+     "dormancy-unconfirmed",
+     "young-investigator-wording-vs-year-7",
+     "mostly-MD-PhD-recipients"
+    ],
+    "track_gate": null,
+    "career_cap": "\"Young physician-scientists\" (undefined; no year cap stated)",
+    "limited_submission": true,
+    "eligibility": "The award is for \"young physician-scientists\" whom BCM is recruiting or retaining and \"who have the potential to translate scientific discoveries into effective clinical applications\". The page publishes no application process, nomination procedure, degree requirement, career-stage cap or rule on clinical effort. Past scholars include an MD-only recipient (2010) and assistant and associate professors, so an MD assistant professor is not excluded on the page's terms. In practice it appears to be a leadership-selected recruitment and retention tool, not an open competition.",
+    "notes": "The Caroline Wiess Law Scholar award is BCM's largest internal physician-scientist award, at $1 million over three years. It is funded by the Law estate endowment and used by leadership to recruit and retain young physician-scientists with translational potential. It matters to the PI because four of the seven listed scholars were Dan L Duncan Comprehensive Cancer Center members, one was MD-only, and the page states no rule on clinical duties or tenure track. A translational ER+/HER2+, ctDNA and real-world-data program could plausibly be put forward as a retention case. The trap is that the program has no public call, no nomination procedure and no listed appointment since 2020 (Posey), so it may be dormant or awarded only in negotiated recruitment and retention packages. Effort spent on a proposal before that is confirmed would likely be wasted. The \"young\" wording is also a soft mismatch for an assistant professor in faculty year 7 or later, and most scholars have been MD/PhDs with substantial lab programs. Next step: the PI should ask the section chief or the DLDCCC director, or the Office of Research, whether the award is still being made and how candidates are put forward. Raising it as part of a retention discussion may work better than treating it as a grant application.",
+    "confidence": "verified",
+    "evidence": "Page (fetched 2026-12-01), \"Caroline Wiess Law Scholars | BCM\": \"Since 2009, the Caroline Wiess Law Scholar award has facilitated the recruitment and retention of young physician-scientists who have the potential to translate scientific discoveries into effective clinical applications.\" This establishes the purpose and that it is a recruitment and retention mechanism. \"The award funds researchers for $1 million over three years, with the expectation that the scientists will then have obtained sufficient funding to continue their work.\" This establishes the amount and duration. The scholar list runs from \"Jennifer E. Posey, M.D., Ph.D., assistant professor of molecular & human genetics, was appointed in 2020\" back to \"Sean McGuire, M.D., Ph.D ... was appointed the first Scholar in 2009\". It includes \"Leonid Metelitsa, M.D., professor of pediatrics – oncology and a member of the Dan L Duncan Comprehensive Cancer Center, was appointed in 2010\", which shows an MD-only recipient. The most recent appointment listed is 2020. No application, deadline or contact for the award appears on the page.",
+    "fit": 62
+   }
+  },
+  {
+   "id": "uthealth-implementation-science-research-pilot-award-program",
+   "decision": "pending",
+   "provides": "funding",
+   "provenance": {
+    "lens": "tmc-local",
+    "found_on": "2026-12-01",
+    "run": "discovery",
+    "finder_summary": "The PI could join an MD Anderson or UTHealth-led cross-institution team. That fits the health-equity angle (equitable implementation of proven breast-cancer care such as ctDNA testing or endocrine-therapy adherence), and the call is open now with a Dec 31, 2026 deadline.",
+    "proven": "The page describes the program as annual (\"annually awards two grants\") and is now on its 2027 RFA cycle. No awardee list was found on the page."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": false,
+    "duplicate_of": null,
+    "reason": "WebFetch returned 403, so I read the page with the headless renderer, which returned it with HTTP 200. Every claimed field matches the page: the dates, the $25K x2 awards, the partner list, the ESI preference and the postdoc exclusion. BCM is not a listed partner, so the PI cannot apply as PI, which is why the verdict is ruled-out for direct application. A collaborator role on a partner-led team is still possible. The linked 2027 RFA PDF (dated 11-19-2027 in its filename, probably a typo for 2026) is behind a Cloudflare challenge, and both curl and the headless browser came back empty. So I could not confirm the project duration, indirect-cost policy, budget rules, or whether co-investigators from non-partner institutions are allowed. The page does not mention an LOI. In grants.json, the closest held records are ctph-pilot-awards, gc-cpeh-pilot-project-program and nih-dissemination-implementation-r01-par-25-144. They are different mechanisms, so this is not a duplicate."
+   },
+   "record": {
+    "id": "uthealth-implementation-science-research-pilot-award-program",
+    "sponsor": "UTHealth Implementation Science",
+    "sponsor_full": "UTHealth Houston Institute for Implementation Science (CCTS regional partner network)",
+    "program": "Implementation Research Pilot Award Program (2027 RFA)",
+    "url": "https://www.uth.edu/implementation-science/our-work/initiatives/pilot-program",
+    "status": "active",
+    "first_seen": "2026-12-01",
+    "last_verified": "2026-12-01",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "institutional",
+    "tier": "early-career",
+    "focus": [
+     "pilot",
+     "equity",
+     "clinical"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": 25000,
+    "award_text": "Two grants per year of up to $25,000 each. Decisions March 2027; earliest start July 1, 2027.",
+    "duration_years": null,
+    "indirects": "Not stated on the program page. The RFA PDF sits behind a Cloudflare challenge and could not be read.",
+    "loi_deadline": null,
+    "full_deadline": "2026-12-31",
+    "next_deadline": "2026-12-31",
+    "deadline_status": "open",
+    "cycle": "annual",
+    "typical_month": "December (applications open early November; due Dec 31, 5pm CT)",
+    "verdict": "ruled-out",
+    "flags": [
+     "BCM-not-eligible-institution",
+     "collaborator-route-only",
+     "ESI-preference",
+     "small-award",
+     "deadline-imminent",
+     "rfa-pdf-unread"
+    ],
+    "track_gate": null,
+    "career_cap": "Strong preference (not a requirement) for applicants who meet NIH Early Stage Investigator criteria",
+    "limited_submission": false,
+    "eligibility": "The PI must be faculty at a CCTS regional partner institution: UTHealth Houston, UT MD Anderson Cancer Center, UT Tyler Health Science Center, UT Rio Grande Valley, Rice University, or Texas Tech Health El Paso. Priority goes to cross-institutional and/or regional collaborations, and strong preference goes to NIH Early Stage Investigators. For ESI purposes, any foundation or CPRIT grant of $300K or more per year for two or more years counts as a substantial independent award. Postdoctoral fellows cannot apply as PI. Baylor College of Medicine is not a listed partner institution.",
+    "notes": "The UTHealth Houston Institute for Implementation Science runs this annual implementation-research pilot program through the CCTS regional partner network. It makes two awards of up to $25,000 each year. Funded projects study how to move proven interventions into practice across diverse settings and should be able to grow into larger grants. The page says the program aims to promote equitable intervention outcomes, which fits the PI's fourth angle, health equity, for example equitable uptake of ctDNA testing or endocrine-therapy adherence in Houston safety-net populations. The trap is eligibility: BCM is not a partner institution, so the PI cannot apply as PI. Only a team led by an MD Anderson, UTHealth or Rice faculty member can apply. The NIH ESI preference makes this a better fit for a junior partner-institution lead than for a 7+ year faculty member. Next step: by mid-December the PI should ask an MD Anderson or UTHealth implementation-science colleague, ideally an ESI, whether they want to lead a cross-institution breast-equity pilot with the PI as collaborator. The PI should also confirm with the program manager listed on the page that a non-partner co-investigator is allowed. The award is small and the PI would not lead, so this ranks low.",
+    "confidence": "verified",
+    "evidence": "From the program page (rendered 2026-12-01): \"The Implementation Research Pilot Award program annually awards two grants of up to $25,000.\" This establishes the amount and the annual cycle. \"Faculty at a CCTS regional partner institutions (UTHealth Houston, UT MD Anderson Cancer Center, UT Tyler Health Science Center, UT Rio Grande Valley, Rice University, Texas Tech Health El Paso)... priority will be given to cross institutional and/or regional collaborations.\" This establishes eligibility, and BCM is absent from the list. \"Strong preference will be given to applicants meeting the Early Stage Investigator (ESI) criteria as defined by NIH.\" \"Postdoctoral fellows are not eligible to apply as PI.\" \"Applications are due by 5pm CT on December 31, 2026.\" Key Dates: \"Applications Open November 2, 2026; Full Proposals Due December 31, 2026; Award Decisions March 2027; Earliest Start Date July 1, 2027.\" The page also says it supports projects \"to promote equitable intervention outcomes,\" which establishes the equity framing.",
+    "fit": 32
+   }
+  },
+  {
+   "id": "uthealth-ccts-pilot-projects-program-2",
+   "decision": "reject",
+   "provides": "funding",
+   "provenance": {
+    "lens": "tmc-local",
+    "found_on": "2026-12-01",
+    "run": "discovery",
+    "finder_summary": "The preclinical-to-IIT track matches the PI's investigator-initiated-trial angle. An MD Anderson or Memorial Hermann co-led breast project could carry the PI as a collaborator, but the PI cannot apply as lead from BCM.",
+    "proven": "The page states the program \"annually awards grants\", and the 2026 cycle has closed. There is a prior-cycle record (2026-2027 RFA)."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": false,
+    "duplicate_of": "uthealth-ccts-pilot-projects-program",
+    "reason": "Repeat of rejected candidate uthealth-ccts-pilot-projects-program (same program, same sponsor page). Plain curl was blocked by a Cloudflare challenge. The headless-Chromium reader rendered the page, and every claim from the finder about the award, tracks, exclusions, partner list and closed 2026 deadline matched it word for word. The 2026-2027 RFA PDF is not linked from the page today, and guessed URLs returned 403, so these could not be confirmed: the mid-February 2026 deadline, the duration, indirects, the definition of junior faculty, and the lead-applicant institution rules. The February timing is inferred from the finder's claim and is not stated on the page. No held record covers the UTHealth CCTS program. ctph-pilot-awards belongs to BCM's own CTSA hub, a separate mechanism, so this is not a duplicate. eligible_plausible is false because BCM is not a CCTS institution and the PI's career stage may exceed \"junior faculty\". The collaborator route stays open, so the verdict is needs-check rather than ruled-out."
+   },
+   "record": {
+    "id": "uthealth-ccts-pilot-projects-program-2",
+    "sponsor": "UTHealth CCTS",
+    "sponsor_full": "UTHealth Houston Center for Clinical and Translational Sciences (NCATS CTSA hub)",
+    "program": "CCTS Pilot Projects program (junior faculty, preclinical-to-IIT, and community engagement pilot awards)",
+    "url": "https://www.uth.edu/ccts/education-training/pilot-projects",
+    "status": "active",
+    "first_seen": "2026-12-01",
+    "last_verified": "2026-12-01",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "institutional",
+    "tier": "early-career",
+    "focus": [
+     "pilot",
+     "iit",
+     "translational",
+     "equity"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": 50000,
+    "award_text": "Grants of up to $50,000 for pilot clinical and translational research (the page does not state the duration).",
+    "duration_years": null,
+    "indirects": "Not stated on the program page. CTSA pilot funds typically allow no indirects, but this could not be checked because the RFA PDF was blocked.",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "not-posted",
+    "cycle": "annual",
+    "typical_month": "February (inferred from the prior cycle; the page gives no date)",
+    "verdict": "needs-check",
+    "flags": [
+     "institution-restricted-likely",
+     "BCM-not-CCTS-partner",
+     "collaborator-route-only",
+     "junior-faculty-definition-unknown",
+     "deadline-not-posted",
+     "rfa-pdf-blocked"
+    ],
+    "track_gate": null,
+    "career_cap": "\"Junior faculty\" for the junior faculty track; the definition was not found because the RFA PDF could not be retrieved.",
+    "limited_submission": false,
+    "eligibility": "The UTHealth Houston CCTS (NCATS CTSA hub) gives junior faculty pilot awards for independent clinical and translational projects, hypothesis-driven preclinical pilots that build preliminary data for investigator-initiated trials, and community engagement pilots. Basic-science studies and studies the applicant already has funding for are excluded. The page encourages teams from CCTS institutions: UTHealth Houston schools, UT MD Anderson, UT Tyler HSC, UTRGV, Rice, Texas Tech Health El Paso and Memorial Hermann. Baylor College of Medicine is not on that list. The page does not define who can be lead applicant or what counts as junior faculty.",
+    "notes": "The UTHealth Houston CCTS Pilot Projects program is a yearly CTSA pilot mechanism that gives up to $50,000. Its tracks are junior faculty pilots, preclinical pilots that build data for investigator-initiated trials, and community engagement pilots. The preclinical-to-IIT track fits the PI's investigator-initiated-trial angle, and the community engagement track could carry an equity project. The trap is that BCM is not a CCTS partner institution; BCM's CTSA hub is CTPH, whose pilot awards are already held as ctph-pilot-awards. So the PI should not plan to apply as lead from BCM. The realistic route is to join a team led by an MD Anderson, UTHealth, Rice or Memorial Hermann investigator as co-investigator or collaborator. The PI is also seven or more years into faculty, which may fall outside \"junior faculty\"; this needs checking when the next RFA is posted. Next step: watch the page in January 2027 for the 2027-2028 RFA, and ask the program director whether investigators from non-CCTS institutions can be named on a proposal.",
+    "confidence": "verified",
+    "evidence": "Program page (rendered 2026-12-01): \"The CCTS Pilot Projects program annually awards grants of up to $50,000 to be used as pilot funding initiatives that support clinical and translational research.\" (sets the yearly cycle and the award cap) \"These include junior faculty pilot awards ... hypothesis-driven preclinical research pilot awards to generate preliminary data for investigator-initiated trials, and community engagement pilot awards\" (sets the tracks) \"Basic-science studies and studies for which the applicant currently has funding will not be considered.\" (exclusions) \"Proposals that involve collaborative teams from CCTS institutions/schools (UTHealth Houston schools, UT MD Anderson Cancer Center, UT Tyler Health Science Center, UT Rio Grande Valley, Rice University, Texas Tech Health El Paso, and Memorial Hermann Health System) are encouraged.\" (partner list; BCM is absent) \"The 2026 deadline has passed. Watch this page to participate in the next round of submissions.\" (the 2026 cycle is closed; no new date is posted)",
+    "fit": 38
+   }
+  },
+  {
+   "id": "illumina-investigator-sponsored-research-collaborative",
+   "decision": "pending",
+   "provides": "funding+data (financial support and/or in-kind sequencing product)",
+   "provenance": {
+    "lens": "industry-data",
+    "found_on": "2026-12-01",
+    "run": "discovery",
+    "finder_summary": "A route to in-kind or funded sequencing (e.g., TSO 500 tissue/ctDNA profiling) for a ctDNA/MRD or HER2-heterogeneity correlative study inside an investigator-initiated ER+/HER2+ trial. The 'Research Grants' template is designed to sit alongside an NIH or foundation application.",
+    "proven": "Illumina has issued targeted oncology RFPs under this program before. A February 2022 oncology RFP (RFP_Oncology_FEB22.pdf) asked for investigator-sponsored clinical projects using the TSO 500 tissue and ctDNA assays, submitted to the same iResearch address. The search also surfaced a third-party grant listing titled 'Illumina Investigator-Sponsored Oncology Research Support' (oncodaily). No named awardee list was found."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "The live page confirms the candidate's description: rolling unsolicited proposals, three templates (Collaborative, Research Grants for federal or non-profit-funded studies, and ISR), oncology in scope, cash and/or in-kind support capped at fair market value, and submission by email. The page states no deadlines, review timeline, award size, or indirect-cost policy, and lists no current RFP. I did not verify the 2022 oncology RFP or any awardee list. The breast-cancer fit depends on how the PI frames the study, since the program covers all of oncology. The held records for NeoGenomics and Myriad cover other sponsors' MRD collaborations, so this is not a duplicate. The page names no rank, degree, or track restriction, so the PI is plausibly eligible as a sponsor-investigator with institutional support."
+   },
+   "record": {
+    "id": "illumina-investigator-sponsored-research-collaborative",
+    "sponsor": "Illumina",
+    "sponsor_full": "Illumina, Inc. (Medical Affairs - Research Grants & Sponsorships)",
+    "program": "Investigator-Sponsored Research (ISR) and Collaborative Research Support - oncology studies using Illumina RUO/IVD products",
+    "url": "https://www.illumina.com/clinical/medical-information-resources/grants-sponsorships.html",
+    "status": "active",
+    "first_seen": "2026-12-01",
+    "last_verified": "2026-12-01",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "organization",
+    "tier": "mid-size",
+    "focus": [
+     "translational",
+     "iit",
+     "computational"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "medium",
+    "award_usd": null,
+    "award_text": "No fixed amount. \"Research support may be provided through financial support and/or in-kind product or support\"; requests capped at local fair market value; expenses not tied to conducting the study are prohibited.",
+    "duration_years": null,
+    "indirects": "Not stated; budgets assessed against local fair market value and limited to study-conduct expenses. Negotiated in the study agreement.",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "rolling",
+    "cycle": "rolling",
+    "typical_month": "rolling (unsolicited proposals accepted year-round; occasional targeted RFPs)",
+    "verdict": "eligible",
+    "flags": [
+     "in-kind-product",
+     "industry-funded",
+     "no-fixed-amount",
+     "rolling",
+     "study-agreement-required",
+     "not-breast-specific",
+     "data-ip-per-agreement"
+    ],
+    "track_gate": null,
+    "career_cap": null,
+    "limited_submission": false,
+    "eligibility": "Open to qualified non-Illumina investigators and institutions that will sponsor clinical studies of Illumina RUO and/or IVD products in genetic disease, infectious disease, oncology, or reproductive health. Animal-model (non-clinical) studies are out of scope. The sponsor must have the scientific, technical, and operational capacity to run the study, keep to agreed timelines, publish in a journal, and give Illumina updates and a final report. The page states no degree, rank, or track restriction.",
+    "notes": "Illumina's Medical Affairs takes unsolicited proposals year-round for investigator-sponsored, collaborative, and grant-linked clinical studies that use Illumina RUO or IVD products, oncology included. Support comes as cash, in-kind product, or both, capped at local fair market value, with no set award size. For the PI, the realistic use is sequencing support, such as TSO 500 tissue or ctDNA profiling for an ER+/HER2+ investigator-initiated trial correlative study. That would serve the ctDNA/MRD and HER2-heterogeneity angles, and the Research Grants template is meant for studies that already have or are seeking NIH or foundation funding. One trap: this is not a salary or protected-time mechanism. Costs not tied to running the study are prohibited, and the study must be well-defined and aligned with Illumina's objectives. A second trap: the Collaborative Research route shares design and leaves data and IP to the agreement, so the PI should prefer the ISR or Research Grant template to keep control of the data. Next step: download the matching proposal template, build the sequencing budget with the BCM genomics core, and email iResearch@illumina.com well before any parent-grant submission. A fully executed agreement is needed before support flows. The separate IMPACT grant on the same site is for 501(c)(3) patient-advocacy groups and does not apply.",
+    "confidence": "verified",
+    "evidence": "Primary page (fetched 2026-12-01). \"welcome[s] unsolicited proposals from qualified investigators\" establishes rolling intake. \"Studies of Illumina research use only (RUO) and/or in vitro diagnostic (IVD) products ... in the following clinical markets: genetic disease testing, infectious disease, oncology, and reproductive health\" establishes scope. \"Non-clinical studies (with animal models) are out of scope.\" \"Research support may be provided through financial support and/or in-kind product or support\"; \"All funding requests will be assessed to ensure that they do not exceed local fair market value\"; \"Funding requests for expenses not associated with the conduct of the study are strictly prohibited.\" \"For approved studies, a fully executed study agreement between the sponsor and Illumina is required.\" \"Completed proposals for research support should be submitted to iResearch@illumina.com.\" The sponsor must \"Publish the study in a scientific journal.\"",
+    "fit": 62
+   }
+  },
+  {
+   "id": "illumina-5-base-solution-cancer-research-grant-contest",
+   "decision": "pending",
+   "provides": "data (in-kind sequencing kits)",
+   "provenance": {
+    "lens": "industry-data",
+    "found_on": "2026-12-01",
+    "run": "discovery",
+    "finder_summary": "This would cover the cost of combined cfDNA methylation and mutation sequencing for an ER+/HER2+ ctDNA/MRD or endocrine-resistance biomarker cohort, for the price of a 400-word abstract. Watch for the 2027 cycle, which would likely open in spring if it follows the 2026 timing.",
+    "proven": "2026 awardees are named on the page: Alfonso Bellacosa, MD (Fox Chase; immunotherapy biomarkers), Jacob Blum (Johns Hopkins; MRD detection in NSCLC from a single cfDNA library), and Richard Tothill, PhD (Univ. of Melbourne; cancer of unknown primary). Illumina has run sister 5-base contests, e.g. one for genetic disease."
+   },
+   "verification": {
+    "real": true,
+    "active": false,
+    "eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "I fetched the primary Illumina page with curl on 2026-12-01 and read its text. It confirms that the 2026 cycle closed on June 26, 2026, names the three awardees, and gives the 400-word abstract format and the 1000-NGS-sample feasibility criterion. I could not confirm the exact in-kind contents (kits versus sequencing services), any monetary value, or any official rules or terms document; the page lists no eligibility restrictions. No 2027 dates are posted, so I have recorded it as not active and with no deadline posted, not as a recurring program. It is not breast-specific, but a combined cfDNA methylation and variant MRD study in ER+/HER2+ disease fits within the scope shown by the awardees. grants.json holds no Illumina record (a grep found only an unrelated use of the word \"illuminate\"), so this is not a duplicate."
+   },
+   "record": {
+    "id": "illumina-5-base-solution-cancer-research-grant-contest",
+    "sponsor": "Illumina",
+    "sponsor_full": "Illumina, Inc.",
+    "program": "Illumina 5-Base Solution for Cancer Research Grant Contest (in-kind sequencing/methylation kits)",
+    "url": "https://www.illumina.com/techniques/sequencing/methylation-sequencing/methylome-genome/5-base-cancer-research-grant.html",
+    "status": "active",
+    "first_seen": "2026-12-01",
+    "last_verified": "2026-12-01",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "organization",
+    "tier": "early-career",
+    "focus": [
+     "translational",
+     "computational",
+     "pilot"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "medium",
+    "award_usd": null,
+    "award_text": "In-kind Illumina 5-base sequencing support; the review criteria imply a project sized to 1000 NGS samples. No cash value is stated. Three recipients were chosen in 2026 instead of the one planned.",
+    "duration_years": null,
+    "indirects": "None (in-kind reagents, no cash)",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "not-posted",
+    "cycle": "one-time",
+    "typical_month": "April-June (2026 window: Apr 15 to Jun 26); no 2027 cycle announced",
+    "verdict": "eligible",
+    "flags": [
+     "closed-2026-cycle",
+     "no-future-date-posted",
+     "in-kind-only",
+     "vendor-platform-lock-in",
+     "recurrence-unconfirmed"
+    ],
+    "track_gate": null,
+    "career_cap": null,
+    "limited_submission": false,
+    "eligibility": "Open call to cancer researchers worldwide. Applicants submitted a 400-word abstract for a cancer research project that uses the Illumina 5-base solution. The page lists no degree, career-stage or tenure rules. Proposals were judged on scientific merit, feasibility with 1000 NGS samples, novelty, impact on human health, and the track record of the applicant and institution.",
+    "notes": "This is an Illumina contest that gives in-kind support for 5-base sequencing, which reads DNA variants and methylation together in one assay, to cancer projects that fit in about 1000 NGS samples. The 2026 edition took 400-word abstracts from April 15 to June 26, 2026, and it is now closed. Three awardees were named, including a cfDNA MRD project in lung cancer, which shows that liquid-biopsy MRD work is in scope. For the PI, the fit would be an ER+/HER2+ cfDNA cohort that combines mutation-based MRD with methylation signals of endocrine resistance or tumor origin, using banked plasma from Smith Breast Center trials. The trap is that no 2027 cycle has been announced: \"Future grant opportunities\" is a vague commitment, not a date. The award is also reagents only, with no cash for sequencing runs, staff or bioinformatics, so the PI would need a sequencing core (BCM or MDACC) and analysis effort already in place. Next step: check this page around March-April 2027, and in the meantime build a 1000-sample banked-plasma plan with a methylation-plus-variant aim so a 400-word abstract can go in within days of an opening.",
+    "confidence": "verified",
+    "evidence": "\"Applications Now Closed ... The application period is now closed as of June 26, 2026 (11:59 PM PT).\" (the cycle is closed). \"Applicants were invited to submit a 400-word abstract describing a proposed cancer research project using the Illumina 5-base solution.\" \"The 2026 edition received applications between April 15 and June 26, 2026.\" (the format and the 2026 window). \"Feasibility: Is the project achievable with 1000 next-generation sequencing (NGS) samples?\" \"Applicant quality: Does the applicant and supporting institution have a strong track record of cancer research?\" (the award's scale and the review criteria). \"three grant recipients were selected instead of one\" and Jacob Blum's project on \"minimal residual disease in non-small cell lung cancer ... from a single cfDNA library\" (the awardees and that cfDNA MRD is in scope). \"Future grant opportunities will continue to build on the success of this program\" (a recurrence is implied but not dated).",
+    "fit": 55
    }
   }
  ]

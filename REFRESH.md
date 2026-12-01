@@ -42,9 +42,11 @@ Priority order:
    2026-11-18, and the 9/16/26 RFA PDFs still print the old date, so read the listing or the
    platform's opportunity page, not the PDF alone. The recruitment RFAs' 2026-11-20 receipt
    date has passed; revised recruitment RFAs were posted 2026-11-21 to 11-23 and the old RRS,
-   RFT and REI PDF addresses return 404. As of 2026-11-25 the next receipt date is unsettled
-   (reads gave 2027-01-17, 2027-01-20 and later dates), so the four recruitment records hold
-   no next deadline until two reads of the revised RFAs agree. No
+   RFT and REI PDF addresses return 404. As of 2026-12-01 the CPRIT listing (revised
+   11/23/2026) shows RRS, RFT and REI open with rolling receipt 2026-06-23 to 2027-06-21, but
+   only one read agreed, so the recruitment records hold no next deadline until a second read of
+   the revised RFAs confirms it. RRCTA is on its 27.2 cycle (closes 2027-03-22), and the
+   9/16/26 CFSA PDF still prints 2026-11-18 while the listing says 2026-12-08: trust the listing. No
    IIRA cycle is posted; the FY2028 IIRA cycle is expected around January 2027 with an April
    deadline.
 

@@ -1,6 +1,42 @@
 {
  "entries": [
   {
+   "date": "2026-12-01",
+   "kind": "update",
+   "summary": "7 records added (5 promoted from discovery, 2 NCI reissues), 18 changed, 1 retired; CPRIT RRCTA rolls to its 2027-03-22 cycle and 90 records re-verified.",
+   "added": 7,
+   "changed": 18,
+   "retired": 1,
+   "details": [
+    "cprit-rrcta: full_deadline 2026-11-20 -> 2027-03-22 (FY27 cycle 27.2; cycle 27.3 closes 2027-05-20); closed-projected -> open",
+    "mary-kay-ash-foundation-2027-bcm-internal-pre-application: next_deadline 2026-11-30 -> 2027-02-01",
+    "mary-kay-ash-foundation-2027-bcm-internal-pre-application: deadline_status open -> closed-projected",
+    "cprit-iiract: confidence verified -> projected",
+    "gateway-traditional-grant-program: deadline_status closed-projected -> open",
+    "merck-misp-sac-tmt-iisp-2026: next_deadline 2026-11-30 -> None",
+    "merck-misp-sac-tmt-iisp-2026: deadline_status open -> closed-projected",
+    "nci-spore-p50-2027-2029: deadline_status upcoming -> open",
+    "komen-inflammatory-breast-cancer-research-grant-biological: next_deadline 2026-11-30 -> 2027-01-18",
+    "novartis-investigator-initiated-trials: confidence projected -> verified",
+    "prevent-cancer-foundation-research-grant: enrichment noted from discovery",
+    "tbcrc-concept-submission: enrichment noted from discovery",
+    "theresas-research-foundation-metarp: enrichment noted from discovery",
+    "added nci-assay-validation-uh2-uh3-par-28-042: PAR-28-042 posted 2026-11-03, first due date 2027-02-16",
+    "added nci-itcr-u24-rfa-ca-28-003-forecast: Grants.gov forecast, estimated application date 2027-06-11",
+    "retired nci-assay-validation-uh2-uh3: superseded by PAR-28-042",
+    "promoted hope-foundation-virtual-grant-writing-workshop (next deadline None)",
+    "promoted nam-scholars-diagnostic-excellence (next deadline 2027-02-17)",
+    "promoted nih-nci-administrative-supplements-existing-grants (next deadline None)",
+    "promoted nih-lasker-scholars-clinical-research-scholar-s-program (next deadline 2027-07-09)",
+    "promoted aim-ahead-schare-training-program-cohort-2 (next deadline 2026-12-18)",
+    "cprit-cfsa: refresh reads of the 9/16/26 RFA PDF gave 2026-11-18, but CPRIT's listing (revised 2026-11-12) still shows receipt through 2026-12-08; held date kept",
+    "cprit-rrs, cprit-rft, cprit-rei: CPRIT listing shows revised RFAs (11/23/2026) with rolling receipt 2026-06-23 to 2027-06-21; one read only, so no next deadline written yet",
+    "gateway programs: the all-programs portal reopened 2026-11-30 with a 2027-03-06 deadline whose stage (LOI or full) is not stated; dates not written",
+    "NIH Guide (grants.nih.gov/grants/guide/) returns 404 site-wide; 16 NIH records kept as held; Grants.gov shows their NOFOs still posted",
+    "discovery: +5 candidates (2 marked as repeats of rejected candidates), 7 enrichments, 1 pending candidate re-verified"
+   ]
+  },
+  {
    "date": "2026-11-25",
    "kind": "update",
    "summary": "123 records re-verified; FDA OCE FY27 BAA posted (due 2027-01-22); H-NORC pilot call opened (due 2027-01-05); 2 deadlines rolled forward; 11 lapsed dates rolled or cleared; 18 records added, 16 of them promoted from candidates.",
