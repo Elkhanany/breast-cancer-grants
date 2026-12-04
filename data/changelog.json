@@ -3,6 +3,24 @@
   {
    "date": "2026-12-04",
    "kind": "update",
+   "summary": "Manual screen of the BCM Duncan Cancer Center newsletter of 2026-12-04, run alongside the scheduled routine: two mechanisms added, three PCORI cycles corrected from open to invited-only, and three dead CPRIT recruitment links repointed.",
+   "added": 2,
+   "changed": 6,
+   "retired": 0,
+   "details": [
+    "Nine newsletter items were screened against the sponsors' own pages rather than the digest. Six needed no change here because the scheduled routine had already applied them, including the CPRIT FY27.2 academic extension to 2026-12-08.",
+    "Added binaytara-implementation-science-research-award: up to $25,000 for implementation science in cancer care delivery, entered by submitting an SCHD27 abstract by 2026-12-11. Funding is restricted to early-career heme/onc faculty (3 years or less) and fellows; no institutional submission limit and no citizenship requirement.",
+    "Added nih-schare-whole-person-data-grand-challenge: NIH/NIMHD SCHARE prize challenge, $1,000,000 in total prizes, open until 2027-01-22. A prize competition rather than a grant, and scoped to chronic-disease disparities rather than cancer.",
+    "pcori-broad-pragmatic-studies-cycle3-2026 (fit 122, the highest-fit record carrying an upcoming date), pcori-improving-methods-cycle3-2026 and pcori-engagement-capacity-building-fall-2026: deadline_status open -> closed-projected. PCORI now lists these cycles as 'Receiving Invited Applications'; their LOI dates (2026-09-09 and 2026-10-01) have passed and PCORI admits applications only from accepted LOIs, so the January 2027 application dates are not open to a new applicant. Dates and fit left untouched; the live route (Cycle 1 2027, LOI 2027-01-06, application 2027-05-04) is named in each note.",
+    "cprit-rei, cprit-rft, cprit-rrs: url repointed from the FY27.1 RFA PDFs to the CPRIT funding-opportunities listing. Those three PDFs return a hard 404, not the Cloudflare challenge recorded on 2026-11-10 - an FY27.2 RFA PDF on the same host fetched 200 in the same run - so the documents have been withdrawn from the public site. The listing shows all three Open, revised 2026-11-23, receipt 2026-06-23 to 2027-06-21. Dates unchanged: the per-cycle close dates after 2026-11-20 are still unread, and the listing shows only the outer window.",
+    "Mark Foundation ASPIRE: the open 2026-12-10 concept-letter call is the TBXT and Beyond RFP run with the Chordoma Foundation and is chordoma-specific, so no date was written to the standing record.",
+    "Logged in candidates.json rather than promoted: mgh-krantz-rising-star-nomination (pending - no sponsor page confirms the reported 2027-01-04 date, external eligibility, or whether funding attaches), kinder-childrens-cancer-center-collaborative-pilot (reject - pediatric oncology only, RFA circulated as an email attachment with no public page), and nih-network-clinical-trials-ug3-uh3-par-28-087 (pending - posting confirmed, but its due-date table is not at the usual NIH Guide URL and the 2029 expiration must not be read as a deadline).",
+    "NCI's reported '2+3' R01 funding approach was screened and not recorded: no primary NCI or NIH Guide source was found, and as described it needs no action from an applicant."
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "update",
    "summary": "92 records re-verified and 1 promoted from discovery (Illumina ISR); Blavatnik nominations extended to 2026-12-09; 7 lapsed December 1 deadlines rolled or cleared.",
    "added": 1,
    "changed": 18,

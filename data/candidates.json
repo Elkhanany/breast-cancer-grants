@@ -14248,6 +14248,195 @@
     "evidence": "Grants.gov API record for opportunity 364338 (the same data as the search-results-detail page): \"RFA-CA-28-009\", \"Translational Centers for the Clinical Proteomic Tumor Analysis Consortium (U01 Clinical Trial Not Allowed)\", forecast version 1, postingDate \"Dec 03, 2026\"; estSynopsisPostingDate \"Mar 01, 2027\"; estApplicationResponseDate \"Jun 01, 2027\"; estAwardDate and estProjectStartDate \"Apr 03, 2028\"; fiscalYear 2028; fundingInstruments \"Cooperative Agreement\"; costSharing false. These establish the dates and mechanism. Description: \"conduct research applying proteogenomic approaches to clinical trial specimens and clinical practice settings, with the goal of developing predictive, prognostic, and pharmacodynamic biomarkers\" and \"propose one of three models that: conduct direct proteomic analysis of clinical trial specimens...; integrate proteomic data into molecular tumor board workflows...; or conduct preclinical studies that advance to clinical trial sample analysis\" and \"identify biomarkers that inform therapeutic target abundance, reveal resistance mechanisms, and refine patient stratification beyond genomics\". These establish the scope. Eligibility lists higher-education institutions, nonprofits, for-profits and \"Non-domestic (non-U.S.) Entities (Foreign Institutions)\", with no individual career gate. Contact: cancer.proteomics@mail.nih.gov (DCTD).",
     "fit": 96
    }
+  },
+  {
+   "id": "mgh-krantz-rising-star-nomination",
+   "decision": "pending",
+   "provides": "recognition (funding not stated)",
+   "provenance": {
+    "lens": "bcm-digest",
+    "found_on": "2026-12-04",
+    "run": "manual-newsletter-screen",
+    "finder_summary": "Listed as 'DUE 1/4/27 - Mass General Rising Star Nominations' in the BCM Duncan Cancer Center newsletter of 2026-12-04. The database already carries external recognition awards, so this is in scope if it can be verified.",
+    "proven": null
+   },
+   "verification": {
+    "real": true,
+    "active": false,
+    "eligible_plausible": false,
+    "duplicate_of": null,
+    "reason": "Only partly verified. A Mass General Krantz Family Center Rising Star Award exists - a prior cycle closed nominations 2025-12-01 - but no public page for a cycle closing 2027-01-04 could be found, and the newsletter's nomination link is a Mailchimp redirect, not a sponsor URL. The related Krantz Awards are described as the hospital's internal funding opportunity for its own faculty, so whether external nomination is possible is open, as is whether funding attaches at all. Held pending rather than promoted on a digest date, which is the mistake made once before with Blavatnik."
+   },
+   "record": {
+    "id": "mgh-krantz-rising-star-nomination",
+    "sponsor": "Mass General",
+    "sponsor_full": "Krantz Family Center for Cancer Research, Mass General Cancer Center",
+    "program": "Mass General KF-CCR Rising Star Award (nomination)",
+    "url": "https://www.massgeneral.org/cancer-center/clinical-trials-and-research/center-for-cancer-research",
+    "status": "active",
+    "first_seen": "2026-12-04",
+    "last_verified": "2026-12-04",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "institutional",
+    "tier": "early-career",
+    "focus": [
+     "recognition",
+     "career-development"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": null,
+    "award_text": "not stated - unclear whether research funding attaches",
+    "duration_years": null,
+    "indirects": null,
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "not-posted",
+    "cycle": "annual",
+    "typical_month": "January",
+    "verdict": "needs-check",
+    "flags": [
+     "nomination-only"
+    ],
+    "track_gate": null,
+    "career_cap": null,
+    "limited_submission": false,
+    "eligibility": "Nomination-based; whether external institutions may nominate is unconfirmed.",
+    "notes": "Newsletter-sourced only. Nomination deadline reported as 2027-01-04; no sponsor page confirms that date, whether external nominations are accepted, or whether funding attaches. Do not carry the reported date into grants.json until a sponsor page is read.",
+    "confidence": "unverified",
+    "evidence": "BCM Duncan Cancer Center newsletter 2026-12-04: 'DUE 1/4/27 - Mass General Rising Star Nominations'. A prior KF-CCR Rising Star cycle closed nominations 2025-12-01; no page found for a 2027-01-04 cycle.",
+    "fit": 20.0,
+    "program_contact": null
+   }
+  },
+  {
+   "id": "kinder-childrens-cancer-center-collaborative-pilot",
+   "decision": "reject",
+   "provides": "funding",
+   "provenance": {
+    "lens": "bcm-digest",
+    "found_on": "2026-12-04",
+    "run": "manual-newsletter-screen",
+    "finder_summary": "BCM newsletter 2026-12-04: a BCM-plus-MD-Anderson collaborative pilot, which matches the cross-institution shape this database deliberately watches.",
+    "proven": null
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": false,
+    "duplicate_of": null,
+    "reason": "Rejected on scope, not evidence. The Kinder Children's Cancer Center is an MD Anderson / Texas Children's pediatric joint venture and the pilot's priority areas are pediatric, so an adult breast medical oncology project does not fit the call. The RFA also circulated as an email attachment with no public page on bcm.edu, mdanderson.org or texaschildrens.org, so there is no primary source to cite. Logged as reject so later sweeps stop re-surfacing it; revisit only if a cycle opens to adult cancers."
+   },
+   "record": {
+    "id": "kinder-childrens-cancer-center-collaborative-pilot",
+    "sponsor": "Kinder Children's Cancer Center",
+    "sponsor_full": "Kinder Children's Cancer Center (MD Anderson / Texas Children's Hospital)",
+    "program": "Collaborative Research Pilot Program",
+    "url": "https://www.texaschildrens.org/",
+    "status": "active",
+    "first_seen": "2026-12-04",
+    "last_verified": "2026-12-04",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "institutional",
+    "tier": "mid-size",
+    "focus": [
+     "pediatric",
+     "pilot",
+     "translational"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": 100000,
+    "award_text": "up to $50,000 per institution, $100,000 total, for one year",
+    "duration_years": 1,
+    "indirects": null,
+    "loi_deadline": null,
+    "full_deadline": "2027-01-15",
+    "next_deadline": "2027-01-15",
+    "deadline_status": "open",
+    "cycle": "unknown",
+    "typical_month": "January",
+    "verdict": "ruled-out",
+    "flags": [
+     "pediatric-only"
+    ],
+    "track_gate": null,
+    "career_cap": null,
+    "limited_submission": false,
+    "eligibility": "Requires at least one PI from MD Anderson and one from BCM/Texas Children's. Priority areas are pediatric.",
+    "notes": "Pediatric oncology only. Reported terms: up to $50,000 per institution, $100,000 total for one year, applications due 2027-01-15. Reported from the BCM newsletter of 2026-12-04; no public RFA page located.",
+    "confidence": "unverified",
+    "evidence": "BCM Duncan Cancer Center newsletter 2026-12-04, 'Full RFA attached' - an email attachment, no public URL. Priority areas listed as pediatric cancer biology, novel therapeutics and immunotherapies, cancer predisposition, survivorship, disparities and translational research.",
+    "fit": 0,
+    "program_contact": null
+   }
+  },
+  {
+   "id": "nih-network-clinical-trials-ug3-uh3-par-28-087",
+   "decision": "pending",
+   "provides": "funding",
+   "provenance": {
+    "lens": "federal",
+    "found_on": "2026-12-04",
+    "run": "manual-newsletter-screen",
+    "finder_summary": "Surfaced as a new_federal_opportunity by a local crawl on 2026-12-04 and triaged by hand: funds an investigator-proposed trial inside an existing NIH-funded trials network, matching the cooperative-group route this portfolio already uses.",
+    "proven": null
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "Posting confirmed on Grants.gov but not fully verified. The application due-date table was not read: the NIH Guide page is not at the usual pa-files URL and Grants.gov exposes only the 2029-11-07 expiration, which must not be recorded as a deadline. Also unconfirmed is which networks participate and whether the network must endorse the concept before submission, which decides whether this is actionable directly or only through NCTN/NCORP."
+   },
+   "record": {
+    "id": "nih-network-clinical-trials-ug3-uh3-par-28-087",
+    "sponsor": "NIH",
+    "sponsor_full": "National Institutes of Health (participating Institutes)",
+    "program": "Clinical Trials Conducted within NIH-Funded Clinical Trial Research Networks (PAR-28-087, UG3/UH3)",
+    "url": "https://www.grants.gov/search-results-detail/361522",
+    "status": "active",
+    "first_seen": "2026-12-04",
+    "last_verified": "2026-12-04",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "government",
+    "tier": "program-large",
+    "focus": [
+     "clinical-trials",
+     "multicenter",
+     "cooperative-group",
+     "trial-conduct"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "medium",
+    "award_usd": null,
+    "award_text": "not stated on the Grants.gov synopsis",
+    "duration_years": null,
+    "indirects": null,
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "upcoming",
+    "cycle": "unknown",
+    "typical_month": "unknown",
+    "verdict": "needs-check",
+    "flags": [
+     "network-endorsement-likely"
+    ],
+    "track_gate": null,
+    "career_cap": null,
+    "limited_submission": false,
+    "eligibility": "Applicants are encouraged to consult the relevant NIH-funded Clinical Trial Research Network on feasibility before applying; the network's coordinating centre is involved.",
+    "notes": "Supports a clinical trial conducted within an NIH-funded Clinical Trial Research Network. Posted 2026-12-04, expires 2029-11-07. Application due dates not yet read - do not treat the 2029 expiration as a deadline.",
+    "confidence": "unverified",
+    "evidence": "Grants.gov PAR-28-087 (id 361522), posted 2026-12-04: 'supports clinical trials conducted within a Clinical Trial Research Network funded by a participating NIH Institute'; closing 2029-11-07.",
+    "fit": 60.0,
+    "program_contact": null
+   }
   }
  ]
 }
