@@ -1,6 +1,39 @@
 {
  "entries": [
   {
+   "date": "2026-12-04",
+   "kind": "update",
+   "summary": "92 records re-verified and 1 promoted from discovery (Illumina ISR); Blavatnik nominations extended to 2026-12-09; 7 lapsed December 1 deadlines rolled or cleared.",
+   "added": 1,
+   "changed": 18,
+   "retired": 0,
+   "details": [
+    "blavatnik-national-awards-young-scientists: full_deadline 2026-12-02 -> 2026-12-09, next_deadline 2026-12-02 -> 2026-12-09 (two independent reads agree)",
+    "elsa-pardee-foundation-grant: full_deadline 2026-12-01 -> 2027-04-30, next_deadline 2026-12-01 -> 2027-04-30 (two independent reads agree)",
+    "acs-clinician-scientist-development-grant: full_deadline 2026-12-01 -> 2027-06-01, next_deadline 2026-12-01 -> 2027-06-01 (two independent reads agree)",
+    "acs-research-scholar-grant: full_deadline 2026-12-01 -> 2027-06-01, next_deadline 2026-12-01 -> 2027-06-01, deadline_status open -> forecast (two independent reads agree)",
+    "dod-bcrp-transformative-consortium-development-fy26: eligibility: FY26 PA states no Associate Professor rank requirement (correction noted)",
+    "nih-lrp-clinical-research-l30-fy2027: confidence projected -> verified",
+    "nih-lrp-focus-l70-fy2027: confidence projected -> verified",
+    "bcm-breast-spore-drp: deadline_status unposted -> not-posted",
+    "cri-clinical-innovator: next_deadline 2026-12-01 -> 2027-04-01",
+    "cri-clip-grant: next_deadline 2026-12-01 -> 2027-03-01",
+    "cprit-rft: confidence verified -> projected",
+    "cprit-rei: confidence verified -> projected",
+    "damon-runyon-physician-scientist-training-award: deadline_status open -> closed-projected, next_deadline 2026-12-01 -> None",
+    "nih-parent-p01: confidence verified -> projected",
+    "tbcrc-concept-submission: deadline_status unposted -> not-posted",
+    "acs-mission-boost-grant: next_deadline 2026-12-01 -> None, deadline_status open -> closed-projected (lapsed; no new cycle confirmed: one read gives 2027-06-01 from the recurring June 1 date, the second read set no date)",
+    "Enrichments from discovery: bcm-breast-spore-drp, aacr-project-genie-data-access, project-data-sphere-open-access-platform, nih-lrp-clinical-research-l30-fy2027; tbcrc-concept-submission and mary-kay-ash-foundation-cancer-research confirmed with nothing new; AACR Trailblazer mid-career track found but rules out assistant professors (not recorded)",
+    "Promoted from candidates (page re-read): illumina-investigator-sponsored-research-collaborative",
+    "Discovery: ctph-k12-scholars-program-2 recorded as a rejected duplicate of candidate ctph-k12-scholars-program",
+    "Disputed or unconfirmed, nothing written: nci-merit-r37-extension (first read next 2027-03-01 from the recurring Mar/Jul/Nov 1 extension dates; second read no date); cprit-rrs (first read 2027-01-20 from the superseded RFA's cycle table; no second read)",
+    "Crawl: Conquer Cancer ACRA, CDA special competitions and GO YIA pages lost all dates to a CloudFront block; a browser read shows every date as held",
+    "Unreadable this run (unchanged): komen-inflammatory-breast-cancer-research-grant-biological, komen-aspire-supplement (Cloudflare 403), bcm-interim-funding-program, bcm-junior-faculty-seed-award (404, portal root down)",
+    "Discovery: 6 candidates added (bcm-internal 2, tmc-local 1, industry-data 1, federal-adjacent 1, plus 1 rejected duplicate); 10 new Grants.gov numbers triaged as out of scope"
+   ]
+  },
+  {
    "date": "2026-12-01",
    "kind": "update",
    "summary": "7 records added (5 promoted from discovery, 2 NCI reissues), 18 changed, 1 retired; CPRIT RRCTA rolls to its 2027-03-22 cycle and 90 records re-verified.",

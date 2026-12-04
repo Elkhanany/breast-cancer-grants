@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01",
+ "generated": "2026-12-04",
  "candidates": [
   {
    "id": "bslmc-macdonald-research-fund",
@@ -13717,7 +13717,7 @@
   },
   {
    "id": "illumina-investigator-sponsored-research-collaborative",
-   "decision": "pending",
+   "decision": "promoted",
    "provides": "funding+data (financial support and/or in-kind sequencing product)",
    "provenance": {
     "lens": "industry-data",
@@ -13781,7 +13781,8 @@
     "confidence": "verified",
     "evidence": "Primary page (fetched 2026-12-01). \"welcome[s] unsolicited proposals from qualified investigators\" establishes rolling intake. \"Studies of Illumina research use only (RUO) and/or in vitro diagnostic (IVD) products ... in the following clinical markets: genetic disease testing, infectious disease, oncology, and reproductive health\" establishes scope. \"Non-clinical studies (with animal models) are out of scope.\" \"Research support may be provided through financial support and/or in-kind product or support\"; \"All funding requests will be assessed to ensure that they do not exceed local fair market value\"; \"Funding requests for expenses not associated with the conduct of the study are strictly prohibited.\" \"For approved studies, a fully executed study agreement between the sponsor and Illumina is required.\" \"Completed proposals for research support should be submitted to iResearch@illumina.com.\" The sponsor must \"Publish the study in a scientific journal.\"",
     "fit": 62
-   }
+   },
+   "promoted_on": "2026-12-04"
   },
   {
    "id": "illumina-5-base-solution-cancer-research-grant-contest",
@@ -13847,6 +13848,405 @@
     "confidence": "verified",
     "evidence": "\"Applications Now Closed ... The application period is now closed as of June 26, 2026 (11:59 PM PT).\" (the cycle is closed). \"Applicants were invited to submit a 400-word abstract describing a proposed cancer research project using the Illumina 5-base solution.\" \"The 2026 edition received applications between April 15 and June 26, 2026.\" (the format and the 2026 window). \"Feasibility: Is the project achievable with 1000 next-generation sequencing (NGS) samples?\" \"Applicant quality: Does the applicant and supporting institution have a strong track record of cancer research?\" (the award's scale and the review criteria). \"three grant recipients were selected instead of one\" and Jacob Blum's project on \"minimal residual disease in non-small cell lung cancer ... from a single cfDNA library\" (the awardees and that cfDNA MRD is in scope). \"Future grant opportunities will continue to build on the success of this program\" (a recurrence is implied but not dated).",
     "fit": 55
+   }
+  },
+  {
+   "id": "duncan-cc-collaborative-research-catalyst-award",
+   "decision": "pending",
+   "provides": "funding",
+   "provenance": {
+    "lens": "bcm-internal",
+    "found_on": "2026-12-04",
+    "run": "discovery",
+    "finder_summary": "The BCM breast SPORE (P50CA186784) is in an extended final year with no renewal on record, so a CiRCA-funded program in ER+/HER2+ biology, endocrine resistance or ADCs is the internal route to rebuilding a SPORE-like breast program, with the PI leading the clinical or trial project.",
+    "proven": "There is no public awardee list. The 2024 RFA is the only cycle document found. The parallel 2025 Mini-CiRCA call shows that the DLDCCC catalyst series ran on into 2025."
+   },
+   "verification": {
+    "real": true,
+    "active": false,
+    "eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "I downloaded the PDF with curl and read it with pdftotext, and every claimed field matches the text. The amount, team structure, scope, 1-year spend window and December 2024 deadline are confirmed. The RFA states no degree, track, clinical-duty or membership restriction. I tried 2025 and 2026 versions of the same filename: cdn.bcm.edu redirects them to www.bcm.edu, which returns 404, so no later RFA exists at the predictable URL. I could not check the login-gated BCM Awards Hub. With a single documented cycle, recurrence is unproven, so active=false and deadline_status=not-posted. This is not a duplicate. The held bcm-duncan-cc-pilot-funds record is the $50K single-investigator pilot, dldccc-btpv-rfa is the $100K bench-to-preclinical award, and bcm-awards-hub-infoready is the portal. No held record mentions CiRCA."
+   },
+   "record": {
+    "id": "duncan-cc-collaborative-research-catalyst-award",
+    "sponsor": "Duncan CC",
+    "sponsor_full": "Baylor College of Medicine - Dan L Duncan Comprehensive Cancer Center (DLDCCC)",
+    "program": "Collaborative Research Catalyst Award (CiRCA)",
+    "url": "https://cdn.bcm.edu/sites/default/files/dldccc-circa-rfa-2024.pdf",
+    "status": "active",
+    "first_seen": "2026-12-04",
+    "last_verified": "2026-12-04",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "institutional",
+    "tier": "program-large",
+    "focus": [
+     "translational",
+     "clinical",
+     "pilot"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "medium",
+    "award_usd": 200000,
+    "award_text": "\"The DLDCCC will fund 1 to 2 groups with up to $200,000 for one year.\" Funds must be spent within 1 year, with a possible extension based on progress. Awarded programs also get DLDCCC administrative support to assemble the P01/SPORE application.",
+    "duration_years": 1,
+    "indirects": "Not stated. Internal DLDCCC award, so no indirects are expected. The 1-page budget covers the whole program.",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "not-posted",
+    "cycle": "unknown",
+    "typical_month": "December (the 2024 RFA was due 2024-12-01, with funding from about 2025-01-01). Only one cycle is documented.",
+    "verdict": "needs-check",
+    "flags": [
+     "only-2024-cycle-documented",
+     "no-2025-or-2026-RFA-located",
+     "team-application-3-4-projects-plus-cores",
+     "1-2-awards-per-cycle",
+     "SPORE-P01-building-intent",
+     "dec-2026-cycle-if-any-already-passed",
+     "watch-BCM-Awards-Hub"
+    ],
+    "track_gate": null,
+    "career_cap": null,
+    "limited_submission": false,
+    "eligibility": "Open to BCM cancer investigators in teams that model a future P01 or SPORE: 3-4 interrelated projects and up to 3 cores, with biosketches for every PI, project leader and core leader. The RFA says programs whose investigators have an established history of working together \"typically have an advantage\", and that interactions among existing DLDCCC programs are a plus. Any area of NCI-supported cancer research qualifies. The RFA states no degree, rank, track or clinical-duty restriction, and no explicit membership requirement.",
+    "notes": "CiRCA is a DLDCCC internal catalyst award that funds 1 to 2 multi-project teams with up to $200,000 for one year. Its stated purpose is to seed P01 or SPORE-like applications to be submitted within 12-18 months, and awardees get administrative help from the DLDCCC to assemble them. With the BCM breast SPORE (P50CA186784) in an extended final year, a CiRCA team built on ER+/HER2+ biology, HER2 heterogeneity, endocrine resistance or ADCs is the clearest internal route to a renewal-style program. The PI would naturally lead the clinical or trial project, or a ctDNA/real-world-data core. The trap is that only the 2024 RFA (due 2024-12-01) can be documented. No 2025 or 2026 call has been posted, and if the December pattern held, a 2026 round would already have closed. This cannot be an individual application: it needs 3-4 synergistic projects led by investigators with a track record of working together, so laboratory co-leaders have to be in place first. Next step: ask the DLDCCC contacts named in the RFA (via the cancer center office) whether CiRCA will run in 2027, and watch the BCM Awards Hub. In the meantime, start forming a breast team around the SPORE remnant.",
+    "confidence": "verified",
+    "evidence": "From the 2024 RFA PDF, fetched 2026-12-04: \"The DLDCCC seeks to catalyze the development of P01 and SPORE-like programmatic grants in the cancer area at BCM\" (purpose). \"The DLDCCC will fund 1 to 2 groups with up to $200,000 for one year\" (award). \"(typically) at least 3 projects and 1-3 supporting cores ... Programs including investigators who have an established history of working together typically have an advantage\" (structure and eligibility). \"Work in all areas of cancer research typically supported by the NCI will be considered\" (scope). \"Programs should be gearing toward submitting a P01 or SPORE application within 12-18 months of the CiRCA award\" (expectation). \"The deadline is December 1, 2024. Funding is expected to commence on or around January 1, 2025\" (the only documented dates). The footer reads \"CiRCA RFA 2024\".",
+    "fit": 68
+   }
+  },
+  {
+   "id": "duncan-cc-mini-collaborative-research-catalyst-award",
+   "decision": "pending",
+   "provides": "funding",
+   "provenance": {
+    "lens": "bcm-internal",
+    "found_on": "2026-12-04",
+    "run": "discovery",
+    "finder_summary": "The two-PI format suits the PI's main gap: an MD clinician-investigator (EHR, ctDNA/MRD, trial cohorts) paired with a BCM computational or basic scientist (for example, the proteogenomics or HER2-heterogeneity labs) to build toward a multi-PI R01.",
+    "proven": "There is no public awardee list. The RFA is a dated institutional call (1/2025) from the same office that runs the held Duncan pilot and BTPV programs."
+   },
+   "verification": {
+    "real": true,
+    "active": false,
+    "eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "I downloaded the RFA PDF (one page) with curl and confirmed every claimed field; the finder's summary is accurate. The only deadline it states is 2025-04-02, which has passed, so I set deadline_status to not-posted with no date. A guessed 2026 URL (mini_circa-rfa-2026.pdf) returns 404, and the DLDCCC new-funding-opportunities page does not mention Mini-CiRCA. Whether the program recurs, and whether a 2026 cycle ran through InfoReady, could not be confirmed, so active is false. Indirect-cost policy is not stated. The award differs from held records: bcm-duncan-cc-pilot-funds is a generic member benefit and dldccc-btpv-rfa is a separate bench-to-preclinical RFA, so this is not a duplicate. It is not breast-specific; the ER+/HER2+ fit depends on the PI's choice of topic."
+   },
+   "record": {
+    "id": "duncan-cc-mini-collaborative-research-catalyst-award",
+    "sponsor": "Duncan CC",
+    "sponsor_full": "Baylor College of Medicine - Dan L Duncan Comprehensive Cancer Center (DLDCCC)",
+    "program": "Mini-Collaborative Research Catalyst Award (Mini-CiRCA)",
+    "url": "https://cdn.bcm.edu/sites/default/files/mini_circa-rfa-2025.pdf",
+    "status": "active",
+    "first_seen": "2026-12-04",
+    "last_verified": "2026-12-04",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "institutional",
+    "tier": "mid-size",
+    "focus": [
+     "pilot",
+     "translational",
+     "computational"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "medium",
+    "award_usd": 100000,
+    "award_text": "Up to $100,000 for one year per collaborative group; 2-3 groups funded; budget split between the two PIs' labs; possible extension depending on progress and justification.",
+    "duration_years": 1,
+    "indirects": "Not stated in RFA (internal institutional award; presumably direct costs only)",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "not-posted",
+    "cycle": "unknown",
+    "typical_month": "April (2025 call: RFA issued 1/2025, due April 2, funding from about July 1)",
+    "verdict": "eligible",
+    "flags": [
+     "no-current-call",
+     "last-call-2025",
+     "internal-bcm",
+     "two-pi-required",
+     "watch-infoready",
+     "r01-within-12-18-months-expected"
+    ],
+    "track_gate": null,
+    "career_cap": null,
+    "limited_submission": false,
+    "eligibility": "Two BCM faculty principal investigators who should not yet have a funded or published collaboration on the proposed topic; preference goes to pairs who have not worked together before, though new topics from existing collaborators are considered. Any area of cancer research typically supported by NCI is eligible, and applications including junior investigators are highly encouraged. PIs may be on more than one application. The RFA states no degree, rank, track or clinical-duty restriction.",
+    "notes": "The Mini-CiRCA is a Dan L Duncan Comprehensive Cancer Center seed award that pays up to $100,000 for one year to a new two-PI BCM collaboration, with the stated aim of seeding a multi-PI R01 within 12-18 months. It suits the PI's main gap well: an MD clinician-investigator bringing EHR, ctDNA/MRD or trial-cohort material could pair with a BCM computational, proteogenomic or HER2-heterogeneity lab that has not yet published with the PI. The only call on record is the 1/2025 RFA (due April 2, 2025). No 2026 call has been posted, and the DLDCCC funding-opportunities page does not list it today, so a recurring cycle is not confirmed. The trap is pairing with an existing coauthor on the same topic: the RFA requires no prior funded or published collaboration on the topic, and reviewers favour pairs who have never worked together. The PI should line up a partner and a two-page aims draft now, watch the BCM Awards Hub (InfoReady) and DLDCCC announcements for a spring 2027 call, and ask the DLDCCC research office whether the program will run again.",
+    "confidence": "verified",
+    "evidence": "RFA PDF (footer 'Mini-CiRCA RFA 1/2025'): 'The DLDCCC will fund up to 2-3 groups with up to $100,000 for one year.' (award). 'The two PIs should not yet have a funded or published collaboration on this topic' and 'Preference will be given to collaborations between investigators who have not worked together previously' (eligibility). 'Applications that include junior investigators are highly encouraged.' 'Work in all areas of cancer research typically supported by the NCI will be considered.' 'Programs should be gearing toward submitting an R01 or similar within 12-18 months of the Mini-CiRCA award.' 'The deadline is April 2, 2025. Funding is expected to commence on or around July 1, 2025.' (last cycle dates; now past). 'PIs may be involved in more than one collaborative application.'",
+    "fit": 72
+   }
+  },
+  {
+   "id": "ctph-k12-scholars-program-2",
+   "decision": "reject",
+   "provides": "funding",
+   "provenance": {
+    "lens": "bcm-internal",
+    "found_on": "2026-12-04",
+    "run": "discovery",
+    "finder_summary": "The PI is probably NOT ELIGIBLE: with a first appointment in 2020 or earlier, the PI is past the five-years-from-initial-appointment window, and 75% protected effort clashes with clinical duties. The record is useful for ruling the program out cleanly and for steering junior breast-oncology faculty or mentees toward it.",
+    "proven": "Yes. The page names a 2025 cohort (a BCM emergency medicine assistant professor) and three current scholars, including a BCM pediatrics MD with a machine-learning project."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": false,
+    "duplicate_of": "ctph-k12-scholars-program",
+    "reason": "Shares its URL with candidate(s) ctph-k12-scholars-program under a different program name; step 3 checks it is a distinct call before promoting. I fetched the primary page with curl, and it confirms the award amounts, duration, eligibility criteria, exclusions, and that no cycle is open. The PI is out on two grounds: the first appointment (2020 or earlier) is past the five-year window, and the 75% effort requirement conflicts with clinical duties. The held record ctph-pilot-awards is a different mechanism (UM1 pilot awards), so this is not a duplicate. Not confirmed: the project period to 2029-07-31 from NIH RePORTER (I did not check it), the claimed 2025 emergency-medicine cohort member (the page text was cut off after the third scholar), and the usual application month (the page gives no timeline)."
+   },
+   "record": {
+    "id": "ctph-k12-scholars-program-2",
+    "sponsor": "CTPH",
+    "sponsor_full": "Consortium for Translational and Precision Health (BCM / University of Houston NCATS CTSA hub)",
+    "program": "CTPH K12 Scholars Program (CTSA K12, K12TR004522)",
+    "url": "https://www.ctph-texas.org/train/k12-scholars-programpage",
+    "status": "active",
+    "first_seen": "2026-12-04",
+    "last_verified": "2026-12-04",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "institutional",
+    "tier": "early-career",
+    "focus": [
+     "career-development",
+     "translational"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": 120000,
+    "award_text": "Up to $120,000 a year toward salary (fringe excluded) plus up to $27,500 a year for research and career development, for two years subject to progress.",
+    "duration_years": 2,
+    "indirects": "Not stated on the page. The program is an institutional NIH K12 (K12TR004522), so the scholar receives no separate indirects.",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "not-posted",
+    "cycle": "unknown",
+    "typical_month": "unknown (the page posts no timeline; future cycles to be announced on the page)",
+    "verdict": "ruled-out",
+    "flags": [
+     "career-stage-exceeded",
+     "75%-effort-requirement",
+     "no-open-cycle",
+     "internal-BCM-UH-only",
+     "mentee-referral"
+    ],
+    "track_gate": null,
+    "career_cap": "Within five years of initial faculty appointment at the time of K12 appointment",
+    "limited_submission": false,
+    "eligibility": "Applicants must hold an early-career faculty appointment at BCM or UH and be within five years of their initial faculty appointment when appointed to the K12. They need an appropriate terminal degree (MD and DO are both eligible), must be able to devote at least 75% effort (50% for surgeons with prior approval), and must meet NIH citizenship or permanent-residency requirements. Applicants are excluded if they are applying for an independent mentored K or a research project grant, or if they have been PI on a major NIH research project grant.",
+    "notes": "The CTPH K12 Scholars Program is the institutional NCATS CTSA mentored career development award (K12TR004522) for early-career faculty at BCM and the University of Houston, with an emphasis on precision health. It pays up to $120,000 a year toward salary plus $27,500 a year for research and development, for two years. The PI is ruled out on two independent grounds. First, the PI's first faculty appointment was in 2020 or earlier, which is well past the five-years-from-initial-appointment window. Second, the program requires at least 75% protected effort, which conflicts with the PI's clinical duties. Do not spend time on an exception request: the window is a hard eligibility criterion. The record's value is for referral. Junior breast-oncology faculty or mentees in their first five years who work on real-world data, ctDNA or machine-learning projects fit the profile of current scholars and should watch the page. The PI could also serve as a mentor or co-mentor on such an application. Next step: no action for the PI beyond passing the page and the ctph@bcm.edu contact to eligible mentees when a cycle is announced.",
+    "confidence": "verified",
+    "evidence": "From the K12 page (fetched 2026-12-04): 'Up to $120,000 annually towards salary support (excluding fringe benefits)'; 'Up to $27,500 annually in research and career development support'; 'Two years of support, contingent upon satisfactory progress and continued eligibility' (award terms). 'Be within five years of their initial faculty appointment at the time of appointment to the K12 program' and 'Be eligible to devote at least 75% effort to the K12 program (50% for surgeons with prior approval)' (the two disqualifiers). 'Future application cycles will be announced on this page as funding opportunities become available.' (no open cycle). 'Award Number: K12TR004522' (the mechanism). The page lists current scholars, including 'Minh B. Nguyen, M.D. Assistant Professor Department of Pediatrics Baylor College of Medicine', whose project uses echocardiography and machine learning.",
+    "fit": 12
+   }
+  },
+  {
+   "id": "kinder-institute-udp-urban-data-platform-research-access",
+   "decision": "pending",
+   "provides": "data",
+   "provenance": {
+    "lens": "tmc-local",
+    "found_on": "2026-12-04",
+    "run": "discovery",
+    "finder_summary": "Gives the PI geocoded Houston neighborhood data (social determinants, housing, health) that can be linked to BCM, Harris Health or Ben Taub breast cancer cohorts, which serves both the real-world-data angle and the health-equity angle. It costs nothing and needs no grant cycle.",
+    "proven": "Operating since about 2017 with Houston Endowment support. Rice News (2020) reported that interviews of people affected by Hurricane Harvey were deposited on the UDP for researchers. A 2019 report cited about 400 approved users. The site is live (version 0.16.0) and has a working research-request workflow. No breast-cancer-specific use was found."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "The page was read with a headless browser and the collapsed FAQ was expanded. This confirmed the cost question that the finder could not read: VRDE is currently free. The page gives no deadlines, and access is requested at any time. The 2019 figure of about 400 users was not re-confirmed, nor were the Houston Endowment funding, the dataset contents, or any health or breast-cancer datasets. No held record in grants.json mentions Kinder or UDP, so this is not a duplicate. The verdict is \"eligible\" because nothing restricts a BCM faculty member, but this is in-kind data access and not funding."
+   },
+   "record": {
+    "id": "kinder-institute-udp-urban-data-platform-research-access",
+    "sponsor": "Kinder Institute UDP",
+    "sponsor_full": "Rice University Kinder Institute for Urban Research - Urban Data Platform (supported in part by Houston Endowment)",
+    "program": "Urban Data Platform (UDP) research data access, including sensitive-data access on the VRDE secure computing environment",
+    "url": "https://www.kinderudp.org/#/contactUs/researchRequest",
+    "status": "active",
+    "first_seen": "2026-12-04",
+    "last_verified": "2026-12-04",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "institutional",
+    "tier": "early-career",
+    "focus": [
+     "computational",
+     "equity"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": null,
+    "award_text": "In-kind only, with no cash. The award is access to sensitive Houston-area datasets on the UDP secure computing environment (VRDE), with tools such as ArcGIS, R/RStudio, STATA, SAS, SPSS, Matlab and Python. The FAQ says \"We currently do not charge any fee for working on VRDE.\" Data processing, geocoding and cleaning help is available case by case, and DOIs can be minted for output datasets. Non-sensitive datasets can be downloaded from the catalog for free.",
+    "duration_years": null,
+    "indirects": "Not applicable (in-kind data access with no funding)",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "rolling",
+    "cycle": "rolling",
+    "typical_month": "any (rolling; no cycle)",
+    "verdict": "eligible",
+    "flags": [
+     "in-kind-data-only",
+     "no-cash-award",
+     "rolling",
+     "irb-required",
+     "some-datasets-rice-affiliates-only",
+     "no-data-export-from-vrde",
+     "not-a-funding-opportunity"
+    ],
+    "track_gate": null,
+    "career_cap": null,
+    "limited_submission": false,
+    "eligibility": "Anyone can download the non-sensitive datasets in the UDP catalog. Access to sensitive datasets on VRDE takes a research request, normally an approved IRB protocol or an exemption, and for some datasets a signed data use agreement. Each request is reviewed by UDP staff and approved by the UDP Oversight Committee. Some licensed datasets are restricted to Rice University affiliates, so a BCM investigator would need a Rice collaborator to use them.",
+    "notes": "The Kinder Institute Urban Data Platform at Rice is a free, rolling-access data library of Houston-area social, housing and neighborhood datasets. Sensitive datasets live on VRDE, a secure computing environment. It is a data resource, not a grant, so it adds no funding to the portfolio. Its value to the PI is as infrastructure for the real-world-data and health-equity angles: neighborhood-level social determinants could be studied alongside BCM or Harris Health breast cancer cohorts in equity analyses or pilot-grant preliminary data. The main trap is that VRDE is nearly offline, with no outbound transfer of sensitive data and only aggregate reports leaving after staff review. Linking to identifiable patient-level EHR data would therefore mean bringing the BCM data into VRDE under both IRBs and data use agreements, which is a large governance task. Some licensed datasets are limited to Rice affiliates, so a Rice co-investigator (for example through the Gulf Coast Consortia) helps. As a next step, the PI should browse the catalog for geocoded measures by tract or ZIP, confirm which ones can be downloaded without VRDE, and cite UDP as a resource in equity-focused applications.",
+    "confidence": "verified",
+    "evidence": "The research-request page, rendered on 2026-12-04 (site version 0.16.0) with the FAQ expanded, says the following. (1) \"Sensitive datasets are stored on the UDP secure computing environment, also known as VRDE... The form on the following page is used to request access to specific sensitive datasets on VRDE.\" This establishes the mechanism. (2) \"How much does it cost to work on VRDE? We currently do not charge any fee for working on VRDE.\" This establishes that access is free. (3) \"In general you should have an approved IRB protocol or proof that your project is exempt from IRB review. Some datasets also require you to sign a data usage agreement... the UDP Oversight Committee will not approve it until the required documents are provided.\" This establishes the eligibility requirements. (4) \"Some datasets were acquired by Rice University under agreements that restrict the use of those datasets to Rice University affiliates only.\" This establishes the restriction for non-Rice users. (5) \"Can sensitive data be transferred out of VRDE? No.\" and \"Only these reports can be exported out of VRDE, and they should only contain summary level information aggregated...\" These establish the export constraints. (6) \"Does one have to be physically at Rice University to work on VRDE? No.\" This establishes that remote work is possible.",
+    "fit": 48
+   }
+  },
+  {
+   "id": "uthealth-houston-cancer-genomics-center-cgc-core-incentives",
+   "decision": "pending",
+   "provides": "data (in-kind genomic, single-cell and spatial sequencing plus bioinformatics; no cash stated)",
+   "provenance": {
+    "lens": "industry-data",
+    "found_on": "2026-12-04",
+    "run": "discovery",
+    "finder_summary": "A low-barrier, Houston-local way to get Xenium spatial and sequencing data on archived ER+/HER2+ tissue for HER2-heterogeneity and endocrine-resistance pilot work, open to Texas (not only UTHealth) investigators.",
+    "proven": "The call has recurred (pilot grants 2020 and 2022; incentive rounds announced 2025-06-10 and 2026-03-17), and the core has had CPRIT funding since 2018 with a renewal (RP240610). No awardee list was found."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "The timeline page rendered through the headless reader (plain curl gets a Cloudflare challenge). After expanding the accordions it confirms the 2026.3.17 and 2025.06.10 incentive announcements and the earlier pilot rounds of 2020, 2021 and 2022. The finder missed 2021, and the 2023–2024 gap means the call is not strictly annual. Both RFA docx files returned 403. An attempt to fetch them through a browser session was not permitted, so the award value, the deadlines and the eligibility were not read from a primary source. The Texas-institution eligibility, the \"up to six incentives, two spatial\" detail and the 2025 deadline of July 11 come only from search-index text. No 2027 call is posted, so the status is not-posted and confidence is projected. No held record in grants.json matches this mechanism."
+   },
+   "record": {
+    "id": "uthealth-houston-cancer-genomics-center-cgc-core-incentives",
+    "sponsor": "UTHealth Houston Cancer Genomics Center",
+    "sponsor_full": "CPRIT-funded UTHealth Houston Cancer Genomics Center (CGC) core facility, CPRIT RP180734 and renewal RP240610",
+    "program": "CGC Core Incentives (in-kind sequencing, Xenium spatial transcriptomics and bioinformatics pilot awards; RFA-CGC2025, RFA-CGC2026)",
+    "url": "https://www.uth.edu/cgc/resources/timeline",
+    "status": "active",
+    "first_seen": "2026-12-04",
+    "last_verified": "2026-12-04",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "institutional",
+    "tier": "early-career",
+    "focus": [
+     "pilot",
+     "translational"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "medium",
+    "award_usd": null,
+    "award_text": "In-kind CGC services (sequencing, single-cell, Visium/Xenium spatial transcriptomics, bioinformatics), not cash. The 2025 RFA reportedly funded up to six incentives, two reserved for spatial transcriptomics. The value per incentive was not seen.",
+    "duration_years": null,
+    "indirects": "Not applicable (in-kind core services)",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "not-posted",
+    "cycle": "annual",
+    "typical_month": "Announced March to June (2026.3.17, 2025.06.10, 2022.02.10, 2021.05.05, 2020.04.21); the 2025 round reportedly closed in mid-July. The next call is expected around spring 2027.",
+    "verdict": "needs-check",
+    "flags": [
+     "in-kind-only",
+     "rfa-docx-403-unread",
+     "2026-deadline-unknown-likely-passed",
+     "texas-eligibility-from-2025-index-text"
+    ],
+    "track_gate": null,
+    "career_cap": null,
+    "limited_submission": false,
+    "eligibility": "According to the 2025 RFA, as search engines index it, the work must be cancer-related and use CGC sequencing and/or bioinformatics services, and every PI must hold a primary appointment at a Texas institution. That would admit a BCM faculty member. Proposals are up to 2 pages. The 2026 RFA text could not be read (403), so the current eligibility wording is unconfirmed. No degree, track or clinical-duty restriction was seen.",
+    "notes": "The UTHealth Houston Cancer Genomics Center, a core facility funded by CPRIT (RP180734, renewed as RP240610 in 2024.09), runs a recurring call for small in-kind \"incentive\" awards (formerly called pilot grants). The awards provide sequencing, single-cell, spatial transcriptomics (including the Xenium Analyzer set up in 2025.02) and bioinformatics services, not cash. The program matters to the PI as a low-barrier, Houston-local way to generate Xenium or single-cell data on archived ER+/HER2+ tissue for pilot work on HER2 heterogeneity and endocrine resistance. A 2-page proposal of that kind could seed preliminary data for larger CPRIT or DoD applications. The trap is that the 2026 round was announced 2026.3.17 and has almost certainly closed. Its RFA document is behind a 403, so neither the deadline nor the eligibility wording for that round could be confirmed. The Texas-wide eligibility rests on index text of the 2025 RFA. The award is in-kind only, so it cannot pay for personnel or tissue retrieval. As next steps, the PI should email CGC@uth.tmc.edu (713-500-3631) to obtain the 2026 RFA and confirm that a non-UTHealth Texas PI is eligible, then line up a BCM tissue cohort and an IRB plan before a likely spring 2027 announcement.",
+    "confidence": "projected",
+    "evidence": "https://www.uth.edu/cgc/resources/timeline, rendered with all accordions expanded on 2026-12-04: \"2026.3.17 Announcement of CGC Incentive Founding. Please click the link here for details.\" (links to uthealth-cancer-cenomics-core-incentives-rfa-cgc2026.docx), which establishes the 2026 round. \"2025.06.10 Announcement of CGC Incentive Founding.\" (links to ...core-incentives-rfa-cgc-2025-version2.docx). \"2022.02.10 Announcement of CGC Pilot Grant 2022.\" \"2021.05.05 Announcement of CGC Pilot Grant 2021.\" \"2020.04.21 CGC is soliciting 2-page pilot grant proposals for cancer genomics research through the UTHealth CGC facility.\" These entries establish an annual recurrence in spring and early summer, with no call shown for 2023 or 2024. \"2024.09 CPRIT grant renewal (RP240610)\", \"2025.02 Set up 10x Genomics Xenium Analyzer\" and \"2026.3.5 Set up Nanopore PromethION 24\" establish the funding and the platforms.",
+    "fit": 58
+   }
+  },
+  {
+   "id": "nci-translational-centers-clinical-proteomic-tumor-analysis",
+   "decision": "pending",
+   "provides": "funding",
+   "provenance": {
+    "lens": "federal-adjacent",
+    "found_on": "2026-12-04",
+    "run": "discovery",
+    "finder_summary": "This forecast matches the PI's third angle almost word for word. It pays for proteogenomic work on trial and clinical specimens to measure therapeutic-target abundance (HER2 protein heterogeneity, ADC targets) and endocrine/HER2 resistance mechanisms. One of its three models embeds proteomics in molecular tumor boards. BCM's Smith Breast Center already has a CPTAC track record, so the PI could join a BCM team as the clinical-trial specimen lead.",
+    "proven": "CPTAC has run earlier translational-center cycles: RFA-CA-15-022 (Proteogenomic Translational Research, U01, 2016) and RFA-CA-21-025 (PTRCs, 2021). A BCM press release of June 27, 2017 says the Lester and Sue Smith Breast Center was named a CPTAC Proteogenomic Translational Research Center, run jointly with the Broad Institute (U01 CA214125, 'Microscaled Proteogenomics for Cancer Clinical Trials'), and that BCM also holds a Proteogenomic Data Analysis Center (Bing Zhang). The NCI forecast itself was posted Dec 3, 2026 on Grants.gov."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "I read the Grants.gov record through the public fetchOpportunity API, which returns the data behind the JavaScript detail page. The title, number, forecast dates, mechanism and scope are confirmed. Dates are NCI estimates (forecast), so confidence is \"projected\". Award ceiling and floor, number of awards, project period, indirect cost terms and limited-submission status do not appear in the forecast; they are unconfirmed and left null or flagged. I did not re-verify the finder's claims about earlier CPTAC cycles and the BCM 2017 CPTAC center (U01 CA214125); they are context only. No held record in grants.json covers CPTAC or proteogenomic translational centers. The nearest are nci-biospecimen-assay-u01 (PAR-25-325) and the IMAT/ITCR RFAs, which are different mechanisms, so this is not a duplicate. The record is breast-relevant but not breast-specific."
+   },
+   "record": {
+    "id": "nci-translational-centers-clinical-proteomic-tumor-analysis",
+    "sponsor": "NCI",
+    "sponsor_full": "National Cancer Institute, Office of Cancer Clinical Proteomics Research (Clinical Proteomic Tumor Analysis Consortium, CPTAC)",
+    "program": "Translational Centers for the Clinical Proteomic Tumor Analysis Consortium (CPTAC-TC) (U01 Clinical Trial Not Allowed) - RFA-CA-28-009 (forecast)",
+    "url": "https://www.grants.gov/search-results-detail/364338",
+    "status": "active",
+    "first_seen": "2026-12-04",
+    "last_verified": "2026-12-04",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "government",
+    "tier": "program-large",
+    "focus": [
+     "translational",
+     "basic",
+     "computational",
+     "cooperative-group"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "high",
+    "award_usd": null,
+    "award_text": "Cooperative agreement (U01, Clinical Trial Not Allowed). The forecast leaves the award ceiling, floor, number of awards and total program funding blank. No cost sharing. Fiscal year 2028; estimated award and project start 2028-04-03.",
+    "duration_years": null,
+    "indirects": "Standard NIH F&A presumed (cooperative agreement); the forecast does not state it.",
+    "loi_deadline": null,
+    "full_deadline": "2027-06-01",
+    "next_deadline": "2027-06-01",
+    "deadline_status": "forecast",
+    "cycle": "one-time",
+    "typical_month": "June (estimated application due date; NOFO estimated to post March 2027)",
+    "verdict": "eligible",
+    "flags": [
+     "forecast-only",
+     "award-size-not-stated",
+     "team-science-U01",
+     "clinical-trial-not-allowed (specimen analysis only)",
+     "limited-submission-status-unknown-until-NOFO",
+     "recompetition of CPTAC translational centers"
+    ],
+    "track_gate": null,
+    "career_cap": null,
+    "limited_submission": false,
+    "eligibility": "The forecast lists broad institutional eligibility: public and private institutions of higher education, nonprofits, for-profits, governments, tribal organizations and non-domestic (foreign) entities. It sets no career-stage, degree or tenure-track gate. Centers are multi-disciplinary teams, so an MD clinician-investigator can be PI, MPI or clinical lead under standard NIH PD/PI rules. Detailed eligibility, including any limit on applications per institution, will come only with the full NOFO.",
+    "notes": "RFA-CA-28-009 is an NCI forecast, posted 2026-12-03, for the Translational Centers (CPTAC-TCs), one of the three scientific components of the Clinical Proteomic Tumor Analysis Consortium. The centers will apply proteogenomics to clinical trial specimens and clinical practice settings. The PI's third angle fits closely: the forecast names biomarkers of therapeutic target abundance, resistance mechanisms and patient stratification beyond genomics. Those map directly onto HER2 protein heterogeneity, ADC target expression and endocrine resistance in ER+/HER2+ disease. The molecular-tumor-board model also touches the PI's real-world-data angle. The trap is that this is a large, multi-disciplinary U01 center. It needs established proteomics capacity, and the PI is unlikely to be competitive as sole contact PI. The realistic role is clinical-trial specimen lead or MPI on a BCM team built on the Smith Breast Center's prior CPTAC proteogenomic center. The forecast also says Clinical Trial Not Allowed, so specimens must come from existing or separately funded trials. Next steps: contact the BCM proteogenomics/CPTAC leads now to secure a role, and line up trial specimen sets such as banked samples from the PI's investigator-initiated or cooperative-group trials. Watch for the NOFO around 2027-03-01, which will give the budget, any per-institution limit and the exact due date (estimated 2027-06-01).",
+    "confidence": "projected",
+    "evidence": "Grants.gov API record for opportunity 364338 (the same data as the search-results-detail page): \"RFA-CA-28-009\", \"Translational Centers for the Clinical Proteomic Tumor Analysis Consortium (U01 Clinical Trial Not Allowed)\", forecast version 1, postingDate \"Dec 03, 2026\"; estSynopsisPostingDate \"Mar 01, 2027\"; estApplicationResponseDate \"Jun 01, 2027\"; estAwardDate and estProjectStartDate \"Apr 03, 2028\"; fiscalYear 2028; fundingInstruments \"Cooperative Agreement\"; costSharing false. These establish the dates and mechanism. Description: \"conduct research applying proteogenomic approaches to clinical trial specimens and clinical practice settings, with the goal of developing predictive, prognostic, and pharmacodynamic biomarkers\" and \"propose one of three models that: conduct direct proteomic analysis of clinical trial specimens...; integrate proteomic data into molecular tumor board workflows...; or conduct preclinical studies that advance to clinical trial sample analysis\" and \"identify biomarkers that inform therapeutic target abundance, reveal resistance mechanisms, and refine patient stratification beyond genomics\". These establish the scope. Eligibility lists higher-education institutions, nonprofits, for-profits and \"Non-domestic (non-U.S.) Entities (Foreign Institutions)\", with no individual career gate. Contact: cancer.proteomics@mail.nih.gov (DCTD).",
+    "fit": 96
    }
   }
  ]

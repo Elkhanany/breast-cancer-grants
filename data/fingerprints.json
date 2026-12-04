@@ -7,7 +7,7 @@
     "dod-bcrp-era-of-hope-scholar-fy26",
     "dod-bcrp-transformative-consortium-development-fy26"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -41,7 +41,7 @@
     "dod-bcrp-fy27-outlook",
     "dod-bcrp-transformative-consortium-award-fy26"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [
     "2026-11-19"
@@ -73,7 +73,7 @@
    "ids": [
     "cprit-iira"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "sha": "ecfad0caa70417f2",
@@ -85,7 +85,7 @@
     "cprit-iiracca",
     "cprit-iirap"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "sha": "b13a739541abd8ab",
@@ -96,7 +96,7 @@
    "ids": [
     "cprit-iiract"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "sha": "9012ce2aee0fd1fa",
@@ -107,7 +107,7 @@
    "ids": [
     "cprit-iiracsbc"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "sha": "bcc29147874ae0f4",
@@ -120,7 +120,7 @@
     "gateway-nci-spore-p20-program",
     "gateway-traditional-grant-program"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [
     "2026-11-06",
@@ -135,12 +135,9 @@
    "ids": [
     "nih-parent-k08"
    ],
-   "checked": "2026-12-01T01:51:14",
-   "status": 404,
+   "checked": "2026-12-04T01:51:20",
+   "status": 200,
    "dates": [
-    "2025-10-12",
-    "2025-11-12",
-    "2025-11-24",
     "2026-01-07",
     "2026-01-22",
     "2026-01-28",
@@ -151,22 +148,54 @@
     "2026-07-12",
     "2026-10-12",
     "2026-11-12",
+    "2026-11-16",
     "2027-02-12",
     "2027-03-12",
-    "2027-05-08"
+    "2027-05-08",
+    "2027-06-12",
+    "2027-07-12",
+    "2027-10-12",
+    "2027-11-12",
+    "2027-11-13"
    ],
-   "fail_streak": 1
+   "rfp": [
+    "-189 . Funding Opportunity Number (FON) PA-24-182 Companion Funding Opportunity PA-24-181 , K08 Clinical Investigator Award PA-24-183 , K08 Clinical Investigator Award N",
+    "026 - Notice of Change: Extension of NIH Parent K Notice of Funding Opportunities. See Notice NOT-OD-27-008 . January 28, 2026 - NIH Removing AIDS Application Due Dates fr",
+    "121, 93.242, 93.173, 93.313, 93.867, 93.853, 93.847, 93.273 Funding Opportunity Purpose The primary purpose of the NIH Mentored Clinical Scientist Research Career Develo",
+    "24, 2024 Open Date (Earliest Submission Date) May 10, 2024 Letter of Intent Due Date(s) Not Applicable The following table includes NIH standard due dates marked wit",
+    "52 and 2 CFR Part 75. Weekly TOC for this Announcement NIH Funding Opportunities and Notices Department of Health and Human Services (HHS) NIH... Turning Discovery Into H",
+    "Application Guide except where instructed in this notice of funding opportunity to do otherwise. Conformance to the requirements in the How to Apply - Application Guide",
+    "Dates in bold and italics reflect changes per NOT-OD-27-008 Application Due Dates Review and Award Cycles New Renewal / Resubmission / Revision (as allowed) AIDS - N",
+    "Independent Clinical Trial Not Allowed) March 31, 2025 This funding opportunity was updated to align with agency priorities. Carefully reread the full funding opportunit",
+    "K) Awards. See Notice NOT-DE-26-012 . March 31, 2025 - This funding opportunity was updated to align with agency priorities. Carefully reread the full funding opportunit",
+    "National Cancer Institute ( NCI ) All applications to this funding opportunity announcement should fall within the mission of the Institutes/Centers. The following NIH",
+    "Notice NOT-OD-27-008 . January 28, 2026 - NIH Removing AIDS Application Due Dates from NOFOs. See Notice NOT-OD-26-029 . January 22, 2026 - Notice of Early Expiratio",
+    "VII. Agency Contacts We encourage inquiries concerning this funding opportunity and welcome the opportunity to answer questions from potential applicants. Because of the",
+    "a Management and Sharing Policy. See Notice NOT-OD-22-189 . Funding Opportunity Number (FON) PA-24-182 Companion Funding Opportunity PA-24-181 , K08 Clinical Investigato",
+    "er Information Part 2. Full Text of Announcement Section I. Funding Opportunity Description The overall goal of the NIH Research Career Development program is to help en",
+    "ff before submitting an application is strongly encouraged. Funding Opportunity Title Mentored Clinical Scientist Research Career Development Award (Parent K08 &ndash; I",
+    "h and career development program related to the candidate's area of interest, including a high-quality research environment with key faculty members and other investi",
+    "licants must complete all required registrations before the application due date. Section III. Eligibility Information contains information about registration. For a",
+    "nsive, supervised research experience. Note: This Notice of Funding Opportunity (NOFO) is designed specifically for proposing research that does not involve leading an i",
+    "otices See Notices of Special Interest associated with this funding opportunity November 16, 2026 - Notice of Change: Extension of NIH Parent K Notice of Funding Opportu",
+    "participate in this announcement and view their respective areas of research interest and requirements at the Table of IC-Specific Information, Requirements and Staff Contacts",
+    "pplication must be submitted to Grants.gov on or before the application due date and time. If a Changed/Corrected application is submitted after the deadline, the ap",
+    "research, including translational research. This Notice of Funding Opportunity (NOFO) is designed specifically for applicants proposing research that does not involve l",
+    "tation Changes for Genomic Data Sharing Plans Included with Applications Due on or after January 25, 2023. See Notice NOT-OD-22-198 . August 5, 2022 - Implementation",
+    "tion Key Dates Part 2. Full Text of Announcement Section I. Funding Opportunity Description Section II. Award Information Other Award Budget Information Section III. Eli",
+    "to align with agency priorities. Carefully reread the full funding opportunity and make any needed adjustments to your application prior to submission. April 04, 2024 -",
+    "to align with agency priorities. Carefully reread the full funding opportunity and make any needed adjustments to your application prior to submission. Department of He"
+   ],
+   "rfp_v": 2,
+   "fail_streak": 0
   },
   "https://grants.nih.gov/grants/guide/pa-files/PA-24-185.html": {
    "ids": [
     "nih-parent-k23"
    ],
-   "checked": "2026-12-01T01:51:14",
-   "status": 404,
+   "checked": "2026-12-04T01:51:20",
+   "status": 200,
    "dates": [
-    "2025-10-12",
-    "2025-11-12",
-    "2025-11-24",
     "2026-01-07",
     "2026-01-28",
     "2026-02-12",
@@ -176,19 +205,53 @@
     "2026-07-12",
     "2026-10-12",
     "2026-11-12",
+    "2026-11-16",
     "2027-02-12",
     "2027-03-12",
-    "2027-05-07",
-    "2027-05-08"
+    "2027-05-08",
+    "2027-06-12",
+    "2027-07-12",
+    "2027-10-12",
+    "2027-11-12",
+    "2027-11-13"
    ],
-   "fail_streak": 1
+   "rfp": [
+    "-189 . Funding Opportunity Number (FON) PA-24-185 Companion Funding Opportunity PA-24-184 , K23 Mentored Patient-Oriented Research Devel Awd PA-24-186 , K23 Mentored Pat",
+    ".853, 93.173, 93.273, 93.313, 93.310, 93.847, 93.213,93.867 Funding Opportunity Purpose The purpose of the NIH Mentored Patient-Oriented Research Career Development Awar",
+    "026 - Notice of Change: Extension of NIH Parent K Notice of Funding Opportunities. See Notice NOT-OD-27-008 . January 28, 2026 - NIH Removing AIDS Application Due Dates fr",
+    "09, 2024 Open Date (Earliest Submission Date) May 10, 2024 Letter of Intent Due Date(s) Not Applicable The following table includes NIH standard due dates marked wit",
+    "52 and 2 CFR Part 75. Weekly TOC for this Announcement NIH Funding Opportunities and Notices Department of Health and Human Services (HHS) NIH... Turning Discovery Into H",
+    "Application Guide except where instructed in this notice of funding opportunity to do otherwise. Conformance to the requirements in the How to Apply - Application Guide",
+    "Dates in bold and italics reflect changes per NOT-OD-27-008 Application Due Dates Review and Award Cycles New Renewal / Resubmission / Revision (as allowed) AIDS - N",
+    "Independent Clinical Trial Not Allowed) March 31, 2025 This funding opportunity was updated to align with agency priorities. Carefully reread the full funding opportunit",
+    "K) Awards. See Notice NOT-DE-26-012 . March 31, 2025 - This funding opportunity was updated to align with agency priorities. Carefully reread the full funding opportunit",
+    "Notice NOT-OD-27-008 . January 28, 2026 - NIH Removing AIDS Application Due Dates from NOFOs. See Notice NOT-OD-26-029 . November 24, 2025 - Notice of Rescheduled NI",
+    "Panel on Clinical Research Report . . Note: This Notice of Funding Opportunity (NOFO) is designed specifically for proposing research that does not involve leading an i",
+    "VII. Agency Contacts We encourage inquiries concerning this funding opportunity and welcome the opportunity to answer questions from potential applicants. Because of the",
+    "a Management and Sharing Policy. See Notice NOT-OD-22-189 . Funding Opportunity Number (FON) PA-24-185 Companion Funding Opportunity PA-24-184 , K23 Mentored Patient-Ori",
+    "arch endeavors on patient-oriented research. This Notice of Funding Opportunity (NOFO) is designed specifically for applicants proposing research that does not involve l",
+    "er Information Part 2. Full Text of Announcement Section I. Funding Opportunity Description The overall goal of the NIH Research Career Development program is to help en",
+    "ff before submitting an application is strongly encouraged. Funding Opportunity Title Mentored Patient-Oriented Research Career Development Award (Parent K23 &ndash; Ind",
+    "h and career development program related to the candidate's area of interest, including a high-quality research environment with key faculty members and other investi",
+    "licants must complete all required registrations before the application due date. Section III. Eligibility Information contains information about registration. For a",
+    "otices See Notices of Special Interest associated with this funding opportunity November 16, 2026 - Notice of Change: Extension of NIH Parent K Notice of Funding Opportu",
+    "participate in this announcement and view their respective areas of research interest and requirements at the Table of IC-Specific Information, Requirements and Staff Contacts",
+    "pplication must be submitted to Grants.gov on or before the application due date and time. If a Changed/Corrected application is submitted after the deadline, the ap",
+    "tation Changes for Genomic Data Sharing Plans Included with Applications Due on or after January 25, 2023. See Notice NOT-OD-22-198 . August 5, 2022 - Implementation",
+    "tion Key Dates Part 2. Full Text of Announcement Section I. Funding Opportunity Description Section II. Award Information Other Award Budget Information Section III. Eli",
+    "to align with agency priorities. Carefully reread the full funding opportunity and make any needed adjustments to your application prior to submission. April 04, 2024 -",
+    "to align with agency priorities. Carefully reread the full funding opportunity and make any needed adjustments to your application prior to submission. Department of He",
+    "y and Integrative Health ( NCCIH ) All applications to this funding opportunity announcement should fall within the mission of the Institutes/Centers. The following NIH"
+   ],
+   "rfp_v": 2,
+   "fail_streak": 0
   },
   "https://grants.nih.gov/grants/guide/pa-files/PA-25-172.html": {
    "ids": [
     "nci-modular-r01-ccps"
    ],
-   "checked": "2026-12-01T01:51:14",
-   "status": 404,
+   "checked": "2026-12-04T01:51:20",
+   "status": 200,
    "dates": [
     "2026-02-05",
     "2026-03-05",
@@ -204,7 +267,30 @@
     "2027-11-05",
     "2028-01-08"
    ],
-   "fail_streak": 1
+   "rfp": [
+    ") 93.393, 93.399 Funding Opportunity Purpose This notice of funding opportunity (NOFO) encourages applications for research in cancer control and population sciences. Th",
+    "-189 . Funding Opportunity Number (FON) PA-25-172 Companion Funding Opportunity None Number of Applications See Section III. 3. Additional Information on Eligibility . A",
+    "52 and 2 CFR Part 200. Weekly TOC for this Announcement NIH Funding Opportunities and Notices Department of Health and Human Services (HHS) NIH... Turning Discovery Into H",
+    "Application Guide except where instructed in this notice of funding opportunity to do otherwise. Conformance to the requirements in the Application Guide is required and",
+    "Sciences (R01 Clinical Trial Optional) March 31, 2025 This funding opportunity was updated to align with agency priorities. Carefully reread the full funding opportunit",
+    "VII. Agency Contacts We encourage inquiries concerning this funding opportunity and welcome the opportunity to answer questions from potential applicants. Application Su",
+    "a Management and Sharing Policy. See Notice NOT-OD-22-189 . Funding Opportunity Number (FON) PA-25-172 Companion Funding Opportunity None Number of Applications See Sect",
+    "ates Part 2. Full Text of Announcement Section I. Notice of Funding Opportunity Description Section II. Award Information Section III. Eligibility Information Section IV",
+    "e of Funding Opportunity Description Purpose This notice of funding opportunity (NOFO) calls for research on a broad range of scientific areas within NCI's Division of C",
+    "le includes NIH standard due dates marked with an asterisk. Application Due Dates Review and Award Cycles New Renewal / Resubmission / Revision (as allowed) AIDS - N",
+    "licants must complete all required registrations before the application due date . Section III Eligibility Information contains information about registration. For a",
+    "n Eligibility . Assistance Listing Number(s) 93.393, 93.399 Funding Opportunity Purpose This notice of funding opportunity (NOFO) encourages applications for research in",
+    "ociated with this funding opportunity March 31, 2025 - This funding opportunity was updated to align with agency priorities. Carefully reread the full funding opportunit",
+    "otices See Notices of Special Interest associated with this funding opportunity March 31, 2025 - This funding opportunity was updated to align with agency priorities. Ca",
+    "pplication must be submitted to Grants.gov on or before the application due date and time. If a Changed/Corrected application is submitted after the deadline, the ap",
+    "rticipating Organizations National Cancer Institute ( NCI ) Funding Opportunity Title Modular R01s in Cancer Control and Population Sciences (R01 Clinical Trial Optional",
+    "tation Changes for Genomic Data Sharing Plans Included with Applications Due on or after January 25, 2023. See Notice NOT-OD-22-198 . August 5, 2022 - Implementation",
+    "tion Part 2. Full Text of Announcement Section I. Notice of Funding Opportunity Description Purpose This notice of funding opportunity (NOFO) calls for research on a bro",
+    "to align with agency priorities. Carefully reread the full funding opportunity and make any needed adjustments to your application prior to submission. April 4, 2024 -",
+    "to align with agency priorities. Carefully reread the full funding opportunity and make any needed adjustments to your application prior to submission. Department of He"
+   ],
+   "rfp_v": 2,
+   "fail_streak": 0
   },
   "https://grants.nih.gov/grants/guide/pa-files/PA-25-253.html": {
    "ids": [
@@ -264,8 +350,8 @@
    "ids": [
     "nih-parent-r01"
    ],
-   "checked": "2026-12-01T01:51:14",
-   "status": 404,
+   "checked": "2026-12-04T01:51:20",
+   "status": 200,
    "dates": [
     "2026-01-07",
     "2026-01-28",
@@ -285,17 +371,42 @@
     "2027-11-05",
     "2028-01-08"
    ],
-   "fail_streak": 1
+   "rfp": [
+    "(Parent R01 Clinical Trial Not Allowed) March 31, 2025 This funding opportunity was updated to align with agency priorities. Carefully reread the full funding opportunit",
+    "-189 . Funding Opportunity Number (FON) PA-25-301 Companion Funding Opportunity PA-25-303 , R01 Research Project PA-25-305 , R01 Research Project Number of Applications",
+    "393, 93.394, 93.396, 93.399, 93.395, 93.847, 93.173, 93.350 Funding Opportunity Purpose The NIH Research Project Grant supports a discrete, specified, circumscribed proj",
+    "52 and 2 CFR Part 200. Weekly TOC for this Announcement NIH Funding Opportunities and Notices Department of Health and Human Services (HHS) NIH... Turning Discovery Into H",
+    "Application Guide except where instructed in this notice of funding opportunity to do otherwise. Conformance to the requirements in the Application Guide is required and",
+    "VII. Agency Contacts We encourage inquiries concerning this funding opportunity and welcome the opportunity to answer questions from potential applicants. Application Su",
+    "a Management and Sharing Policy. See Notice NOT-OD-22-189 . Funding Opportunity Number (FON) PA-25-301 Companion Funding Opportunity PA-25-303 , R01 Research Project PA-",
+    "ates Part 2. Full Text of Announcement Section I. Notice of Funding Opportunity Description Section II. Award Information Section III. Eligibility Information Section IV",
+    "e Notice NOT-TR-26-007 January 28, 2026 - NIH Removing AIDS Application Due Dates from NOFOs. See Notice NOT-OD-26-029 . March 31, 2025 - This funding opportunity wa",
+    "in supporting the proposed research project. This Notice of Funding Opportunity does not accept applications proposing clinical trial(s). For specific information about",
+    "is announcement will not consider applications for funding. Funding Opportunity Title NIH Research Project Grant (Parent R01 Clinical Trial Not Allowed) Activity Code R0",
+    "le includes NIH standard due dates marked with an asterisk. Application Due Dates Review and Award Cycles New Renewal / Resubmission / Revision (as allowed) AIDS - N",
+    "licants must complete all required registrations before the application due date. Section III. Eligibility Information contains information about registration. For a",
+    "otices See Notices of Special Interest associated with this funding opportunity May 27, 2026 - Notice of NCATS Participation in Notice of Funding Opportunity (NOFO) PA-2",
+    "participate in this announcement and view their respective areas of research interest at the R01 IC-Specific Scientific Interests and Contact website . ICs that do not partici",
+    "pplication must be submitted to Grants.gov on or before the application due date and time. If a Changed/Corrected application is submitted after the deadline, the ap",
+    "rom NOFOs. See Notice NOT-OD-26-029 . March 31, 2025 - This funding opportunity was updated to align with agency priorities. Carefully reread the full funding opportunit",
+    "rs (ICs) based on their scientific missions. This Notice of Funding Opportunity does not accept applications proposing clinical trial(s). Funding Opportunity Goal(s) The",
+    "tation Changes for Genomic Data Sharing Plans Included with Applications Due on or after January 25, 2023. See Notice NOT-OD-22-198 . August 5, 2022 - Implementation",
+    "tion Part 2. Full Text of Announcement Section I. Notice of Funding Opportunity Description The NIH Research Project Grant supports a discrete, specified, circumscribed",
+    "to align with agency priorities. Carefully reread the full funding opportunity and make any needed adjustments to your application prior to submission. December 19, 202",
+    "to align with agency priorities. Carefully reread the full funding opportunity and make any needed adjustments to your application prior to submission. Department of He",
+    "y May 27, 2026 - Notice of NCATS Participation in Notice of Funding Opportunity (NOFO) PA-25-301 NIH Research Project Grant (Parent R01 Clinical Trial Not Allowed). See",
+    "y does not accept applications proposing clinical trial(s). Funding Opportunity Goal(s) The goals are: to foster fundamental creative discoveries, innovative research st"
+   ],
+   "rfp_v": 2,
+   "fail_streak": 0
   },
   "https://grants.nih.gov/grants/guide/pa-files/PA-25-302.html": {
    "ids": [
     "nih-parent-r03"
    ],
-   "checked": "2026-10-16T20:50:52",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [
-    "2025-10-16",
-    "2025-11-16",
     "2026-01-07",
     "2026-01-28",
     "2026-02-10",
@@ -305,6 +416,7 @@
     "2026-06-16",
     "2026-07-16",
     "2026-10-16",
+    "2026-10-20",
     "2026-11-16",
     "2027-02-16",
     "2027-03-16",
@@ -318,9 +430,10 @@
     "(Parent R03 Clinical Trial Not Allowed) March 31, 2025 This funding opportunity was updated to align with agency priorities. Carefully reread the full funding opportunit",
     "-189 . Funding Opportunity Number (FON) PA-25-302 Companion Funding Opportunity None Number of Applications See Part 2, Section III. 3. Additional Information on Eligibi",
     "026 - Notice of NCI's Participation in PA-25-302, NIH Small Research Grant Program (Parent R03 Clinical Trial Not Allowed). See Notice NOT-CA-26-003 March 31, 2025 - This f",
-    "393; 93.394; 93.395; 93.396; 93.397; 93.398; 93.399, 93.350 Funding Opportunity Purpose The NIH Small Research Grant Program supports small research projects that can be",
+    "026 - Notice of NIDCR Participation in PA-25-302, NIH Small Research Grant Program (Parent R03 Clinical Trial Not Allowed). See Notice NOT-DE-27-001 July 16, 2026 - Notice",
+    "394; 93.395; 93.396; 93.397; 93.398; 93.399, 93.350, 93.121 Funding Opportunity Purpose The NIH Small Research Grant Program supports small research projects that can be",
     "52 and 2 CFR Part 200. Weekly TOC for this Announcement NIH Funding Opportunities and Notices Department of Health and Human Services (HHS) NIH... Turning Discovery Into H",
-    "8; 93.399, 93.350 Funding Opportunity Purpose The NIH Small Research Grant Program supports small research projects that can be carried out in a short period of time with l",
+    "9, 93.350, 93.121 Funding Opportunity Purpose The NIH Small Research Grant Program supports small research projects that can be carried out in a short period of time with l",
     "Application Guide except where instructed in this notice of funding opportunity to do otherwise. Conformance to the requirements in the Application Guide is required and",
     "I. Notice of Funding Opportunity Description The NIH Small Research Grant Program supports discrete, well-defined projects that realistically can be completed in two years",
     "July 16, 2026 - Notice of NCATS Participation in Notice of Funding Opportunity (NOFO) PA-25-302 NIH Small Research Grant Program (Parent R03 Clinical Trial Not Allowed)",
@@ -336,7 +449,7 @@
     "le includes NIH standard due dates marked with an asterisk. Application Due Dates Review and Award Cycles New Renewal / Resubmission / Revision (as allowed) AIDS - N",
     "licants must complete all required registrations before the application due date. Section III. Eligibility Information contains information about registration. For a",
     "ot Allowed). See Notice NOT-CA-26-003 March 31, 2025 - This funding opportunity was updated to align with agency priorities. Carefully reread the full funding opportunit",
-    "otices See Notices of Special Interest associated with this funding opportunity July 16, 2026 - Notice of NCATS Participation in Notice of Funding Opportunity (NOFO) PA-",
+    "otices See Notices of Special Interest associated with this funding opportunity October 20, 2026 - Notice of NIDCR Participation in PA-25-302, NIH Small Research Grant P",
     "participate in this announcement and view their respective areas of research interest at the R03 IC-Specific Scientific Interests and Contact website. ICs that do not particip",
     "plications for funding. Funding Opportunity Title NIH Small Research Grant Program (Parent R03 Clinical Trial Not Allowed) Activity Code R03 Small Grant Program Announcemen",
     "pplication must be submitted to Grants.gov on or before the application due date and time. If a Changed/Corrected application is submitted after the deadline, the ap",
@@ -354,11 +467,9 @@
    "ids": [
     "nih-parent-r21"
    ],
-   "checked": "2026-10-16T20:50:52",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [
-    "2025-10-16",
-    "2025-11-16",
     "2026-01-07",
     "2026-01-28",
     "2026-02-16",
@@ -464,8 +575,8 @@
    "ids": [
     "ncats-ctsa-um1"
    ],
-   "checked": "2026-12-01T01:51:14",
-   "status": 404,
+   "checked": "2026-12-04T01:51:20",
+   "status": 200,
    "dates": [
     "2026-01-28",
     "2026-03-04",
@@ -476,14 +587,45 @@
     "2027-09-28",
     "2027-09-29"
    ],
-   "fail_streak": 1
+   "rfp": [
+    "189 . Funding Opportunity Number (FON) PAR-24-272 Companion Funding Opportunity PAR-24-054 , RC2 High Impact Research and Research Infrastructure Programs PAR-24-284 , K",
+    "2024 Open Date (Earliest Submission Date) January 13, 2025 Application Due Dates Review and Award Cycles New Renewal / Resubmission / Revision (as allowed) AIDS - N",
+    "52 and 2 CFR Part 200. Weekly TOC for this Announcement NIH Funding Opportunities and Notices Department of Health and Human Services (HHS) NIH... Turning Discovery Into H",
+    "Application Guide except where instructed in this notice of funding opportunity to do otherwise. Conformance to the requirements in the How to Apply - Application Guide",
+    "I. Notice of Funding Opportunity Description This Notice of Funding Opportunity announcement (NOFO) invites applications for the Clinical and Translational Science Award",
+    "Information. See Notice NOT-TR-26-003 March 31, 2025 - This funding opportunity was updated to align with agency priorities. Carefully reread the full funding opportunit",
+    "Number(s) 93.350 Funding Opportunity Purpose This Notice of Funding Opportunity announcement (NOFO) invites applications for the Clinical and Translational Science Award",
+    "VII. Agency Contacts We encourage inquiries concerning this funding opportunity and welcome the opportunity to answer questions from potential applicants. Application Su",
+    "a Management and Sharing Policy. See Notice NOT-OD-22-189 . Funding Opportunity Number (FON) PAR-24-272 Companion Funding Opportunity PAR-24-054 , RC2 High Impact Resear",
+    "able clinical and/or public health data sources) to support Real-World Evidence AI/ML algorithm validation and quality control tools Statistical, graph and netw",
+    "ates Part 2. Full Text of Announcement Section I. Notice of Funding Opportunity Description Section II. Award Information Section III. Eligibility Information Section IV",
+    "ional Center for Advancing Translational Sciences ( NCATS ) Funding Opportunity Title Clinical and Translational Science Award (UM1 Clinical Trial Optional) Activity Cod",
+    "is of existing data (e.g., real-world data sets to discover real-world evidence, projects using the National COVID Cohort Collaborative (N3C) Data Enclave). Val",
+    "ity for hubs to specialize via a Research Program; separate funding opportunities for companion institutional training, career development, and research education programs",
+    "licants must complete all required registrations before the application due date. Section III. Eligibility Information contains information about registration. For a",
+    "linical informatics methodology to encompass biological and Real-world observations). Novel research and resources that can be disseminated to a variety of stak",
+    "lth records (EHRs) for research; data transparency/release; real-world data integration as novel clinical evidence; digital health and its impact on clinical re",
+    "mation on Eligibility . Assistance Listing Number(s) 93.350 Funding Opportunity Purpose This Notice of Funding Opportunity announcement (NOFO) invites applications for t",
+    "more than 16 months of support remaining on the day of the submission deadline are not eligible to apply. NCATS encourages multiple institutions to participate in a sin",
+    "nce Award (UM1 Clinical Trial Optional) March 31, 2025 This funding opportunity was updated to align with agency priorities. Carefully reread the full funding opportunit",
+    "ons to collect and validate DHT-derived data for its use as Real-World Data and subsequent linking to other sources (e.g., other reliable clinical and/or public",
+    "pplication must be submitted to Grants.gov on or before the application due date and time. If a Changed/Corrected application is submitted after the deadline, the ap",
+    "re CTS projects. Secondary analysis of existing data (e.g., real-world data sets to discover real-world evidence, projects using the National COVID Cohort Colla",
+    "s expected to leverage the HLTs, coordinating centers, CTSA funding opportunities, and governance structures of the CTSA Program to engage in D&amp;I activities as well as",
+    "tation Changes for Genomic Data Sharing Plans Included with Applications Due on or after January 25, 2023. See Notice NOT-OD-22-198 . August 5, 2022 - Implementation",
+    "tion Part 2. Full Text of Announcement Section I. Notice of Funding Opportunity Description This Notice of Funding Opportunity announcement (NOFO) invites applications f",
+    "to align with agency priorities. Carefully reread the full funding opportunity and make any needed adjustments to your application prior to submission. Department of He",
+    "to align with agency priorities. Carefully reread the full funding opportunity and make any needed adjustments to your application prior to submission. January 17, 2025"
+   ],
+   "rfp_v": 2,
+   "fail_streak": 0
   },
   "https://grants.nih.gov/grants/guide/pa-files/PAR-24-273.html": {
    "ids": [
     "nimhd-older-adults-disparities-r01"
    ],
-   "checked": "2026-12-01T01:51:14",
-   "status": 404,
+   "checked": "2026-12-04T01:51:20",
+   "status": 200,
    "dates": [
     "2026-01-07",
     "2026-01-28",
@@ -502,7 +644,37 @@
     "2027-11-05",
     "2028-01-08"
    ],
-   "fail_streak": 1
+   "rfp": [
+    "189 . Funding Opportunity Number (FON) PAR-24-273 Companion Funding Opportunity None Number of Applications See Section III. 3. Additional Information on Eligibility. As",
+    "52 and 2 CFR Part 200. Weekly TOC for this Announcement NIH Funding Opportunities and Notices Department of Health and Human Services (HHS) NIH... Turning Discovery Into H",
+    "Application Guide except where instructed in this notice of funding opportunity to do otherwise. Conformance to the requirements in the Application Guide is required and",
+    "Assistance Listing Number(s) 93.307, 93.361, 93.866, 93.393 Funding Opportunity Purpose The purpose of this initiative is to advance the science and implementation of in",
+    "National Cancer Institute ( NCI ) All applications to this funding opportunity announcement should fall within the mission of the Institutes/Centers. The following NIH",
+    "VII. Agency Contacts We encourage inquiries concerning this funding opportunity and welcome the opportunity to answer questions from potential applicants. Application Su",
+    "a Management and Sharing Policy. See Notice NOT-OD-22-189 . Funding Opportunity Number (FON) PAR-24-273 Companion Funding Opportunity None Number of Applications See Sec",
+    "alth disparities. Specific Areas of Research Interest NIMHD areas of research interests include but are not limited to the following: Optimization of screening, diagnostic and",
+    "arities (R01 - Clinical Trial Optional) March 31, 2025 This funding opportunity was updated to align with agency priorities. Carefully reread the full funding opportunit",
+    "ary data collection as well as secondary data analysis. NIA areas of research interests related to older adults from underserved populations include, but are not limited to, th",
+    "ates Part 2. Full Text of Announcement Section I. Notice of Funding Opportunity Description Section II. Award Information Section III. Eligibility Information Section IV",
+    "co-fund applications assigned to those Institutes/Centers. Funding Opportunity Title Advancing Healthcare for Older Adults from Populations that Experience Health Dispa",
+    "fice of Disease Prevention ( ODP ) All applications to this funding opportunity announcement should fall within the mission of the Institutes/Centers. The following NIH",
+    "is funding opportunity January 28, 2026 - NIH Removing AIDS Application Due Dates from NOFOs. See Notice NOT-OD-26-029 . March 31, 2025 - This funding opportunity wa",
+    "le includes NIH standard due dates marked with an asterisk. Application Due Dates Review and Award Cycles New Renewal / Resubmission / Revision (as allowed) AIDS - N",
+    "licants must complete all required registrations before the application due date. Section III. Eligibility Information contains information about registration. For a",
+    "om populations that experience health disparities. Research areas of interest to NCI include, but are not limited to: Increasing the integration and uptake of validate",
+    "om populations that experience health disparities. Specific Areas of Research Interest NIMHD areas of research interests include but are not limited to the following: Optimizat",
+    "oordination and other healthcare-based strategies. Specific Areas of Research Interest for Participating Organizations: National Cancer Institute (NCI) NCI is interested in stu",
+    "otices See Notices of Special Interest associated with this funding opportunity January 28, 2026 - NIH Removing AIDS Application Due Dates from NOFOs. See Notice NOT-OD-",
+    "pplication must be submitted to Grants.gov on or before the application due date and time. If a Changed/Corrected application is submitted after the deadline, the ap",
+    "rom NOFOs. See Notice NOT-OD-26-029 . March 31, 2025 - This funding opportunity was updated to align with agency priorities. Carefully reread the full funding opportunit",
+    "tation Changes for Genomic Data Sharing Plans Included with Applications Due on or after January 25, 2023. See Notice NOT-OD-22-198 . August 5, 2022 - Implementation",
+    "th disparities are encouraged. Projects that focus on NIMHD areas of interest will be prioritized (please refer to the NIMHD Research Framework for details). Applicati",
+    "tion Part 2. Full Text of Announcement Section I. Notice of Funding Opportunity Description Key Definitions The term &#147; older adult &#148; refers to the chronologic",
+    "to align with agency priorities. Carefully reread the full funding opportunity and make any needed adjustments to your application prior to submission. April 4, 2024 -",
+    "to align with agency priorities. Carefully reread the full funding opportunity and make any needed adjustments to your application prior to submission. Department of He"
+   ],
+   "rfp_v": 2,
+   "fail_streak": 0
   },
   "https://grants.nih.gov/grants/guide/pa-files/PAR-24-304.html": {
    "ids": [
@@ -762,10 +934,9 @@
    "ids": [
     "nci-k99-r00"
    ],
-   "checked": "2026-10-13T06:34:21",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [
-    "2025-10-15",
     "2026-02-13",
     "2026-03-13",
     "2026-06-15",
@@ -854,8 +1025,8 @@
    "ids": [
     "nci-imaging-fluid-tumor-monitoring-r01"
    ],
-   "checked": "2026-12-01T01:51:14",
-   "status": 404,
+   "checked": "2026-12-04T01:51:20",
+   "status": 200,
    "dates": [
     "2026-01-07",
     "2026-01-28",
@@ -874,14 +1045,37 @@
     "2027-11-05",
     "2028-01-08"
    ],
-   "fail_streak": 1
+   "rfp": [
+    ", 93.394 Funding Opportunity Purpose Through this Notice of Funding Opportunity (NOFO), the National Cancer Institute (NCI) invites R01 grant applications describing pro",
+    "189 . Funding Opportunity Number (FON) PAR-25-175 Companion Funding Opportunity None Number of Applications See Section III. 3. Additional Information on Eligibility . A",
+    "21-290 Related Notices January 28, 2026 - NIH Removing AIDS Application Due Dates from NOFOs. See Notice NOT-OD-26-029 . March 31, 2025 - This funding opportunity wa",
+    "52 and 2 CFR Part 200. Weekly TOC for this Announcement NIH Funding Opportunities and Notices Department of Health and Human Services (HHS) NIH... Turning Discovery Into H",
+    "Application Guide except where instructed in this notice of funding opportunity to do otherwise. Conformance to the requirements in the Application Guide is required and",
+    "VII. Agency Contacts We encourage inquiries concerning this funding opportunity and welcome the opportunity to answer questions from potential applicants. Application Su",
+    "a Management and Sharing Policy. See Notice NOT-OD-22-189 . Funding Opportunity Number (FON) PAR-25-175 Companion Funding Opportunity None Number of Applications See Sec",
+    "ates Part 2. Full Text of Announcement Section I. Notice of Funding Opportunity Description Section II. Award Information Section III. Eligibility Information Section IV",
+    "ility . Assistance Listing Number(s) 93.393, 93.395, 93.394 Funding Opportunity Purpose Through this Notice of Funding Opportunity (NOFO), the National Cancer Institute",
+    "le includes NIH standard due dates marked with an asterisk. Application Due Dates Review and Award Cycles New Renewal / Resubmission / Revision (as allowed) AIDS - N",
+    "licants must complete all required registrations before the application due date. Section III. Eligibility Information contains information about registration. For a",
+    "pplication must be submitted to Grants.gov on or before the application due date and time. If a Changed/Corrected application is submitted after the deadline, the ap",
+    "r Therapy (R01 Clinical Trial Optional) March 31, 2025 This funding opportunity was updated to align with agency priorities. Carefully reread the full funding opportunit",
+    "rom NOFOs. See Notice NOT-OD-26-029 . March 31, 2025 - This funding opportunity was updated to align with agency priorities. Carefully reread the full funding opportunit",
+    "roposed studies before submitting the application. RESEARCH AREAS OF INTERESTS TO THIS NOFO INCLUDE BUT ARE NOT LIMITED TO THE FOLLOWING: Examples of questions in impo",
+    "rticipating Organizations National Cancer Institute ( NCI ) Funding Opportunity Title Integration of Imaging and Fluid-Based Tumor Monitoring in Cancer Therapy (R01 Clin",
+    "tation Changes for Genomic Data Sharing Plans Included with Applications Due on or after January 25, 2023. See Notice NOT-OD-22-198 . August 5, 2022 - Implementation",
+    "tion Part 2. Full Text of Announcement Section I. Notice of Funding Opportunity Description PURPOSE The purpose of this initiative is to support study design and integra",
+    "to align with agency priorities. Carefully reread the full funding opportunity and make any needed adjustments to your application prior to submission. April 4, 2024 -",
+    "to align with agency priorities. Carefully reread the full funding opportunity and make any needed adjustments to your application prior to submission. Department of He"
+   ],
+   "rfp_v": 2,
+   "fail_streak": 0
   },
   "https://grants.nih.gov/grants/guide/pa-files/PAR-25-243.html": {
    "ids": [
     "nci-basic-cancer-health-disparities-r01"
    ],
-   "checked": "2026-12-01T01:51:14",
-   "status": 404,
+   "checked": "2026-12-04T01:51:20",
+   "status": 200,
    "dates": [
     "2026-02-05",
     "2026-03-05",
@@ -897,17 +1091,39 @@
     "2027-11-05",
     "2028-01-08"
    ],
-   "fail_streak": 1
+   "rfp": [
+    "189 . Funding Opportunity Number (FON) PAR-25-243 Companion Funding Opportunity PAR-25-244 , R21 Exploratory/Developmental Grants Number of Applications See Section III.",
+    "52 and 2 CFR Part 200. Weekly TOC for this Announcement NIH Funding Opportunities and Notices Department of Health and Human Services (HHS) NIH... Turning Discovery Into H",
+    "Application Guide except where instructed in this notice of funding opportunity to do otherwise. Conformance to the requirements in the Application Guide is required and",
+    "Number(s) 93.393 Funding Opportunity Purpose This Notice of Funding Opportunity (NOFO) encourages grant applications from investigators interested in conducting basic, m",
+    "Reissue of PAR-24-277 Related Notices March 31, 2025 - This funding opportunity was updated to align with agency priorities. Carefully reread the full funding opportunit",
+    "VII. Agency Contacts We encourage inquiries concerning this funding opportunity and welcome the opportunity to answer questions from potential applicants. Application Su",
+    "a Management and Sharing Policy. See Notice NOT-OD-22-189 . Funding Opportunity Number (FON) PAR-25-243 Companion Funding Opportunity PAR-25-244 , R21 Exploratory/Develo",
+    "ary to conduct basic research in cancer health disparities. Funding Opportunity Goal(s) The overall goals of this NOFO is to identify cancer risks and risk reduction str",
+    "ates Part 2. Full Text of Announcement Section I. Notice of Funding Opportunity Description Section II. Award Information Section III. Eligibility Information Section IV",
+    "e of Funding Opportunity Description Purpose This notice of funding opportunity (NOFO) encourages grant applications from investigators interested in conducting basic, m",
+    "le includes NIH standard due dates marked with an asterisk. Application Due Dates Review and Award Cycles New Renewal / Resubmission / Revision (as allowed) AIDS - N",
+    "licants must complete all required registrations before the application due date. Section III. Eligibility Information contains information about registration. For a",
+    "mation on Eligibility . Assistance Listing Number(s) 93.393 Funding Opportunity Purpose This Notice of Funding Opportunity (NOFO) encourages grant applications from inve",
+    "pplication must be submitted to Grants.gov on or before the application due date and time. If a Changed/Corrected application is submitted after the deadline, the ap",
+    "rities (R01 Clinical Trial Not Allowed) March 31, 2025 This funding opportunity was updated to align with agency priorities. Carefully reread the full funding opportunit",
+    "rs associated with cancer health disparities and to provide funding opportunities in this area. Applications should focus on basic cancer research, consistent with the res",
+    "rticipating Organizations National Cancer Institute ( NCI ) Funding Opportunity Title Basic Research in Cancer Health Disparities (R01 Clinical Trial Not Allowed) Activi",
+    "tation Changes for Genomic Data Sharing Plans Included with Applications Due on or after January 25, 2023. See Notice NOT-OD-22-198 . August 5, 2022 - Implementation",
+    "tion Part 2. Full Text of Announcement Section I. Notice of Funding Opportunity Description Purpose This notice of funding opportunity (NOFO) encourages grant applicatio",
+    "to align with agency priorities. Carefully reread the full funding opportunity and make any needed adjustments to your application prior to submission. April 4, 2024 -",
+    "to align with agency priorities. Carefully reread the full funding opportunity and make any needed adjustments to your application prior to submission. Department of He"
+   ],
+   "rfp_v": 2,
+   "fail_streak": 0
   },
   "https://grants.nih.gov/grants/guide/pa-files/PAR-25-244.html": {
    "ids": [
     "nci-basic-cancer-health-disparities-r21"
    ],
-   "checked": "2026-10-16T20:50:52",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [
-    "2025-10-16",
-    "2025-11-16",
     "2026-02-16",
     "2026-03-16",
     "2026-06-16",
@@ -952,19 +1168,44 @@
    "ids": [
     "nci-merit-r37-extension"
    ],
-   "checked": "2026-12-01T01:51:14",
-   "status": 404,
+   "checked": "2026-12-04T01:51:20",
+   "status": 200,
    "dates": [
     "2028-09-08"
    ],
-   "fail_streak": 1
+   "rfp": [
+    "2025 Open Date (Earliest Submission Date) February 03, 2025 Application Due Date(s) The first Application Due Date is March 3, 2025. NCI ESI MERIT Award Extension re",
+    "4 eSubmission Clinical Trial Optional) March 31, 2025 This funding opportunity was updated to align with agency priorities. Carefully reread the full funding opportunit",
+    "52 and 2 CFR Part 200. Weekly TOC for this Announcement NIH Funding Opportunities and Notices Department of Health and Human Services (HHS) NIH... Turning Discovery Into H",
+    "Reissue of PAR-21-138 Related Notices March 31, 2025 - This funding opportunity was updated to align with agency priorities. Carefully reread the full funding opportunit",
+    "VII. Agency Contacts We encourage inquiries concerning this funding opportunity and welcome the opportunity to answer questions from potential applicants. Application Su",
+    "applications submitted and awards made from this Notice of Funding Opportunity (NOFO). Section III. Eligibility Information 1. Eligible Applicants Eligible Organization",
+    "ates Part 2. Full Text of Announcement Section I. Notice of Funding Opportunity Description Section II. Award Information Section III. Eligibility Information Section IV",
+    "but not a full peer review. Applications submitted for this funding opportunity will be assigned to the awarding component for the parent award and will be administrativ",
+    "ecipients to request the second phase of the initial award. Funding Opportunity Goal(s) To identify cancer risks and risk reduction strategies, to identify factors that",
+    "ication during the submission process by the due date. AIDS Application Due Date(s) Not Applicable Scientific Merit Review Not Applicable Advisory Council Review Not",
+    "n Date) February 03, 2025 Application Due Date(s) The first Application Due Date is March 3, 2025. NCI ESI MERIT Award Extension requests are due during the penultim",
+    "nd phase, providing an additional two years of support This funding opportunity announcement is specifically for currently funded NCI ESI MERIT recipients to request the",
+    "needed adjustments to your application prior to submission. Funding Opportunity Number (FON) PAR-25-324 Companion Funding Opportunity None Number of Applications See Par",
+    "ng Number(s) 93.393, 93.395, 93.396, 93.399, 93.397, 93.394 Funding Opportunity Purpose The National Cancer Institute (NCI) Method to Extend Research in Time (MERIT) (R3",
+    "providing an additional two years of support This notice of funding opportunity is specifically for currently funded NCI ESI MERIT recipients to request the second phase",
+    "rticipating Organizations National Cancer Institute ( NCI ) Funding Opportunity Title Method to Extend Research in Time (MERIT) Award Extension Request (Type 4 eSubmissi",
+    "sion. Funding Opportunity Number (FON) PAR-25-324 Companion Funding Opportunity None Number of Applications See Part 2, Section III. 3. Additional Information on Eligibi",
+    "tion Part 2. Full Text of Announcement Section I. Notice of Funding Opportunity Description The National Cancer Institute (NCI) Method to Extend Research in Time (MERIT)",
+    "tions Non-domestic (non-U.S.) Entities (Organizations) This funding opportunity is for supplements to existing projects. To be eligible, the parent award must be active",
+    "to align with agency priorities. Carefully reread the full funding opportunity and make any needed adjustments to your application prior to submission. Department of He",
+    "to align with agency priorities. Carefully reread the full funding opportunity and make any needed adjustments to your application prior to submission. Funding Opportun",
+    "zation. All types of non-AIDS applications allowed for this funding opportunity announcement are due on the listed date(s). Applicants are encouraged to apply early to a"
+   ],
+   "rfp_v": 2,
+   "fail_streak": 0
   },
   "https://grants.nih.gov/grants/guide/pa-files/PAR-25-325.html": {
    "ids": [
     "nci-biospecimen-assay-u01"
    ],
-   "checked": "2026-12-01T01:51:14",
-   "status": 404,
+   "checked": "2026-12-04T01:51:20",
+   "status": 200,
    "dates": [
     "2026-02-04",
     "2026-06-04",
@@ -974,21 +1215,81 @@
     "2027-09-10",
     "2027-09-11"
    ],
-   "fail_streak": 1
+   "rfp": [
+    ") 93.393 Funding Opportunity Purpose Through this Notice of Funding Opportunity (NOFO), the National Cancer Institute (NCI) intends to support extramural research to inv",
+    "-assay delay affect CTC enumeration and characterization of breast cancer patient samples using the high-definition single-cell analysis assay (HD-SCA). CTC",
+    "189 . Funding Opportunity Number (FON) PAR-25-325 Companion Funding Opportunity None Number of Applications See Section III. 3. Additional Information on Eligibility . A",
+    "2024 Open Date (Earliest Submission Date) January 04, 2025 Application Due Dates Review and Award Cycles New Renewal / Resubmission / Revision (as allowed) AIDS - N",
+    "52 and 2 CFR Part 200. Weekly TOC for this Announcement NIH Funding Opportunities and Notices Department of Health and Human Services (HHS) NIH... Turning Discovery Into H",
+    "Application Guide except where instructed in this notice of funding opportunity to do otherwise. Conformance to the requirements in the Application Guide is required and",
+    "Reissue of PAR-22-049 Related Notices March 31, 2025 - This funding opportunity was updated to align with agency priorities. Carefully reread the full funding opportunit",
+    "VII. Agency Contacts We encourage inquiries concerning this funding opportunity and welcome the opportunity to answer questions from potential applicants. Application Su",
+    "a Management and Sharing Policy. See Notice NOT-OD-22-189 . Funding Opportunity Number (FON) PAR-25-325 Companion Funding Opportunity None Number of Applications See Sec",
+    "aspirates, feces, or bodily fluids like sweat, urine, CSF, breast milk and saliva. Investigator-designed experiments will explore how different biospecimen",
+    "ates Part 2. Full Text of Announcement Section I. Notice of Funding Opportunity Description Section II. Award Information Section III. Eligibility Information Section IV",
+    "dramatic influence on assay results is companion diagnostic HER2 assays that guide the therapeutic use of trastuzumab, a targeted therapy for breast cance",
+    "e of Funding Opportunity Description Purpose This Notice of Funding Opportunity (NOFO) will support extramural research to investigate and mitigate challenges in clinica",
+    "east cancer. Recommendations for the reliable assessment of HER2 status in patient biospecimens were established 14 years after the initiation of phase 1",
+    "g development. Research Objectives and Scope This Notice of Funding Opportunity (NOFO) will support extramural research to investigate and mitigate challenges in clinica",
+    "licants must complete all required registrations before the application due date. Section III. Eligibility Information contains information about registration. For a",
+    "mation on Eligibility . Assistance Listing Number(s) 93.393 Funding Opportunity Purpose Through this Notice of Funding Opportunity (NOFO), the National Cancer Institute",
+    "measures were developed in response to multiple issues with HER2 reproducibility including preanalytical variability. For example, one study showed that t",
+    "of tissue processing, and time in fixative could influence HER2 assay results. A major issue for such guidelines is that there is often a lack of fundame",
+    "opment (U01 Clinical Trial Not Allowed) March 31, 2025 This funding opportunity was updated to align with agency priorities. Carefully reread the full funding opportunit",
+    "pplication must be submitted to Grants.gov on or before the application due date and time. If a Changed/Corrected application is submitted after the deadline, the ap",
+    "rticipating Organizations National Cancer Institute ( NCI ) Funding Opportunity Title Integrating Biospecimen Science Approaches into Clinical Assay Development (U01 Cli",
+    "secretions, esophageal aspirates, feces, sweat, urine, CSF, breast milk, BAL and/or saliva Potential preanalytical issues to address in solid tumors (FNA, C",
+    "secretions, pleural and esophageal aspirates, feces, sweat, breast milk and saliva have potential application in clinical biomarker research and are include",
+    "showed that the number of patients reported to overexpress HER2 differed by approximately 20% between specimens processed in local pathology departments",
+    "tation Changes for Genomic Data Sharing Plans Included with Applications Due on or after January 25, 2023. See Notice NOT-OD-22-198 . August 5, 2022 - Implementation",
+    "the therapeutic use of trastuzumab, a targeted therapy for breast cancer. Recommendations for the reliable assessment of HER2 status in patient biospecimen",
+    "tion Part 2. Full Text of Announcement Section I. Notice of Funding Opportunity Description Purpose This Notice of Funding Opportunity (NOFO) will support extramural res",
+    "to align with agency priorities. Carefully reread the full funding opportunity and make any needed adjustments to your application prior to submission. April 4, 2024 -",
+    "to align with agency priorities. Carefully reread the full funding opportunity and make any needed adjustments to your application prior to submission. Department of He",
+    "vidence-based standardization of biopsy handling practices. Funding Opportunity Goal(s) The overall goals of this NOFO are to identify cancer risks and risk reduction st"
+   ],
+   "rfp_v": 2,
+   "fail_streak": 0
   },
   "https://grants.nih.gov/grants/guide/rfa-files/RFA-OD-24-011.html": {
    "ids": [
     "nih-rse-r50"
    ],
-   "checked": "2026-12-01T01:51:14",
-   "status": 404,
+   "checked": "2026-12-04T01:51:20",
+   "status": 200,
    "dates": [
     "2025-12-04",
     "2026-06-04",
     "2026-12-04",
     "2026-12-05"
    ],
-   "fail_streak": 1
+   "rfp": [
+    ". Funding Opportunity Number (FON) RFA-OD-24-011 Companion Funding Opportunity RFA-OD-24-010 , R03 Small Research Grants Number of Applications See Part 2, Section III.",
+    "04, 2024 Letter of Intent Due Date(s) 30 days prior to the application due date Dates in bold and italics reflect changes per NOT-OD-25-147 . Application Due Dates",
+    "2024 Open Date (Earliest Submission Date) November 04, 2024 Letter of Intent Due Date(s) 30 days prior to the application due date Dates in bold and italics reflect c",
+    "213, 93.307, 93.233, 93.837, 93.838, 93.839, 93.840, 93.865 Funding Opportunity Purpose The purpose of this notice of funding opportunity (NOFO) is to provide salary sup",
+    "5 Funding Opportunity Purpose The purpose of this notice of funding opportunity (NOFO) is to provide salary support for exceptional Research Software Engineers (RSEs) th",
+    "52 and 2 CFR Part 200. Weekly TOC for this Announcement NIH Funding Opportunities and Notices Department of Health and Human Services (HHS) NIH... Turning Discovery Into H",
+    "Application Guide except where instructed in this notice of funding opportunity to do otherwise. Conformance to the requirements in the How to Apply - Application Guide",
+    "Award (R50 Clinical Trials Not Allowed) March 31, 2025 This funding opportunity was updated to align with agency priorities. Carefully reread the full funding opportunit",
+    "Notice NOT-OD-25-147 May 14, 2025 - Notice of Correction to Application Due Dates for RFA-OD-24-011 \"NIH Research Software Engineer (RSE) Award (R50 Clinical Trials",
+    "VII. Agency Contacts We encourage inquiries concerning this funding opportunity and welcome the opportunity to answer questions from potential applicants. Application Su",
+    "a Management and Sharing Policy. See Notice NOT-OD-22-189 . Funding Opportunity Number (FON) RFA-OD-24-011 Companion Funding Opportunity RFA-OD-24-010 , R03 Small Resear",
+    "ates Part 2. Full Text of Announcement Section I. Notice of Funding Opportunity Description Section II. Award Information Section III. Eligibility Information Section IV",
+    "egrative Health ( NCCIH ) National Cancer Institute ( NCI ) Funding Opportunity Title NIH Research Software Engineer (RSE) Award (R50 Clinical Trials Not Allowed) Activi",
+    "in the How to Apply - Application Guide . Specific to this funding opportunity : A Resource Sharing Plan is not applicable. Other Plan(s): Note: Effective for due dates",
+    "licants must complete all required registrations before the application due date. Section III. Eligibility Information contains information about registration. For a",
+    "portunity Description Purpose The purpose of this notice of funding opportunity (NOFO) is to support the ability of exceptional Research Software Engineers (RSEs) to con",
+    "pplication must be submitted to Grants.gov on or before the application due date and time. If a Changed/Corrected application is submitted after the deadline, the ap",
+    "t Allowed)\". See Notice NOT-OD-25-089 March 31, 2025 - This funding opportunity was updated to align with agency priorities. Carefully reread the full funding opportunit",
+    "tation Changes for Genomic Data Sharing Plans Included with Applications Due on or after January 25, 2023. See Notice NOT-OD-22-198 . August 8, 2022 - New NIH \"FORMS-",
+    "tes in bold and italics reflect changes per NOT-OD-25-147 . Application Due Dates Review and Award Cycles New Renewal / Resubmission / Revision (as allowed) AIDS - N",
+    "tion Part 2. Full Text of Announcement Section I. Notice of Funding Opportunity Description Purpose The purpose of this notice of funding opportunity (NOFO) is to suppor",
+    "to align with agency priorities. Carefully reread the full funding opportunity and make any needed adjustments to your application prior to submission. April 04, 2024 -",
+    "to align with agency priorities. Carefully reread the full funding opportunity and make any needed adjustments to your application prior to submission. Department of He"
+   ],
+   "rfp_v": 2,
+   "fail_streak": 0
   },
   "https://grants.nih.gov/grants/how-to-apply-application-guide/due-dates-and-submission-policies/due-dates.htm": {
    "ids": [
@@ -1033,7 +1334,7 @@
    "ids": [
     "nci-spore-p50-2027-2029"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [
     "2026-10-14",
@@ -1235,10 +1536,10 @@
    "ids": [
     "cprit-rrs"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 404,
    "dates": [],
-   "fail_streak": 2
+   "fail_streak": 3
   },
   "https://www.cprit.texas.gov/media/bqxdbzbx/rfa-r-272-cia-_final.pdf": {
    "ids": [
@@ -1280,19 +1581,19 @@
    "ids": [
     "cprit-rft"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 404,
    "dates": [],
-   "fail_streak": 2
+   "fail_streak": 3
   },
   "https://www.cprit.texas.gov/media/ui4lhtt1/rfa-r-271-rei_final.pdf": {
    "ids": [
     "cprit-rei"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 404,
    "dates": [],
-   "fail_streak": 2
+   "fail_streak": 3
   },
   "https://www.cprit.texas.gov/media/wp0jmagd/rfa-r-272-rrcta_final.pdf": {
    "ids": [
@@ -1316,7 +1617,7 @@
    "ids": [
     "nlm-clinical-informatics-r01"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [
     "2026-02-11",
@@ -1453,7 +1754,7 @@
    "ids": [
     "nih-parent-p01"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [
     "2026-10-14",
@@ -1470,7 +1771,7 @@
    "ids": [
     "hope-funds-postdoctoral-fellowship"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [
     "2026-09-24",
@@ -1498,7 +1799,7 @@
     "pcori-engagement-capacity-building-fall-2026",
     "pcori-placer-cycle1-2027"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [
     "2026-09-01",
@@ -1532,8 +1833,8 @@
    "ids": [
     "pcori-broad-pragmatic-studies-cycle3-2026"
    ],
-   "checked": "2026-12-01T01:51:14",
-   "status": 200,
+   "checked": "2026-12-04T01:51:20",
+   "status": 403,
    "dates": [
     "2026-08-04",
     "2026-08-13",
@@ -1541,38 +1842,13 @@
     "2026-10-14",
     "2027-01-12"
    ],
-   "rfp": [
-    "2 will be required to provide additional information in the Letter of Intent (LOI) and application to justify the size and scope of the proposed research projects and",
-    "CORI has launched a new portal, PCORI Connect, to apply for funding opportunities. Apply Here This PCORI Funding Announcement (PFA) invites applications for high-impact pa",
-    "Funding Announcement -- Cycle 3 2026 Research Cycle 3 2026 Funding Opportunities All Funding Opportunities What &amp; Who We Fund Research Project Agenda Topic Themes Inf",
-    "Search Site Submit Close Search PCORI Funding Opportunities Funding Opportunities All Funding Opportunities What &amp; Who We Fund PCORI&#039;s Research Funding Process Wh",
-    "Us Events Explore Our Portfolio Frequently Asked Questions Funding Opportunities PCORI Archive PCORI News Hub Topics Sign up for updates X Facebook Instagram LinkedIn You",
-    "We Fund Research Project Agenda Topic Themes Inform Focused Funding Opportunities 2027 Research Project Agenda Topic Themes 2026 Research Project Agenda Topic Themes PCORn",
-    "d FAQs . Use the Application Readiness Checklist . Submit a Letter of Intent (LOI) through PCORI Connect . All new and returning applicants will use the new PCORI Con",
-    "da includes a set of Topic Themes that are included in this funding opportunity and further detailed below. Applicants have the option to choose up to three Topic Themes",
-    "earch PCORI Funding Opportunities Funding Opportunities All Funding Opportunities What &amp; Who We Fund PCORI&#039;s Research Funding Process What You Need to Know to App",
-    "ers Contact Us Search Search Site Submit Close Search PCORI Funding Opportunities Funding Opportunities All Funding Opportunities What &amp; Who We Fund PCORI&#039;s Resea",
-    "ess FAQs General Awardee FAQs Hybrid Studies Invoicing FAQs Letter of Intent FAQs Letters of Support FAQs Merit Review FAQs PCORI Online FAQs Peer Review Budget and D",
-    "ess Procurement Opportunities Provide Input Leadership Home Funding Opportunities Broad Pragmatic Studies PCORI Funding Announcement -- Cycle 3 2026 Receiving Invited Appl",
-    "ew Event Letter of Intent Deadline Sept. 9, 2026, 5 pm (ET) Letter of Intent Status Notification Oct. 14, 2026 Application Deadline Jan. 12, 2027, 5 pm (ET) Merit Rev",
-    "he following Special Areas of Emphasis (SAE) within the BPS funding opportunity. The purpose of identifying these SAEs is to encourage submissions to these areas, not to",
-    "ic Studies &amp; PCORnet® 2022 Pilot Initiatives for Select Funding Opportunities Allowable and Unallowable Costs PCORI Connect Quick Guide Research Awards Roles: Responsi",
-    "lion in direct costs through this funding opportunity. This funding opportunity contains three categories for funding: Category 1 Category 1 will support research projec",
-    "nt Town Hall Aug. 13, 2026; 11:30 am - 1 pm (ET) View Event Letter of Intent Deadline Sept. 9, 2026, 5 pm (ET) Letter of Intent Status Notification Oct. 14, 2026 Appl",
-    "oundational Expectations Benefits of Engagement in Research Real-World Examples by Foundational Expectation Frequently Asked Questions Promotional Toolkit Why P",
-    "pens Aug. 4, 2026 Applicant Town Hall View recording/slides Letter of Intent (LOI) Deadline Sept. 9, 2026; 5 pm (ET) LOI Status Notification Oct. 14, 2026 Application",
-    "s in Research PCORI’s Portfolio of Funded Research Upcoming Funding Opportunities Population Insights Reports Powered by PCORnet ® Download Full Announcement Key Dates Onl",
-    "will commit up to $120 million in direct costs through this funding opportunity. This funding opportunity contains three categories for funding: Category 1 Category 1 wi",
-    "ycle 3 2026 Research Cycle 3 2026 Funding Opportunities All Funding Opportunities What &amp; Who We Fund Research Project Agenda Topic Themes Inform Focused Funding Opport"
-   ],
-   "rfp_v": 2,
-   "fail_streak": 0
+   "fail_streak": 1
   },
   "https://www.pcori.org/funding-opportunities/announcement/improving-methods-conducting-patient-centered-comparative-clinical-effectiveness-research-pcori-funding-announcement-cycle-3-2026": {
    "ids": [
     "pcori-improving-methods-cycle3-2026"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [
     "2026-08-04",
@@ -1597,7 +1873,6 @@
     "ess FAQs General Awardee FAQs Hybrid Studies Invoicing FAQs Letter of Intent FAQs Letters of Support FAQs Merit Review FAQs PCORI Online FAQs Peer Review Budget and D",
     "ess Procurement Opportunities Provide Input Leadership Home Funding Opportunities Improving Methods for Conducting Patient-Centered Comparative Clinical Effectiveness Rese",
     "ew Event Letter of Intent Deadline Sept. 9, 2026, 5 pm (ET) Letter of Intent Status Notification Oct. 14, 2026 Application Deadline Jan. 12, 2027, 5 pm (ET) Merit Rev",
-    "ic Studies &amp; PCORnet® 2022 Pilot Initiatives for Select Funding Opportunities Allowable and Unallowable Costs PCORI Connect Quick Guide Research Awards Roles: Responsi",
     "l Policy This policy allows applicants who have submitted a Letter of Intent (LOI) and are invited to submit a full application to defer their application submission",
     "ns Aug. 4, 2026 Applicant Town Hall Aug. 19, 2026; 1pm (ET) Letter of Intent (LOI) Deadline Sept. 9, 2026; 5 pm (ET) LOI Status Notification Oct. 14, 2026 Application",
     "oundational Expectations Benefits of Engagement in Research Real-World Examples by Foundational Expectation Frequently Asked Questions Promotional Toolkit Why P",
@@ -1611,19 +1886,19 @@
    "ids": [
     "arvinas-investigator-sponsored-research"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 403,
    "dates": [
     "2026-09-16",
     "2026-10-07"
    ],
-   "fail_streak": 20
+   "fail_streak": 21
   },
   "https://medical.menarinistemline.com/": {
    "ids": [
     "menarini-stemline-iss"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -1691,7 +1966,7 @@
    "ids": [
     "merck-investigator-studies-program"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -1708,7 +1983,7 @@
    "ids": [
     "olema-oncology-iss"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -1733,7 +2008,7 @@
    "ids": [
     "boehringer-ingelheim-iis"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "rfp": [],
@@ -1753,7 +2028,7 @@
    "ids": [
     "sermonix-pharmaceuticals-collaboration"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -1766,25 +2041,25 @@
    "ids": [
     "stand-up-to-cancer-team-and-catalyst"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 502,
    "dates": [],
-   "fail_streak": 8
+   "fail_streak": 9
   },
   "https://standuptocancer.org/what-we-do/scientific-initiatives/": {
    "ids": [
     "su2c-catalyst"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 502,
    "dates": [],
-   "fail_streak": 8
+   "fail_streak": 9
   },
   "https://thehopefoundation.org/funding-opportunities/": {
    "ids": [
     "hope-foundation-swog-trial-support"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "rfp": [],
@@ -1795,7 +2070,7 @@
    "ids": [
     "hope-foundation-swog-seed-fund"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [
     "2026-07-01"
@@ -1808,7 +2083,7 @@
    "ids": [
     "hope-foundation-swog-impact-award"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -1822,16 +2097,16 @@
    "ids": [
     "abbvie-investigator-initiated-studies"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 403,
    "dates": [],
-   "fail_streak": 49
+   "fail_streak": 50
   },
   "https://www.astrazeneca.com/partnering/externally-sponsored-scientific-research.html": {
    "ids": [
     "astrazeneca-esr"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -1923,7 +2198,7 @@
    "ids": [
     "cri-clinical-innovator"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [
     "2026-12-01",
@@ -1937,10 +2212,10 @@
    "ids": [
     "daiichi-sankyo-esr-iis"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [
-    "2026-12-01"
+    "2026-12-04"
    ],
    "rfp": [],
    "rfp_v": 2,
@@ -1951,7 +2226,7 @@
     "genentech-investigator-initiated-studies",
     "genentech-roche-iss"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "rfp": [],
@@ -1962,7 +2237,7 @@
    "ids": [
     "gilead-external-sponsored-research"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -1981,16 +2256,16 @@
    "ids": [
     "lilly-investigator-initiated-research"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 403,
    "dates": [],
-   "fail_streak": 49
+   "fail_streak": 50
   },
   "https://www.novartis.com/healthcare-professionals/investigator-initiated-trials-studies-clinical-and-investigator-initiated-research-non-clinical": {
    "ids": [
     "novartis-investigator-initiated-trials"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -2002,14 +2277,12 @@
     "Remibrutinib in RMS Disease : Relapsing Multiple Sclerosis Areas of interest by product Follow the science Impact on the immune system in and outside the CNS – clinic",
     "and management of Iptacopan in PNH patients treated in the real-world setting, across PNH populations. Out of scope: Pediatric studies Clinical trials explorin",
     "at request use of OAV101 Onasemnogene abeparvovec-brve (IT) Areas of interest by product Interventional Studies of OAV IT in patients not included in clinical trials (",
-    "autoimmune diseases on patients; comorbidities; studies of real-world treatment patterns (incl. e.g. overuse of corticosteroids, delays in systemic therapies i",
     "cluding clinical trial recruiting, managed access programs, funding opportunities for patient organizations and side effects reporting. Healthcare professionals Medical co",
     "eas of interest US – Strategic areas of interest IIT Global Areas of Interest Cardiovascular, Renal &amp; Metabolism Atrasentan Without drug (IgAN, FSGS) Diagnosis and",
     "ent lines, investigating: Clinical efficacy and safety in a real-world setting PROs and QoL Treatment sequencing and treatment approaches post-asciminib (includ",
     "er Exploring data on CDK4/6 inhibitor rechallenge Exploring ribociclib with novel/emergent compounds Utilizing real world data and/or digital health technologie",
     "erience of patients Out of Scope Any area outside HR+/HER2- breast cancer Any study in overlap with ongoing Novartis-sponsored/supported studies 177LuDOTATA",
     "erization Gene Therapies Onasemnogene abeparvovec-xioi (IV) Areas of interest by product Demonstrating or validating care needs for SMA populations post OAV101 Treatme",
-    "ew clinical outcome measures or PROs for clinical trials or real-world practice use across autoimmune diseases Studies employing digital or AI based technologie",
     "going Novartis-sponsored/supported studies Print PDF IIT US Areas of Interest Oncology Ribociclib HR+/HER2- Studies in Breast Cancer Exploring ribociclib with novel/em",
     "impact of urticaria on patients; comorbidities; studies of real-world treatment patterns (incl. e.g. overuse of corticosteroids, impact on sleep) Studies inves",
     "ing the impact of HS on patients; comorbidities; studies of real-world treatment patterns (including antibiotic cycling, treatment escalation/ de-escalation pat",
@@ -2030,6 +2303,7 @@
     "t request use of OAV101 Global Health Crizanlizumab, SEG101 Areas of interest by product: Predicators of response to crizanlizumab SCD biomarker endpoints Hematologic",
     "ted outcomes (PRO) Out of scope: Any area outside HR+/HER2- breast cancer Any study in overlap with ongoing Novartis-sponsored/supported studies Print PDF I",
     "ting retreatment or extended treatment with 177 Lu-PSMA-617 Real-world evidence in prostate cancer for 177 Lu-PSMA-617 Health disparities in advanced prostate c",
+    "unology Ianalumab Disease: ITP and B cell mediated diseases Areas of interest by product Proposals related to the combination of Ianalumab and other Thrombopoietin-Rec",
     "vestigating the impact of urticaria on patients; studies of real-world treatment patterns (including, for example, overuse of corticosteroids and impact on slee",
     "xploring ribociclib with novel/emergent compounds Utilizing real-world data (RWD) and/or digital health technologies Enhances the treatment experience of patien"
    ],
@@ -2041,8 +2315,8 @@
     "pfizer-competitive-grants-program",
     "pfizer-atirmociclib-breast-cancer-rfp-2027"
    ],
-   "checked": "2026-12-01T01:51:14",
-   "status": 200,
+   "checked": "2026-12-04T01:51:20",
+   "status": 403,
    "dates": [
     "2026-10-01",
     "2026-10-13",
@@ -2062,55 +2336,22 @@
     "2027-01-28",
     "2027-02-03"
    ],
-   "rfp": [
-    "Competitive Grants Program | Pfizer Skip to main content Science Clinical Trials Guide to Clinical Trials C",
-    "Partnering with Others Funding Global Health Through Grants Competitive Grants Competitive Grants Program Pfizer supports the global healthcare community’s independent",
-    "Research Studies of Atirmociclib in HR+/HER2- and/or HER2+ Breast Cancer Release Date: October 1, 2026 Review Process: Pfizer Internal View RFP (PDF) Resea",
-    "a Country Application Due Date Clinical Research Studies of Atirmociclib in HR+/HER2- and/or HER2+ Breast Cancer Release Date: October 1, 2026 Review Process: Pfi",
-    "earch Inflammation &amp; Immunology China December 21, 2026 Real-World Evidence on Clinical Outcomes with Aztreonam-Avibactam (ATM-AVI) in Adult Patients with L",
-    "el Select All Clear All Title Grant Type Focus Area Country Application Due Date Clinical Research Studies of Atirmociclib in HR+/HER2- and/or HER2+ Breast Cancer Re",
-    "el Select All Clear All Title Grant Type Focus Area Country Application Due Date Pneumococcal Disease Prevention Release Date: April 11, 2012 Review Process: View RF",
-    "ement Sign up to receive all grant announcements, including Request for Proposal (RFP) postings. Sign Up for Alerts Details ACTIVE RFPs CLOSED RFPs View 12 View 12 View 2",
-    "ers Funding Global Health Through Grants Competitive Grants Competitive Grants Program Pfizer supports the global healthcare community’s independent initiatives (e.g.,",
-    "ia, Italy, Spain, United Kingdom December 1, 2026 Advancing Real-World Evidence in Idiopathic Inflammatory Myopathies Through a German Disease Registry Release",
-    "inical Research Studies of Atirmociclib in HR+/HER2- and/or HER2+ Breast Cancer Release Date: October 1, 2026 Review Process: Pfizer Internal View RFP (PD",
-    "ith Pfizer’s medical and/or scientific strategies. Pfizer’s competitive grant program involves a publicly posted Request for Proposal (RFP) that provides detail regard",
-    "izer’s competitive grant program involves a publicly posted Request for Proposal (RFP) that provides detail regarding a specific area of interest and sets timelines for r",
-    "n Due Date Clinical Research Studies of Atirmociclib in HR+/HER2- and/or HER2+ Breast Cancer Release Date: October 1, 2026 Review Process: Pfizer Internal",
-    "or Proposal (RFP) that provides detail regarding a specific area of interest and sets timelines for review and approval. Organizations are invited to submit an applic",
-    "rch Inflammation &amp; Immunology Germany December 18, 2026 Real-World Evidence on Clinical Outcomes with ATM-AVI in Adult Patients with Stenotrophomonas maltop",
-    "vement Oncology Germany January 14, 2027 Epidemiology &amp; Real-World Evidence of SUL-DUR in Special Populations with CRAB Infection Release Date: November 3,"
-   ],
-   "rfp_v": 2,
-   "fail_streak": 0
+   "fail_streak": 1
   },
   "https://www.pfizer.com/about/programs-policies/grants/investigator-sponsored-research": {
    "ids": [
     "pfizer-investigator-sponsored-research"
    ],
-   "checked": "2026-12-01T01:51:14",
-   "status": 200,
+   "checked": "2026-12-04T01:51:20",
+   "status": 403,
    "dates": [],
-   "rfp": [
-    "ammation and Immunology Areas of Interest Internal Medicine Areas of Interest Anti-Infectives Areas of Interest Button previous Button next Competitive Grant Program L",
-    "ed] . Sign up to receive all grant announcements, including Request for Proposal (RFP) postings. Sign up for Alerts Details Areas of Interest Oncology Areas of Interest R",
-    "est for Proposal (RFP) postings. Sign up for Alerts Details Areas of Interest Oncology Areas of Interest Rare Disease Areas of Interest Vaccines and Antivirals Areas o",
-    "ings. Sign up for Alerts Details Areas of Interest Oncology Areas of Interest Rare Disease Areas of Interest Vaccines and Antivirals Areas of Interest Inflammation and",
-    "nd Antivirals Areas of Interest Inflammation and Immunology Areas of Interest Internal Medicine Areas of Interest Anti-Infectives Areas of Interest Button previous But",
-    "nterest Internal Medicine Areas of Interest Anti-Infectives Areas of Interest Button previous Button next Competitive Grant Program Learn about our Competitive Grant P",
-    "rest Rare Disease Areas of Interest Vaccines and Antivirals Areas of Interest Inflammation and Immunology Areas of Interest Internal Medicine Areas of Interest Anti-In",
-    "s Areas of Interest Oncology Areas of Interest Rare Disease Areas of Interest Vaccines and Antivirals Areas of Interest Inflammation and Immunology Areas of Interest I",
-    "ti-Infectives Areas of Interest Button previous Button next Competitive Grant Program Learn about our Competitive Grant Program and view open RFPs Details The Grant Sy",
-    "vious Button next Competitive Grant Program Learn about our Competitive Grant Program and view open RFPs Details The Grant System Submit new or view existing applicati"
-   ],
-   "rfp_v": 2,
-   "fail_streak": 0
+   "fail_streak": 1
   },
   "https://misp-investigator-studies.com/areas-of-interest": {
    "ids": [
     "merck-investigator-studies-program"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -2123,7 +2364,7 @@
    "ids": [
     "gilead-external-sponsored-research"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -2137,7 +2378,7 @@
     "merck-investigator-studies-program",
     "merck-misp-sac-tmt-iisp-2026"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -2155,7 +2396,7 @@
    "ids": [
     "agendia-flex-registry-substudies"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -2200,7 +2441,7 @@
    "ids": [
     "merck-misp-sac-tmt-iisp-2026"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [
     "2026-11-30"
@@ -2259,18 +2500,17 @@
    "ids": [
     "bms-independent-research-isr"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "rfp": [
-    "align with our interest will be considered &amp; evaluated. Areas of interest Competitive research grants ACTioN Learn more about our research to bring CAR T into auto",
+    "and grants Explore independant research Investigator portal Areas of interest &amp; competitive research grants Compound &amp; technology requests Data sharing request",
     "e RFP submission periods will be posted here along with the Areas of Interest (AOIs) for each of the RFP cycles. Please reach out to your Field Medical or BMS Medical",
+    "estigator Sponsored Research (ISR) through our portal. View areas of interest and grants Explore independant research Investigator portal Areas of interest &amp; compe",
     "ic dates for responses will be communicated here along with Areas of Interest (AOIs – see details below on this page). After meeting strict scientific rigor, all endor",
-    "nt research applications across all indications. Within our Areas of Interest, we may outline specific criteria &amp; therapeutic areas but may not include specific de",
+    "n the investigator portal Independent research programs and funding opportunities We provide support across all phases of development spanning both interventional and non-",
     "portal BMS has moved from a rolling submission process to a request for proposal (RFP) submission process for investigator sponsored research (ISR) in the areas of oncolo",
-    "sored research using Apixaban Non-clinical research studies Areas of interest Bristol Myers Squibb is seeking independent research applications across all indications.",
-    "ts and therapeutic areas. Independent research programs and funding opportunities We provide support across all phases of development spanning both interventional and non-",
-    "ur portal. Explore independant research Investigator portal Areas of interest &amp; competitive research grants Compound &amp; technology requests Data sharing request",
+    "sored research using Apixaban Non-clinical research studies Areas of interest Choose what you need to work with Bristol Myers Squibb research. Apply for research fundi",
     "within four weeks of submission to the portal. Once the new Request for Proposal process (RFP) process is initiated, specific dates for responses will be communicated her"
    ],
    "rfp_v": 2,
@@ -2280,7 +2520,7 @@
    "ids": [
     "eisai-investigator-initiated-studies"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -2383,7 +2623,7 @@
    "ids": [
     "puma-biotechnology-ist"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -2397,23 +2637,28 @@
    "ids": [
     "nih-lrp-clinical-research-l30-fy2027"
    ],
-   "checked": "2026-12-01T01:51:14",
-   "status": 404,
+   "checked": "2026-12-04T01:51:20",
+   "status": 200,
    "dates": [
-    "2025-12-02",
     "2026-01-25",
     "2026-07-01",
     "2026-07-13",
     "2026-11-19"
    ],
-   "fail_streak": 1
+   "rfp": [
+    "P scientific liaison . Weekly TOC for this Announcement NIH Funding Opportunities and Notices Department of Health and Human Services (HHS) NIH... Turning Discovery Into H",
+    "ertain types of application materials after the application submission deadline if they result from unforeseen administrative issues or events. These materials must be r",
+    "f Institution A change of institution after the application submission deadline may be permissible, pending approval from the Institute or Center reviewing the applicati"
+   ],
+   "rfp_v": 2,
+   "fail_streak": 0
   },
   "https://grants.nih.gov/grants/guide/pa-files/PAR-25-144.html": {
    "ids": [
     "nih-dissemination-implementation-r01-par-25-144"
    ],
-   "checked": "2026-12-01T01:51:14",
-   "status": 404,
+   "checked": "2026-12-04T01:51:20",
+   "status": 200,
    "dates": [
     "2026-01-07",
     "2026-01-28",
@@ -2433,14 +2678,49 @@
     "2027-11-05",
     "2028-01-08"
    ],
-   "fail_streak": 1
+   "rfp": [
+    "189 . Funding Opportunity Number (FON) PAR-25-144 Companion Funding Opportunity PAR-25-233 , R03 Small Research Grants PAR-25-143 , R21 Exploratory/Developmental Grants",
+    "2 Funding Opportunity Purpose The purpose of this Notice of Funding Opportunity (NOFO) is to support studies that will identify, develop, and/or test strategies for over",
+    "52 and 2 CFR Part 200. Weekly TOC for this Announcement NIH Funding Opportunities and Notices Department of Health and Human Services (HHS) NIH... Turning Discovery Into H",
+    "846, 93.310, 93.273, 93.853, 93.307, 93.847, 93.113, 93.172 Funding Opportunity Purpose The purpose of this Notice of Funding Opportunity (NOFO) is to support studies th",
+    "Application Guide except where instructed in this notice of funding opportunity to do otherwise. Conformance to the requirements in the Application Guide is required and",
+    "NIDCD will only accept low-risk clinical trials under this funding opportunity. NIDCD addresses risks in terms of safety, complexity, fiscal investment, and direct scie",
+    "Notice NOT-OD-26-067 . January 28, 2026 - NIH Removing AIDS Application Due Dates from NOFOs. See Notice NOT-OD-26-029 . March 31, 2025 - This funding opportunity wa",
+    "Office of Behavioral and Social Sciences Research ( OBSSR ) Funding Opportunity Title Dissemination and Implementation Research in Health (R01 Clinical Trial Optional) A",
+    "VII. Agency Contacts We encourage inquiries concerning this funding opportunity and welcome the opportunity to answer questions from potential applicants. Application Su",
+    "a Management and Sharing Policy. See Notice NOT-OD-22-189 . Funding Opportunity Number (FON) PAR-25-144 Companion Funding Opportunity PAR-25-233 , R03 Small Research Gra",
+    "al Health Research Office ( THRO ) All applications to this funding opportunity announcement should fall within the mission of the Institutes/Centers. The following NIH",
+    "ates Part 2. Full Text of Announcement Section I. Notice of Funding Opportunity Description Section II. Award Information Section III. Eligibility Information Section IV",
+    "ation science projects across the cancer control continuum. Areas of interest include prevention, detection, and in areas less represented in the NCI-funded portfolio,",
+    "characterize how and in what contexts they work best. Other areas of interest include studies designed to understand implementation costs, incorporation of behavioral",
+    "clinical trials that are greater than minimal risk on this funding opportunity. Minimal risk is defined as the probability and magnitude of harm or discomfort anticipat",
+    "emination and Implementation Research in Health\" Notices of Funding Opportunity PAR-25-143 and PAR-25-144. See Notice NOT-CA-25-001 . April 4, 2024 - Overview of Grant A",
+    "fic priority (see also NCCIH Research Framework ). Specific areas of interest include, but are not limited to, trials to evaluate implementation strategies that facili",
+    "h for all through dissemination and implementation science. Areas of interest include projects that promote effective reach, delivery, and implementation of evidence-b",
+    "in Health (R01 Clinical Trial Optional) March 31, 2025 This funding opportunity was updated to align with agency priorities. Carefully reread the full funding opportunit",
+    "le includes NIH standard due dates marked with an asterisk. Application Due Dates Review and Award Cycles New Renewal / Resubmission / Revision (as allowed) AIDS - N",
+    "licants must complete all required registrations before the application due date. Section III. Eligibility Information contains information about registration. For a",
+    "otices See Notices of Special Interest associated with this funding opportunity April 06, 2026 - Implementation of Changes for Basic Experimental Studies with Humans. Se",
+    "ough implementation science and community-engaged research. Areas of interest include projects that promote effective reach, delivery, and implementation of HLBS-focus",
+    "portunity Description Purpose The purpose of this Notice of Funding Opportunity (NOFO) is to support studies that will identify, develop, and/or test strategies for over",
+    "pplication must be submitted to Grants.gov on or before the application due date and time. If a Changed/Corrected application is submitted after the deadline, the ap",
+    "rom NOFOs. See Notice NOT-OD-26-029 . March 31, 2025 - This funding opportunity was updated to align with agency priorities. Carefully reread the full funding opportunit",
+    "tation Changes for Genomic Data Sharing Plans Included with Applications Due on or after January 25, 2023. See Notice NOT-OD-22-198 . August 5, 2022 - Implementation",
+    "the mission of one of the Institutes/Centers listed above. Funding Opportunity Goal(s) The overall goals of this NOFO is to reduce cancer risk, incidence, morbidity, an",
+    "tion Part 2. Full Text of Announcement Section I. Notice of Funding Opportunity Description Purpose The purpose of this Notice of Funding Opportunity (NOFO) is to suppor",
+    "to align with agency priorities. Carefully reread the full funding opportunity and make any needed adjustments to your application prior to submission. December 20, 202",
+    "to align with agency priorities. Carefully reread the full funding opportunity and make any needed adjustments to your application prior to submission. Department of He",
+    "ts/investigator-initiated-clinical-trial-resources Specific areas of interest for the Division of AIDS include but are not limited to: Research that facilitates the sc"
+   ],
+   "rfp_v": 2,
+   "fail_streak": 0
   },
   "https://grants.nih.gov/grants/guide/pa-files/PAR-25-322.html": {
    "ids": [
     "nih-katz-esi-r01-par-25-322"
    ],
-   "checked": "2026-12-01T01:51:14",
-   "status": 404,
+   "checked": "2026-12-04T01:51:20",
+   "status": 200,
    "dates": [
     "2025-12-29",
     "2026-01-27",
@@ -2463,13 +2743,39 @@
     "2028-06-27",
     "2028-08-26"
    ],
-   "fail_streak": 1
+   "rfp": [
+    ", 2025 Open Date (Earliest Submission Date) August 25, 2025 Application Due Dates Review and Award Cycles New Renewal / Resubmission / Revision (as allowed) AIDS - N",
+    "189 . Funding Opportunity Number (FON) PAR-25-322 Companion Funding Opportunity PAR-25-323 , R01 Research Project Number of Applications See Section III. 3. Additional I",
+    "393, 93.307, 93.398, 93.351, 93.172, 93.313, 93.286, 93.879 Funding Opportunity Purpose The Stephen I. Katz Early Stage Investigator Research Project Grant supports an i",
+    "52 and 2 CFR Part 200. Weekly TOC for this Announcement NIH Funding Opportunities and Notices Department of Health and Human Services (HHS) NIH... Turning Discovery Into H",
+    "AMS) Director, Stephen I. Katz, M.D., Ph.D., this notice of funding opportunity (NOFO) is open to a broad range of scientific research relevant to the mission of the par",
+    "Application Guide except where instructed in this notice of funding opportunity to do otherwise. Conformance to the requirements in the Application Guide is required and",
+    "National Cancer Institute ( NCI ) All applications to this funding opportunity announcement should fall within the mission of the Institutes/Centers. The following NIH",
+    "VII. Agency Contacts We encourage inquiries concerning this funding opportunity and welcome the opportunity to answer questions from potential applicants. Application Su",
+    "a Management and Sharing Policy. See Notice NOT-OD-22-189 . Funding Opportunity Number (FON) PAR-25-322 Companion Funding Opportunity PAR-25-323 , R01 Research Project N",
+    "ates Part 2. Full Text of Announcement Section I. Notice of Funding Opportunity Description Section II. Award Information Section III. Eligibility Information Section IV",
+    "ion IV, SF424(R&amp;R) Other Project Information). For this funding opportunity, applications including preliminary data will be considered noncompliant with the NOFO in",
+    "is funding opportunity January 28, 2026 - NIH Removing AIDS Application Due Dates from NOFOs. See Notice NOT-OD-26-029 . April 4, 2024 - Overview of Grant Applicatio",
+    "ity does not accept applications proposing clinical trials. Funding Opportunity Goal(s) The mission of NIH is to seek fundamental knowledge about the nature and behavior",
+    "licants must complete all required registrations before the application due date. Section III. Eligibility Information contains information about registration. For a",
+    "minary data exist. Applications submitted to this notice of funding opportunity (NOFO) must not include preliminary data. Applications must include a separate attachment",
+    "otices See Notices of Special Interest associated with this funding opportunity January 28, 2026 - NIH Removing AIDS Application Due Dates from NOFOs. See Notice NOT-OD-",
+    "porting the proposed research project. Note: This Notice of Funding Opportunity (NOFO) does not accept applications proposing clinical trials. Special Note: Because of t",
+    "pplication must be submitted to Grants.gov on or before the application due date and time. If a Changed/Corrected application is submitted after the deadline, the ap",
+    "rs (ICs) based on their scientific missions. This notice of funding opportunity does not accept applications proposing clinical trials. Funding Opportunity Goal(s) The m",
+    "tation Changes for Genomic Data Sharing Plans Included with Applications Due on or after January 25, 2023. See Notice NOT-OD-22-198 . August 5, 2022 - Implementation",
+    "this program and makes the application unsuitable for this funding opportunity. Publication in the proposed new research direction is an indication that the proposed wo",
+    "tion Part 2. Full Text of Announcement Section I. Notice of Funding Opportunity Description The purpose of the Stephen I. Katz Early Stage Investigator Research Project",
+    "utes/Centers. Office of Research on Women's Health ( ORWH ) Funding Opportunity Title Stephen I. Katz Early Stage Investigator Research Project Grant (R01 Clinical Trial"
+   ],
+   "rfp_v": 2,
+   "fail_streak": 0
   },
   "https://hologiced.com/hologic-grant-program/": {
    "ids": [
     "hologic-grant-program"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -2491,7 +2797,7 @@
    "ids": [
     "bslmc-macdonald-research-fund"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [
     "2026-11-09",
@@ -2534,7 +2840,7 @@
    "ids": [
     "nih-pragmatic-trials-health-care-systems-par-28-010"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [
     "2026-04-29",
@@ -2557,7 +2863,7 @@
    "ids": [
     "hope-foundation-swog-career-engagement-award"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -2570,7 +2876,7 @@
    "ids": [
     "hope-foundation-coltman-fellowship"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -2662,7 +2968,7 @@
    "ids": [
     "nci-therapy-induced-adverse-sequelae-r01-par-25-145"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [
     "2028-01-07",
@@ -2678,7 +2984,7 @@
    "ids": [
     "jazz-investigator-sponsored-trials"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -2708,7 +3014,7 @@
    "ids": [
     "neogenomics-investigator-initiated-collaborations"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -2734,7 +3040,7 @@
    "ids": [
     "cprit-texas-regional-training-award-r272-trta"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "sha": "e2ad3018a41b0ae6",
@@ -2745,7 +3051,7 @@
    "ids": [
     "cprit-trec"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "sha": "05fee5630e2db591",
@@ -2756,7 +3062,7 @@
    "ids": [
     "cprit-cia"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "sha": "cf1501007c23fb98",
@@ -2767,7 +3073,7 @@
    "ids": [
     "cprit-cpra"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "sha": "85d0171a745f8ea6",
@@ -2778,7 +3084,7 @@
    "ids": [
     "cprit-iira-eoc"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "sha": "88597fe00eefa61a",
@@ -2789,7 +3095,7 @@
    "ids": [
     "cprit-rtawd"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "sha": "57d3f549f3b030ea",
@@ -2800,7 +3106,7 @@
    "ids": [
     "cprit-ctna"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "sha": "355c3a73c4e3eb61",
@@ -2811,7 +3117,7 @@
    "ids": [
     "cprit-rrcta"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "sha": "a36cf6397104dfa3",
@@ -2822,7 +3128,7 @@
    "ids": [
     "cprit-cfsa"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "sha": "f5ed11de96c70604",
@@ -2833,7 +3139,7 @@
    "ids": [
     "nih-standard-due-dates-reference"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [
     "2026-03-24"
@@ -2855,16 +3161,21 @@
    "ids": [
     "nih-lrp-focus-l70-fy2027"
    ],
-   "checked": "2026-12-01T01:51:14",
-   "status": 404,
+   "checked": "2026-12-04T01:51:20",
+   "status": 200,
    "dates": [
-    "2025-12-02",
     "2026-01-25",
     "2026-07-01",
     "2026-07-13",
     "2026-11-19"
    ],
-   "fail_streak": 1
+   "rfp": [
+    "P scientific liaison . Weekly TOC for this Announcement NIH Funding Opportunities and Notices Department of Health and Human Services (HHS) NIH... Turning Discovery Into H",
+    "ertain types of application materials after the application submission deadline if they result from unforeseen administrative issues or events. These materials must be r",
+    "f Institution A change of institution after the application submission deadline may be permissible, pending approval from the Institute or Center reviewing the applicati"
+   ],
+   "rfp_v": 2,
+   "fail_streak": 0
   },
   "https://pershingsquarephilanthropies.org/initiatives/programs/PSSCRA/page/application-guidelines": {
    "ids": [
@@ -2904,7 +3215,7 @@
    "ids": [
     "nlm-bioinformatics-r01-par-26-040"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [
     "2026-02-11",
@@ -2919,7 +3230,7 @@
    "ids": [
     "nci-egrp-cohort-studies-par-27-073"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [
     "2026-05-04",
@@ -2954,7 +3265,7 @@
    "ids": [
     "nci-early-onset-cancers-par-26-150"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [
     "2026-10-14",
@@ -2993,7 +3304,7 @@
    "ids": [
     "natera-signatera-iit-collaboration"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [
     "2026-10-07"
@@ -3025,8 +3336,8 @@
    "ids": [
     "nci-academic-industrial-partnerships-r01-par-25-337"
    ],
-   "checked": "2026-12-01T01:51:14",
-   "status": 404,
+   "checked": "2026-12-04T01:51:20",
+   "status": 200,
    "dates": [
     "2026-02-05",
     "2026-03-05",
@@ -3042,16 +3353,40 @@
     "2027-11-05",
     "2028-01-08"
    ],
-   "fail_streak": 1
+   "rfp": [
+    "189 . Funding Opportunity Number (FON) PAR-25-337 Companion Funding Opportunity PAR-25-338 , R01 Research Project Number of Applications See Section III. 3. Additional I",
+    "5 Funding Opportunity Purpose The purpose of this Notice of Funding Opportunity (NOFO) Announcement is to stimulate efforts to translate scientific discoveries and engin",
+    "52 and 2 CFR Part 200. Weekly TOC for this Announcement NIH Funding Opportunities and Notices Department of Health and Human Services (HHS) NIH... Turning Discovery Into H",
+    "Application Guide except where instructed in this notice of funding opportunity to do otherwise. Conformance to the requirements in the Application Guide is required and",
+    "Reissue of PAR-21-206 Related Notices March 31, 2025 - This funding opportunity was updated to align with agency priorities. Carefully reread the full funding opportunit",
+    "VII. Agency Contacts We encourage inquiries concerning this funding opportunity and welcome the opportunity to answer questions from potential applicants. Application Su",
+    "a Management and Sharing Policy. See Notice NOT-OD-22-189 . Funding Opportunity Number (FON) PAR-25-337 Companion Funding Opportunity PAR-25-338 , R01 Research Project N",
+    "ates Part 2. Full Text of Announcement Section I. Notice of Funding Opportunity Description Section II. Award Information Section III. Eligibility Information Section IV",
+    "eatment (R01 - Clinical Trial Optional) March 31, 2025 This funding opportunity was updated to align with agency priorities. Carefully reread the full funding opportunit",
+    "le includes NIH standard due dates marked with an asterisk. Application Due Dates Review and Award Cycles New Renewal / Resubmission / Revision (as allowed) AIDS - N",
+    "licants must complete all required registrations before the application due date. Section III. Eligibility Information contains information about registration. For a",
+    "n Eligibility . Assistance Listing Number(s) 93.394, 93.395 Funding Opportunity Purpose The purpose of this Notice of Funding Opportunity (NOFO) Announcement is to stimu",
+    "o support commercial production or basic research projects. Funding Opportunity Goal(s) The overall goals of this NOFO are to improve screening and early detection strat",
+    "portunity Description Purpose The purpose of this Notice of Funding Opportunity (NOFO) Announcement is to stimulate efforts to translate scientific discoveries and engin",
+    "pplication must be submitted to Grants.gov on or before the application due date and time. If a Changed/Corrected application is submitted after the deadline, the ap",
+    "predicting cancer risk, detection, diagnosis, prognosis, or minimal residual disease, and affordable technologies for rural cancer care Next-generation non-invasive or minima",
+    "rticipating Organizations National Cancer Institute ( NCI ) Funding Opportunity Title Academic-Industrial Partnerships for Translation of Technologies for Diagnosis and",
+    "tation Changes for Genomic Data Sharing Plans Included with Applications Due on or after January 25, 2023. See Notice NOT-OD-22-198 . August 5, 2022 - Implementation",
+    "tion Part 2. Full Text of Announcement Section I. Notice of Funding Opportunity Description Purpose The purpose of this Notice of Funding Opportunity (NOFO) Announcement",
+    "to align with agency priorities. Carefully reread the full funding opportunity and make any needed adjustments to your application prior to submission. April 4, 2024 -",
+    "to align with agency priorities. Carefully reread the full funding opportunity and make any needed adjustments to your application prior to submission. Department of He"
+   ],
+   "rfp_v": 2,
+   "fail_streak": 0
   },
   "https://investor.myriad.com/news-releases/news-release-detail/25596/": {
    "ids": [
     "myriad-precise-mrd-research-collaboration"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [
-    "2026-11-30"
+    "2026-12-03"
    ],
    "rfp": [
     "CREA) to evaluate the maintenance of complete response with trastuzumab deruxtecan (T-DXd) in HER2-positive advanced or metastatic breast cancer patients and whether ctDNA",
@@ -3088,7 +3423,7 @@
    "ids": [
     "nih-bridge2ai-stage2-u24-rfa-rm-28-010"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [
     "2026-07-08",
@@ -3106,7 +3441,7 @@
    "ids": [
     "exact-sciences-research-grants"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -3128,7 +3463,7 @@
    "ids": [
     "guardant-health-research-collaborations"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -3141,7 +3476,7 @@
    "ids": [
     "astrazeneca-open-innovation"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "rfp": [],
@@ -3152,7 +3487,7 @@
    "ids": [
     "tersera-investigator-initiated-research"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -3165,7 +3500,7 @@
    "ids": [
     "foundation-medicine-research-collaborations"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -3192,16 +3527,16 @@
    "ids": [
     "bayer-investigator-institution-initiated-research"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 403,
    "dates": [],
-   "fail_streak": 23
+   "fail_streak": 24
   },
   "https://www.nrgoncology.org/Home/News/Post/ncorp-pilot-project-awardees/": {
    "ids": [
     "nrg-ncorp-pilot-grant"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -3216,22 +3551,16 @@
    "ids": [
     "zymeworks-investigator-research"
    ],
-   "checked": "2026-12-01T01:51:14",
-   "status": 200,
+   "checked": "2026-12-04T01:51:20",
+   "status": 0,
    "dates": [],
-   "rfp": [
-    "er than in BeOne territories Program Partnerships Ziihera® (zanidatamab-hrii) Azymetric | EFECT Partner Current Stage Marketed Potential Future Milestone Payment",
-    "estone Payments Royalty Rate Program Partnerships Ziihera® (zanidatamab-hrii) Azymetric | EFECT Partner Current Stage Marketed Potential Future Milestone Payment",
-    "h collaborations that broaden the potential of our internal antibody-drug conjugate (ADC) and multispecific antibody therapeutics (MSAT) platforms Collaborations with compan"
-   ],
-   "rfp_v": 2,
-   "fail_streak": 0
+   "fail_streak": 1
   },
   "https://dctd.cancer.gov/research/ctep-trials/trial-development/crdl": {
    "ids": [
     "nci-ctep-career-development-loi-crdl"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [
     "2026-07-26"
@@ -3247,7 +3576,7 @@
    "ids": [
     "hcrn-concept-submission-support"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -3260,7 +3589,7 @@
    "ids": [
     "nih-parent-r35-investigator-focused-par-28-037"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [
     "2026-07-30",
@@ -3280,7 +3609,7 @@
    "ids": [
     "ecog-acrin-combomatch-substudy-concept"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -3295,7 +3624,7 @@
    "ids": [
     "aim-ahead-clinicians-leading-ingenuity-ai-quality-fellowship"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [
     "2026-02-03",
@@ -3328,18 +3657,17 @@
    "ids": [
     "uthealth-tx-apcd-research-data-access"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [
-    "2026-12-01",
-    "2026-12-02",
-    "2026-12-03",
     "2026-12-04",
+    "2026-12-05",
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-17"
    ],
    "rfp": [
     "imin Chen: Synthetic Mammograms for Predicting Cohort-Level Breast Density and Risk Chan 10:00:00 AM - 12:30:00 PM UTH-SPH, Room 856 Dec 08 2026 Dec 08, 202"
@@ -3351,7 +3679,7 @@
    "ids": [
     "thermo-fisher-oncomine-clinical-research-grant"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -3371,7 +3699,7 @@
    "ids": [
     "gsk-investigator-sponsored-studies-supported-collaborative"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -3400,25 +3728,10 @@
    "ids": [
     "conquer-cancer-global-oncology-yia"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
-   "dates": [
-    "2026-07-01",
-    "2026-09-10",
-    "2026-10-20",
-    "2027-01-15",
-    "2027-07-01",
-    "2028-07-01"
-   ],
-   "rfp": [
-    "Payments program. Key Dates Application Open: July 1, 2026 Letter of Intent Deadline: September 10, 2026 Application Deadline: January 15, 2027 Award Term: July 1, 2",
-    "ard Global Oncology Young Investigator Award OPEN Key Dates Application Open: July 1, 2026 Letter of Intent Deadline: September 10, 2026 Application Deadline: January",
-    "in accordance with the requirements and instructions of the Request for Proposals (RFP) . All application materials must be in English and must be submitted through the Ap",
-    "r. The GO YIA is a two-step application process requiring a Letter of Intent (LOI) followed by a full proposal. Applicants whose LOI meet the eligibility criteria and",
-    "s Slides Videos Home / Career Development / Grants Awards / Funding Opportunities / Global Oncology Young Investigator Award Global Oncology Young Investigator Award OPEN",
-    "t the Sunshine Act and CMS Open Payments program. Key Dates Application Open: July 1, 2026 Letter of Intent Deadline: September 10, 2026 Application Deadline: January",
-    "tigator Award OPEN Key Dates Application Open: July 1, 2026 Letter of Intent Deadline: September 10, 2026 Application Deadline: January 15, 2027 Award Term: July 1, 2"
-   ],
+   "dates": [],
+   "rfp": [],
    "rfp_v": 2,
    "fail_streak": 0
   },
@@ -3426,7 +3739,7 @@
    "ids": [
     "cri-lloyd-old-star-program"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [
     "2027-01-15"
@@ -3801,7 +4114,7 @@
    "ids": [
     "conquer-cancer-acra-breast-cancer"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [
     "2026-10-27",
@@ -3819,7 +4132,7 @@
     "bcrf-aacr-career-development-award",
     "bcrf-aacr-career-development-awards"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [
     "2026-12-15",
@@ -3861,30 +4174,10 @@
    "ids": [
     "conquer-cancer-advanced-clinical-research-award"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
-   "dates": [
-    "2026-10-20",
-    "2026-10-28",
-    "2027-01-11",
-    "2027-01-14",
-    "2027-03-11",
-    "2027-07-01",
-    "2030-06-30"
-   ],
-   "rfp": [
-    "d in accordance to the requirements and instructions of the Request for Proposals (RFP) . All application materials must be in English and must be submitted through the Ap",
-    "donors. Supporters of Active ACRAs Awarded in Prior Years: Breast Cancer Research Foundation® This list reflects commitments as of October 20, 2026. Key Da",
-    "e Conquer Cancer Advanced Clinical Research Award (ACRA) in Breast Cancer provide s funding to independent mid-career investigators to conduct original brea",
-    "earch Award Advanced Clinical Research Award OPEN Key Dates Application Open: October 28, 2026 Letter of Intent Deadline: January 11, 2027 Application Deadline: March",
-    "ents of $150,000 . Conquer Cancer is awarding two ACRA s in Breast Cancer to the most meritorious application s evaluated for this competition . Application",
-    "line: January 11, 2027 Application Deadline: March 11, 2027 Letter of Intent Notification: January 14, 2027 Award Term: July 1, 2027 - June 30, 2030 Submit your appli",
-    "list reflects commitments as of October 20, 2026. Key Dates Application Open: October 28, 2026 Letter of Intent Deadline: January 11, 2027 Application Deadline: March",
-    "ober 20, 2026. Key Dates Application Open: October 28, 2026 Letter of Intent Deadline: January 11, 2027 Application Deadline: March 11, 2027 Letter of Intent Notifica",
-    "rch Award OPEN Key Dates Application Open: October 28, 2026 Letter of Intent Deadline: January 11, 2027 Application Deadline: March 11, 2027 Letter of Intent Notifica",
-    "s Slides Videos Home / Career Development / Grants Awards / Funding Opportunities / Advanced Clinical Research Award Advanced Clinical Research Award OPEN Key Dates Applic",
-    "to independent mid-career investigators to conduct original breast cancer research not currently funded. The research study must be conducted at an academic"
-   ],
+   "dates": [],
+   "rfp": [],
    "rfp_v": 2,
    "fail_streak": 0
   },
@@ -3892,7 +4185,7 @@
    "ids": [
     "damon-runyon-clinical-investigator-award"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [
     "2027-01-19"
@@ -3905,7 +4198,7 @@
    "ids": [
     "nci-capri-u54-par-28-062"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [
     "2026-08-31",
@@ -3923,7 +4216,7 @@
    "ids": [
     "mary-kay-ash-foundation-cancer-research"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -3940,23 +4233,10 @@
    "ids": [
     "conquer-cancer-cda-special-competitions"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
-   "dates": [
-    "2026-07-01",
-    "2026-10-20",
-    "2027-01-28",
-    "2027-07-01",
-    "2030-07-01"
-   ],
-   "rfp": [
-    "areer Development Award Special Competitions OPEN Key Dates Application Open: July 1, 2026 Application Deadline: January 28, 2027 Award Term: July 1, 2027 - July 1, 2",
-    "in accordance with the requirements and instructions of the Request for Proposals (RFP). All application materials must be in English and must be submitted through the App",
-    "is confirmed. Career Development Award in Ovarian Cancer – Request for Proposals Career Development Award in Cancer Prevention – Request for Proposals Application Instruc",
-    "r Proposals Career Development Award in Cancer Prevention – Request for Proposals Application Instructions All applications must be submitted in accordance with the requir",
-    "s Slides Videos Home / Career Development / Grants Awards / Funding Opportunities / Career Development Award Special Competitions Career Development Award Special Competit",
-    "t the Sunshine Act and CMS Open Payments program. Key Dates Application Open: July 1, 2026 Application Deadline: January 28, 2027 Award Term: July 1, 2027 - July 1, 2"
-   ],
+   "dates": [],
+   "rfp": [],
    "rfp_v": 2,
    "fail_streak": 0
   },
@@ -3964,7 +4244,7 @@
    "ids": [
     "earlier-org-medical-research-grant"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -3988,7 +4268,7 @@
    "ids": [
     "beone-medicines-investigator-initiated-trial-program"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "rfp": [],
@@ -3999,7 +4279,7 @@
    "ids": [
     "hope-foundation-swog-ncorp-pilot"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [],
    "rfp": [],
@@ -4010,16 +4290,16 @@
    "ids": [
     "alliance-foundation-trials-pathway-non-nci-funded-run"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 403,
    "dates": [],
-   "fail_streak": 1
+   "fail_streak": 2
   },
   "https://www.fda.gov/about-fda/oncology-center-excellence/fda-broad-agency-announcement-frequently-asked-questions-oncology-researchers": {
    "ids": [
     "fda-oce-broad-agency-announcement"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [
     "2026-11-10",
@@ -4033,7 +4313,7 @@
    "ids": [
     "nih-nci-opportunities-collaborative-research-at-clinical"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [
     "2025-12-08",
@@ -4048,7 +4328,7 @@
    "ids": [
     "nih-common-fund-partnership-data-ecosystem-resources"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [
     "2026-08-06",
@@ -4066,7 +4346,7 @@
    "ids": [
     "houston-norc-pilot-feasibility"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [
     "2026-11-10",
@@ -4080,7 +4360,7 @@
    "ids": [
     "pcori-advancing-science-engagement-research-funding"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-04T01:51:20",
    "status": 200,
    "dates": [
     "2026-11-17",
@@ -4101,7 +4381,6 @@
     "ess FAQs General Awardee FAQs Hybrid Studies Invoicing FAQs Letter of Intent FAQs Letters of Support FAQs Merit Review FAQs PCORI Online FAQs Peer Review Budget and D",
     "ess Procurement Opportunities Provide Input Leadership Home Funding Opportunities Advancing the Science of Engagement in Research PCORI Funding Announcement -- Cycle 1 202",
     "hips in Research PCORI’s Portfolio of Funded Research PCORI Funding Opportunities Population Insights Reports Powered by PCORnet ® Download Full Announcement Key Dates Onl",
-    "ic Studies &amp; PCORnet® 2022 Pilot Initiatives for Select Funding Opportunities Allowable and Unallowable Costs PCORI Connect Quick Guide Research Awards Roles: Responsi",
     "iew Event Letter of Intent Deadline Jan. 6, 2027, 5 pm (ET) Letter of Intent Status Notification Feb. 16, 2027 Application Deadline May 4, 2027, 5 pm (ET) (By Invitat",
     "oundational Expectations Benefits of Engagement in Research Real-World Examples by Foundational Expectation Frequently Asked Questions Promotional Toolkit Why P",
     "pm (ET) Applicants will now use PCORI Connect to apply for funding opportunities. Apply Here This PCORI Funding Announcement (PFA) seeks to fund studies that build an evi",
@@ -4110,6 +4389,128 @@
    ],
    "rfp_v": 2,
    "fail_streak": 0
+  },
+  "https://bcm.infoready4.com/#competitionDetail/2044974": {
+   "ids": [
+    "nci-r50-clinician-scientist-par-28-063-bcm-internal-loi"
+   ],
+   "checked": "2026-12-04T01:51:20",
+   "status": 200,
+   "dates": [],
+   "rfp": [],
+   "rfp_v": 2,
+   "fail_streak": 0
+  },
+  "https://bcm.infoready4.com/#competitionDetail/2056500": {
+   "ids": [
+    "mary-kay-ash-foundation-2027-bcm-internal-pre-application"
+   ],
+   "checked": "2026-12-04T01:51:20",
+   "status": 200,
+   "dates": [],
+   "rfp": [],
+   "rfp_v": 2,
+   "fail_streak": 0
+  },
+  "https://dxexscholars.nam.edu/applicant-information/": {
+   "ids": [
+    "nam-scholars-diagnostic-excellence"
+   ],
+   "checked": "2026-12-04T01:51:20",
+   "status": 200,
+   "dates": [],
+   "rfp": [
+    ", when applicable. IMPORTANT 2027 DATES January 5 Call for Applications Opens January 8 at 11:30am ET Applicant Info Session #1 - Register &gt;&gt; January 20 at 3:00",
+    "nfo Session #3 - Register &gt;&gt; February 17 at 3:00pm ET Applications Due March 24 Finalists Notification April 7 at 3:00pm ET Finalists’ Video Submissions Due May"
+   ],
+   "rfp_v": 2,
+   "fail_streak": 0
+  },
+  "https://www.aim-ahead.net/complete-feed/call-for-applications-released-aim-ahead-schare-training-program-cohort-2/": {
+   "ids": [
+    "aim-ahead-schare-training-program-cohort-2"
+   ],
+   "checked": "2026-12-04T01:51:20",
+   "status": 200,
+   "dates": [
+    "2026-09-29",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-23",
+    "2026-12-01",
+    "2026-12-18",
+    "2027-01-11",
+    "2027-01-19",
+    "2027-06-30"
+   ],
+   "rfp": [
+    "n healthcare. Explore &amp; Learn Course Catalog Jobs Board Funding Opportunities Data Infrastructure Regulatory Compliance Office Publication Policy Popular Courses AI Es"
+   ],
+   "rfp_v": 2,
+   "fail_streak": 0
+  },
+  "https://www.grants.gov/search-results-detail/360946": {
+   "ids": [
+    "nci-assay-validation-uh2-uh3-par-28-042"
+   ],
+   "checked": "2026-12-04T01:51:20",
+   "status": 200,
+   "dates": [
+    "2026-11-03",
+    "2029-11-16",
+    "2030-01-15"
+   ],
+   "rfp": [
+    "ih.gov NCICDPNOFO@mail.nih.gov The purpose of the Notice of Funding Opportunity (NOFO) is to support the analytical and clinical validation of molecular, cellular, and i"
+   ],
+   "rfp_v": 2,
+   "fail_streak": 0
+  },
+  "https://www.grants.gov/search-results-detail/363025": {
+   "ids": [
+    "nih-multi-site-iit-ug3-uh3-par-27-125"
+   ],
+   "checked": "2026-12-04T01:51:20",
+   "status": 200,
+   "dates": [
+    "2026-07-01",
+    "2026-11-16",
+    "2027-02-16",
+    "2027-10-01",
+    "2027-12-01"
+   ],
+   "rfp": [
+    "2026 12:00:00 AM EDT The NIH intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications to develop and implement investigator-initiated multi-site"
+   ],
+   "rfp_v": 2,
+   "fail_streak": 0
+  },
+  "https://www.grants.gov/search-results-detail/363350": {
+   "ids": [
+    "nci-itcr-u24-rfa-ca-28-003-forecast"
+   ],
+   "checked": "2026-12-04T01:51:20",
+   "status": 200,
+   "dates": [
+    "2026-07-28",
+    "2027-04-01",
+    "2027-06-11",
+    "2028-04-01"
+   ],
+   "rfp": [
+    "28, 2026 12:00:00 AM EDT NCI intends to release a Notice of Funding Opportunity (NOFO) that serves to continue the advancement and sustainment of informatics tools, soft"
+   ],
+   "rfp_v": 2,
+   "fail_streak": 0
+  },
+  "https://www.komen.org/breast-cancer-research/grants/opportunities/": {
+   "ids": [
+    "komen-inflammatory-breast-cancer-research-grant-biological"
+   ],
+   "checked": "2026-12-04T01:51:20",
+   "status": 403,
+   "dates": [],
+   "fail_streak": 1
   }
  },
  "grantsgov_seen": {
@@ -5651,8 +6052,98 @@
    "open": "11/04/2026",
    "close": "02/18/2027",
    "url": "https://www.grants.gov/search-results-detail/362952"
+  },
+  "PAR-28-032": {
+   "first_seen": "2026-12-04",
+   "title": "Single Source: Coordinating Center (CC) for the Small Cell Lung Cancer (SCLC) Consortium (U24 Clinical Trial Not Allowed)",
+   "agency": "HHS-NIH11",
+   "status": "posted",
+   "open": "12/02/2026",
+   "close": "01/25/2027",
+   "url": "https://www.grants.gov/search-results-detail/361606"
+  },
+  "RFA-CA-28-010": {
+   "first_seen": "2026-12-04",
+   "title": "Characterization and Data Analysis Centers for the Clinical Proteomic Tumor Analysis Consortium (U24 Clinical Trial Not Allowed)",
+   "agency": "HHS-NIH11",
+   "status": "forecasted",
+   "open": "12/03/2026",
+   "close": "",
+   "url": "https://www.grants.gov/search-results-detail/364339"
+  },
+  "RFA-CA-28-009": {
+   "first_seen": "2026-12-04",
+   "title": "Translational Centers for the Clinical Proteomic Tumor Analysis Consortium (U01 Clinical Trial Not Allowed)",
+   "agency": "HHS-NIH11",
+   "status": "forecasted",
+   "open": "12/03/2026",
+   "close": "",
+   "url": "https://www.grants.gov/search-results-detail/364338"
+  },
+  "PAR-28-054": {
+   "first_seen": "2026-12-04",
+   "title": "Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Assay Development and Therapeutic Agent Identification (R61/R33 Clinical Trial Not Allowed)",
+   "agency": "HHS-NIH11",
+   "status": "posted",
+   "open": "12/03/2026",
+   "close": "10/01/2029",
+   "url": "https://www.grants.gov/search-results-detail/361369"
+  },
+  "PAR-28-030": {
+   "first_seen": "2026-12-04",
+   "title": "ClinGen Genomic Curation Expert Panels (R24 Clinical Trial Not Allowed)",
+   "agency": "HHS-NIH11",
+   "status": "posted",
+   "open": "12/03/2026",
+   "close": "05/25/2029",
+   "url": "https://www.grants.gov/search-results-detail/359827"
+  },
+  "PAR-28-053": {
+   "first_seen": "2026-12-04",
+   "title": "Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Therapeutic Agent Characterization and Preclinical Efficacy Studies (R61/R33 Clinical Trial Not Allowed)",
+   "agency": "HHS-NIH11",
+   "status": "posted",
+   "open": "12/03/2026",
+   "close": "10/01/2029",
+   "url": "https://www.grants.gov/search-results-detail/361370"
+  },
+  "PA-28-023": {
+   "first_seen": "2026-12-04",
+   "title": "Research Council of Finland (RCF) &ndash; National Institutes of Health (NIH) Partnership Program (R01 Clinical Trial Optional)",
+   "agency": "HHS-NIH11",
+   "status": "posted",
+   "open": "12/03/2026",
+   "close": "03/05/2030",
+   "url": "https://www.grants.gov/search-results-detail/360639"
+  },
+  "PAR-27-039": {
+   "first_seen": "2026-12-04",
+   "title": "Small Business Transition Grant for New Entrepreneurs (Parent R43/R44 Clinical Trial Optional)",
+   "agency": "HHS-NIH11",
+   "status": "posted",
+   "open": "12/02/2026",
+   "close": "09/05/2029",
+   "url": "https://www.grants.gov/search-results-detail/362576"
+  },
+  "PAR-27-040": {
+   "first_seen": "2026-12-04",
+   "title": "Small Business Transition Grant for New Entrepreneurs (Parent R41/R42 Clinical Trial Optional)",
+   "agency": "HHS-NIH11",
+   "status": "posted",
+   "open": "12/02/2026",
+   "close": "09/05/2029",
+   "url": "https://www.grants.gov/search-results-detail/362577"
+  },
+  "PAR-28-018": {
+   "first_seen": "2026-12-04",
+   "title": "Research Resource for a National Swine Resource and Research Center (U42 Clinical Trial Not Allowed)",
+   "agency": "HHS-NIH11",
+   "status": "posted",
+   "open": "12/03/2026",
+   "close": "01/25/2028",
+   "url": "https://www.grants.gov/search-results-detail/362278"
   }
  },
- "updated": "2026-12-01T01:51:14",
+ "updated": "2026-12-04T01:51:20",
  "coverage_reported": {}
 }
