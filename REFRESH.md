@@ -208,23 +208,27 @@ and nothing closes within 30 days, say exactly that in two lines.
 
 ## Open reconciliation task
 
-Five mechanisms are entered twice. Each pair is the same award captured at two levels — one
+Four mechanisms are entered twice. Each pair is the same award captured at two levels — one
 record describes the standing program, the other a specific posted cycle — and the two carry
 different analysis, so neither is safely deletable without reading both.
 
 | Standing-program record | Posted-cycle record |
 |---|---|
-| `susan-g-komen-career-catalyst-research-grants` | `komen-career-catalyst-research-fy27` |
 | `bcrf-aacr-career-development-award` | `bcrf-aacr-career-development-awards` |
 | `bcrf-lbca-aacr-cda-lobular` | `bcrf-lbca-aacr-cda` |
 | `aacr-hope-scarves-mbc-innovation-discovery` | `aacr-hope-scarves-mbc-innovation-discovery-grant` |
 | `aacr-lbca-ilc-innovation-discovery` | `aacr-lbca-ilc-innovation-discovery-grants` |
 
-The Komen pair is the one that matters most: `komen-career-catalyst-research-fy27` is
-`track-gated` on tenure-track and carries the 2026-10-05 date, while
-`susan-g-komen-career-catalyst-research-grants` is `needs-check` with no date. Setting the track
-toggle to non-tenure hides the dated record and leaves the undated one visible, so the same
-$450,000 award reads as having no deadline.
+The Komen Career Catalyst pair was the fifth, and it was merged on 2026-12-05 at the user's
+direction: `komen-career-catalyst-research-fy27` is gone and
+`susan-g-komen-career-catalyst-research-grants` holds the whole mechanism. Two things are worth
+carrying forward from it. The track-gating this section used to describe — the dated record
+hiding under the non-tenure toggle, leaving a $450,000 award reading as having no deadline — had
+already been fixed on 2026-09-24, when the verdict went `track-gated` to `needs-check` and
+`track_gate` to null; only the duplication itself was still live by the time the pair was
+merged. And the merge was not a matter of deleting the weaker record: the two disagreed on
+`tier`, `focus`, `duration_years` and `indirects`, and each held the better value for some of
+them, so settle each field against the primary source rather than keeping one record whole.
 
 Decide per pair: merge into one record keeping both sets of notes, or keep both and make the
 relationship explicit in `notes`. Then update `count` per step 7.

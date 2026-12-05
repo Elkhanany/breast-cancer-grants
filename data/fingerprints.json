@@ -1783,15 +1783,6 @@
    "rfp_v": 2,
    "fail_streak": 0
   },
-  "https://www.komen.org/wp-content/uploads/FY27-CCR-LOI-Announcement_FINALv2.pdf": {
-   "ids": [
-    "komen-career-catalyst-research-fy27"
-   ],
-   "checked": "2026-10-05T06:33:53",
-   "status": 403,
-   "dates": [],
-   "fail_streak": 32
-  },
   "https://www.pcori.org/funding-opportunities": {
    "ids": [
     "pcori-broad-pragmatic-studies-cycle1-2027",

@@ -1,6 +1,25 @@
 {
  "entries": [
   {
+   "date": "2026-12-05",
+   "kind": "fix",
+   "summary": "Merged the Komen Career Catalyst pair into one record at the user's direction, resolving the first of the five duplicate pairs and the $450,000 award that could read as having no deadline.",
+   "added": 0,
+   "changed": 1,
+   "retired": 1,
+   "details": [
+    "komen-career-catalyst-research-fy27 removed; susan-g-komen-career-catalyst-research-grants now holds the whole mechanism. The standing-programme id and url were kept because they survive a cycle turnover, and the dated record's url (the FY27 LOI PDF) has been 403 for 32 runs.",
+    "The two records disagreed on four fields, reconciled from the primary sources: tier mid-size to early-career (the enum is about career stage, and the award caps faculty appointment at 6 years); focus to the union of both tag sets; award_text and indirects now state both the $150,000/yr cap INCLUDING indirects from the programmes page and the 15%-of-direct-costs indirect cap from the FY27 RFA, which are consistent rather than contradictory; duration_years 3.",
+    "Dates: the merged record carries the FY27 cycle's loi_deadline 2026-07-29 and full_deadline 2026-10-05 so the next cycle's timing can be read off them, next_deadline null, deadline_status not-posted to closed-projected. Komen says to check back June 2027; intent-to-fund notices for FY27 are due around 2027-04-15.",
+    "Eligibility and career_cap took the dated record's primary-sourced wording (6 years of faculty appointment, non-tenure and tenure-track counted together, institution nominates, two nominees maximum) over the standing record's 'verify the exact year cap'. program_contact carried across.",
+    "fit 89.5 to 86.0. Neither record had next_deadline set, so neither carried a proximity term and the gap between them (89.5 against 78.5) was research-angle overlap against eligibility risk. The merged record keeps the broader angle overlap but now states the 6-year cap and the two-nominee institutional limit, so it scores just below the standing record rather than at it.",
+    "The track-gating described in REFRESH.md's reconciliation task was already fixed on 2026-09-24 (verdict track-gated to needs-check, track_gate to null), so the appointment-track toggle had stopped hiding the dated record some weeks ago. What remained, and what this merge fixes, is the duplication itself: two records for one award, the higher-scoring one showing no dates at all.",
+    "last_verified left at 2026-11-25. No Komen page was read today; this is a curation change, not a verification.",
+    "fingerprints.json: dropped the orphaned entry for the FY27 LOI PDF, which no record cites now and which had a 32-run fail streak at 403. The merged record takes the Funding Opportunities page as a watch_url instead, so the crawler watches a page that answers.",
+    "Four duplicate pairs remain open in REFRESH.md: the two BCRF-AACR pairs and the two AACR Hope Scarves / LBCA pairs."
+   ]
+  },
+  {
    "date": "2026-12-04",
    "kind": "update",
    "summary": "Manual screen of the BCM Duncan Cancer Center newsletter of 2026-12-04, run alongside the scheduled routine: two mechanisms added, three PCORI cycles corrected from open to invited-only, and three dead CPRIT recruitment links repointed.",
