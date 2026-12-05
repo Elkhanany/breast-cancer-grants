@@ -3,6 +3,27 @@
   {
    "date": "2026-12-05",
    "kind": "fix",
+   "summary": "Merged the five AACR duplicate pairs against the sponsor pages, closing the reconciliation task. Corrected an open award understated by $225,000 and a track gate that ruled a $450,000 award out for the applicants who qualify.",
+   "added": 0,
+   "changed": 5,
+   "retired": 5,
+   "details": [
+    "Scanned every active record for a shared url, which is the test for a true duplicate: six mechanisms were entered twice, not the four REFRESH.md listed. The five AACR pairs were merged; the sixth (genentech-investigator-initiated-studies and genentech-roche-iss, one rolling ISS portal) is left for the user because the two records carry different submission plans rather than duplicate analysis.",
+    "Removed: bcrf-aacr-career-development-awards, bcrf-lbca-aacr-cda-lobular, aacr-hope-scarves-mbc-innovation-discovery-grant, aacr-lbca-ilc-innovation-discovery-grants, bcrf-aacr-nextgen-grant-davidson. Their partners now hold the whole mechanism. All five sponsor pages were read 2026-12-05, so last_verified moved to that date and confidence is verified on all five survivors.",
+    "bcrf-aacr-career-development-award: award_usd 150000 to 375000, duration_years 2 to 3, award_text to '$375,000 USD over 3 years; grant term starts July 1, 2027'. The page states 'Grant Amount $375,000 USD' and 'Grant Term 3 Years', so the record had understated an OPEN award by $225,000 with its LOI ten days away (2026-12-15). The duplicate's own notes flagged the conflict on 2026-11-10 without fixing it. fit 65.5 to 92.0: award size corrected upward 2.5x and the LOI is imminent.",
+    "bcrf-aacr-career-development-award eligibility also gained the two gates the record lacked: AACR defines a disqualifying prior award as at least $250,000 direct per year for more than three years (NIH R01, DP2, DP5, MIRA or equivalent) and the exclusion is retrospective ('be, or have been'); and the 6-year window allows an exception of up to 12 months for parental or justified personal/family leave, which the page states and neither record held.",
+    "bcrf-aacr-nextgen-davidson: track_gate 'requires NON-tenure-track' to 'requires tenure-track'. The pair held OPPOSITE gates on the same award and app.js resolves a track-gated verdict from that string, so whichever way the appointment-track toggle was set, one copy showed as eligible and the other as ruled out. The page requires a tenure-eligible assistant professor appointment, so the surviving record's value was the wrong one and had been ruling a $450,000 award out for precisely the applicants who qualify. Its flag about a 'six-year window' was also wrong for this award - the cap is three years - and was replaced. fit 64.5 to 78.0.",
+    "aacr-lbca-ilc-innovation-discovery and bcrf-lbca-aacr-cda: er_her2_fit low to medium where the pair disagreed. Invasive lobular carcinoma is overwhelmingly ER+, so these are relevant to the endocrine-resistance half of the program even though they need reframing away from the HER2 line; 'low' understated them. fit 30.5 to 48.0 and 59.5 to 52.0 respectively.",
+    "aacr-hope-scarves-mbc-innovation-discovery: carries a new flag that no 2026 cycle has been posted, so one expected annual cycle has been missed and the program is not on AACR's list of currently open grants. Nothing on the page says it has closed permanently. Eligibility gained the exclusion of US government and for-profit industry employees and subcontractors, which the page states. fit 64.5 to 70.0.",
+    "category foundation to organization on four survivors. AACR-administered awards are filed as organization in 16 of the other 21 aacr.org records, including the B side of every pair; the five foundation records were exactly the A side of these pairs, so the value was an artefact of one ingestion pass rather than a judgment about the funder.",
+    "focus set to the union of each pair's tags, and program_contact normalised to the full AACR Research and Grants Administration block. Where the two records agreed, the value was left alone even where it looks arguable: tier stays mid-size on the NextGen award for that reason.",
+    "fingerprints.json: the BCRF-AACR CDA page was fingerprinted against both ids; its ids list now names only the survivor. No other pair had a fingerprint entry.",
+    "REFRESH.md's reconciliation task is rewritten: it had described the pairs as a standing record against a dated record, which was wrong for all five. They were two ingestion passes, each internally consistent, which is why the disagreements were invisible inside either record. The section now carries the shared-url query, the list of groups that are legitimately distinct, and the three material errors the merge found."
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "fix",
    "summary": "Merged the Komen Career Catalyst pair into one record at the user's direction, resolving the first of the five duplicate pairs and the $450,000 award that could read as having no deadline.",
    "added": 0,
    "changed": 1,

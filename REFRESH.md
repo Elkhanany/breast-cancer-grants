@@ -208,30 +208,59 @@ and nothing closes within 30 days, say exactly that in two lines.
 
 ## Open reconciliation task
 
-Four mechanisms are entered twice. Each pair is the same award captured at two levels — one
-record describes the standing program, the other a specific posted cycle — and the two carry
-different analysis, so neither is safely deletable without reading both.
+**Resolved 2026-12-05, except one pair.** Six mechanisms were entered twice, not the five this
+section used to list. All six were found by scanning active records for a shared `url`, which is
+the cheap test — a true duplicate pair sits on the same sponsor page. Run it before trusting any
+list of pairs here:
 
-| Standing-program record | Posted-cycle record |
-|---|---|
-| `bcrf-aacr-career-development-award` | `bcrf-aacr-career-development-awards` |
-| `bcrf-lbca-aacr-cda-lobular` | `bcrf-lbca-aacr-cda` |
-| `aacr-hope-scarves-mbc-innovation-discovery` | `aacr-hope-scarves-mbc-innovation-discovery-grant` |
-| `aacr-lbca-ilc-innovation-discovery` | `aacr-lbca-ilc-innovation-discovery-grants` |
+```python
+from collections import defaultdict
+byurl = defaultdict(list)
+for g in grants:
+    if g["status"] == "active":
+        byurl[(g["url"] or "").rstrip("/").lower()].append(g["id"])
+groups = {u: ids for u, ids in byurl.items() if len(ids) > 1}
+```
 
-The Komen Career Catalyst pair was the fifth, and it was merged on 2026-12-05 at the user's
-direction: `komen-career-catalyst-research-fy27` is gone and
-`susan-g-komen-career-catalyst-research-grants` holds the whole mechanism. Two things are worth
-carrying forward from it. The track-gating this section used to describe — the dated record
-hiding under the non-tenure toggle, leaving a $450,000 award reading as having no deadline — had
-already been fixed on 2026-09-24, when the verdict went `track-gated` to `needs-check` and
-`track_gate` to null; only the duplication itself was still live by the time the pair was
-merged. And the merge was not a matter of deleting the weaker record: the two disagreed on
-`tier`, `focus`, `duration_years` and `indirects`, and each held the better value for some of
-them, so settle each field against the primary source rather than keeping one record whole.
+Most groups it returns are legitimate: DOD BCRP, PCORI, ESMO, V Foundation and the ARPA-H and
+Gateway portals all run several distinct mechanisms off one landing page. Only merge a group
+whose records describe the *same* award.
 
-Decide per pair: merge into one record keeping both sets of notes, or keep both and make the
-relationship explicit in `notes`. Then update `count` per step 7.
+Merged: the Komen Career Catalyst pair, then the five AACR pairs
+(`bcrf-aacr-career-development-awards`, `bcrf-lbca-aacr-cda-lobular`,
+`aacr-hope-scarves-mbc-innovation-discovery-grant`,
+`aacr-lbca-ilc-innovation-discovery-grants` and `bcrf-aacr-nextgen-grant-davidson` were removed,
+and their surviving partners now hold the whole mechanism).
+
+Still open, and a judgment call rather than a defect: `genentech-investigator-initiated-studies`
+and `genentech-roche-iss` are one rolling ISS portal on one url, but the two records carry
+different *plans* — one the general HER2-franchise and giredestrant case, the other the specific
+HP-backbone dual submission coordinated with Lilly. Merging them would flatten the distinction
+between the portal and a planned submission, so it needs the user's call.
+
+**What the AACR pairs taught, worth applying to any future merge.** The two sides were not a
+standing record and a dated record, as this section assumed. They were two ingestion passes: an
+"A" pass filed as `category: foundation` with sponsor-scope `focus` tags and a systematically
+lower `fit`, and a "B" pass filed as `organization` with angle-overlap tags and a fit 12–28
+points higher. Because each pass was internally consistent, the disagreements were invisible
+inside either record and only showed up side by side. Three were material:
+
+- `bcrf-aacr-career-development-award` carried `award_usd` 150000 over 2 years. The page says
+  **$375,000 over 3 years** — the record understated an open award, whose LOI was 10 days out,
+  by $225,000. The duplicate's own notes had flagged the conflict on 2026-11-10 without fixing
+  it, which is why a flagged conflict needs a date for when it will be settled.
+- `bcrf-aacr-nextgen-davidson` and its duplicate held **opposite** `track_gate` values on one
+  award: `requires NON-tenure-track` against `requires tenure-track`. `app.js` resolves a
+  `track-gated` verdict from that string, so whichever way the toggle was set one copy read
+  eligible and the other ruled out. The page requires a tenure-eligible appointment, so the
+  surviving record's value was the wrong one. A `track_gate` that contradicts the record's own
+  `eligibility` text is the signal to look for.
+- Both lobular records were marked `er_her2_fit: low` on one side and `medium` on the other.
+  ILC is overwhelmingly ER+, so `medium` is right; `low` understated it.
+
+So settle every disputed field against the sponsor page and keep neither record whole. Where the
+two agree, leave the value alone even if it looks odd — `tier: mid-size` on the NextGen award
+survived for that reason. Then update `count` per step 7.
 
 ## Open scoring question
 

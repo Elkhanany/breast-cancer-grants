@@ -4120,8 +4120,7 @@
   },
   "https://www.aacr.org/grants/breast-cancer-research-foundation-aacr-career-development-awards/": {
    "ids": [
-    "bcrf-aacr-career-development-award",
-    "bcrf-aacr-career-development-awards"
+    "bcrf-aacr-career-development-award"
    ],
    "checked": "2026-12-04T01:51:20",
    "status": 200,
