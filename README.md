@@ -6,8 +6,15 @@ investigator-initiated trials.
 
 **→ [breast-cancer-grants.pages.dev](https://breast-cancer-grants.pages.dev/)**
 
-370 mechanisms across six funder buckets: government, state, institutional, foundation,
+371 mechanisms across six funder buckets: government, state, institutional, foundation,
 trial funding, and professional organizations.
+
+The site opens on the **faculty view**. A second view, **For fellows**, holds the 29 mechanisms a
+trainee may apply for: travel and meeting awards, career development and young investigator
+awards, the Breast SPORE career-enhancement and developmental routes, and research fellowships.
+It is a separate view rather than a filter because `fit`, `verdict` and the appointment-track
+screen are all scored for one faculty profile and none of them transfers to a fellow — see
+`audience` below.
 
 Industry portals are the awkward case: most are rolling, carry no deadline, and appear and
 disappear without notice. Every one of them is re-read on every run, and the crawler also audits
@@ -77,12 +84,21 @@ See [REFRESH.md](REFRESH.md) for the exact procedure each refresh follows, and
 | `flags` | the specific disqualifying or cautionary criterion |
 | `category` | funder bucket, drives the chips |
 | `tier` | `early-career`, `mid-size`, `program-large` |
+| `audience` | optional; who the sponsor admits. `["faculty"]` (the default when absent), `["fellow"]`, or both. It selects the view, so a fellow-only award leaves the faculty table entirely |
+| `audience_note` | optional; one line on why a trainee may apply, shown in the fellows view |
 | `focus` | research-angle tags; four are filterable as chips |
 | `er_her2_fit` | `high` / `medium` / `low` disease relevance |
 | `fit` | composite score, 0–140: disease relevance, research-angle overlap, award size, deadline proximity, eligibility |
 
 **Always open the `url` before committing effort.** `confidence` records how the date was
 obtained, not a guarantee that it still holds.
+
+`audience` is a durable property of the award — who the sponsor will take — not a judgment about
+who should look at it today. That matters because the rest of the record is scored for one
+person: `verdict` and `track_gate` screen against his appointment, and `fit` weights relevance to
+his program. Mixing a trainee award into that model is what let two records read `eligible` for
+programmes that bar faculty outright. So the fellows view hides `fit`, disables the eligibility
+screen, drops the track toggle, and shows the sponsor's own stage rule instead.
 
 ## Running locally
 

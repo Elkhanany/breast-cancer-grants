@@ -24,6 +24,9 @@ CONFIDENCE = {"verified", "projected", "unverified"}
 CATEGORY = {"government", "state", "institutional",
             "foundation", "trial-funding", "organization"}
 TIER = {"early-career", "mid-size", "program-large"}
+# Optional. Absent means ["faculty"], which is what every record meant before the
+# fellows view existed, so the default must stay faculty-only.
+AUDIENCE = {"faculty", "fellow"}
 
 errors = []
 warnings = []
@@ -77,6 +80,14 @@ def main():
             value = g.get(field)
             if value is not None and not DATE.match(str(value)):
                 err(f"{gid}: {field} is not YYYY-MM-DD: {value!r}")
+
+        aud = g.get("audience")
+        if aud is not None:
+            if not isinstance(aud, list) or not aud:
+                err(f"{gid}: audience must be a non-empty list when present")
+            elif set(aud) - AUDIENCE:
+                err(f"{gid}: audience {sorted(set(aud) - AUDIENCE)} not in {sorted(AUDIENCE)}; "
+                    f"the view switch cannot select it")
 
         if not isinstance(g.get("focus"), list):
             err(f"{gid}: focus must be a list")

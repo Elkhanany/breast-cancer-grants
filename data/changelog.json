@@ -2,6 +2,26 @@
  "entries": [
   {
    "date": "2026-12-05",
+   "kind": "build",
+   "summary": "Added a fellows view: an `audience` dimension and a second table holding the 29 mechanisms a trainee may apply for. Building it exposed two records that read 'eligible' for programmes which bar faculty outright.",
+   "added": 1,
+   "changed": 28,
+   "retired": 0,
+   "details": [
+    "The site now opens on the faculty view and carries a second, 'For fellows'. A new optional field, audience, decides which view a record appears in: [\"faculty\"] (the default when the key is absent, so every untouched record keeps its old behaviour), [\"fellow\"], or both.",
+    "It is a view rather than a tier or a category because the rest of the record is scored for one person: verdict and track_gate screen against the PI's appointment and fit weights relevance to his programme. None of that transfers to a trainee. So the fellows view hides the fit column, disables the eligibility screen, drops the appointment-track toggle, orders by soonest deadline, and shows the sponsor's own stage rule in a 'Who applies' column.",
+    "THE BUG THIS EXPOSED: hope-funds-postdoctoral-fellowship (fit 68.8) and damon-runyon-physician-scientist-training-award (fit 60.6) both carried verdict 'eligible' while their own eligibility text bars faculty - 'POSTDOCTORAL RESEARCHERS ONLY - faculty are not eligible' and 'pre-independent' respectively. conquer-cancer-merit-award ('Faculty are NOT eligible') and komen-career-transition-award ('may NOT hold any appointment designated as faculty') read 'needs-check'. All four are now verdict 'ruled-out' with the reason in flags, and audience [\"fellow\"], so they leave the faculty table entirely.",
+    "Tagged 24 further records [\"faculty\",\"fellow\"] - awards that admit a trainee and a faculty applicant, so they appear in both views. These are the fellowship-to-faculty transition awards (the Conquer Cancer YIA, Global Oncology YIA, YIA Special Competitions and the AACR-Conquer Cancer translational YIA), the travel and meeting routes (ECOG-ACRIN health equity travel scholarships, the ECOG-ACRIN Young Investigator Symposium, ESMO unit visits, the Hope Foundation LeaP course), the research fellowships (Terri Brodeur, three ESMO fellowships, two SITC fellowships, Prevent Cancer, the NRG mentored fellowship), and the local BCM routes.",
+    "SPORE is in the view as the user asked: bcm-breast-spore-cep and bcm-breast-spore-drp are both tagged, with audience_note recording that CEP targets junior faculty - so a fellow applies at the transition rather than during training - and that DRP eligibility outside the funded SPORE projects is still unconfirmed.",
+    "komen-aspire-supplement is in the fellows view although the mentor is the applicant: it funds a postdoctoral trainee on a mentor's existing Komen-reviewed project, which makes it the route for putting a fellow on funded breast cancer work.",
+    "Added aacr-scholar-in-training-awards, the AACR travel-grant family (Annual Meeting, Global, and the Women in Cancer Research Scholar Awards), read from the AACR Travel Grants overview page. The award rides the meeting's abstract submission rather than a standing deadline. Confidence is projected and no date or amount is asserted, because AACR publishes both with each meeting's award call rather than on the overview page.",
+    "Travel awards remain the thinnest axis of the new view - five records in all. REFRESH.md gains a section 5c telling discovery to sweep for trainee travel awards by name ('scholar in training', 'merit award', 'travel award', 'abstract achievement') and noting that SABCS, ASH and the disease-specific societies are not represented. Two faculty-side AACR awards surfaced while reading the travel pages and are not yet held: the AACR Early-Career Scholar and AACR Faculty Scholar in the Field of Cancer Research awards.",
+    "validate.py gains an audience check: when present it must be a non-empty list drawn from {faculty, fellow}, so a typo cannot create a record the view switch can never select.",
+    ".claude/ is now in .gitignore. The local preview config lives there, and validate.py refuses to publish with any untracked file present."
+   ]
+  },
+  {
+   "date": "2026-12-05",
    "kind": "fix",
    "summary": "Merged the five AACR duplicate pairs against the sponsor pages, closing the reconciliation task. Corrected an open award understated by $225,000 and a track gate that ruled a $450,000 award out for the applicants who qualify.",
    "added": 0,

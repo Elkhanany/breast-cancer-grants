@@ -52,6 +52,23 @@ body{margin:0;background:var(--ground);color:var(--body);font-family:var(--sans)
   font-size:14px;line-height:1.5;-webkit-font-smoothing:antialiased}
 .wrap{max-width:1500px;margin:0 auto;padding:0 24px 72px}
 
+/* ---------- fellows view ---------- */
+/* fit is scored for the faculty profile; hiding the column beats printing a number that
+   means something else. detail() drops its colspan to 6 to match. */
+.tablewrap.fellows thead th:nth-child(2),
+.tablewrap.fellows tbody tr.row td:nth-child(2){display:none}
+.who-cap{font-size:11.5px;line-height:1.35;color:var(--muted);max-width:280px}
+.audpick{display:inline-flex;gap:0;border:1px solid var(--line-strong);border-radius:8px;
+  overflow:hidden;background:var(--panel-2)}
+.audpick button{appearance:none;border:0;background:transparent;color:var(--muted);
+  font-family:var(--sans);font-size:12px;font-weight:600;padding:7px 15px;cursor:pointer}
+.audpick button+button{border-left:1px solid var(--line-strong)}
+.audpick button[aria-pressed="true"]{background:var(--navy);color:#fff}
+.audpick button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.viewnote{margin:0 0 16px;padding:11px 14px;border:1px solid var(--line);
+  border-left:3px solid var(--navy);border-radius:0 8px 8px 0;background:var(--panel-2);
+  font-size:12.5px;line-height:1.5;color:var(--body)}
+
 /* ---------- masthead ---------- */
 header.mast{border-bottom:1px solid var(--line);background:var(--panel);
   padding:26px 0 0;margin-bottom:22px}
@@ -250,13 +267,17 @@ code{font-family:var(--mono);font-size:.92em;background:var(--panel-3);padding:1
   <div class="mast-in">
     <p class="eyebrow">Baylor College of Medicine &middot; Data refreshed <span id="gen">loading…</span></p>
     <h1>Breast cancer grant <em>runway</em></h1>
-    <p class="sub"><b><span data-total>228</span> funding mechanisms</b> across foundations, trial funders, professional organizations,
-      BCM institutional, CPRIT, and federal sponsors — scored against ER+/HER2+ translational and clinical work,
-      screened against your career stage, and dated from each sponsor's own page.</p>
+    <p class="sub" id="sub">Loading…</p>
     <div class="profile">
-      <div class="pf"><span class="k">Faculty year</span><span class="v">7+ &middot; first appt 2020 or earlier</span></div>
-      <div class="pf"><span class="k">Fellowship</span><span class="v">2019–2020</span></div>
-      <div class="pf"><span class="k">BCM track</span>
+      <div class="pf"><span class="k">View</span>
+        <span class="audpick" role="group" aria-label="Who this view is for">
+          <button data-aud="faculty" aria-pressed="true">For me</button>
+          <button data-aud="fellow" aria-pressed="false">For fellows</button>
+        </span>
+      </div>
+      <div class="pf pf-faculty"><span class="k">Faculty year</span><span class="v">7+ &middot; first appt 2020 or earlier</span></div>
+      <div class="pf pf-faculty"><span class="k">Fellowship</span><span class="v">2019–2020</span></div>
+      <div class="pf pf-faculty"><span class="k">BCM track</span>
         <span class="trackpick" role="group" aria-label="Appointment track">
           <button data-track="unknown" aria-pressed="true">Unconfirmed</button>
           <button data-track="tenure" aria-pressed="false">Tenure-track</button>
@@ -291,6 +312,8 @@ code{font-family:var(--mono);font-size:.92em;background:var(--panel-3);padding:1
     </div>
     <div class="rw-scroll"><svg class="rw" id="rw" role="img" aria-label="Timeline of grant deadlines from September 2026 through September 2027"></svg></div>
   </section>
+
+  <p class="viewnote" id="viewnote" hidden></p>
 
   <div class="controls">
     <div class="search">
@@ -333,7 +356,7 @@ code{font-family:var(--mono);font-size:.92em;background:var(--panel-3);padding:1
         <th data-sort="date" tabindex="0" aria-sort="none">Next deadline<span class="ar"></span></th>
         <th data-sort="amt" tabindex="0" aria-sort="none">Award<span class="ar"></span></th>
         <th>Bucket</th>
-        <th>Eligibility</th>
+        <th id="eligHead">Eligibility</th>
       </tr></thead>
       <tbody id="tb"></tbody>
     </table>

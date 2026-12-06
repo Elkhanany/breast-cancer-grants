@@ -7,6 +7,9 @@ const CATS = [['government','Government'],['state','State / CPRIT'],['institutio
 const FOCI = [['computational','Computational / RWD'],['iit','Investigator trials'],
               ['translational','Translational'],['equity','Health equity']];
 const FLABEL = Object.fromEntries(FOCI);
+/* Audience is the view, not a facet: a record is shown only in the views it belongs to.
+   Absent `audience` means faculty-only, which is what every record meant before this. */
+const AUDS = [['faculty','For me'],['fellow','For fellows']];
 
 /* Profile lives in this browser only. Nothing personal is ever committed to the repo. */
 const PROFILE_KEY = 'bcgr.profile.v1';
@@ -30,11 +33,13 @@ function normalize(raw){
     amt:g.award_usd, amtx:g.award_text, yr:g.duration_years, ic:g.indirects,
     cy:g.cycle, fit:g.er_her2_fit, fo:g.focus||[], bs:g.breast_specific, cap:g.career_cap,
     lim:g.limited_submission, el:g.eligibility, n:g.notes, cf:g.confidence, u:g.url, ev:g.evidence,
-    st:g.status, ro:g.retired_on, rr:g.retired_reason, lv:g.last_verified, fs:g.first_seen
+    st:g.status, ro:g.retired_on, rr:g.retired_reason, lv:g.last_verified, fs:g.first_seen,
+    au:(g.audience && g.audience.length ? g.audience : ['faculty']), an:g.audience_note
   }));
 }
 
 let track=PROFILE.track, sortBy='fit', verd='live', tier='', q='';
+let aud='faculty';
 let cats=new Set(), foci=new Set(), month=null, urg=null;
 const open=new Set();
 
@@ -64,6 +69,7 @@ function matchQ(r){
 /* skip names one dimension to ignore, so a facet never counts itself out of existence. */
 function pool(skip){
   return DATA.filter(r=>{
+    if(!r.au.includes(aud)) return false;
     const v=resolve(r);
     if(verd==='retired'){ if(r.st!=='retired') return false; }
     else if(r.st==='retired') return false;
@@ -78,6 +84,8 @@ function pool(skip){
     return true;
   });
 }
+/* In the fellows view `fit` is hidden, because it is scored for the faculty profile and
+   would be read as a ranking for a different person. Date is the honest default there. */
 function sortRows(rows){
   const c={
     fit:(a,b)=>b.f-a.f,
@@ -131,7 +139,8 @@ function runway(){
         fill="${COL[b]||'var(--later)'}" fill-opacity=".62" stroke="${COL[b]||'var(--later)'}" stroke-opacity=".9"
         data-i="${r.idx}"><title>${esc(r.s)} — ${esc(r.p)} · ${fmt(r.d)}</title></circle>`;
   });
-  s+=`<text x="${W-R}" y="${T-11}" text-anchor="end">vertical position = fit score</text></svg>`;
+  s+=`<text x="${W-R}" y="${T-11}" text-anchor="end">${aud==='fellow'
+    ? 'vertical position = fit, scored for the faculty profile' : 'vertical position = fit score'}</text></svg>`;
   document.getElementById('rw').outerHTML=s;
   document.getElementById('rwsvg').id='rw';
   document.getElementById('rw').classList.add('rw');
@@ -161,7 +170,7 @@ function activebar(){
   cats.forEach(c=>t.push(['cat:'+c,'Bucket',(CATS.find(x=>x[0]===c)||[])[1]||c]));
   foci.forEach(f=>t.push(['focus:'+f,'Angle',FLABEL[f]||f]));
   if(tier) t.push(['tier','Tier',TLABEL[tier]||tier]);
-  if(verd!=='live') t.push(['verd','Eligibility',VLABEL[verd]||verd]);
+  if(verd!=='live' && aud!=='fellow') t.push(['verd','Eligibility',VLABEL[verd]||verd]);
   el.hidden = !t.length;
   el.innerHTML = t.length ? '<span class="lab">Filtered by</span>' + t.map(([k,l,v])=>
       `<span class="tok"><span>${esc(l)}: <b>${esc(v)}</b></span>`+
@@ -169,7 +178,8 @@ function activebar(){
     + '<button id="clearall">Clear all</button>' : '';
 }
 function clearAll(){
-  q=''; month=null; urg=null; tier=''; verd='live'; cats.clear(); foci.clear();
+  /* The audience is a view, not a filter, so Clear all leaves it alone. */
+  q=''; month=null; urg=null; tier=''; verd = aud==='fellow' ? 'all' : 'live'; cats.clear(); foci.clear();
   document.getElementById('q').value='';
   document.getElementById('tier').value='';
   document.getElementById('verd').value='live';
@@ -188,11 +198,55 @@ function syncSort(){
 /* Re-rendering replaces the focused node, which strands keyboard users. Put focus back. */
 function keepFocus(fn){
   const a=document.activeElement, d=a&&a.dataset||{};
-  const sel = d.urg ? `[data-urg="${d.urg}"]` : d.cat ? `[data-cat="${d.cat}"]`
+  const sel = d.aud ? `[data-aud="${d.aud}"]`
+    : d.urg ? `[data-urg="${d.urg}"]` : d.cat ? `[data-cat="${d.cat}"]`
     : d.focus ? `[data-focus="${d.focus}"]`
     : (a&&a.classList&&a.classList.contains('row')) ? `tr.row[data-i="${d.i}"]` : null;
   fn();
   if(sel){ const n=document.querySelector(sel); if(n) n.focus(); }
+}
+const SUB = {
+  faculty: n => `<b>${n} funding mechanisms</b> across foundations, trial funders, professional organizations, `
+    + `BCM institutional, CPRIT, and federal sponsors — scored against ER+/HER2+ translational and clinical work, `
+    + `screened against your career stage, and dated from each sponsor's own page.`,
+  fellow: n => `<b>${n} opportunities open to fellows</b> — travel and meeting awards, career development awards, `
+    + `young investigator awards, SPORE career-enhancement routes, and research fellowships. `
+    + `Eligibility here is the sponsor's, not yours: a record appears if a trainee may apply. `
+    + `Fit and the appointment-track screen are scored for your own profile, so both are set aside in this view.`
+};
+function audienceChrome(){
+  const fellows = aud==='fellow';
+  document.querySelectorAll('[data-aud]').forEach(b=>
+    b.setAttribute('aria-pressed', String(b.dataset.aud===aud)));
+  document.querySelectorAll('.pf-faculty').forEach(n=>{ n.hidden = fellows; });
+  const tw=document.querySelector('.tablewrap'); if(tw) tw.classList.toggle('fellows', fellows);
+  const eh=document.getElementById('eligHead');
+  if(eh) eh.textContent = fellows ? 'Who applies' : 'Eligibility';
+  const vs=document.getElementById('verd');
+  if(vs){ vs.disabled = fellows; vs.title = fellows
+    ? 'The eligibility screen is scored for your own profile, so it does not apply to fellow opportunities.' : ''; }
+  const so=document.querySelector('#sort option[value="fit"]');
+  if(so) so.disabled = fellows;
+  const vn=document.getElementById('viewnote');
+  if(vn){ vn.hidden = !fellows;
+    vn.innerHTML = 'Showing what a <b>fellow or other trainee</b> may apply for. '
+      + 'Awards that admit both a trainee and a faculty applicant appear in both views; '
+      + 'awards that bar faculty appear only here. '
+      + 'Confirm the stage rule on the sponsor page before a fellow invests effort — several of '
+      + 'these programs publish the year limits only in a PDF.'; }
+}
+function setAudience(a){
+  if(a===aud) return;
+  aud = a;
+  /* `verdict` and `fit` are the PI's; neither survives the switch, so reset both rather than
+     carrying a filter that would silently hide fellow records (three are `ruled-out` for him). */
+  if(aud==='fellow'){ verd='all'; sortBy='date'; }
+  else { verd='live'; sortBy='fit'; }
+  document.getElementById('verd').value=verd;
+  document.getElementById('sort').value=sortBy;
+  month=null; urg=null; tier=''; cats.clear(); foci.clear();
+  document.getElementById('tier').value='';
+  audienceChrome(); syncSort(); redraw();
 }
 function redraw(){ strip(); chips(); runway(); wireRunway(); render(); }
 
@@ -200,7 +254,9 @@ function redraw(){ strip(); chips(); runway(); wireRunway(); render(); }
 function render(){
   activebar();
   const rows=sortRows(pool());
-  document.getElementById('count').textContent = rows.length+' of '+DATA.length;
+  const universe=DATA.filter(r=>r.au.includes(aud)).length;
+  document.getElementById('count').textContent = rows.length+' of '+universe;
+  const sub=document.getElementById('sub'); if(sub) sub.innerHTML=SUB[aud](universe);
   const tb=document.getElementById('tb');
   document.getElementById('empty').hidden = rows.length>0;
   tb.innerHTML = rows.map(r=>{
@@ -225,7 +281,9 @@ function render(){
       <td>${dl}</td>
       <td><div class="amt">${money(r.amt)}</div>${r.yr?`<div class="days" style="color:var(--faint)">${r.yr} yr</div>`:''}</td>
       <td><span class="pill p-later">${esc((CATS.find(c=>c[0]===r.c)||[])[1]||r.c)}</span></td>
-      <td><span class="pill ${vpill[0]}">${vpill[1]}</span></td></tr>`;
+      <td>${aud==='fellow'
+        ? `<div class="who-cap">${esc(r.cap && r.cap!=='none' ? r.cap : 'no stage cap stated')}</div>`
+        : `<span class="pill ${vpill[0]}">${vpill[1]}</span>`}</td></tr>`;
     if(open.has(i)) html+=detail(r,v);
     return html;
   }).join('');
@@ -236,15 +294,18 @@ function detail(r,v){
     ? `<div class="warn"><b>Date not confirmed.</b> ${r.cf==='projected'
         ? 'Only the previous cycle was found; this date is inferred from that pattern.'
         : 'The sponsor page could not be reached, usually a login wall. The mechanism is real, the timing is not established.'} Open the source before committing effort.</div>` : '';
-  const gate = (v==='track-gated'||r.tg)
+  const gate = aud!=='fellow' && (v==='track-gated'||r.tg)
     ? `<div class="gate"><b>Gated on your appointment track.</b> This award ${esc(r.tg||'depends on track')}. ${
         track==='unknown'?'Set your track in the header to resolve it.':''}</div>` : '';
+  const both = aud==='fellow' && r.au.includes('faculty')
+    ? `<div class="gate"><b>Open to faculty too.</b> This one admits a faculty applicant as well as a trainee, so it also appears in your own view.</div>` : '';
   const dead = r.st==='retired'
     ? `<div class="warn"><b>This program appears to have stopped.</b> Marked retired on ${fmt(r.ro)||'an earlier refresh'}. ${esc(r.rr||'')} It is kept here rather than deleted so it is not researched again from scratch.</div>` : '';
   const ruled = r.rs.length
     ? `<div class="${v==='ruled-out'?'warn':'gate'}"><b>${v==='ruled-out'?'Screened out:':'Flag:'}</b> ${esc(r.rs.join('; '))}.</div>` : '';
-  return `<tr class="detail"><td colspan="7"><div class="dt"><div>
-      ${dead}${warn}${gate}${ruled}
+  return `<tr class="detail"><td colspan="${aud==='fellow'?6:7}"><div class="dt"><div>
+      ${dead}${warn}${gate}${both}${ruled}
+      ${r.an?`<h4>Why a fellow can apply</h4><p>${esc(r.an)}</p>`:''}
       <h4>Eligibility</h4><p>${esc(r.el)}</p>
       ${r.n?`<h4>What to know</h4><p>${esc(r.n)}</p>`:''}
       ${r.ev?`<h4>Source line</h4><p class="ev">${esc(r.ev)}</p>`:''}
@@ -273,6 +334,8 @@ document.addEventListener('click', e=>{
   if(ch){ cats.has(ch.dataset.cat)?cats.delete(ch.dataset.cat):cats.add(ch.dataset.cat); chips(); render(); return; }
   const cf=e.target.closest('[data-focus]');
   if(cf){ foci.has(cf.dataset.focus)?foci.delete(cf.dataset.focus):foci.add(cf.dataset.focus); chips(); render(); return; }
+  const av=e.target.closest('[data-aud]');
+  if(av){ setAudience(av.dataset.aud); return; }
   const tk=e.target.closest('[data-track]');
   if(tk){ track=tk.dataset.track; PROFILE.track=track; saveProfile(PROFILE);
     document.querySelectorAll('[data-track]').forEach(b=>b.setAttribute('aria-pressed', String(b===tk)));
@@ -300,7 +363,7 @@ document.addEventListener('click', e=>{
 });
 document.addEventListener('keydown', e=>{
   if(e.key!=='Enter' && e.key!==' ') return;
-  const hit=e.target.closest('.st, tr.row, th[data-sort]');
+  const hit=e.target.closest('.st, tr.row, th[data-sort], [data-aud]');
   if(!hit) return;
   e.preventDefault();            // Space would otherwise scroll the page
   keepFocus(()=>hit.click());
@@ -378,7 +441,7 @@ function boot(){
   document.querySelectorAll('[data-track]').forEach(b=>
     b.setAttribute('aria-pressed', String(b.dataset.track===PROFILE.track)));
   const g=document.getElementById('gen'); if(g) g.textContent=fmt(GENERATED)||GENERATED;
-  document.querySelectorAll('[data-total]').forEach(n=>n.textContent=DATA.length);
+  audienceChrome();
   document.querySelectorAll('[data-generated]').forEach(n=>n.textContent=fmt(GENERATED)||GENERATED);
   syncSort(); redraw(); changelog(); newly();
 }

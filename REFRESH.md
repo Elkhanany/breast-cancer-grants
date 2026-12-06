@@ -142,6 +142,39 @@ independent agent before it is written. While there, capture enrichment the spon
 awards made per cycle, success rate, program contact, a recent relevant awardee — into `notes`
 or the optional fields `awards_per_cycle`, `success_rate`, `program_contact`.
 
+## 5c. Keep the fellows view fed
+
+The site has two views. `audience` on a record decides which it appears in: `["faculty"]` (the
+default when the key is absent), `["fellow"]`, or both. It records **who the sponsor admits**,
+not who ought to look at it — so it stays true as the PI's own stage moves.
+
+Set it whenever a run touches a record whose eligibility names a trainee:
+
+- A programme that **bars faculty** — "faculty are not eligible", "may not hold any appointment
+  designated as faculty", "postdoctoral only", "pre-independent" — is `["fellow"]`. Also set
+  `verdict: "ruled-out"`, because the verdict is the PI's and he cannot hold it. Both matter: the
+  audience tag keeps it out of his table, the verdict keeps a later run from re-promoting it.
+- A **transition award** that takes a final-year fellow *or* a first-year faculty member is
+  `["faculty","fellow"]`. Most YIAs are this shape.
+- A programme where **the mentor applies for the trainee**, like the Komen ASPIRE supplement, is
+  `["faculty","fellow"]`: it belongs in the fellows view because that is where a mentor looks for
+  a way to fund a fellow.
+- Set `audience_note` to one sentence on why a trainee may apply. The fellows view prints it
+  under "Why a fellow can apply", and it is the place to record an eligibility rule that is
+  published only in a PDF.
+
+Leave `audience` off everything else. An absent key means faculty-only, which is what every
+record meant before the view existed, so the default must never change.
+
+**What the view still needs.** Travel and meeting awards are the thinnest axis: the set holds the
+Conquer Cancer Merit Award, the AACR Scholar-in-Training family, the two ECOG-ACRIN travel
+routes and the ESMO unit visits, and little else. SABCS, ASH and the disease-specific societies
+are not represented at all. Discovery should look for trainee travel awards by name — "scholar
+in training", "merit award", "travel award", "abstract achievement" — alongside the usual
+research-grant sweep. Two faculty-side AACR awards surfaced while adding the travel family and
+are not yet held: the AACR Early-Career Scholar and AACR Faculty Scholar in the Field of Cancer
+Research awards.
+
 ## 6. Keep derived fields in step
 
 When a date moves, two derived values go stale and nothing recomputes them:

@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-05",
- "count": 370,
+ "count": 371,
  "grants": [
   {
    "id": "aacr-astrazeneca-cda-physician-scientists-baselga",
@@ -127,7 +127,12 @@
    "confidence": "verified",
    "evidence": "Page states 'Application Deadline December 18, 2025 1:00 PM' (application instructions text says 'by 1 p.m. ET on Wednesday, December 17, 2025'), 'Start of Grant Term July 1, 2026', '$50,000 USD', '1 Year'.",
    "fit": 48.5,
-   "program_contact": "AACR, 215-440-9300"
+   "program_contact": "AACR, 215-440-9300",
+   "audience": [
+    "faculty",
+    "fellow"
+   ],
+   "audience_note": "Explicitly designed to fund a physician-scientist through the fellowship-to-faculty transition."
   },
   {
    "id": "aacr-hope-scarves-mbc-innovation-discovery",
@@ -1130,7 +1135,12 @@
    "evidence": "BCM SPORE Programs page: the Career Enhancement Program supports 'promising young investigators at the junior faculty level' in translational breast cancer research and 'typically supports one to two awardees at any one time, who may be either M.D.'s or Ph.D.'…",
    "fit": 54.0,
    "awards_per_cycle": "One to two awardees at any one time (per the SPORE Programs page; not a per-cycle count)",
-   "program_contact": "Suzanne Fuqua, Ph.D., Director, and C. Kent Osborne, M.D., Co-Director (named on the page; no email addresses are shown there)"
+   "program_contact": "Suzanne Fuqua, Ph.D., Director, and C. Kent Osborne, M.D., Co-Director (named on the page; no email addresses are shown there)",
+   "audience": [
+    "faculty",
+    "fellow"
+   ],
+   "audience_note": "The Breast SPORE career-enhancement route. It targets junior faculty, so a fellow applies at the transition to a faculty appointment rather than during training - but it is the local career-development award to plan toward."
   },
   {
    "id": "bcm-breast-spore-drp",
@@ -1172,7 +1182,12 @@
    "confidence": "unverified",
    "evidence": "BCM SPORE Programs page: the Developmental Research Program aims to 'enable SPORE investigators to rapidly develop new research opportunities which could translate into early benefits for breast cancer patients, and to allow for exploration of new techniques w…",
    "fit": 61.0,
-   "program_contact": "Jeff Rosen, Ph.D., Director, Developmental Research Program (named on the page; no email or phone posted there)"
+   "program_contact": "Jeff Rosen, Ph.D., Director, Developmental Research Program (named on the page; no email or phone posted there)",
+   "audience": [
+    "faculty",
+    "fellow"
+   ],
+   "audience_note": "The Breast SPORE developmental/pilot route, open to investigators proposing translational breast work. Whether applicants outside the funded SPORE projects may apply is still unconfirmed, so ask the SPORE office first."
   },
   {
    "id": "bcm-debakey-excellence-research-award",
@@ -1725,7 +1740,12 @@
    "confidence": "verified",
    "evidence": "BCCR research page: the Sylvia Cappellino faculty grant is 'open to researchers from for-profit or not-for-profit institutions located in New York State'; $50,000 for one year; trainee grant $25,000; 'The Breast Cancer Coalition's Breast Cancer Research Grant …",
    "fit": 51.5,
-   "program_contact": "Silvia Gambacorta-Hoffman, Research Administrator, (585) 473-8177, Silvia@bccr.org"
+   "program_contact": "Silvia Gambacorta-Hoffman, Research Administrator, (585) 473-8177, Silvia@bccr.org",
+   "audience": [
+    "faculty",
+    "fellow"
+   ],
+   "audience_note": "Carries a separate trainee grant for pre- and post-doctoral trainees and fellows. Restricted to New York State institutions."
   },
   {
    "id": "breast-cancer-now-prevention-and-cure",
@@ -2231,7 +2251,12 @@
    "evidence": "Page states 'Application Open: July 1, 2026', 'Application Deadline: January 15, 2027', 'Award Term: July 1, 2027 - July 1, 2028'; 'The GO YIA is a one-year grant of $50,000'; 'Non-domestic (non-U.S) Entities (Foreign Institutions) are eligible to apply.'",
    "fit": 76.5,
    "awards_per_cycle": "Not predetermined by Conquer Cancer",
-   "program_contact": "grants@conquer.org"
+   "program_contact": "grants@conquer.org",
+   "audience": [
+    "faculty",
+    "fellow"
+   ],
+   "audience_note": "Last year of training through the first two years of a faculty appointment."
   },
   {
    "id": "conquer-cancer-merit-award",
@@ -2261,8 +2286,10 @@
    "deadline_status": "not-posted",
    "cycle": "annual",
    "typical_month": null,
-   "verdict": "needs-check",
-   "flags": [],
+   "verdict": "ruled-out",
+   "flags": [
+    "ruled out for a faculty applicant: faculty are not eligible; the award is restricted to trainees with an accepted abstract"
+   ],
    "track_gate": null,
    "career_cap": "Trainees only (fellows, residents, students)",
    "limited_submission": false,
@@ -2271,7 +2298,11 @@
    "confidence": "verified",
    "evidence": "Page shows 'COMING SOON' with no dates; '$1,000 in monetary support'; eligibility 'enrolled in a fellowship/residency/advanced degree training program or in a medical or doctoral degree program'.",
    "fit": 25.0,
-   "awards_per_cycle": "A limited number, based on funding availability"
+   "awards_per_cycle": "A limited number, based on funding availability",
+   "audience": [
+    "fellow"
+   ],
+   "audience_note": "Faculty are not eligible; trainees only (fellows, residents, students) with an accepted abstract."
   },
   {
    "id": "conquer-cancer-yia-special-competitions",
@@ -2312,7 +2343,12 @@
    "confidence": "verified",
    "evidence": "Page states 'Application Open: July 1, 2026', 'Application Deadline: March 12, 2027', 'Award Term: July 1, 2027 - July 1, 2028'; lists nine named 2027 competitions with RFPs due January 28, 2027 or March 11, 2027.",
    "fit": 53.5,
-   "program_contact": "grants@conquer.org"
+   "program_contact": "grants@conquer.org",
+   "audience": [
+    "faculty",
+    "fellow"
+   ],
+   "audience_note": "Same career-stage window as the general YIA."
   },
   {
    "id": "conquer-cancer-young-investigator-award",
@@ -2354,7 +2390,12 @@
    "evidence": "Page states 'Application Open: July 1, 2026', 'Application Deadline: September 11, 2026', 'Award Term: July 1, 2027 - July 1, 2028', grant totals '$50,000'; dedicated 2027 areas include 'Breast cancers'.",
    "fit": 74.5,
    "awards_per_cycle": "Not predetermined; \"The number of YIA grants in each funding cycle is not predetermined by Conquer Cancer.\"",
-   "program_contact": "grants@conquer.org"
+   "program_contact": "grants@conquer.org",
+   "audience": [
+    "faculty",
+    "fellow"
+   ],
+   "audience_note": "Last two years of subspecialty training through the first year of a faculty appointment, so a fellow and a brand-new faculty member both qualify."
   },
   {
    "id": "cprit-cfsa",
@@ -3446,8 +3487,10 @@
    "deadline_status": "closed-projected",
    "cycle": "annual",
    "typical_month": "December",
-   "verdict": "eligible",
-   "flags": [],
+   "verdict": "ruled-out",
+   "flags": [
+    "ruled out for a faculty applicant: pre-independent applicants only: postdoctoral fellow, clinical fellow or clinical instructor"
+   ],
    "track_gate": null,
    "career_cap": "<=3 yrs postdoctoral research experience; pre-independent (fellow / clinical instructor)",
    "limited_submission": false,
@@ -3456,7 +3499,11 @@
    "confidence": "verified",
    "evidence": "Sponsor page: 'Applications are due by 4:00 pm Eastern Time on December 1, 2026'; 'Hold MD or DO degrees (MD/PhDs are explicitly excluded)'; 'no more than three years of postdoctoral research experience.'",
    "fit": 60.599999999999994,
-   "program_contact": "awards@damonrunyon.org (Award Programs)"
+   "program_contact": "awards@damonrunyon.org (Award Programs)",
+   "audience": [
+    "fellow"
+   ],
+   "audience_note": "Pre-independent only: postdoctoral fellow, clinical fellow or clinical instructor."
   },
   {
    "id": "damon-runyon-rachleff-innovation-award",
@@ -4218,7 +4265,12 @@
    "notes": "US-based investigators are eligible on the location criterion ('institution worldwide'), but the AGE CAP OF 40 is the binding constraint and should be checked before any effort is invested. Strong thematic fit for the PI's computational-analytics and real-world-data line (AI-driven approaches in oncology). ESMO membership required at application. 2026 round closed 3 May 2026; next call expected spring 2027. 2026-11-04: page shows application Closed with no date and no next cycle; held 2026-05-03 not restated by the page. Award stated as EUR 200,000 over 2 years.",
    "confidence": "projected",
    "evidence": "ESMO Fellowship Programme page: 'Duration : 2 years Award : EUR 200,000'; 'ESMO member'; 'Age: <= 40 years old at application, extensions for maternity/paternity leave: +1 year per child'; 'Location: Fellowship can be carried out at an institution worldwide'; …",
-   "fit": 50.1
+   "fit": 50.1,
+   "audience": [
+    "faculty",
+    "fellow"
+   ],
+   "audience_note": "ESMO fellowship capped by age (40 or under) rather than by rank."
   },
   {
    "id": "esmo-clinical-and-translational-research-unit-visits",
@@ -4259,7 +4311,12 @@
    "notes": "Requires a EUROPEAN HOST institution, so this is a travel/secondment mechanism rather than a US-executable research grant; recorded with the restriction rather than omitted. Amounts are small and the intent is skills transfer, not project funding. Could be a low-cost route to establish a European ER+/HER2+ translational collaboration (e.g., a HER2-heterogeneity or ctDNA platform) that later underwrites an IIT, but it is not a research-funding mechanism for the PI's own lab. UPDATE 2026-11-07: Current page text is stale (still says applications open Autumn 2024) and states no 2026 or 2027 date; the held 2026-05-03 date could not be confirmed on the page.",
    "confidence": "projected",
    "evidence": "ESMO Fellowship Programme page: 'Duration: 8 weeks Award: EUR 6,000' (Clinical Unit Visits) and 'Duration : minimum 1-month Award: EUR 3,000' (Translational Research Unit Visits); 'Short educational visits to enable participants to acquire know-how from a Euro…",
-   "fit": 0
+   "fit": 0,
+   "audience": [
+    "faculty",
+    "fellow"
+   ],
+   "audience_note": "Short educational visits for young oncologists; the visit must be to a European centre."
   },
   {
    "id": "esmo-digital-computational-pathology-fellowship",
@@ -4302,7 +4359,12 @@
    "notes": "Location is worldwide (unlike the Baselga fellowship), so a US-based applicant is not excluded on geography — but it demands 100% protected time for two years, which is impractical alongside a clinical breast practice, and carries the same age-40 cap. Thematically this is the closest ESMO match to HER2-heterogeneity quantification: digital/computational pathology is the standard route to scoring intratumoral HER2 heterogeneity and spatial ER/HER2 phenotypes. Unlike the AACR-AstraZeneca digital pathology fellowship (US pathology residents/fellows only), this one is not restricted to pathologists. 2026-11-04: page shows Closed with no date and no next cycle; held 2026-05-03 not restated. Award EUR 200,000 over 2 years.",
    "confidence": "projected",
    "evidence": "ESMO Fellowship Programme page: 'Duration: 2 years Award: EUR 200,000'; 'ESMO member'; 'Age: <= 40 years old at application'; 'Location: Fellowship can be carried out at an institution worldwide, with 100 % protected time on the research project'; status 'Appl…",
-   "fit": 0
+   "fit": 0,
+   "audience": [
+    "faculty",
+    "fellow"
+   ],
+   "audience_note": "ESMO fellowship capped by age (40 or under) rather than by rank."
   },
   {
    "id": "esmo-jose-baselga-fellowship-clinician-scientists",
@@ -4344,7 +4406,12 @@
    "notes": "NOT AVAILABLE TO A US-BASED INVESTIGATOR WHO STAYS IN THE US — the fellowship must be carried out at a European institution. Recorded with the restriction noted rather than omitted, per instruction. Thematically it is the closest ESMO analogue to the AACR-AstraZeneca Baselga CDA (precision medicine, translating molecular biology into clinical innovation) and would only become reachable via a sabbatical or secondment to a European host centre, subject also to the age-40 cap. 2026-11-04: page shows Closed with no date and no next cycle; held 2026-05-03 not restated. Award EUR 200,000 over 3 years.",
    "confidence": "projected",
    "evidence": "ESMO Fellowship Programme page: 'Duration : 3 years Award : EUR 200,000'; 'ESMO member'; 'Age: <= 40 years old at application'; 'Location: The fellowship must take place at a European institution'; status 'Application deadline: Closed'.",
-   "fit": 68.2
+   "fit": 68.2,
+   "audience": [
+    "faculty",
+    "fellow"
+   ],
+   "audience_note": "ESMO fellowship capped by age (40 or under) rather than by rank, so a fellow qualifies."
   },
   {
    "id": "esmo-leadership-and-career-development-award",
@@ -4888,8 +4955,10 @@
    "deadline_status": "open",
    "cycle": "annual",
    "typical_month": "September (LOI) / January (full application)",
-   "verdict": "eligible",
-   "flags": [],
+   "verdict": "ruled-out",
+   "flags": [
+    "ruled out for a faculty applicant: postdoctoral researchers only; the sponsor page states faculty are not eligible"
+   ],
    "track_gate": null,
    "career_cap": "<=2 yrs in current sponsor's laboratory; postdoctoral only",
    "limited_submission": false,
@@ -4898,7 +4967,11 @@
    "confidence": "verified",
    "evidence": "Sponsor eligibility page: 'Step 1 (Letter of Intent): September 24, 2026; Step 2 (Full Application): January 25, 2027'; stipends '$56,000 / $59,000 / $62,000'; 'Maximum 2 years in current sponsor's lab as of September 24, 2026'; postdoctoral appointment requir…",
    "fit": 68.8,
-   "program_contact": "Hope Funds for Cancer Research, 174 Bellevue Avenue, Suite 208, Newport, RI 02840; (401) 847-3286"
+   "program_contact": "Hope Funds for Cancer Research, 174 Bellevue Avenue, Suite 208, Newport, RI 02840; (401) 847-3286",
+   "audience": [
+    "fellow"
+   ],
+   "audience_note": "Postdoctoral researchers only; the sponsor page states faculty are not eligible."
   },
   {
    "id": "jktg-foundation-research",
@@ -4979,7 +5052,12 @@
    "notes": "This is a SUPPLEMENT, not a standalone grant - it only works once the PI already holds a peer-reviewed breast cancer award (Komen, DoD BCRP, or NIH) with >=1 year remaining. Worth queuing as a follow-on if a DoD BCRP or Komen CCR lands, since it pairs naturally with the PI's health-equity interest and would fund a trainee on the real-world-data / equity arm. IMPORTANT CAVEAT: ASPIRE did NOT appear among Komen's posted FY27 funding opportunities as of 2026-09-03 (only CCR was listed), so the program may be paused or discontinued; confirm with Komen research staff before planning around it. Only the FY25 RFA could be retrieved.",
    "confidence": "projected",
    "evidence": "Komen FY25 ASPIRE RFA: 'Application System Opens: September 5, 2024'; 'Applications Due: November 04, 2024, by 1 p.m., Eastern Time'; mentor 'Must have a currently funded breast cancer research project that has undergone a rigorous peer review by Susan G. Kome…",
-   "fit": 50.0
+   "fit": 50.0,
+   "audience": [
+    "faculty",
+    "fellow"
+   ],
+   "audience_note": "The mentor applies, not the trainee, but the award funds a postdoctoral trainee (four years or less) on a mentor's existing Komen-reviewed project - so this is the route for putting a fellow on funded breast cancer work."
   },
   {
    "id": "komen-career-transition-award",
@@ -5011,8 +5089,10 @@
    "deadline_status": "closed-projected",
    "cycle": "annual",
    "typical_month": "July",
-   "verdict": "needs-check",
-   "flags": [],
+   "verdict": "ruled-out",
+   "flags": [
+    "ruled out for a faculty applicant: applicants may not hold any appointment designated as faculty"
+   ],
    "track_gate": null,
    "career_cap": "No more than 5 yrs postdoctoral; must not hold a faculty appointment",
    "limited_submission": true,
@@ -5021,7 +5101,11 @@
    "confidence": "projected",
    "evidence": "Komen FY26 CTA LOI Announcement: 'LOI Due: July 24, 2025, by 1 p.m., Eastern Time'; 'Application Due: October 2, 2025, by 1 p.m., Eastern Time'; eligibility: applicants 'may not hold any appointment designated as faculty.'",
    "fit": 65.5,
-   "program_contact": "missiongrantsadmin@komen.org (Komen mission grants administration, listed on the opportunities page)"
+   "program_contact": "missiongrantsadmin@komen.org (Komen mission grants administration, listed on the opportunities page)",
+   "audience": [
+    "fellow"
+   ],
+   "audience_note": "Applicants may not hold any appointment designated as faculty; mentored postdoctoral or clinical-fellow rank only."
   },
   {
    "id": "komen-greater-houston-affiliate",
@@ -7407,7 +7491,12 @@
    "fit": 50.0,
    "awards_per_cycle": "One fellow per NRG disease site / research area; 14 sites listed, Breast Cancer among them",
    "program_contact": "info@nrgoncology.org (general NRG Oncology address in the page footer; no individual program administrator is named)",
-   "recent_awardee_note": "The page lists 22 fellows from the 2023 and 2024 cohorts by name and credential but publishes no project titles or topics, so no ER+/HER2+ or computational match can be identified from the sponsor's own text."
+   "recent_awardee_note": "The page lists 22 fellows from the 2023 and 2024 cohorts by name and credential but publishes no project titles or topics, so no ER+/HER2+ or computational match can be identified from the sponsor's own text.",
+   "audience": [
+    "faculty",
+    "fellow"
+   ],
+   "audience_note": "A mentored programme for early-career and new investigators; NRG does not define the stage by years, so a fellow should confirm eligibility with the committee."
   },
   {
    "id": "nrg-oncology-concept-submission",
@@ -8028,7 +8117,12 @@
    "confidence": "verified",
    "evidence": "2027 Prevent Cancer Foundation research grant guidelines PDF: 'Grants will be awarded for two years at $50,000 per year, for a total of $100,000'; sole deadline 'May 20, 2026 (Electronic Applications due by 5:00 p.m. ET)'; projects must focus on cancers 'lacki…",
    "fit": 33.0,
-   "program_contact": "General foundation contact only: pcf@preventcancer.org, (703) 836-4412"
+   "program_contact": "General foundation contact only: pcf@preventcancer.org, (703) 836-4412",
+   "audience": [
+    "faculty",
+    "fellow"
+   ],
+   "audience_note": "Two tracks: the research grants have no stage restriction and the fellowship track is restricted to postdoctoral-level applicants."
   },
   {
    "id": "puma-biotechnology-ist",
@@ -8358,7 +8452,12 @@
    "confidence": "projected",
    "evidence": "SITC fellowships page: 'SITC Cancer Immunotherapy Fellowship - Award Amount: $100,000; Duration: One year (September 1, 2026 - August 31, 2027); Letter of Intent due April 15, 2026'; 'available to SITC members in good standing or those who have applied for mem…",
    "fit": 26.0,
-   "awards_per_cycle": "One SITC Cancer Immunotherapy Fellowship listed among 2026 recipients"
+   "awards_per_cycle": "One SITC Cancer Immunotherapy Fellowship listed among 2026 recipients",
+   "audience": [
+    "faculty",
+    "fellow"
+   ],
+   "audience_note": "A fellowship for developing immunotherapy investigators; SITC publishes the career-stage criteria only in the award-overview PDF, so confirm before applying."
   },
   {
    "id": "sitc-merck-cancer-immunotherapy-clinical-fellowship",
@@ -8399,7 +8498,12 @@
    "confidence": "projected",
    "evidence": "SITC fellowships page: 'SITC-Merck Cancer Immunotherapy Clinical Fellowship - Award Amount: $50,000; Duration: One year (September 1, 2026 - August 31, 2027); Letter of Intent due April 15, 2026'.",
    "fit": 32.5,
-   "awards_per_cycle": "One SITC-Merck Clinical Fellowship listed among 2026 recipients"
+   "awards_per_cycle": "One SITC-Merck Clinical Fellowship listed among 2026 recipients",
+   "audience": [
+    "faculty",
+    "fellow"
+   ],
+   "audience_note": "The 'clinical fellowship' framing suggests a clinical trainee, but SITC publishes the stage criteria only in the award-overview PDF."
   },
   {
    "id": "sitc-rosenberg-scholars-award",
@@ -8700,7 +8804,12 @@
    "evidence": "TBBCF research page (prior cycle): application deadline 'November 21st, 2025' with awards announced 'on or around the first week of February 2026'; '$125,000 distributed over a 2-year period in $25,000 increments'; 'all funds are strictly used for direct suppo…",
    "fit": 65.2,
    "awards_per_cycle": "No minimum set; board funds as many meritorious fellowships as finances allow. 6 fellows listed for 2026 and 4 for 2025.",
-   "program_contact": "Dr. Nicholas A. Saccomano, Ph.D., Scientific Advisory Board, TBBCF (contact form at tbbcf.org/contact)"
+   "program_contact": "Dr. Nicholas A. Saccomano, Ph.D., Scientific Advisory Board, TBBCF (contact form at tbbcf.org/contact)",
+   "audience": [
+    "faculty",
+    "fellow"
+   ],
+   "audience_note": "A research fellowship grant for 'earlier stages of career', which the sponsor does not define numerically."
   },
   {
    "id": "the-pink-agenda",
@@ -9590,7 +9699,12 @@
    "evidence": "\"Deadlines for submitting proposals are January 7, March 9, May 7, August 7, November 9, 2026.\" (establishes the 2026 cycle and the Nov 9 next deadline). \"Grants up to $50,000 are available for a one-year period. Smaller grant requests are encouraged to allow multiple grant awards.\" (award size and duration). \"Members of the BSLMC professional hospital staff or associated investigators are encouraged to submit proposals for research studies. Health care professionals from other institutions with collaborative research projects involving St. Luke's staff members are encouraged to submit applications.\" (eligibility). \"Before the MacDonald Fund will consider a proposal for financial support, an investigator must obtain approval for the research protocol by a St. Luke's-accepted IRB (BRANY, Baylor, UT, and CHI).\" (IRB-first requirement). \"Projects that have clinical application that have the potential to improve the quality of patient care or safety of hospitalized patients at BSLMC are given highest priority.\" (review priority). Salaries/fringe max $10,000; equipment under $5,000; travel, publications and indirect costs \"will not be approved\" (budget limits). \"Under special situations the MacDonald Fund Committee will approve support for a one-year research fellowship\" at \"$50,000 per year for one year\" (fellowship track).",
    "fit": 80,
    "program_contact": "Applications submitted to Herbert L. DuPont, M.D., 6501 Fannin St., Suite NA300 (NA332A), Houston, TX 77030, and the BSLMC Office of Research, 3rd floor Neurosensory Building",
-   "awards_per_cycle": "No number posted; the page says \"Smaller grant requests are encouraged to allow multiple grant awards\" and the committee meets 5 times per year."
+   "awards_per_cycle": "No number posted; the page says \"Smaller grant requests are encouraged to allow multiple grant awards\" and the committee meets 5 times per year.",
+   "audience": [
+    "faculty",
+    "fellow"
+   ],
+   "audience_note": "The MacDonald fund runs Fellowship Awards alongside its research grants, for BSLMC professional staff and associated investigators."
   },
   {
    "id": "bcm-cibr-seed-grant",
@@ -11452,7 +11566,12 @@
    "evidence": "Program page (read 2026-09-14): \"The Young Investigator Symposium is a professional mentoring event that takes place annually at the Fall Group Meeting of the ECOG-ACRIN Cancer Research Group.\" (establishes annual cycle, mentorship not funding). Eligibility: \"Currently in post-graduate training, or has completed post-graduate training within the last 10 years\" and \"at, or working under a mentor at, an institution that is a member of any research group addressing cancer in adults in the National Cancer Institute's National Clinical Trials Network\" (establishes the 10-year cap and NCTN-any-group institutional test). Deadline: \"Thursday, September 17, 2026, at 11:59 PM (Eastern Time)\" (establishes the open 2026 deadline). Support: \"ECOG-ACRIN covers travel and lodging costs associated with meeting attendance.\" and \"Two presenters receive awards of distinction annually.\" (establishes no research funding). Abstract: \"The abstract section must not exceed 2800 characters (approximately 400 words), including spaces\"; \"research that is not entirely duplicative of work already published in the medical literature or presented at a major scientific meeting\"; \"Attach the completed form to an email... Address the email to the Mentoring Program Administrator\" (establishes submission method and novelty requirement). Re-opened 2026-09-17: page still states \"Thursday, September 17, 2026, at 11:59 PM (Eastern Time)\" as the application deadline.",
    "fit": 39,
    "awards_per_cycle": "Up to 8 presenters selected annually; 2 receive awards of distinction. Travel and lodging covered; no research funding.",
-   "program_contact": "Deborah Deal, Mentoring Program Administrator, ECOG-ACRIN, 215.789.3609"
+   "program_contact": "Deborah Deal, Mentoring Program Administrator, ECOG-ACRIN, 215.789.3609",
+   "audience": [
+    "faculty",
+    "fellow"
+   ],
+   "audience_note": "Open to applicants currently in post-graduate training, as well as those within ten years of completing it."
   },
   {
    "id": "nih-lrp-focus-l70-fy2027",
@@ -12378,7 +12497,12 @@
    "evidence": "Program page: \"The SWOG Leadership and Project Development Course gives investigators the opportunity to work one-on-one with SWOG's most experienced leaders to develop a rigorous, relevant, and feasible SWOG trial concept.\" (establishes purpose). \"Participants are expected to have previous experience within SWOG or make a future commitment to do so.\" and applicant type \"Early Career Investigators, Physicians, Scientists & Biostatisticians\" (eligibility). \"All costs for the workshop including travel, meals, lodging, materials, and the workshop itself will be free of charge\" and \"intensive mentorship and an online course and culminates in a three-day workshop\" (what is provided). \"4 to 6 investigators are selected each year.\" (selectivity). \"Applications for this program are coming soon.\" with deadline \"June 1\" and opens \"January 1\"; \"2026 course dates: September 16-18\" (cycle and status). \"In the past, these attendees have taken on leadership roles and have gone on to launch dozens of SWOG trials.\" (track record). Programs archive listing: \"Leadership and Project Development Course - Type: Career Development / Mentorship / Travel Support - Applicant Type: Early Career Investigators, Physicians, Scientists & Biostatisticians - Deadline: June 1 - Award: Travel funding and mentorship - Status: Coming Soon\" (corroborates annual cycle and current closed status).",
    "fit": 58,
    "awards_per_cycle": "4 to 6 investigators selected each year",
-   "program_contact": "The Hope Foundation, Ann Arbor, MI, (734) 492-0277"
+   "program_contact": "The Hope Foundation, Ann Arbor, MI, (734) 492-0277",
+   "audience": [
+    "faculty",
+    "fellow"
+   ],
+   "audience_note": "Early-career investigators, physicians, scientists and biostatisticians; the page does not define the stage by years or rank, so a fellow should confirm with the Hope Foundation before applying."
   },
   {
    "id": "hope-foundation-next-generation-fund",
@@ -14491,7 +14615,12 @@
    "notes": "This is a one-year, clinic-compatible AI/ML training fellowship from the NIH AIM-AHEAD consortium, not a breast cancer program. The Cohort 2 call (released April 23, 2025) is closed, and no Cohort 3 call for 2026-27 is posted on the legacy page or on the current CLINAQ program page, which shows only Cohort 1 awardee maps. The pattern points to an April release and a late-June deadline, so the PI should watch for spring 2027 and not treat any date as confirmed. It fits the PI's first angle (EHR and ctDNA/MRD computational work, equity-aware modeling) and gives mentoring, courses and a peer network along with about $55k. The main eligibility risk is the requirement that most of the applicant's time be clinical, which the PI should check against the current clinical-to-research split. The PI would also need a host letter approving AI/ML use of a specific dataset, plus IRB determination and DUA sign-off, so the PI should line up a BCM or Smith Breast Center data source early. Next step: register on the AIM-AHEAD site for call notices and open a helpdesk query about Cohort 3 timing.",
    "confidence": "projected",
    "evidence": "Legacy Cohort 2 page: \"Applications are now closed.\" Release date April 23, 2025; notification of award August 4, 2025; project period September 2, 2025 to September 1, 2026 (overview gives August 31, 2026). Application deadline is June 23, 2025 in the milestone table and June 30, 2025 in the text. \"Stipend of up to $55,475\" in four equal quarterly installments; minimum 25% effort (10 hours per week). Eligibility: clinician-scientists \"who spend most of their time in clinical care\"; temporary visa holders not eligible. The current program page (aim-ahead.net/programs/aim-ahead-clinaq-fellowship-program/) describes a \"one-year fellowship that operates in parallel with clinical practice\" and lists no open call or Cohort 3 dates.",
-   "fit": 62
+   "fit": 62,
+   "audience": [
+    "faculty",
+    "fellow"
+   ],
+   "audience_note": "Open to clinicians who spend most of their time in clinical care, at about ten hours a week, so it runs alongside clinical training or practice."
   },
   {
    "id": "nih-common-fund-director-s-transformative-research-award",
@@ -15220,7 +15349,12 @@
    "notes": "The Edith Peterson Mitchell, MD Health Equity Travel Scholarships pay travel, lodging and meals for attendance at one semi-annual ECOG-ACRIN Group Meeting, including the Health Equity Committee session; the program was established in 2017 and is funded by the ECOG Research and Education Foundation. It is not research funding and no dollar value is published. For the PI its only value is as a low-cost way into ECOG-ACRIN's Health Equity Committee and group meetings ahead of a Breast Committee concept (see held ecog-acrin-breast-concept); it is a different mechanism from the held ecog-acrin-young-investigator-symposium record, which is abstract-based and fall-only. The trap is assuming eligibility: the program is written for trainees and early career investigators who self-identify with populations historically excluded from medicine and science, and health-equity researchers without that self-identification are admitted only on a \"primary focus on health equity\" and are deprioritized in review. A year-7+ assistant professor whose equity work is the fourth of four research angles is a weak candidate unless the PI self-identifies with an eligible population, which is not known here. No application dates are posted; the program page says only \"Application Periods: Spring and Fall. Please check back for updates,\" and the group meetings page confirms the Spring 2026 round is closed. The next meeting is Spring 2027 in Baltimore, May 4-6, 2027, so the PI should watch the page from roughly January 2027 and, if eligible, email a CV or biosketch, a cover letter and an optional letter of support to the Travel Scholarships Administrator. It may be more useful to route the PI's fellows and trainees to this scholarship. [2026-11-25] Recorded from discovery as a mechanism distinct from ecog-acrin-young-investigator-symposium; the page was re-read at recording (\"Application Periods: Spring and Fall\", no dates posted).",
    "confidence": "verified",
    "evidence": "Program page (https://ecog-acrin.org/research/mentorship/travel-scholarships/, rendered 2026-11-25): \"these travel scholarships provide support to attend a semi-annual meeting of the ECOG-ACRIN Cancer Research Group\" (travel only, semiannual). \"This program is open to trainees, including students, residents, fellows, and early career investigators, who self-identify with populations historically excluded from medicine and science.\" and \"This program is also open to researchers with a primary focus on health equity. However, applications from those who self-identify with populations historically excluded from medicine and science will be prioritized in the review process.\" (eligibility and prioritization). \"The Health Equity Committee, which oversees the program, reaches out twice a year to personnel in ECOG-ACRIN member institutions.\" and \"Individuals may apply with or without an institutional affiliation or contact\" (no hard member-institution requirement). \"Selected applicants will receive further information regarding meeting-related expenses that will be covered or reimbursed, including travel, lodging, and meals.\" (no dollar amount). \"The ECOG-ACRIN Health Equity Committee established the travel scholarship program in 2017... Funding is provided by the ECOG Research and Education Foundation.\" \"Application Periods: Spring and Fall. Please check back for updates.\" (no dates posted). Group Meetings page (https://ecog-acrin.org/resources/group-meetings/): \"The ECOG-ACRIN Spring 2027 Group Meeting will take place in Baltimore, MD, Tuesday, May 4-Thursday, May 6.\" and \"For Spring 2026 ... Edith Peterson Mitchell, MD Health Equity Travel Scholarships were given to trainees ... All of these applications have closed.\" (program recently active; current round closed).",
-   "fit": 22
+   "fit": 22,
+   "audience": [
+    "faculty",
+    "fellow"
+   ],
+   "audience_note": "Open to students, residents and fellows as well as early-career investigators."
   },
   {
    "id": "hope-foundation-swog-ncorp-pilot",
@@ -16373,7 +16507,12 @@
    "notes": "This is a six-month, fully virtual training cohort from the NIH-funded AIM-AHEAD consortium that teaches machine learning for population health on the Terra platform using SCHARE datasets; it is not a grant and not a breast cancer program. The Cohort 2 call opened November 23, 2026 and closes December 18, 2026 at 11:59 p.m. ET, with notification January 11, 2027 and a program period of January 19 to June 30, 2027. It touches the PI's first and fourth angles (computational methods and health equity), and cancer is a named project area, but the data are population-health and complex-survey datasets, not EHR, ctDNA or registry data from the PI's own clinic. It pays nothing beyond $300 in cloud credits and asks for about 8 hours per week, a chair letter, a CV or biosketch, transcripts and a 500-word statement. The trap is the exclusion rule: former AIM-AHEAD awardees are not eligible here, and the held CLINAQ fellowship record carries a similar prior-participant bar, so accepting this unfunded slot could close off the roughly $55k CLINAQ fellowship that fits a practising clinician better. The PI must also be a U.S. citizen or permanent resident, which is not known from the profile. Next step: attend the December 1, 2026 informational webinar (2:00-3:30 PM CST) or ask the helpdesk whether SCHARE trainees count as awardees for later AIM-AHEAD calls, and apply only if the answer is no or if CLINAQ is not being pursued.",
    "confidence": "verified",
    "evidence": "Announcement page (dated 23 November 2026): \"Application Release: November 23, 2026 / Application Deadline: December 18, 2026, at 11:59 p.m. ET / Award Notifications: January 11, 2027 / Program Start: January 19, 2027 / Program End: June 30, 2027\" (dates). \"*Although no stipend is provided for this program, trainees will receive $300 in cloud computing credits.\" (award). \"Please note: Former AIM-AHEAD program awardees are not eligible for this program.\" Full Call for Applications (aim-ahead.net/aim-ahead-schare-training-program-cfa-cohort-2): \"Applications are now open for Cohort 2\"; \"Funding Cycle 2026 - 2027\"; \"Stipend: No stipend is provided; however, trainees will receive $300 in cloud credits.\"; \"Project Period January 19, 2027 to June 30, 2027\"; \"Candidates must be U.S. citizens, permanent residents, or non-citizen U.S. nationals.\"; \"Individuals on temporary visas (F1, J1, H1, etc.) are not eligible. Former AIM-AHEAD awardees are not eligible.\"; \"Applicants can be post-baccalaureate or graduate students, healthcare providers, medical students or residents, allied health trainees, informaticists, software engineers, administrators, early-career investigators, or early-career employees of non-academic institutions\" (who may apply); \"For applicants who hold faculty positions (assistant, associate, or full professor), only one letter is required, from the department chair or equivalent.\" (faculty are contemplated); \"Work on the program an average of at least 8 hours per week\"; \"a cohort of 25\"; \"Data Usage Agreement N/A\".",
-   "fit": 30
+   "fit": 30,
+   "audience": [
+    "faculty",
+    "fellow"
+   ],
+   "audience_note": "A training programme with no stated career-stage cap."
   },
   {
    "id": "illumina-investigator-sponsored-research-collaborative",
@@ -16467,7 +16606,12 @@
    "confidence": "verified",
    "evidence": "Sponsor page 2026-12-04: 'funding of up to $25,000 per project'; 'Only early career hematology/oncology faculty (3 years or less) or fellows are eligible for the research award funding'; 'No U.S. citizenship requirement'. Binaytara call-for-abstracts post of 2026-10-30: 'Researchers can submit their abstracts by December 11, 2026', and 'At the Summit, the organization will award $25,000 in research funding through the Binaytara Implementation Science Research Award.'",
    "fit": 52.0,
-   "program_contact": "Binaytara research awards team via https://binaytara.org/projects/research-grants"
+   "program_contact": "Binaytara research awards team via https://binaytara.org/projects/research-grants",
+   "audience": [
+    "faculty",
+    "fellow"
+   ],
+   "audience_note": "Open to fellows as well as hematology/oncology faculty within three years of appointment; entry is an SCHD27 abstract."
   },
   {
    "id": "nih-schare-whole-person-data-grand-challenge",
@@ -16515,6 +16659,57 @@
    "evidence": "NIH challenge page 2026-12-04: 'OPEN UNTIL 01/22/2027'; 'Total prizes: $1,000,000'; the challenge 'seeks to catalyze the development and deployment of trustworthy, scalable, and equitable data science solutions' and describes SCHARE transitioning 'from a data repository to a dynamic research, simulation, and innovation platform'.",
    "fit": 46.0,
    "program_contact": null
+  },
+  {
+   "id": "aacr-scholar-in-training-awards",
+   "sponsor": "AACR",
+   "sponsor_full": "American Association for Cancer Research",
+   "program": "AACR Scholar-in-Training Awards (Annual Meeting, Global, and Women in Cancer Research Scholar Awards)",
+   "url": "https://www.aacr.org/professionals/meetings/aacr-travel-grants/",
+   "status": "active",
+   "first_seen": "2026-12-05",
+   "last_verified": "2026-12-05",
+   "retired_on": null,
+   "retired_reason": null,
+   "category": "organization",
+   "tier": "early-career",
+   "focus": [
+    "translational",
+    "basic",
+    "clinical"
+   ],
+   "breast_specific": false,
+   "er_her2_fit": "medium",
+   "award_usd": null,
+   "award_text": "Travel grant; AACR publishes the stipend with each meeting's award call",
+   "duration_years": null,
+   "indirects": "not applicable - a travel stipend, not a research grant",
+   "loi_deadline": null,
+   "full_deadline": null,
+   "next_deadline": null,
+   "deadline_status": "not-posted",
+   "cycle": "annual",
+   "typical_month": "Rides the meeting's abstract submission; the award call opens with it",
+   "verdict": "ruled-out",
+   "flags": [
+    "scientists-in-training only - AACR runs separate Early-Career Scholar and Faculty Scholar awards for those past training",
+    "the amount and the deadline are published per meeting, not on the overview page"
+   ],
+   "track_gate": null,
+   "career_cap": "Scientists-in-training presenting a proffered paper (abstract) at the meeting",
+   "limited_submission": false,
+   "eligibility": "Early-career scientists presenting a meritorious proffered paper at the AACR Annual Meeting. Three sibling awards sit under the same programme: the Annual Meeting Scholar-in-Training Awards, the Global Scholar-in-Training Awards for applicants in countries building cancer research capacities, and the Women in Cancer Research Scholar Awards for WICR members who are scientists-in-training. Employees or subcontractors of private industry are not eligible. AACR publishes the per-meeting eligibility and deadline with each meeting's award call rather than on the overview page.",
+   "notes": "THE TRAVEL-GRANT ROUTE FOR A FELLOW WITH AN ACCEPTED ABSTRACT, and the AACR counterpart to Conquer Cancer's Merit Award at ASCO. The award is tied to presenting, so the sequence is: submit the abstract, then apply for the award in the same cycle - there is no separate standing deadline to diary. Three variants are worth knowing apart: the Annual Meeting award is the general one; the Global award is for applicants based in countries building cancer research capacities; and the Women in Cancer Research Scholar Award is open to WICR members in training, which is a second shot at the same meeting for an eligible fellow. AACR also runs Scholar-in-Training Awards for conferences other than the Annual Meeting, so a fellow presenting at an AACR special conference can apply there too. NOT FOR FACULTY: AACR runs separate Early-Career Scholar and Faculty Scholar in the Field of Cancer Research awards for applicants past training - those are not yet held here and are worth adding to the faculty view. WHAT IS NOT ESTABLISHED: the stipend and the deadlines. The overview page names the programmes and the eligibility shape but publishes neither, so confidence is projected and no date is asserted. Read the Annual Meeting award call when the abstract deadline is announced.",
+   "confidence": "projected",
+   "evidence": "AACR Travel Grants overview page read 2026-12-05: 'Early-career scientists presenting a meritorious proffered paper at the AACR Annual Meeting may apply for AACR Scholar-in-Training Awards'; 'Early-career scientists in countries building cancer research capacities who are presenting a proffered paper at the AACR Annual Meeting may apply for the Global Scholar-in-Training Award'; 'Available for members of Women in Cancer Research who are scientists-in-training and presenters of meritorious scientific papers at AACR Annual Meetings may apply for WICR Scholar Awards'; 'Employees or subcontractors of private industry are not eligible.' The page also lists AACR Early-Career Scholar and AACR Faculty Scholar awards as separate programmes.",
+   "fit": 24.0,
+   "audience": [
+    "fellow"
+   ],
+   "audience_note": "Scholar-in-training awards are for people still in training; AACR runs separate Early-Career and Faculty Scholar awards for everyone else.",
+   "watch_urls": [
+    "https://www.aacr.org/professionals/meetings/aacr-scholar-in-training-awards/"
+   ]
   }
  ]
 }
