@@ -1,430 +1,8 @@
 {
- "generated": "2026-12-04",
+ "generated": "2026-12-07",
  "seeded": false,
- "pages_watched": 132,
+ "pages_watched": 130,
  "signals": [
-  {
-   "kind": "now_readable",
-   "ids": [
-    "nih-lrp-clinical-research-l30-fy2027"
-   ],
-   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-OD-26-081.html",
-   "dates": [
-    "2026-01-25",
-    "2026-07-01",
-    "2026-07-13",
-    "2026-11-19"
-   ],
-   "detail": "readable again after 1 failed run(s); 4 dates on the page, no baseline to compare."
-  },
-  {
-   "kind": "now_readable",
-   "ids": [
-    "nih-lrp-focus-l70-fy2027"
-   ],
-   "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-OD-26-083.html",
-   "dates": [
-    "2026-01-25",
-    "2026-07-01",
-    "2026-07-13",
-    "2026-11-19"
-   ],
-   "detail": "readable again after 1 failed run(s); 4 dates on the page, no baseline to compare."
-  },
-  {
-   "kind": "now_readable",
-   "ids": [
-    "nih-parent-k08"
-   ],
-   "url": "https://grants.nih.gov/grants/guide/pa-files/PA-24-182.html",
-   "dates": [
-    "2026-01-07",
-    "2026-01-22",
-    "2026-01-28",
-    "2026-02-12",
-    "2026-03-12",
-    "2026-05-07",
-    "2026-06-12",
-    "2026-07-12",
-    "2026-10-12",
-    "2026-11-12",
-    "2026-11-16",
-    "2027-02-12",
-    "2027-03-12",
-    "2027-05-08",
-    "2027-06-12",
-    "2027-07-12",
-    "2027-10-12",
-    "2027-11-12",
-    "2027-11-13"
-   ],
-   "detail": "readable again after 1 failed run(s); 19 dates on the page, no baseline to compare."
-  },
-  {
-   "kind": "now_readable",
-   "ids": [
-    "nih-parent-k23"
-   ],
-   "url": "https://grants.nih.gov/grants/guide/pa-files/PA-24-185.html",
-   "dates": [
-    "2026-01-07",
-    "2026-01-28",
-    "2026-02-12",
-    "2026-03-12",
-    "2026-05-07",
-    "2026-06-12",
-    "2026-07-12",
-    "2026-10-12",
-    "2026-11-12",
-    "2026-11-16",
-    "2027-02-12",
-    "2027-03-12",
-    "2027-05-08",
-    "2027-06-12",
-    "2027-07-12",
-    "2027-10-12",
-    "2027-11-12",
-    "2027-11-13"
-   ],
-   "detail": "readable again after 1 failed run(s); 18 dates on the page, no baseline to compare."
-  },
-  {
-   "kind": "now_readable",
-   "ids": [
-    "nci-modular-r01-ccps"
-   ],
-   "url": "https://grants.nih.gov/grants/guide/pa-files/PA-25-172.html",
-   "dates": [
-    "2026-02-05",
-    "2026-03-05",
-    "2026-06-05",
-    "2026-07-05",
-    "2026-10-05",
-    "2026-11-05",
-    "2027-02-05",
-    "2027-03-05",
-    "2027-06-05",
-    "2027-07-05",
-    "2027-10-05",
-    "2027-11-05",
-    "2028-01-08"
-   ],
-   "detail": "readable again after 1 failed run(s); 13 dates on the page, no baseline to compare."
-  },
-  {
-   "kind": "now_readable",
-   "ids": [
-    "nih-parent-r01"
-   ],
-   "url": "https://grants.nih.gov/grants/guide/pa-files/PA-25-301.html",
-   "dates": [
-    "2026-01-07",
-    "2026-01-28",
-    "2026-02-05",
-    "2026-03-05",
-    "2026-05-07",
-    "2026-05-27",
-    "2026-06-05",
-    "2026-07-05",
-    "2026-10-05",
-    "2026-11-05",
-    "2027-02-05",
-    "2027-03-05",
-    "2027-06-05",
-    "2027-07-05",
-    "2027-10-05",
-    "2027-11-05",
-    "2028-01-08"
-   ],
-   "detail": "readable again after 1 failed run(s); 17 dates on the page, no baseline to compare."
-  },
-  {
-   "kind": "dates_changed",
-   "ids": [
-    "nih-parent-r03"
-   ],
-   "url": "https://grants.nih.gov/grants/guide/pa-files/PA-25-302.html",
-   "dates_added": [
-    "2026-10-20"
-   ],
-   "dates_removed": [
-    "2025-10-16",
-    "2025-11-16"
-   ],
-   "detail": "+1 / -2 dates since 2026-10-16"
-  },
-  {
-   "kind": "rfp_changed",
-   "ids": [
-    "nih-parent-r03"
-   ],
-   "url": "https://grants.nih.gov/grants/guide/pa-files/PA-25-302.html",
-   "lines_added": [
-    "026 - Notice of NIDCR Participation in PA-25-302, NIH Small Research Grant Program (Parent R03 Clinical Trial Not Allowed). See Notice NOT-DE-27-001 July 16, 2026 - Notice",
-    "394; 93.395; 93.396; 93.397; 93.398; 93.399, 93.350, 93.121 Funding Opportunity Purpose The NIH Small Research Grant Program supports small research projects that can be",
-    "9, 93.350, 93.121 Funding Opportunity Purpose The NIH Small Research Grant Program supports small research projects that can be carried out in a short period of time with l",
-    "otices See Notices of Special Interest associated with this funding opportunity October 20, 2026 - Notice of NIDCR Participation in PA-25-302, NIH Small Research Grant P"
-   ],
-   "lines_removed": [
-    "393; 93.394; 93.395; 93.396; 93.397; 93.398; 93.399, 93.350 Funding Opportunity Purpose The NIH Small Research Grant Program supports small research projects that can be",
-    "8; 93.399, 93.350 Funding Opportunity Purpose The NIH Small Research Grant Program supports small research projects that can be carried out in a short period of time with l",
-    "otices See Notices of Special Interest associated with this funding opportunity July 16, 2026 - Notice of NCATS Participation in Notice of Funding Opportunity (NOFO) PA-"
-   ],
-   "detail": "+4 / -3 RFP-related passages since 2026-10-16"
-  },
-  {
-   "kind": "dates_changed",
-   "ids": [
-    "nih-parent-r21"
-   ],
-   "url": "https://grants.nih.gov/grants/guide/pa-files/PA-25-304.html",
-   "dates_added": [],
-   "dates_removed": [
-    "2025-10-16",
-    "2025-11-16"
-   ],
-   "detail": "+0 / -2 dates since 2026-10-16"
-  },
-  {
-   "kind": "now_readable",
-   "ids": [
-    "ncats-ctsa-um1"
-   ],
-   "url": "https://grants.nih.gov/grants/guide/pa-files/PAR-24-272.html",
-   "dates": [
-    "2026-01-28",
-    "2026-03-04",
-    "2026-05-28",
-    "2026-09-28",
-    "2027-01-28",
-    "2027-05-28",
-    "2027-09-28",
-    "2027-09-29"
-   ],
-   "detail": "readable again after 1 failed run(s); 8 dates on the page, no baseline to compare."
-  },
-  {
-   "kind": "now_readable",
-   "ids": [
-    "nimhd-older-adults-disparities-r01"
-   ],
-   "url": "https://grants.nih.gov/grants/guide/pa-files/PAR-24-273.html",
-   "dates": [
-    "2026-01-07",
-    "2026-01-28",
-    "2026-02-05",
-    "2026-03-05",
-    "2026-05-07",
-    "2026-06-05",
-    "2026-07-05",
-    "2026-10-05",
-    "2026-11-05",
-    "2027-02-05",
-    "2027-03-05",
-    "2027-06-05",
-    "2027-07-05",
-    "2027-10-05",
-    "2027-11-05",
-    "2028-01-08"
-   ],
-   "detail": "readable again after 1 failed run(s); 16 dates on the page, no baseline to compare."
-  },
-  {
-   "kind": "dates_changed",
-   "ids": [
-    "nci-k99-r00"
-   ],
-   "url": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-135.html",
-   "dates_added": [],
-   "dates_removed": [
-    "2025-10-15"
-   ],
-   "detail": "+0 / -1 dates since 2026-10-13"
-  },
-  {
-   "kind": "now_readable",
-   "ids": [
-    "nih-dissemination-implementation-r01-par-25-144"
-   ],
-   "url": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-144.html",
-   "dates": [
-    "2026-01-07",
-    "2026-01-28",
-    "2026-02-05",
-    "2026-03-05",
-    "2026-04-06",
-    "2026-05-07",
-    "2026-06-05",
-    "2026-07-05",
-    "2026-10-05",
-    "2026-11-05",
-    "2027-02-05",
-    "2027-03-05",
-    "2027-06-05",
-    "2027-07-05",
-    "2027-10-05",
-    "2027-11-05",
-    "2028-01-08"
-   ],
-   "detail": "readable again after 1 failed run(s); 17 dates on the page, no baseline to compare."
-  },
-  {
-   "kind": "now_readable",
-   "ids": [
-    "nci-imaging-fluid-tumor-monitoring-r01"
-   ],
-   "url": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-175.html",
-   "dates": [
-    "2026-01-07",
-    "2026-01-28",
-    "2026-02-05",
-    "2026-03-05",
-    "2026-05-07",
-    "2026-06-05",
-    "2026-07-05",
-    "2026-10-05",
-    "2026-11-05",
-    "2027-02-05",
-    "2027-03-05",
-    "2027-06-05",
-    "2027-07-05",
-    "2027-10-05",
-    "2027-11-05",
-    "2028-01-08"
-   ],
-   "detail": "readable again after 1 failed run(s); 16 dates on the page, no baseline to compare."
-  },
-  {
-   "kind": "now_readable",
-   "ids": [
-    "nci-basic-cancer-health-disparities-r01"
-   ],
-   "url": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-243.html",
-   "dates": [
-    "2026-02-05",
-    "2026-03-05",
-    "2026-06-05",
-    "2026-07-05",
-    "2026-10-05",
-    "2026-11-05",
-    "2027-02-05",
-    "2027-03-05",
-    "2027-06-05",
-    "2027-07-05",
-    "2027-10-05",
-    "2027-11-05",
-    "2028-01-08"
-   ],
-   "detail": "readable again after 1 failed run(s); 13 dates on the page, no baseline to compare."
-  },
-  {
-   "kind": "dates_changed",
-   "ids": [
-    "nci-basic-cancer-health-disparities-r21"
-   ],
-   "url": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-244.html",
-   "dates_added": [],
-   "dates_removed": [
-    "2025-10-16",
-    "2025-11-16"
-   ],
-   "detail": "+0 / -2 dates since 2026-10-16"
-  },
-  {
-   "kind": "now_readable",
-   "ids": [
-    "nih-katz-esi-r01-par-25-322"
-   ],
-   "url": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-322.html",
-   "dates": [
-    "2025-12-29",
-    "2026-01-27",
-    "2026-01-28",
-    "2026-02-26",
-    "2026-04-27",
-    "2026-05-27",
-    "2026-06-26",
-    "2026-09-28",
-    "2026-10-27",
-    "2027-01-26",
-    "2027-02-26",
-    "2027-05-28",
-    "2027-06-28",
-    "2027-09-28",
-    "2027-10-28",
-    "2028-01-26",
-    "2028-02-24",
-    "2028-05-26",
-    "2028-06-27",
-    "2028-08-26"
-   ],
-   "detail": "readable again after 1 failed run(s); 20 dates on the page, no baseline to compare."
-  },
-  {
-   "kind": "now_readable",
-   "ids": [
-    "nci-merit-r37-extension"
-   ],
-   "url": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-324.html",
-   "dates": [
-    "2028-09-08"
-   ],
-   "detail": "readable again after 1 failed run(s); 1 dates on the page, no baseline to compare."
-  },
-  {
-   "kind": "now_readable",
-   "ids": [
-    "nci-biospecimen-assay-u01"
-   ],
-   "url": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-325.html",
-   "dates": [
-    "2026-02-04",
-    "2026-06-04",
-    "2026-09-10",
-    "2027-02-04",
-    "2027-06-04",
-    "2027-09-10",
-    "2027-09-11"
-   ],
-   "detail": "readable again after 1 failed run(s); 7 dates on the page, no baseline to compare."
-  },
-  {
-   "kind": "now_readable",
-   "ids": [
-    "nci-academic-industrial-partnerships-r01-par-25-337"
-   ],
-   "url": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-337.html",
-   "dates": [
-    "2026-02-05",
-    "2026-03-05",
-    "2026-06-05",
-    "2026-07-05",
-    "2026-10-05",
-    "2026-11-05",
-    "2027-02-05",
-    "2027-03-05",
-    "2027-06-05",
-    "2027-07-05",
-    "2027-10-05",
-    "2027-11-05",
-    "2028-01-08"
-   ],
-   "detail": "readable again after 1 failed run(s); 13 dates on the page, no baseline to compare."
-  },
-  {
-   "kind": "now_readable",
-   "ids": [
-    "nih-rse-r50"
-   ],
-   "url": "https://grants.nih.gov/grants/guide/rfa-files/RFA-OD-24-011.html",
-   "dates": [
-    "2025-12-04",
-    "2026-06-04",
-    "2026-12-04",
-    "2026-12-05"
-   ],
-   "detail": "readable again after 1 failed run(s); 4 dates on the page, no baseline to compare."
-  },
   {
    "kind": "dates_changed",
    "ids": [
@@ -432,12 +10,12 @@
    ],
    "url": "https://investor.myriad.com/news-releases/news-release-detail/25596/",
    "dates_added": [
-    "2026-12-03"
+    "2026-12-04"
    ],
    "dates_removed": [
-    "2026-11-30"
+    "2026-12-03"
    ],
-   "detail": "+1 / -1 dates since 2026-12-01"
+   "detail": "+1 / -1 dates since 2026-12-04"
   },
   {
    "kind": "blocked",
@@ -446,7 +24,45 @@
    ],
    "url": "https://ir.arvinas.com/",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 21 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 22 run(s) in a row."
+  },
+  {
+   "kind": "dates_changed",
+   "ids": [
+    "nih-pragmatic-trials-health-care-systems-par-28-010"
+   ],
+   "url": "https://simpler.grants.gov/opportunity/106cd2d3-4fa8-4b20-a519-4eed2b256b3c",
+   "dates_added": [
+    "2026-12-04",
+    "2029-11-09",
+    "2030-01-08"
+   ],
+   "dates_removed": [
+    "2026-04-29",
+    "2026-05-13",
+    "2026-11-24",
+    "2027-02-23",
+    "2027-12-01"
+   ],
+   "detail": "+3 / -5 dates since 2026-12-04"
+  },
+  {
+   "kind": "rfp_changed",
+   "ids": [
+    "nih-pragmatic-trials-health-care-systems-par-28-010"
+   ],
+   "url": "https://simpler.grants.gov/opportunity/106cd2d3-4fa8-4b20-a519-4eed2b256b3c",
+   "lines_added": [
+    "ffective interventions and implementation strategies are in real-world health care or public health settings. Pragmatic trials are often conducted in different",
+    "gov Summary Jump to documents The purpose of this Notice of Funding Opportunity (NOFO) is to generate empirical evidence from a clinical trial to inform the use of evide"
+   ],
+   "lines_removed": [
+    "ational Institutes of Health intends to publish a Notice of Funding Opportunity (NOFO), Pragmatic and Implementation Trials Conducted in Health Care Settings This fundin",
+    "mplementation Trials Conducted in Health Care Settings This funding opportunity will support large-scale pragmatic trials that test intervention effectiveness in routine",
+    "risks of biomedical or behavioral interventions. To enhance real-world relevance and generalizability, applicants are encouraged to: 1) Select care settings whe",
+    "t dates Forecasted post date : November 24, 2026 Forecasted application due date : February 23, 2027 Forecasted award date : December 1, 2027 Forecasted project star"
+   ],
+   "detail": "+2 / -4 RFP-related passages since 2026-12-04"
   },
   {
    "kind": "dates_changed",
@@ -454,16 +70,12 @@
     "uthealth-tx-apcd-research-data-access"
    ],
    "url": "https://sph.uth.edu/research/centers/center-for-health-care-data/texas-all-payor-claims-database",
-   "dates_added": [
-    "2026-12-05",
-    "2026-12-17"
-   ],
+   "dates_added": [],
    "dates_removed": [
-    "2026-12-01",
-    "2026-12-02",
-    "2026-12-03"
+    "2026-12-04",
+    "2026-12-05"
    ],
-   "detail": "+2 / -3 dates since 2026-12-01"
+   "detail": "+0 / -2 dates since 2026-12-04"
   },
   {
    "kind": "unreachable",
@@ -472,7 +84,7 @@
    ],
    "url": "https://standuptocancer.org/science/grant-opportunities/",
    "http": 502,
-   "detail": "unreachable (502); a model must read this page. Failed 9 run(s) in a row."
+   "detail": "unreachable (502); a model must read this page. Failed 10 run(s) in a row."
   },
   {
    "kind": "unreachable",
@@ -481,7 +93,7 @@
    ],
    "url": "https://standuptocancer.org/what-we-do/scientific-initiatives/",
    "http": 502,
-   "detail": "unreachable (502); a model must read this page. Failed 9 run(s) in a row."
+   "detail": "unreachable (502); a model must read this page. Failed 10 run(s) in a row."
   },
   {
    "kind": "blocked",
@@ -490,7 +102,22 @@
    ],
    "url": "https://www.abbvie.com/science/clinical-trials/investigator-initiated-studies.html",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 50 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 51 run(s) in a row."
+  },
+  {
+   "kind": "dates_changed",
+   "ids": [
+    "aim-ahead-schare-training-program-cohort-2"
+   ],
+   "url": "https://www.aim-ahead.net/complete-feed/call-for-applications-released-aim-ahead-schare-training-program-cohort-2/",
+   "dates_added": [
+    "2026-12-04",
+    "2027-04-14"
+   ],
+   "dates_removed": [
+    "2026-09-29"
+   ],
+   "detail": "+2 / -1 dates since 2026-12-04"
   },
   {
    "kind": "blocked",
@@ -499,163 +126,44 @@
    ],
    "url": "https://www.allianceforclinicaltrialsinoncology.org/clinical-trials-research/trial-pathways/alliance-foundation-trials-aft/",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 2 run(s) in a row."
-  },
-  {
-   "kind": "dates_changed",
-   "ids": [
-    "conquer-cancer-advanced-clinical-research-award"
-   ],
-   "url": "https://www.asco.org/career-development/grants-awards/funding-opportunities/advanced-clinical-research-award",
-   "dates_added": [],
-   "dates_removed": [
-    "2026-10-20",
-    "2026-10-28",
-    "2027-01-11",
-    "2027-01-14",
-    "2027-03-11",
-    "2027-07-01",
-    "2030-06-30"
-   ],
-   "detail": "+0 / -7 dates since 2026-12-01"
+   "detail": "blocked (403); a model must read this page. Failed 3 run(s) in a row."
   },
   {
    "kind": "rfp_changed",
    "ids": [
-    "conquer-cancer-advanced-clinical-research-award"
+    "astrazeneca-esr"
    ],
-   "url": "https://www.asco.org/career-development/grants-awards/funding-opportunities/advanced-clinical-research-award",
-   "lines_added": [],
-   "lines_removed": [
-    "d in accordance to the requirements and instructions of the Request for Proposals (RFP) . All application materials must be in English and must be submitted through the Ap",
-    "donors. Supporters of Active ACRAs Awarded in Prior Years: Breast Cancer Research Foundation® This list reflects commitments as of October 20, 2026. Key Da",
-    "e Conquer Cancer Advanced Clinical Research Award (ACRA) in Breast Cancer provide s funding to independent mid-career investigators to conduct original brea",
-    "earch Award Advanced Clinical Research Award OPEN Key Dates Application Open: October 28, 2026 Letter of Intent Deadline: January 11, 2027 Application Deadline: March",
-    "ents of $150,000 . Conquer Cancer is awarding two ACRA s in Breast Cancer to the most meritorious application s evaluated for this competition . Application",
-    "line: January 11, 2027 Application Deadline: March 11, 2027 Letter of Intent Notification: January 14, 2027 Award Term: July 1, 2027 - June 30, 2030 Submit your appli",
-    "list reflects commitments as of October 20, 2026. Key Dates Application Open: October 28, 2026 Letter of Intent Deadline: January 11, 2027 Application Deadline: March",
-    "ober 20, 2026. Key Dates Application Open: October 28, 2026 Letter of Intent Deadline: January 11, 2027 Application Deadline: March 11, 2027 Letter of Intent Notifica",
-    "rch Award OPEN Key Dates Application Open: October 28, 2026 Letter of Intent Deadline: January 11, 2027 Application Deadline: March 11, 2027 Letter of Intent Notifica",
-    "s Slides Videos Home / Career Development / Grants Awards / Funding Opportunities / Advanced Clinical Research Award Advanced Clinical Research Award OPEN Key Dates Applic",
-    "to independent mid-career investigators to conduct original breast cancer research not currently funded. The research study must be conducted at an academic"
-   ],
-   "detail": "+0 / -11 RFP-related passages since 2026-12-01"
-  },
-  {
-   "kind": "dates_changed",
-   "ids": [
-    "conquer-cancer-cda-special-competitions"
-   ],
-   "url": "https://www.asco.org/career-development/grants-awards/funding-opportunities/career-development-award-special-competitions",
-   "dates_added": [],
-   "dates_removed": [
-    "2026-07-01",
-    "2026-10-20",
-    "2027-01-28",
-    "2027-07-01",
-    "2030-07-01"
-   ],
-   "detail": "+0 / -5 dates since 2026-12-01"
-  },
-  {
-   "kind": "rfp_changed",
-   "ids": [
-    "conquer-cancer-cda-special-competitions"
-   ],
-   "url": "https://www.asco.org/career-development/grants-awards/funding-opportunities/career-development-award-special-competitions",
-   "lines_added": [],
-   "lines_removed": [
-    "areer Development Award Special Competitions OPEN Key Dates Application Open: July 1, 2026 Application Deadline: January 28, 2027 Award Term: July 1, 2027 - July 1, 2",
-    "in accordance with the requirements and instructions of the Request for Proposals (RFP). All application materials must be in English and must be submitted through the App",
-    "is confirmed. Career Development Award in Ovarian Cancer – Request for Proposals Career Development Award in Cancer Prevention – Request for Proposals Application Instruc",
-    "r Proposals Career Development Award in Cancer Prevention – Request for Proposals Application Instructions All applications must be submitted in accordance with the requir",
-    "s Slides Videos Home / Career Development / Grants Awards / Funding Opportunities / Career Development Award Special Competitions Career Development Award Special Competit",
-    "t the Sunshine Act and CMS Open Payments program. Key Dates Application Open: July 1, 2026 Application Deadline: January 28, 2027 Award Term: July 1, 2027 - July 1, 2"
-   ],
-   "detail": "+0 / -6 RFP-related passages since 2026-12-01"
-  },
-  {
-   "kind": "dates_changed",
-   "ids": [
-    "conquer-cancer-global-oncology-yia"
-   ],
-   "url": "https://www.asco.org/career-development/grants-awards/funding-opportunities/global-oncology-young-investigator-award",
-   "dates_added": [],
-   "dates_removed": [
-    "2026-07-01",
-    "2026-09-10",
-    "2026-10-20",
-    "2027-01-15",
-    "2027-07-01",
-    "2028-07-01"
-   ],
-   "detail": "+0 / -6 dates since 2026-12-01"
-  },
-  {
-   "kind": "rfp_changed",
-   "ids": [
-    "conquer-cancer-global-oncology-yia"
-   ],
-   "url": "https://www.asco.org/career-development/grants-awards/funding-opportunities/global-oncology-young-investigator-award",
-   "lines_added": [],
-   "lines_removed": [
-    "Payments program. Key Dates Application Open: July 1, 2026 Letter of Intent Deadline: September 10, 2026 Application Deadline: January 15, 2027 Award Term: July 1, 2",
-    "ard Global Oncology Young Investigator Award OPEN Key Dates Application Open: July 1, 2026 Letter of Intent Deadline: September 10, 2026 Application Deadline: January",
-    "in accordance with the requirements and instructions of the Request for Proposals (RFP) . All application materials must be in English and must be submitted through the Ap",
-    "r. The GO YIA is a two-step application process requiring a Letter of Intent (LOI) followed by a full proposal. Applicants whose LOI meet the eligibility criteria and",
-    "s Slides Videos Home / Career Development / Grants Awards / Funding Opportunities / Global Oncology Young Investigator Award Global Oncology Young Investigator Award OPEN",
-    "t the Sunshine Act and CMS Open Payments program. Key Dates Application Open: July 1, 2026 Letter of Intent Deadline: September 10, 2026 Application Deadline: January",
-    "tigator Award OPEN Key Dates Application Open: July 1, 2026 Letter of Intent Deadline: September 10, 2026 Application Deadline: January 15, 2027 Award Term: July 1, 2"
-   ],
-   "detail": "+0 / -7 RFP-related passages since 2026-12-01"
-  },
-  {
-   "kind": "rfp_changed",
-   "ids": [
-    "bms-independent-research-isr"
-   ],
-   "url": "https://www.bms.com/research-and-development/independent-research.html",
+   "url": "https://www.astrazeneca.com/partnering/externally-sponsored-scientific-research.html",
    "lines_added": [
-    "and grants Explore independant research Investigator portal Areas of interest &amp; competitive research grants Compound &amp; technology requests Data sharing request",
-    "estigator Sponsored Research (ISR) through our portal. View areas of interest and grants Explore independant research Investigator portal Areas of interest &amp; compe",
-    "n the investigator portal Independent research programs and funding opportunities We provide support across all phases of development spanning both interventional and non-",
-    "sored research using Apixaban Non-clinical research studies Areas of interest Choose what you need to work with Bristol Myers Squibb research. Apply for research fundi"
+    "es. Infectious Diseases Substance Mechanism of action ESR - Areas of interest Fluenz / FluMist (LAIV) Make a submission Live Attenuated Influenza Vaccine Please contac"
    ],
    "lines_removed": [
-    "align with our interest will be considered &amp; evaluated. Areas of interest Competitive research grants ACTioN Learn more about our research to bring CAR T into auto",
-    "nt research applications across all indications. Within our Areas of Interest, we may outline specific criteria &amp; therapeutic areas but may not include specific de",
-    "sored research using Apixaban Non-clinical research studies Areas of interest Bristol Myers Squibb is seeking independent research applications across all indications.",
-    "ts and therapeutic areas. Independent research programs and funding opportunities We provide support across all phases of development spanning both interventional and non-",
-    "ur portal. Explore independant research Investigator portal Areas of interest &amp; competitive research grants Compound &amp; technology requests Data sharing request"
+    "(LAIV) Make a submission Live Attenuated Influenza Vaccine Areas of interest (but considered on a case-by-case basis): Role of children in the transmission of influen",
+    "es. Infectious Diseases Substance Mechanism of action ESR - Areas of interest Fluenz / FluMist (LAIV) Make a submission Live Attenuated Influenza Vaccine Areas of inte"
    ],
-   "detail": "+4 / -5 RFP-related passages since 2026-12-01"
+   "detail": "+1 / -2 RFP-related passages since 2026-12-04"
   },
   {
-   "kind": "not_found",
+   "kind": "now_readable",
    "ids": [
+    "cprit-rei",
+    "cprit-rft",
     "cprit-rrs"
    ],
-   "url": "https://www.cprit.texas.gov/media/ay0h4vrs/rfa-r-271-rrs_final.pdf",
-   "http": 404,
-   "detail": "not_found (404); a model must read this page. Failed 3 run(s) in a row."
-  },
-  {
-   "kind": "not_found",
-   "ids": [
-    "cprit-rft"
+   "url": "https://www.cprit.texas.gov/funding-opportunities",
+   "dates": [
+    "2026-06-23",
+    "2026-08-05",
+    "2026-09-01",
+    "2026-09-04",
+    "2026-09-16",
+    "2026-11-12",
+    "2026-11-23",
+    "2026-12-08",
+    "2027-05-20",
+    "2027-06-21"
    ],
-   "url": "https://www.cprit.texas.gov/media/u10azwz1/rfa-r-271-rft_final.pdf",
-   "http": 404,
-   "detail": "not_found (404); a model must read this page. Failed 3 run(s) in a row."
-  },
-  {
-   "kind": "not_found",
-   "ids": [
-    "cprit-rei"
-   ],
-   "url": "https://www.cprit.texas.gov/media/ui4lhtt1/rfa-r-271-rei_final.pdf",
-   "http": 404,
-   "detail": "not_found (404); a model must read this page. Failed 3 run(s) in a row."
+   "detail": "readable again after 12 failed run(s); 10 dates on the page, no baseline to compare."
   },
   {
    "kind": "dates_changed",
@@ -664,12 +172,26 @@
    ],
    "url": "https://www.daiichisankyo-esr.com/",
    "dates_added": [
-    "2026-12-04"
+    "2026-12-07"
    ],
    "dates_removed": [
-    "2026-12-01"
+    "2026-12-04"
    ],
-   "detail": "+1 / -1 dates since 2026-12-01"
+   "detail": "+1 / -1 dates since 2026-12-04"
+  },
+  {
+   "kind": "rfp_changed",
+   "ids": [
+    "earlier-org-medical-research-grant"
+   ],
+   "url": "https://www.earlier.org/",
+   "lines_added": [
+    "--> Home | Earlier.org | Early Breast Cancer Detection top of page earlier.org Legacy Upside Down Pink Ribbon Meet Shirley Sher"
+   ],
+   "lines_removed": [
+    "Home | Earlier.org | Early Breast Cancer Detection top of page earlier.org Legacy Upside Down Pink Ribbon Meet Shirley Sher"
+   ],
+   "detail": "+1 / -1 RFP-related passages since 2026-12-04"
   },
   {
    "kind": "blocked",
@@ -678,7 +200,7 @@
    ],
    "url": "https://www.grants-contributions.bayer.com/home/investigator-institution-initiated-research/pharmaceuticals-investigator-institution-initiated-research/",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 24 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 25 run(s) in a row."
   },
   {
    "kind": "blocked",
@@ -687,7 +209,7 @@
    ],
    "url": "https://www.komen.org/breast-cancer-research/grants/opportunities/",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 1 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 2 run(s) in a row."
   },
   {
    "kind": "blocked",
@@ -696,55 +218,40 @@
    ],
    "url": "https://www.lillyinvestigatorresearch.com/",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 50 run(s) in a row."
-  },
-  {
-   "kind": "rfp_changed",
-   "ids": [
-    "novartis-investigator-initiated-trials"
-   ],
-   "url": "https://www.novartis.com/healthcare-professionals/investigator-initiated-trials-studies-clinical-and-investigator-initiated-research-non-clinical",
-   "lines_added": [
-    "unology Ianalumab Disease: ITP and B cell mediated diseases Areas of interest by product Proposals related to the combination of Ianalumab and other Thrombopoietin-Rec"
-   ],
-   "lines_removed": [
-    "autoimmune diseases on patients; comorbidities; studies of real-world treatment patterns (incl. e.g. overuse of corticosteroids, delays in systemic therapies i",
-    "ew clinical outcome measures or PROs for clinical trials or real-world practice use across autoimmune diseases Studies employing digital or AI based technologie"
-   ],
-   "detail": "+1 / -2 RFP-related passages since 2026-12-01"
-  },
-  {
-   "kind": "rfp_changed",
-   "ids": [
-    "pcori-advancing-science-engagement-research-funding"
-   ],
-   "url": "https://www.pcori.org/funding-opportunities/announcement/advancing-science-engagement-research-pcori-funding-announcement-cycle-1-2027",
-   "lines_added": [],
-   "lines_removed": [
-    "ic Studies &amp; PCORnet® 2022 Pilot Initiatives for Select Funding Opportunities Allowable and Unallowable Costs PCORI Connect Quick Guide Research Awards Roles: Responsi"
-   ],
-   "detail": "+0 / -1 RFP-related passages since 2026-12-01"
+   "detail": "blocked (403); a model must read this page. Failed 51 run(s) in a row."
   },
   {
    "kind": "blocked",
    "ids": [
-    "pcori-broad-pragmatic-studies-cycle3-2026"
+    "pcori-advancing-science-engagement-research-funding"
    ],
-   "url": "https://www.pcori.org/funding-opportunities/announcement/broad-pragmatic-studies-pcori-funding-announcement-cycle-3-2026",
+   "url": "https://www.pcori.org/funding-opportunities/announcement/advancing-science-engagement-research-pcori-funding-announcement-cycle-1-2027",
    "http": 403,
    "detail": "blocked (403); a model must read this page. Failed 1 run(s) in a row."
   },
   {
-   "kind": "rfp_changed",
+   "kind": "now_readable",
+   "ids": [
+    "pcori-broad-pragmatic-studies-cycle3-2026"
+   ],
+   "url": "https://www.pcori.org/funding-opportunities/announcement/broad-pragmatic-studies-pcori-funding-announcement-cycle-3-2026",
+   "dates": [
+    "2026-08-04",
+    "2026-08-13",
+    "2026-09-09",
+    "2026-10-14",
+    "2027-01-12"
+   ],
+   "detail": "readable again after 1 failed run(s); 5 dates on the page, no baseline to compare."
+  },
+  {
+   "kind": "blocked",
    "ids": [
     "pcori-improving-methods-cycle3-2026"
    ],
    "url": "https://www.pcori.org/funding-opportunities/announcement/improving-methods-conducting-patient-centered-comparative-clinical-effectiveness-research-pcori-funding-announcement-cycle-3-2026",
-   "lines_added": [],
-   "lines_removed": [
-    "ic Studies &amp; PCORnet® 2022 Pilot Initiatives for Select Funding Opportunities Allowable and Unallowable Costs PCORI Connect Quick Guide Research Awards Roles: Responsi"
-   ],
-   "detail": "+0 / -1 RFP-related passages since 2026-12-01"
+   "http": 403,
+   "detail": "blocked (403); a model must read this page. Failed 1 run(s) in a row."
   },
   {
    "kind": "blocked",
@@ -754,7 +261,7 @@
    ],
    "url": "https://www.pfizer.com/about/programs-policies/grants/competitive-grants",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 1 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 2 run(s) in a row."
   },
   {
    "kind": "blocked",
@@ -763,126 +270,38 @@
    ],
    "url": "https://www.pfizer.com/about/programs-policies/grants/investigator-sponsored-research",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 1 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 2 run(s) in a row."
   },
   {
-   "kind": "unreachable",
+   "kind": "now_readable",
    "ids": [
     "zymeworks-investigator-research"
    ],
    "url": "https://www.zymeworks.com/partners/",
-   "http": 0,
-   "detail": "unreachable (0); a model must read this page. Failed 1 run(s) in a row."
+   "dates": [],
+   "detail": "readable again after 1 failed run(s); 0 dates on the page, no baseline to compare."
   },
   {
    "kind": "new_federal_opportunity",
    "ids": [],
-   "url": "https://www.grants.gov/search-results-detail/361606",
-   "opportunity": "PAR-28-032",
+   "url": "https://www.grants.gov/search-results-detail/362108",
+   "opportunity": "PAR-28-010",
    "agency": "HHS-NIH11",
-   "title": "Single Source: Coordinating Center (CC) for the Small Cell Lung Cancer (SCLC) Consortium (U24 Clinical Trial Not Allowed)",
-   "close": "01/25/2027",
+   "title": "Pragmatic Trials Conducted in Health Care and Public Health Settings (UG3/UH3 Clinical Trial Required)",
+   "close": "11/09/2029",
    "status": "posted",
-   "detail": "PAR-28-032 (HHS-NIH11, posted) not previously seen"
+   "detail": "PAR-28-010 (HHS-NIH11, posted) not previously seen"
   },
   {
    "kind": "new_federal_opportunity",
    "ids": [],
-   "url": "https://www.grants.gov/search-results-detail/364339",
-   "opportunity": "RFA-CA-28-010",
+   "url": "https://www.grants.gov/search-results-detail/361522",
+   "opportunity": "PAR-28-087",
    "agency": "HHS-NIH11",
-   "title": "Characterization and Data Analysis Centers for the Clinical Proteomic Tumor Analysis Consortium (U24 Clinical Trial Not Allowed)",
-   "close": "",
-   "status": "forecasted",
-   "detail": "RFA-CA-28-010 (HHS-NIH11, forecasted) not previously seen"
-  },
-  {
-   "kind": "new_federal_opportunity",
-   "ids": [],
-   "url": "https://www.grants.gov/search-results-detail/364338",
-   "opportunity": "RFA-CA-28-009",
-   "agency": "HHS-NIH11",
-   "title": "Translational Centers for the Clinical Proteomic Tumor Analysis Consortium (U01 Clinical Trial Not Allowed)",
-   "close": "",
-   "status": "forecasted",
-   "detail": "RFA-CA-28-009 (HHS-NIH11, forecasted) not previously seen"
-  },
-  {
-   "kind": "new_federal_opportunity",
-   "ids": [],
-   "url": "https://www.grants.gov/search-results-detail/361369",
-   "opportunity": "PAR-28-054",
-   "agency": "HHS-NIH11",
-   "title": "Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Assay Development and Therapeutic Agent Identification (R61/R33 Clinical Trial Not Allowed)",
-   "close": "10/01/2029",
+   "title": "Clinical Trials Conducted within NIH-Funded Clinical Trial Research Networks (UG3/UH3 Clinical Trial Required)",
+   "close": "11/07/2029",
    "status": "posted",
-   "detail": "PAR-28-054 (HHS-NIH11, posted) not previously seen"
-  },
-  {
-   "kind": "new_federal_opportunity",
-   "ids": [],
-   "url": "https://www.grants.gov/search-results-detail/359827",
-   "opportunity": "PAR-28-030",
-   "agency": "HHS-NIH11",
-   "title": "ClinGen Genomic Curation Expert Panels (R24 Clinical Trial Not Allowed)",
-   "close": "05/25/2029",
-   "status": "posted",
-   "detail": "PAR-28-030 (HHS-NIH11, posted) not previously seen"
-  },
-  {
-   "kind": "new_federal_opportunity",
-   "ids": [],
-   "url": "https://www.grants.gov/search-results-detail/361370",
-   "opportunity": "PAR-28-053",
-   "agency": "HHS-NIH11",
-   "title": "Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Therapeutic Agent Characterization and Preclinical Efficacy Studies (R61/R33 Clinical Trial Not Allowed)",
-   "close": "10/01/2029",
-   "status": "posted",
-   "detail": "PAR-28-053 (HHS-NIH11, posted) not previously seen"
-  },
-  {
-   "kind": "new_federal_opportunity",
-   "ids": [],
-   "url": "https://www.grants.gov/search-results-detail/360639",
-   "opportunity": "PA-28-023",
-   "agency": "HHS-NIH11",
-   "title": "Research Council of Finland (RCF) &ndash; National Institutes of Health (NIH) Partnership Program (R01 Clinical Trial Optional)",
-   "close": "03/05/2030",
-   "status": "posted",
-   "detail": "PA-28-023 (HHS-NIH11, posted) not previously seen"
-  },
-  {
-   "kind": "new_federal_opportunity",
-   "ids": [],
-   "url": "https://www.grants.gov/search-results-detail/362576",
-   "opportunity": "PAR-27-039",
-   "agency": "HHS-NIH11",
-   "title": "Small Business Transition Grant for New Entrepreneurs (Parent R43/R44 Clinical Trial Optional)",
-   "close": "09/05/2029",
-   "status": "posted",
-   "detail": "PAR-27-039 (HHS-NIH11, posted) not previously seen"
-  },
-  {
-   "kind": "new_federal_opportunity",
-   "ids": [],
-   "url": "https://www.grants.gov/search-results-detail/362577",
-   "opportunity": "PAR-27-040",
-   "agency": "HHS-NIH11",
-   "title": "Small Business Transition Grant for New Entrepreneurs (Parent R41/R42 Clinical Trial Optional)",
-   "close": "09/05/2029",
-   "status": "posted",
-   "detail": "PAR-27-040 (HHS-NIH11, posted) not previously seen"
-  },
-  {
-   "kind": "new_federal_opportunity",
-   "ids": [],
-   "url": "https://www.grants.gov/search-results-detail/362278",
-   "opportunity": "PAR-28-018",
-   "agency": "HHS-NIH11",
-   "title": "Research Resource for a National Swine Resource and Research Center (U42 Clinical Trial Not Allowed)",
-   "close": "01/25/2028",
-   "status": "posted",
-   "detail": "PAR-28-018 (HHS-NIH11, posted) not previously seen"
+   "detail": "PAR-28-087 (HHS-NIH11, posted) not previously seen"
   }
  ]
 }

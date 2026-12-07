@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04",
+ "generated": "2026-12-07",
  "candidates": [
   {
    "id": "bslmc-macdonald-research-fund",
@@ -14052,7 +14052,7 @@
   },
   {
    "id": "kinder-institute-udp-urban-data-platform-research-access",
-   "decision": "pending",
+   "decision": "promoted",
    "provides": "data",
    "provenance": {
     "lens": "tmc-local",
@@ -14115,11 +14115,12 @@
     "confidence": "verified",
     "evidence": "The research-request page, rendered on 2026-12-04 (site version 0.16.0) with the FAQ expanded, says the following. (1) \"Sensitive datasets are stored on the UDP secure computing environment, also known as VRDE... The form on the following page is used to request access to specific sensitive datasets on VRDE.\" This establishes the mechanism. (2) \"How much does it cost to work on VRDE? We currently do not charge any fee for working on VRDE.\" This establishes that access is free. (3) \"In general you should have an approved IRB protocol or proof that your project is exempt from IRB review. Some datasets also require you to sign a data usage agreement... the UDP Oversight Committee will not approve it until the required documents are provided.\" This establishes the eligibility requirements. (4) \"Some datasets were acquired by Rice University under agreements that restrict the use of those datasets to Rice University affiliates only.\" This establishes the restriction for non-Rice users. (5) \"Can sensitive data be transferred out of VRDE? No.\" and \"Only these reports can be exported out of VRDE, and they should only contain summary level information aggregated...\" These establish the export constraints. (6) \"Does one have to be physically at Rice University to work on VRDE? No.\" This establishes that remote work is possible.",
     "fit": 48
-   }
+   },
+   "promoted_on": "2026-12-07"
   },
   {
    "id": "uthealth-houston-cancer-genomics-center-cgc-core-incentives",
-   "decision": "pending",
+   "decision": "promoted",
    "provides": "data (in-kind genomic, single-cell and spatial sequencing plus bioinformatics; no cash stated)",
    "provenance": {
     "lens": "industry-data",
@@ -14179,11 +14180,12 @@
     "confidence": "projected",
     "evidence": "https://www.uth.edu/cgc/resources/timeline, rendered with all accordions expanded on 2026-12-04: \"2026.3.17 Announcement of CGC Incentive Founding. Please click the link here for details.\" (links to uthealth-cancer-cenomics-core-incentives-rfa-cgc2026.docx), which establishes the 2026 round. \"2025.06.10 Announcement of CGC Incentive Founding.\" (links to ...core-incentives-rfa-cgc-2025-version2.docx). \"2022.02.10 Announcement of CGC Pilot Grant 2022.\" \"2021.05.05 Announcement of CGC Pilot Grant 2021.\" \"2020.04.21 CGC is soliciting 2-page pilot grant proposals for cancer genomics research through the UTHealth CGC facility.\" These entries establish an annual recurrence in spring and early summer, with no call shown for 2023 or 2024. \"2024.09 CPRIT grant renewal (RP240610)\", \"2025.02 Set up 10x Genomics Xenium Analyzer\" and \"2026.3.5 Set up Nanopore PromethION 24\" establish the funding and the platforms.",
     "fit": 58
-   }
+   },
+   "promoted_on": "2026-12-07"
   },
   {
    "id": "nci-translational-centers-clinical-proteomic-tumor-analysis",
-   "decision": "pending",
+   "decision": "promoted",
    "provides": "funding",
    "provenance": {
     "lens": "federal-adjacent",
@@ -14247,7 +14249,8 @@
     "confidence": "projected",
     "evidence": "Grants.gov API record for opportunity 364338 (the same data as the search-results-detail page): \"RFA-CA-28-009\", \"Translational Centers for the Clinical Proteomic Tumor Analysis Consortium (U01 Clinical Trial Not Allowed)\", forecast version 1, postingDate \"Dec 03, 2026\"; estSynopsisPostingDate \"Mar 01, 2027\"; estApplicationResponseDate \"Jun 01, 2027\"; estAwardDate and estProjectStartDate \"Apr 03, 2028\"; fiscalYear 2028; fundingInstruments \"Cooperative Agreement\"; costSharing false. These establish the dates and mechanism. Description: \"conduct research applying proteogenomic approaches to clinical trial specimens and clinical practice settings, with the goal of developing predictive, prognostic, and pharmacodynamic biomarkers\" and \"propose one of three models that: conduct direct proteomic analysis of clinical trial specimens...; integrate proteomic data into molecular tumor board workflows...; or conduct preclinical studies that advance to clinical trial sample analysis\" and \"identify biomarkers that inform therapeutic target abundance, reveal resistance mechanisms, and refine patient stratification beyond genomics\". These establish the scope. Eligibility lists higher-education institutions, nonprofits, for-profits and \"Non-domestic (non-U.S.) Entities (Foreign Institutions)\", with no individual career gate. Contact: cancer.proteomics@mail.nih.gov (DCTD).",
     "fit": 96
-   }
+   },
+   "promoted_on": "2026-12-07"
   },
   {
    "id": "mgh-krantz-rising-star-nomination",
@@ -14376,7 +14379,7 @@
   },
   {
    "id": "nih-network-clinical-trials-ug3-uh3-par-28-087",
-   "decision": "pending",
+   "decision": "promoted",
    "provides": "funding",
    "provenance": {
     "lens": "federal",
@@ -14390,7 +14393,7 @@
     "active": true,
     "eligible_plausible": true,
     "duplicate_of": null,
-    "reason": "Posting confirmed on Grants.gov but not fully verified. The application due-date table was not read: the NIH Guide page is not at the usual pa-files URL and Grants.gov exposes only the 2029-11-07 expiration, which must not be recorded as a deadline. Also unconfirmed is which networks participate and whether the network must endorse the concept before submission, which decides whether this is actionable directly or only through NCTN/NCORP."
+    "reason": "The Grants.gov synopsis was read with the rendered-page tool. The full announcement HTML was downloaded through the Grants.gov API attachment and read. The NIH Guide URL for PAR-28-087 returns 404, presumably because it is not yet mirrored there. The dates, budget language, project-period limits, participating institutes and NCI contact all match the candidate's claims. The candidate's June 3 and October 4, 2027 dates come from the parsed due-date table. In that table the New dates run February 3, June 3 and October 4, 2027, and then February 3, June 7 and October 3, 2028, so the later cycles are not identical to the first year. What cannot be confirmed is whether any NCI-funded network such as NCORP actually participates. The NIH participating-networks page lists no cancer network, and it was last updated in July 2026, before this NOFO was posted. That gap is why the verdict is needs-check rather than eligible. There is no career-stage or tenure-track restriction, and no limited submission. No held record covers this mechanism. PAR-27-125 and PAR-28-010 are separate announcements."
    },
    "record": {
     "id": "nih-network-clinical-trials-ug3-uh3-par-28-087",
@@ -14400,42 +14403,517 @@
     "url": "https://www.grants.gov/search-results-detail/361522",
     "status": "active",
     "first_seen": "2026-12-04",
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-07",
     "retired_on": null,
     "retired_reason": null,
     "category": "government",
     "tier": "program-large",
     "focus": [
-     "clinical-trials",
-     "multicenter",
+     "iit",
+     "clinical",
      "cooperative-group",
-     "trial-conduct"
+     "equity"
     ],
     "breast_specific": false,
-    "er_her2_fit": "medium",
+    "er_her2_fit": "low",
     "award_usd": null,
-    "award_text": "not stated on the Grants.gov synopsis",
-    "duration_years": null,
-    "indirects": null,
+    "award_text": "Budgets not limited but must reflect actual project needs, including all study costs not covered by the Network's infrastructure awards (separate itemized budgets for coordinating centers and sites). UG3 phase up to 2 years; UG3+UH3 combined up to 7 years. Cooperative agreement with milestone-driven UG3-to-UH3 transition.",
+    "duration_years": 7,
+    "indirects": "Standard NIH negotiated F&A rate (no cap stated in the NOFO)",
     "loi_deadline": null,
-    "full_deadline": null,
-    "next_deadline": null,
-    "deadline_status": "upcoming",
-    "cycle": "unknown",
-    "typical_month": "unknown",
+    "full_deadline": "2027-02-03",
+    "next_deadline": "2027-02-03",
+    "deadline_status": "open",
+    "cycle": "semiannual",
+    "typical_month": "February, June, October (new applications; renewal/resubmission one month later)",
     "verdict": "needs-check",
     "flags": [
-     "network-endorsement-likely"
+     "network-must-host-trial",
+     "no-NCI-network-on-participating-list",
+     "new-NOFO-no-award-history",
+     "engage-network-6-9-months-early",
+     "cooperative-agreement",
+     "race-based-selection-prohibited-term",
+     "uncapped-budget"
     ],
     "track_gate": null,
     "career_cap": null,
     "limited_submission": false,
-    "eligibility": "Applicants are encouraged to consult the relevant NIH-funded Clinical Trial Research Network on feasibility before applying; the network's coordinating centre is involved.",
-    "notes": "Supports a clinical trial conducted within an NIH-funded Clinical Trial Research Network. Posted 2026-12-04, expires 2029-11-07. Application due dates not yet read - do not treat the 2029 expiration as a deadline.",
-    "confidence": "unverified",
-    "evidence": "Grants.gov PAR-28-087 (id 361522), posted 2026-12-04: 'supports clinical trials conducted within a Clinical Trial Research Network funded by a participating NIH Institute'; closing 2029-11-07.",
-    "fit": 60.0,
+    "eligibility": "Standard NIH organizational eligibility, including public and private institutions of higher education, with foreign entities allowed. Any individual with the skills, knowledge and resources to carry out the research may serve as PD/PI, and multiple PIs are allowed. Applicants do not have to be members of the network, but the trial must run within a Clinical Trial Research Network funded by a participating NIH Institute, and the application should include documentation of that network's participation. Animal or in vitro work, pathogenesis or target-discovery aims, and trials that do not test a preventive or therapeutic intervention are non-responsive.",
+    "notes": "PAR-28-087 is a new trans-NIH UG3/UH3 cooperative agreement, posted December 4, 2026. It funds investigator-initiated trials, from Phase 1/2 through Phase 3/4 and pragmatic comparative-effectiveness designs, run inside an existing NIH-funded clinical trial network. That network's coordinating center supplies statistics, data management and enrolling sites. NCI, NIMHD and ORWH are listed as participating, and the NCI scientific contact is the DCCPS/DCP clinical trials mailbox. In principle this points to prevention, control or care-delivery trials, which could carry angles 2 and 4. The trap is that NIH's official list of participating networks has no NCI network: no NCORP and no NCTN. Every network listed is for pediatrics, obstetrics, stroke, emergency care, HIV or Alzheimer's. So the candidate's claim that the PI could run a trial through NCORP is unconfirmed. Without a host network the application is non-responsive. Before investing any effort, the PI should email dcpdccpsct@mail.nih.gov and networkclinicaltrials@nih.gov to ask whether any NCI-funded network accepts trials under this NOFO. The NOFO advises engaging the network 6-9 months before submission, so the realistic first target is the October 4, 2027 cycle or later, not February 3, 2027. The NOFO also forbids using race or proxies for race as a selection criterion, so an equity-framed design would need careful wording.",
+    "confidence": "verified",
+    "evidence": "Grants.gov synopsis, opportunity 361522: \"Posted Date: Dec 04, 2026\"; \"Current Closing Date for Applications: Nov 07, 2029\"; \"Applicants are not required to be members of the existing Network infrastructure to apply under this NOFO.\" Full Announcement attachment (PAR-28-087-Full-Announcement.html): the participating organizations include \"National Institute on Minority Health and Health Disparities (NIMHD)\", \"National Cancer Institute (NCI)\" and \"Office of Research on Women's Health (ORWH)\". Open Date \"January 03, 2027\", with the first New due date \"February 03, 2027\" and Renewal/Resubmission \"March 03, 2027\". Expiration Date \"November 08, 2029\". \"Application budgets are not limited but need to reflect the actual needs of the proposed project.\" \"The UG3 period may not exceed 2 years. The maximum project period of both phases may not exceed 7 years.\" NCI contact: \"NCI DCCPS DCP CT Email: dcpdccpsct@mail.nih.gov\". \"Applicants are encouraged to engage the Network early, ideally 6–9 months before submission\". Non-responsive: \"Applications that include animal studies or in vitro research... Applications where the objective is to elucidate the pathogenesis of the disease or identify potential therapeutic targets\". The linked list of Participating NIH-funded Clinical Trial Networks (grants.nih.gov, last updated July 16, 2026) names ATN, ACTC, CPCCRN, Global Network, IMPAACT, MFMU, NRN, PTN, PFDN, SIREN and StrokeNet, and no NCI network.",
+    "fit": 55,
     "program_contact": null
+   },
+   "promoted_on": "2026-12-07"
+  },
+  {
+   "id": "bcm-nancy-chang-ph-d-award-research-excellence",
+   "decision": "pending",
+   "provides": "funding",
+   "provenance": {
+    "lens": "bcm-internal",
+    "found_on": "2026-12-07",
+    "run": "discovery",
+    "finder_summary": "This is a small, unrestricted BCM intramural award for a new and novel project. If the PI is on the tenure track, a pilot in ER+/HER2+ heterogeneity or ctDNA/RWD could use it as a stepping stone alongside the held Junior Faculty Seed Award.",
+    "proven": "Recurring and proven. It was described as the \"12th annual\" award in FY2025 (BCM news, search-indexed), and two FY2027 awards were announced on 07/17/2026 (fetched TCH page)."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "The TCH page loaded and confirms that the program exists and that FY2027 awards were made. However, it is a news item, not the program's primary page, and it has no deadline, amount or eligibility. The old ORIT application page returns 404, and the BCM news item returns 403 even through the headless reader, so the tenure-track gate and the $30K figure come only from search-index snippets. I could not confirm the current amount, the call dates or any rank cap. No held record covers this mechanism. Related records exist, but they are different mechanisms: bcm-awards-hub-infoready is the portal, not this award, and bcm-junior-faculty-seed-award and bcm-debakey-excellence-research-award are separate awards."
+   },
+   "record": {
+    "id": "bcm-nancy-chang-ph-d-award-research-excellence",
+    "sponsor": "BCM",
+    "sponsor_full": "Baylor College of Medicine - Office of Research (Nancy Chang, Ph.D. Award for Research Excellence, endowed by Dr. Nancy Chang)",
+    "program": "Nancy Chang, Ph.D. Award for Research Excellence",
+    "url": "https://www.texaschildrens.org/content/awards-health-briefs/two-cain-labs-investigators-awarded-fy27-nancy-chang-phd-awards-for",
+    "status": "active",
+    "first_seen": "2026-12-07",
+    "last_verified": "2026-12-07",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "institutional",
+    "tier": "early-career",
+    "focus": [
+     "pilot",
+     "translational",
+     "career-development"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": null,
+    "award_text": "Not stated on the fetched page. Search-indexed text of a BCM news item (403 on direct fetch) reports a FY2025 recipient receiving $30,000 for the remainder of fiscal year 2025. Two awards were made for FY2027.",
+    "duration_years": 1,
+    "indirects": "Not stated; intramural award, presumably no indirects",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "not-posted",
+    "cycle": "annual",
+    "typical_month": "Not stated. Awardees announced in July (FY2027 announced 2026-07-17), which suggests a spring call for a July 1 fiscal-year start (inferred).",
+    "verdict": "track-gated",
+    "flags": [
+     "track-gated-tenure-track",
+     "no-public-rfa",
+     "login-gated-awards-hub",
+     "amount-unconfirmed",
+     "eligibility-from-search-index-only",
+     "small-award"
+    ],
+    "track_gate": "requires tenure-track",
+    "career_cap": "Tenure-track, not yet tenured (per indexed text of the retired BCM page)",
+    "limited_submission": false,
+    "eligibility": "Internal Baylor College of Medicine award that recognizes novel and innovative high-impact research of outstanding investigators. Search-indexed text of the former BCM application page (now 404) states candidacy is open to tenure-track investigators who have not yet been granted tenure, with basic, clinical or translational projects eligible. No rank or years-since-appointment cap was found. Recent awardees are junior faculty.",
+    "notes": "The Nancy Chang, Ph.D. Award for Research Excellence is a recurring BCM intramural award, about $30,000 for one fiscal year, given to a few untenured tenure-track investigators for novel, high-impact projects. It is open to any disease area, so an ER+/HER2+ heterogeneity or ctDNA/real-world-data pilot could compete. The main hurdle is the track: per the indexed text of the retired BCM page, only tenure-track faculty who are not yet tenured qualify, so the PI must first confirm the appointment track. A second hurdle is that the recent winners are basic-science junior faculty. A clinician on year 7+ will need preliminary data and a clearly novel hypothesis to stand out. No RFA, deadline or amount is public. The call appears to run through the login-gated BCM Awards Hub, so the PI should check the Hub in early spring and email awards@bcm.edu to confirm eligibility and timing.",
+    "confidence": "projected",
+    "evidence": "From the TCH page (fetched 2026-12-07), dated 07/17/2026: \"Two Cain Laboratories faculty members have been selected to receive FY2027 Nancy Chang, Ph.D. Awards for Research Excellence through Baylor College of Medicine.\" This shows the award is active and annual. It also says \"These awards recognize novel and innovative high-impact research of outstanding investigators\", which is the purpose. From search-indexed text only (the BCM pages return 404 or 403): \"Candidacy for the Chang Award is open to tenure-track (not tenured) investigators at Baylor College of Medicine\" is the track gate, and \"12th annual award with financial support of $30,000 for the remainder of fiscal year 2025\" gives the amount.",
+    "fit": 48
+   }
+  },
+  {
+   "id": "acs-extramural-discovery-science-accelerator-award",
+   "decision": "pending",
+   "provides": "funding",
+   "provenance": {
+    "lens": "national-quiet",
+    "found_on": "2026-12-07",
+    "run": "discovery",
+    "finder_summary": "A small, rolling, non-career-capped ACS mechanism that could fund the de-risking or commercialization step of an existing computational tool, ctDNA/MRD assay or biomarker from the PI's real-world-data and translational work. Only fits if a project is already underway.",
+    "proven": "Not independently confirmed. ACS's Spring 2026 new-grants list appears to have an \"Accelerator Awards\" heading (an MD Anderson entry was seen in a search snippet), but the PDF could not be read to confirm. ACS EDS is an established program, and the award has published policies (eds-accelerator-award-policies.pdf)."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "The primary RFA page was rendered in headless Chromium and confirms every claimed field: rolling intake with June 1 and December review cutoffs, $75K total costs for one year with no indirects, any career stage, no ACS-grantee requirement, and commercialization of ongoing projects only. No specific dated deadline exists, so next_deadline is null and status is rolling. The policies PDF linked from the page (eds-accelerator-award-policies.pdf) returned HTTP 406 to both curl and the renderer, so the fine print is unconfirmed, including citizenship, per-institution limits and any clinical-effort language. The Spring 2026 Accelerator awardee listing was not checked either. No held record matches. acs-mission-boost-grant is a separate ACS commercialization-adjacent mechanism, not the same one. Fit is moderate: eligibility is strong and the award is rolling, but the award is small, not breast-specific, and requires an existing commercializable asset."
+   },
+   "record": {
+    "id": "acs-extramural-discovery-science-accelerator-award",
+    "sponsor": "ACS",
+    "sponsor_full": "American Cancer Society, Extramural Discovery Science",
+    "program": "Extramural Discovery Science (EDS) Accelerator Award",
+    "url": "https://www.cancer.org/research/we-fund-cancer-research/apply-research-grant/grant-types/extramural-discovery-science-accelerator-award.html",
+    "status": "active",
+    "first_seen": "2026-12-07",
+    "last_verified": "2026-12-07",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "foundation",
+    "tier": "early-career",
+    "focus": [
+     "translational",
+     "computational",
+     "pilot"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": 75000,
+    "award_text": "Up to $75,000 total costs for a one-year term; no indirect costs.",
+    "duration_years": 1,
+    "indirects": "Not allowed; $75,000 is total costs",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "rolling",
+    "cycle": "rolling",
+    "typical_month": "Rolling; June 1 cutoff for July review (October start), later submissions reviewed in December (April start)",
+    "verdict": "eligible",
+    "flags": [
+     "commercialization-only",
+     "ongoing-project-required",
+     "no-indirects",
+     "small-award",
+     "policies-pdf-unreadable",
+     "not-breast-specific"
+    ],
+    "track_gate": null,
+    "career_cap": null,
+    "limited_submission": false,
+    "eligibility": "The applicant must be an independent investigator with a full-time faculty appointment (or equivalent) at an eligible US institution, at any career stage, and must be motivated to commercialize the technology. Since 2025, ACS no longer requires applicants to be current or former ACS grantees or fellows. The award funds key de-risking or validation experiments for an ongoing cancer research project with a licensing plan; it does not fund new projects or new directions. The RFA page states no degree, track or clinical-effort restriction.",
+    "notes": "The ACS EDS Accelerator Award gives up to $75,000 in total costs, with no indirects, for one year. It pays for the key experiments that de-risk an ongoing cancer technology on its way to licensing, either to an established company or to a start-up. Applications are rolling. Submissions through June 1 are reviewed in July and start in October, and later ones are reviewed in December and start the following April. Since 2025 there is no prior-ACS-grantee requirement and no career-stage cap, so the PI qualifies as a full-time independent faculty investigator whatever the track. It fits only if the PI already has a technology with a clear commercial path, such as a validated EHR/real-world-data tool, a ctDNA/MRD or HER2-heterogeneity biomarker assay tested on patient samples against outcomes, or a care-delivery technology. The trap is pitching a new research direction or hypothesis-driven science, which the RFA explicitly excludes. Reviewers expect a licensing plan. As a next step, the PI should talk to the BCM technology transfer office (and possibly TMCi) about a disclosable asset before starting the 60-day ProposalCentral window, and confirm the details in the policies PDF.",
+    "confidence": "verified",
+    "evidence": "From the live RFA page (read 2026-12-07): \"The intent of the Extramural Discovery Science (EDS) Accelerator Award is to support the commercialization of an ongoing cancer research project and to validate and de-risk technologies.\" / \"This mechanism is not designed to initiate new projects or develop new directions for an ongoing project.\" (scope) / \"We no longer require applicants to be current or former ACS grantees or fellows. Starting in 2025, applicants must: Be an independent investigator with a full-time faculty appointment (or equivalent), at an eligible US institution. Applicants may be at any career stage.\" (eligibility) / \"Budgets can be up to $75,000 total costs for a one-year term. Indirect costs are not allowed.\" (award) / \"Applications will be accepted on a rolling basis during the year (i.e., no set deadline).\" \"Applications submitted through June 1, will be reviewed in July. Applications submitted after June 1, will be reviewed in December.\" \"Grants start in either October (July review) or the following April (December review).\" \"Applicants will have 60 days from starting the application to submit it in ProposalCentral.\" (timing)",
+    "fit": 62
+   }
+  },
+  {
+   "id": "veradigm-university-data-grant-program",
+   "decision": "pending",
+   "provides": "data",
+   "provenance": {
+    "lens": "industry-data",
+    "found_on": "2026-12-07",
+    "run": "discovery",
+    "finder_summary": "This is a low-friction, no-cost EHR real-world-data source for the PI's computational/EHR angle (1). It suits endocrine-therapy adherence, comorbidity, and equity analyses that complement the TriNetX and Epic Cosmos work, though its ambulatory EHR base likely has thin oncology-specific detail.",
+    "proven": "Not established. I found no published list of grantees and no paper crediting the program. Veradigm's own Network EHR studies (ISPOR 2025) are internal, not grant-funded. Treat this as an operating intake form with unverified award history."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "The page loaded live with curl on 2026-12-07, and its text matches the candidate's claims. It states no deadlines, cash amount, data scope, or duration, so the record is rolling with an in-kind award only. The page itself does not confirm the \"150M+ records, Q3 2020 to Q2 2025\" scope; that comes from a separate vendor page I did not fetch. The grant criteria are unpublished, and I could not confirm any past awardees. Searches of grants.json for veradigm, allscripts, and \"data grant\" found no matching held record. There is no track gate or clinical-duty restriction."
+   },
+   "record": {
+    "id": "veradigm-university-data-grant-program",
+    "sponsor": "Veradigm",
+    "sponsor_full": "Veradigm LLC (formerly Allscripts; Veradigm Network EHR)",
+    "program": "Veradigm University Data Grant Program (no-cost real-world EHR data access for academic researchers)",
+    "url": "https://learn.veradigm.com/university-data-grant",
+    "status": "active",
+    "first_seen": "2026-12-07",
+    "last_verified": "2026-12-07",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "organization",
+    "tier": "early-career",
+    "focus": [
+     "computational",
+     "equity"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": null,
+    "award_text": "In-kind access to Veradigm real-world data (RWD) only. The page states no cash award, data volume, or duration.",
+    "duration_years": null,
+    "indirects": "Not applicable (in-kind data, no funds)",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "rolling",
+    "cycle": "rolling",
+    "typical_month": "rolling (web-form intake, no stated cycle)",
+    "verdict": "eligible",
+    "flags": [
+     "in-kind-data-only",
+     "no-cash",
+     "criteria-unpublished",
+     "sponsor-discretion",
+     "data-use-agreement-required",
+     "ambulatory-ehr-thin-oncology-detail",
+     "no-grantee-track-record-found"
+    ],
+    "track_gate": null,
+    "career_cap": null,
+    "limited_submission": false,
+    "eligibility": "Open to non-profit research centers and academic institutions, and to university researchers and students. Veradigm describes it as \"exclusively available to non-profit university researchers and students who meet our grant criteria\", but the criteria are not published. Veradigm may approve or deny any application. Approved applicants sign an agreement that limits the data to research use before access is granted.",
+    "notes": "Veradigm's University Data Grant Program gives non-profit academic researchers no-cost access to Veradigm real-world data, mainly its Network EHR, through a rolling web-form application. The PI is an academic researcher at a non-profit (BCM), so the PI qualifies, and the program fits the computational/EHR angle. Plausible uses include endocrine-therapy adherence, comorbidity burden, and equity analyses that complement TriNetX or Epic Cosmos work. The trap is that the program provides data only, with no money. The EHR base is largely ambulatory, so ER/HER2 status, staging, ctDNA, and line-of-therapy detail may be sparse or need NLP. Before planning ER+/HER2+ questions around this source, the PI should ask Veradigm for a data dictionary and cohort counts for breast cancer with receptor status. Selection criteria are unpublished and no grantee track record was found, so it is best used as a low-effort supplementary data source alongside a funded proposal. Next step: submit the form with a focused question, and confirm that BCM's institutional data use agreement and IRB route can accept Veradigm's terms.",
+    "confidence": "verified",
+    "evidence": "Primary page (fetched 2026-12-07): \"Veradigm's University Data Grant Program provides a unique opportunity for non-profit research centers and academic institutions to access valuable data resources\" (in-kind data, academic eligibility). \"Who Can Apply? ... Non-profit research centers and academic institutions; University researchers and students\" (eligibility). \"Complete the form below... our team will carefully evaluate your application and inform you of our decision. Please note that Veradigm reserves the right to approve or deny any application\" (rolling form, sponsor discretion). \"If your application is approved, we will provide you with an agreement to sign before data access is granted... restrictions to ensure that the data is used strictly for research purposes\" (DUA). \"This initiative is exclusively available to non-profit university researchers and students who meet our grant criteria.\"",
+    "fit": 55
+   }
+  },
+  {
+   "id": "lilly-research-award-program-pre-competitive-collaborative",
+   "decision": "pending",
+   "provides": "funding",
+   "provenance": {
+    "lens": "industry-data",
+    "found_on": "2026-12-07",
+    "run": "discovery",
+    "finder_summary": "This route is separate from Lilly IIR (held) and funds biomarker or target validation and model work rather than trials. It fits the PI's translational endocrine-resistance and triple-positive biomarker angle (3) around Lilly's imlunestrant and abemaciclib, provided a Lilly scientist agrees to sponsor the proposal.",
+    "proven": "Not confirmed. The program is long-standing and described on Lilly's site, but I found no public awardee list. One search result was actually a postdoctoral Lilly Innovation Fellowship page, not LRAP."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "The primary page is live and matches the finder's summary. Lilly cannot be proven to fund this year, but the page presents LRAP as a current, ongoing program, which supports active=true. The page gives no award amount, duration, indirect-cost policy, cycle dates or frequency, so those fields are null or unknown. Nothing on the page restricts eligibility by rank, track or clinical duties, so the PI could plausibly be the external investigator. The verdict is needs-check because everything depends on securing an internal Lilly sponsor and on whether a clinician-led biomarker project fits the program's preclinical emphasis. The only held Lilly record is lilly-investigator-initiated-research, a different mechanism, so this is not a duplicate. No public awardee list was found to show that oncology or clinical investigators have received LRAP funding."
+   },
+   "record": {
+    "id": "lilly-research-award-program-pre-competitive-collaborative",
+    "sponsor": "Lilly",
+    "sponsor_full": "Eli Lilly and Company",
+    "program": "Lilly Research Award Program (LRAP): pre-competitive collaborative research funding sponsored by a Lilly scientist",
+    "url": "https://www.lilly.com/science/partners/research-award-program",
+    "status": "active",
+    "first_seen": "2026-12-07",
+    "last_verified": "2026-12-07",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "trial-funding",
+    "tier": "mid-size",
+    "focus": [
+     "translational",
+     "basic",
+     "pilot"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "medium",
+    "award_usd": null,
+    "award_text": "No amount stated on the page; funds collaborative basic and applied research projects selected by a Lilly scientist panel.",
+    "duration_years": null,
+    "indirects": "Not stated",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "not-posted",
+    "cycle": "unknown",
+    "typical_month": "Not stated; the page refers to application cycles without dates (internal cycles run by the Lilly sponsor)",
+    "verdict": "needs-check",
+    "flags": [
+     "sponsor-initiated-only",
+     "requires-internal-lilly-scientist-sponsor",
+     "no-amount-stated",
+     "no-dates-stated",
+     "preclinical-emphasis",
+     "not-disease-specific",
+     "industry-funding-coi-review"
+    ],
+    "track_gate": null,
+    "career_cap": null,
+    "limited_submission": false,
+    "eligibility": "External researchers worldwide may take part, but only as partners on proposals that Lilly scientists initiate. A Lilly scientist sponsors the proposal and prepares it jointly with the external investigator, following Lilly's guidelines. The page states no degree, rank, career-stage, track or clinical-duty restriction. A panel of Lilly scientists reviews proposals for novelty and impact, the external investigator's expertise, and feasibility.",
+    "notes": "LRAP is Lilly's pre-competitive collaborative research funding route. External investigators reach it only by partnering on a proposal that a Lilly scientist initiates and sponsors, and the results can be published jointly. It is a separate mechanism from the held Lilly investigator-initiated research record. LRAP funds model, method, target-validation and biomarker work, not clinical trials. The relevant overlap is the PI's angle (3): endocrine-resistance and ER+/HER2+ biomarker validation tied to Lilly's oral SERD imlunestrant or abemaciclib, perhaps using ctDNA or real-world data assets. The trap is that the PI cannot apply directly. Without an internal Lilly scientist willing to champion the project there is no application, and the program's preclinical emphasis may suit a lab-based collaborator better than a clinician without a PhD. No award size or cycle dates are public, so the PI should use existing Lilly medical-science-liaison or research contacts to find a discovery or translational scientist in oncology. The PI should first email LRAP@lilly.com to ask about cycle timing, typical budget, and whether clinical-sample biomarker work qualifies.",
+    "confidence": "verified",
+    "evidence": "The page was read on 2026-12-07 through a headless-browser render (plain curl returned a Cloudflare challenge). Quotes: \"The Lilly Research Award Program (LRAP) provides Lilly scientists who are working on basic and applied research projects with an avenue to partner with global external researchers\" (establishes the mechanism and its worldwide external scope). \"may include development of new models, methods, or techniques, validation of disease targets and/or biomarkers, or approaches to improve existing preclinical models\" (establishes the funded scope). \"Research proposals must be initiated by Lilly scientists and then prepared jointly by the Lilly scientist sponsoring the project and an external investigator\" (establishes the sponsor gate). \"Novelty... Expertise of the external investigator... Feasibility\" (establishes the review criteria). \"approximately 45 days from the close of each application cycle\" (establishes that cycles exist, with no dates given). \"Email LRAP@lilly.com\" (establishes the contact).",
+    "fit": 52
+   }
+  },
+  {
+   "id": "nrg-oncology-ancillary-projects-data-sharing-application",
+   "decision": "pending",
+   "provides": "data",
+   "provenance": {
+    "lens": "consortia",
+    "found_on": "2026-12-07",
+    "run": "discovery",
+    "finder_summary": "This gives the PI's computational and biomarker work (angles 1 and 3) a direct route into curated, outcome-annotated datasets from NSABP HER2+ and HR+ trials. Recent approvals include a July 2025 NRG-NSABP B-47 project, \"Prediction of benefit from targeted HER2 therapy in breast cancer by deep...\" (title truncated in the PDF), and B-40 projects. These datasets suit HER2-heterogeneity, triple-positive and endocrine-resistance analyses. NRG analyzes them in-house, so the PI does not need a dbGaP download.",
+    "proven": "The posted AP Committee Decisions log (PDF dated Jul 2026, uploaded Nov 2026, https://www.nrgoncology.org/wp-content/uploads/2026/11/AP-Committee-Decisions-v-7-Jul-2026.pdf) lists many approved breast projects. Examples: NRG-NSABP B-40 (Feb 2024; Jul 2026, special histologic subtypes), NRG-NSABP B-39/RTOG 0413 (Nov 2024), NRG-NSABP B-47 (Jul 2025, deep-learning prediction of HER2-targeted therapy benefit), and B-30/B-31/B-34/B-38 (Jul 2021)."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "I fetched the live program page, the policy PDF (v3, 2026-07-09) and the AP Committee Decisions PDF directly with curl, and all the claims check out. The next deadline after today (2026-12-07) is 2027-01-01. The table's printed \"November 2026\" decision date for the July 1, 2027 cycle and the truncated \"October 1, 202\" are typos on the page. There is no held duplicate: the existing NRG records cover the concept submission, the early career fellowship, the Health Care Access fellowship and the NCORP pilot grant, all of which are different mechanisms. I could not confirm BCM's NRG membership status or a typical SDMC fee amount. It is not breast-specific because it covers all NRG disease sites, but the breast datasets make it highly relevant."
+   },
+   "record": {
+    "id": "nrg-oncology-ancillary-projects-data-sharing-application",
+    "sponsor": "NRG Oncology",
+    "sponsor_full": "NRG Oncology (NCTN group, legacy NSABP/RTOG/GOG); Ancillary Projects Committee",
+    "program": "NRG Oncology Ancillary Projects / Data Sharing Application (secondary analyses of NRG and legacy NSABP trial data)",
+    "url": "https://www.nrgoncology.org/ancillary-projects-and-data-sharing-application/",
+    "status": "active",
+    "first_seen": "2026-12-07",
+    "last_verified": "2026-12-07",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "organization",
+    "tier": "mid-size",
+    "focus": [
+     "computational",
+     "translational",
+     "cooperative-group"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "high",
+    "award_usd": null,
+    "award_text": "No funding. Approved projects get access to NRG and legacy NSABP/RTOG/GOG trial data, with dataset assembly and analysis by the NRG SDMC. The applicant pays SDMC costs under a budget the Committee sets after approval. Fee waivers are possible for NCORP pilot awardees, NRG early career mentored fellows and NRG Health Care Access Fellows.",
+    "duration_years": null,
+    "indirects": "Not applicable. This is a data-access mechanism, and the investigator pays NRG/SDMC for the work.",
+    "loi_deadline": null,
+    "full_deadline": "2027-01-01",
+    "next_deadline": "2027-01-01",
+    "deadline_status": "open",
+    "cycle": "quarterly (Jan 1, Apr 1, Jul 1, Oct 1)",
+    "typical_month": "January, April, July, October (1st of month)",
+    "verdict": "eligible",
+    "flags": [
+     "no-funding-data-access-only",
+     "applicant-pays-SDMC-costs",
+     "requires-NRG-membership-or-member-sponsor",
+     "one-active-project-per-PI",
+     "biospecimens-excluded-separate-NCI-route",
+     "page-typo-in-review-cycle-table"
+    ],
+    "track_gate": null,
+    "career_cap": null,
+    "limited_submission": false,
+    "eligibility": "NRG Oncology members, and qualified nonmembers with an NRG member sponsor, can apply. The sponsor can serve as co-PI, co-investigator or statistician. Projects generally start only after the primary endpoint, and any requested secondary endpoints, have been published. Exceptions for slow-maturing breast trials need DMC and NCI approval. A PI with an approved project cannot submit another until its findings have been presented at a major meeting or submitted for publication. The policy sets no career-stage, degree, track or clinical-duty limits.",
+    "notes": "The NRG Oncology Ancillary Projects / Data Sharing route is a quarterly-reviewed way into outcome-annotated data from NRG and legacy NSABP trials. The breast trials include B-31 and B-47 (HER2), B-40 (neoadjuvant) and B-39. It fits the PI's computational/real-world-data angle and the HER2-heterogeneity and triple-positive biomarker angle very closely. Already-digitized H&E slides can be requested here, and a July 2025 B-47 deep-learning HER2-benefit project has already been approved. The trap is cost: this is not a grant. The work is not covered by NRG's NCI funding, and after approval the PI must accept and pay an SDMC budget. It needs to be paired with a funding source such as a Komen, ASCO, CPRIT or institutional award, unless the PI first becomes an NRG early career mentored fellow, which can waive the fee. Biospecimen analysis and new slide digitization go through the separate NCI-approved Biospecimen Access route. The PI should check the posted AP Committee Decisions log for duplicate projects, confirm that BCM holds NRG membership or line up a member sponsor, and talk with the NRG breast statistician before writing. The next deadline is 2027-01-01, with Committee review in April 2027.",
+    "confidence": "verified",
+    "evidence": "Program page: \"Investigators who wish to use data from one or more NRG Oncology studies must submit the Ancillary Projects Application Form. Projects are reviewed by the Ancillary Projects Committee on a quarterly basis.\" The review cycle table lists \"October 1, 2026 / January 2027 / February 2027; January 1, 2027 / April 2027 / May 2027; April 1 2027 / July 2027 / August 2027; July 1, 2027 / October 2027 / November 2026 [sic]\". Policy v3 (July 9, 2026): \"NRG members, as well as qualified non-members with a member sponsor, are encouraged to apply\"; \"is not funded under NRG Oncology's NCI grants. It is expected that investigators requesting approval of an Ancillary Project will provide a source of funding and/or resources\"; \"Exceptions to the funding requirement may be granted for NCORP pilot project awardees, NRG early career mentored fellows, and for NRG Health Care Access Fellows\"; \"Proposals to use scans of already digitized pathology slides are to be submitted as an Ancillary Project request\"; \"Principal Investigators with an approved Ancillary Project may not submit another Ancillary Project application until the findings ... have been presented\". The decisions log PDF lists NRG-NSABP B-47, Jul 2025: \"Prediction of benefit from targeted HER2 therapy in breast cancer by deep learning analysis of H&E-stained whole slide images\" (labelled \"Brain\" in the disease column, likely a PDF error), plus B-40 projects from Feb 2024 and Jul 2026.",
+    "fit": 88
+   }
+  },
+  {
+   "id": "asci-young-physician-scientist-award-2028-cycle",
+   "decision": "pending",
+   "provides": "recognition + small honorarium + career programming (not research funding)",
+   "provenance": {
+    "lens": "physician-scientist",
+    "found_on": "2026-12-07",
+    "run": "discovery",
+    "finder_summary": "This is a national physician-scientist recognition that fits an MD-only clinician-investigator. For the PI it is realistic only if they hold a current K-level or foundation career development award and can justify going past the 5-year preference. It is worth noting because the sister Genentech/ASCI Early-Career Impact Award is closed to the PI (it requires the first 3 years of appointment and more than 75% research time).",
+    "proven": "Annual cohorts: for example, Duke announced three 2026 ASCI awardees ('Three Early Career Medicine Physician-Scientists Win 2026 ASCI Awards'), and Duke also reported 2025 YPSA recipients (Drs. Lorsch and Zhou)."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": false,
+    "duplicate_of": null,
+    "reason": "Shares its URL with candidate(s) asci-young-physician-scientist-award-2 under a different program name; step 3 checks it is a distinct call before promoting. The page fetched and confirms the 2027 cycle details, which match the finder's claims. The 2027 window closed on 2026-10-19, and no 2028 dates are posted, so deadline_status is not-posted and the typical month is inferred from this cycle. The claim that the nominator does not have to be at the nominee's institution was not checked on the page. eligible_plausible is set to false because there is no evidence the PI holds a current career development award, and the PI is past the preferred 5-year window. If a current CDA is confirmed, the PI could become eligible. There is no matching held record in grants.json (no ASCI entries)."
+   },
+   "record": {
+    "id": "asci-young-physician-scientist-award-2028-cycle",
+    "sponsor": "ASCI",
+    "sponsor_full": "American Society for Clinical Investigation",
+    "program": "Young Physician-Scientist Award (YPSA), 2028 cycle (2027 window closed)",
+    "url": "https://beta.the-asci.org/?p=9975",
+    "status": "active",
+    "first_seen": "2026-12-07",
+    "last_verified": "2026-12-07",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "organization",
+    "tier": "early-career",
+    "focus": [
+     "career-development"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": 750,
+    "award_text": "$750 honorarium; 2 years of early-career programming (leadership development workshops, networking, topical panels with ASCI members); complimentary registration for one AAP/ASCI/APSA Joint Meeting during the 2-year period (discount on an additional meeting if applicable). Recognition, not research funding.",
+    "duration_years": 2,
+    "indirects": "Not applicable (honorarium, no research funds)",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "not-posted",
+    "cycle": "annual",
+    "typical_month": "Nominations open late August, close mid to late October (2027 cycle: posted 2026-08-25, closed 2026-10-19 after extension)",
+    "verdict": "needs-check",
+    "flags": [
+     "recognition-not-funding",
+     "requires-current-career-development-award",
+     "soft-5yr-cap-exceeded",
+     "requires-ASCI-member-nominator",
+     "2028-window-not-posted"
+    ],
+    "track_gate": null,
+    "career_cap": "Preferably within 5 years of first faculty appointment (soft cap; extenuating circumstances may be noted)",
+    "limited_submission": false,
+    "eligibility": "The nominee must hold an MD, MD/PhD or equivalent degree and must be nominated by an ASCI member. The first faculty or institutional appointment should preferably be within the past 5 years; nominees outside that window may note extenuating circumstances. The nominee must hold a current NIH (or comparable), foundation or society-sponsored career development award. The nominee must not yet hold current R01 or equivalent independent funding, although a favorable score, DP5 or R56 is allowed.",
+    "notes": "The ASCI Young Physician-Scientist Award is a national recognition for early-career MD clinician-investigators. It pays a $750 honorarium and provides two years of leadership and networking programming, but no research money. It matters to the PI only as a CV credential, and only if the PI currently holds a K-level, foundation or society career development award (for example ASCO, Komen or BCRF career awards). Being 7+ years past first appointment puts the PI outside the preferred 5-year window, so a nomination would need to explain extenuating circumstances. The trap is spending effort on it without a current career development award, which is a hard requirement, or after the PI already holds R01-equivalent funding. Next step: confirm the PI's current CDA status. If one is held, line up an ASCI-member nominator before the expected late-August 2027 opening of the 2028 cycle.",
+    "confidence": "verified",
+    "evidence": "From the page fetched 2026-12-07 (posted 2026-08-25): nominations \"are open through October 19, 2026 (deadline extended)\". Benefits are \"a $750 honorarium\" plus 2 years of early-career programming and complimentary registration for one AAP/ASCI/APSA Joint Meeting. YPSA eligibility: \"MD, MD/PhD, or equivalent degree\"; first faculty appointment \"preferably\" within the past 5 years, with extenuating circumstances allowed; a \"current NIH / comparable, foundation, or society-sponsored career development award\"; \"does not yet have current NIH R01 / equivalent independent project funding\" (a favorable score, DP5 or R56 is allowed); \"must be nominated by an ASCI member\". The page does not mention a 2028 cycle.",
+    "fit": 25
+   }
+  },
+  {
+   "id": "nih-early-stage-investigator-visionary-award-par-28-066",
+   "decision": "pending",
+   "provides": "funding",
+   "provenance": {
+    "lens": "federal-adjacent",
+    "found_on": "2026-12-07",
+    "run": "discovery",
+    "finder_summary": "If the PI still has ESI status, this gives $300K direct costs a year for 5 years for a high-risk, non-trial cancer health-equity project through NIMHD, for example real-world-data or ctDNA analyses of disparities in ER+/HER2+ outcomes. It sits where angles 1 and 4 meet, and the ESI window is likely closing around 2027.",
+    "proven": "This is a new NOFO (posted Dec 3, 2026) under activity code DP2, the code that funds the NIH Director's New Innovator awards, which have made awards every year. This institute-funded ESI version has no awardee list yet."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": false,
+    "duplicate_of": null,
+    "reason": "The grants.gov page rendered and its synopsis was confirmed. The NIH Guide URL (grants.nih.gov/grants/guide/pa-files/PAR-28-066.html) returned 404, so the full announcement was read from the grants.gov synopsis attachment (id 355778). The finder's dates, budget and single-PI rule are correct. The finder left out the decisive restriction: \"newly independent\" means within the first one year of a tenure-track or equivalent faculty position at submission. A PI who has been on the faculty since 2020 or earlier fails it regardless of ESI status, so the verdict is ruled out. The cap is written as \"tenure-track faculty position or equivalent\", so track_gate is recorded as requiring tenure-track, but it makes no difference here because the time window fails. The held record nih-new-innovator-dp2-rfa-rm-28-002 is a different mechanism (Common Fund RFA, $475K, open to ESIs in any independent position), so this is not a duplicate. The cycle is listed as semiannual for schema purposes, but the due dates actually come three times a year (Jan/May/Sep). Not confirmed: whether NIMHD has specific scientific priorities for this NOFO, since the announcement gives only NEI mission text in the goals section."
+   },
+   "record": {
+    "id": "nih-early-stage-investigator-visionary-award-par-28-066",
+    "sponsor": "NIH (NIMHD participating)",
+    "sponsor_full": "National Institutes of Health, with NEI, NIA, NIAID, NIMHD and Fogarty International Center participating",
+    "program": "Early-Stage Investigator Visionary Award (DP2 Clinical Trial Not Allowed) - PAR-28-066",
+    "url": "https://www.grants.gov/search-results-detail/360646",
+    "status": "active",
+    "first_seen": "2026-12-07",
+    "last_verified": "2026-12-07",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "government",
+    "tier": "mid-size",
+    "focus": [
+     "equity",
+     "computational",
+     "career-development"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": 300000,
+    "award_text": "Application budgets limited to $300K direct costs per year (not including consortium F&A); maximum project period 5 years. Grants.gov lists award ceiling $300,000 and 4 expected awards.",
+    "duration_years": 5,
+    "indirects": "Standard NIH negotiated F&A on top of the $300K direct-cost cap (cap excludes consortium F&A).",
+    "loi_deadline": null,
+    "full_deadline": "2027-01-25",
+    "next_deadline": "2027-01-25",
+    "deadline_status": "open",
+    "cycle": "semiannual",
+    "typical_month": "January, May, September (NIH standard dates on the 25th), through January 25, 2030",
+    "verdict": "ruled-out",
+    "flags": [
+     "career-stage-exceeded",
+     "first-year-faculty-only",
+     "ESI-required",
+     "no-NCI-participation",
+     "clinical-trial-not-allowed",
+     "single-PI-only",
+     "new-NOFO-no-awardee-history"
+    ],
+    "track_gate": "requires tenure-track",
+    "career_cap": "Newly independent = within the first one year of a tenure-track (or equivalent) faculty position at submission; plus NIH ESI status required",
+    "limited_submission": false,
+    "eligibility": "Single PD/PI only; multiple PD/PIs are not allowed. The PD/PI must be a postdoctoral, non-independent, or newly independent investigator, defined as within the first one year of a tenure-track faculty position or equivalent at a U.S. institution at the time of submission, and must also hold NIH Early Stage Investigator status. Recipients must commit at least three person-months (25%) of research effort per year and may not hold concurrent or subsequent career development awards (K, R00). Clinical trials are not allowed.",
+    "notes": "PAR-28-066 is a new institute-funded DP2, separate from the Common Fund New Innovator Award. It was posted December 3, 2026 by NEI, NIA, NIAID, NIMHD and Fogarty, and NCI does not take part. It pays up to $300K direct costs a year for up to 5 years for high-risk, non-trial projects by single PIs who are postdoctoral fellows or newly independent Early Stage Investigators. On the surface it fits the PI's real-world-data and health-equity angles through NIMHD. The trap is the definition of \"newly independent\". The full announcement limits it to the first one year of a tenure-track or equivalent faculty position at the time of submission. The PI has been on the faculty since 2020 or earlier, so the PI is ineligible whatever their ESI status or track. ESI status alone does not qualify an applicant. The PI should not pursue this award. If ESI status still holds, the PI should put that effort into mechanisms that allow established faculty, such as the Common Fund New Innovator DP2 (held separately) or an NCI or NIMHD R01 with ESI payline benefits. The NOFO is not worth tracking for the PI except as a possible referral for junior colleagues or postdocs.",
+    "confidence": "verified",
+    "evidence": "Grants.gov synopsis (opportunity 360646, read 2026-12-07): 'Posted Date: Dec 03, 2026'; 'Current Closing Date for Applications: Jan 25, 2030'; 'Award Ceiling: $300,000'; 'Expected Number of Awards: 4'; package opening date 2026-12-25. Full announcement attachment (PAR-28-066-Full-Announcement.html): 'Open Date (Earliest Submission Date) December 25, 2026'; due dates 'January 25, 2027 *', 'May 25, 2027 *', 'September 25, 2027 *' ... through 'January 25, 2030'; 'Expiration Date January 26, 2030'; 'Application budgets are limited to $300K direct costs per year, not including consortium F&A costs'; 'The maximum project period allowed is 5 years'; 'Clinical Trial? Not Allowed'; 'Multiple PD(s)/PI(s) are NOT allowed. The PD/PI of the application must be a postdoctoral, non-independent, or newly independent investigator (defined as within the first one year of a tenure-track faculty position or equivalent at a U.S. based institution at the time of application submission) who also has Early Stage Investigator status' (this is the clause that rules the PI out); 'Recipients are required to commit at least three person-months (25%) of their research effort each year'; 'Early Stage Investigator Visionary Award Recipients are not eligible for concurrent or subsequent Research Career Development Awards'. Participating ICs listed: NEI, NIA, NIAID, NIMHD, FIC (no NCI).",
+    "fit": 12
    }
   }
  ]

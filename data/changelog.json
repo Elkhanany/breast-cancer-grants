@@ -1,6 +1,29 @@
 {
  "entries": [
   {
+   "date": "2026-12-07",
+   "kind": "update",
+   "summary": "111 records re-verified; PAR-28-010 posted with NCI participating (due 2027-02-09), CPRIT recruitment awards confirmed open to 2027-06-21, 4 candidates promoted and 7 new candidates surfaced.",
+   "added": 4,
+   "changed": 38,
+   "retired": 0,
+   "details": [
+    "nih-pragmatic-trials-health-care-systems-par-28-010: NOFO posted 2026-12-04 with NCI participating; full_deadline 2027-02-23 (forecast estimate) -> 2027-02-09 (posted), deadline_status forecast -> open, confidence projected -> verified",
+    "nci-merit-r37-extension: full_deadline 2026-11-01 -> 2027-03-01, next_deadline None -> 2027-03-01, status closed-projected -> open",
+    "acs-mission-boost-grant: full_deadline 2026-12-01 -> 2027-06-01, next_deadline None -> 2027-06-01, status closed-projected -> forecast",
+    "cprit-rei: full_deadline 2026-11-20 -> 2027-06-21, next_deadline None -> 2027-06-21, status closed-projected -> rolling",
+    "cprit-rft: full_deadline 2026-11-20 -> 2027-06-21, next_deadline None -> 2027-06-21, status closed-projected -> rolling",
+    "cprit-rrs: full_deadline 2026-11-20 -> 2027-06-21, next_deadline None -> 2027-06-21, status closed-projected -> rolling",
+    "nih-rse-r50: next_deadline 2026-12-04 -> None",
+    "nih-rse-r50: deadline_status open -> not-posted",
+    "nih-parent-p01: confidence projected -> verified",
+    "Promoted from candidates: kinder-institute-udp-urban-data-platform-research-access, uthealth-houston-cancer-genomics-center-cgc-core-incentives, nci-translational-centers-clinical-proteomic-tumor-analysis, nih-network-clinical-trials-ug3-uh3-par-28-087",
+    "+7 candidates from discovery: bcm-nancy-chang-ph-d-award-research-excellence, acs-extramural-discovery-science-accelerator-award, veradigm-university-data-grant-program, lilly-research-award-program-pre-competitive-collaborative, nrg-oncology-ancillary-projects-data-sharing-application, asci-young-physician-scientist-award-2028-cycle, nih-early-stage-investigator-visionary-award-par-28-066",
+    "Enrichment notes from discovery on 8 held records (Prevent Cancer 2027 cycle excluded breast; Duncan pilot budget rules; TBCRC BCM membership; LRP L60 eliminated; Doris Duke CSDA cap; Conquer Cancer breast EFCDA; Project Data Sphere scale; Rice-BCM digital health seed round)",
+    "nih-rse-r50: final receipt date 2026-12-04 passed and the RFA expired; next_deadline cleared (lapsed; no new cycle confirmed)"
+   ]
+  },
+  {
    "date": "2026-12-05",
    "kind": "build",
    "summary": "Added a fellows view: an `audience` dimension and a second table holding the 29 mechanisms a trainee may apply for. Building it exposed two records that read 'eligible' for programmes which bar faculty outright.",
