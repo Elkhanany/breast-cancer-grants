@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-10",
  "candidates": [
   {
    "id": "bslmc-macdonald-research-fund",
@@ -14450,7 +14450,7 @@
   },
   {
    "id": "bcm-nancy-chang-ph-d-award-research-excellence",
-   "decision": "pending",
+   "decision": "promoted",
    "provides": "funding",
    "provenance": {
     "lens": "bcm-internal",
@@ -14513,11 +14513,12 @@
     "confidence": "projected",
     "evidence": "From the TCH page (fetched 2026-12-07), dated 07/17/2026: \"Two Cain Laboratories faculty members have been selected to receive FY2027 Nancy Chang, Ph.D. Awards for Research Excellence through Baylor College of Medicine.\" This shows the award is active and annual. It also says \"These awards recognize novel and innovative high-impact research of outstanding investigators\", which is the purpose. From search-indexed text only (the BCM pages return 404 or 403): \"Candidacy for the Chang Award is open to tenure-track (not tenured) investigators at Baylor College of Medicine\" is the track gate, and \"12th annual award with financial support of $30,000 for the remainder of fiscal year 2025\" gives the amount.",
     "fit": 48
-   }
+   },
+   "promoted_on": "2026-12-10"
   },
   {
    "id": "acs-extramural-discovery-science-accelerator-award",
-   "decision": "pending",
+   "decision": "promoted",
    "provides": "funding",
    "provenance": {
     "lens": "national-quiet",
@@ -14580,11 +14581,12 @@
     "confidence": "verified",
     "evidence": "From the live RFA page (read 2026-12-07): \"The intent of the Extramural Discovery Science (EDS) Accelerator Award is to support the commercialization of an ongoing cancer research project and to validate and de-risk technologies.\" / \"This mechanism is not designed to initiate new projects or develop new directions for an ongoing project.\" (scope) / \"We no longer require applicants to be current or former ACS grantees or fellows. Starting in 2025, applicants must: Be an independent investigator with a full-time faculty appointment (or equivalent), at an eligible US institution. Applicants may be at any career stage.\" (eligibility) / \"Budgets can be up to $75,000 total costs for a one-year term. Indirect costs are not allowed.\" (award) / \"Applications will be accepted on a rolling basis during the year (i.e., no set deadline).\" \"Applications submitted through June 1, will be reviewed in July. Applications submitted after June 1, will be reviewed in December.\" \"Grants start in either October (July review) or the following April (December review).\" \"Applicants will have 60 days from starting the application to submit it in ProposalCentral.\" (timing)",
     "fit": 62
-   }
+   },
+   "promoted_on": "2026-12-10"
   },
   {
    "id": "veradigm-university-data-grant-program",
-   "decision": "pending",
+   "decision": "promoted",
    "provides": "data",
    "provenance": {
     "lens": "industry-data",
@@ -14647,11 +14649,12 @@
     "confidence": "verified",
     "evidence": "Primary page (fetched 2026-12-07): \"Veradigm's University Data Grant Program provides a unique opportunity for non-profit research centers and academic institutions to access valuable data resources\" (in-kind data, academic eligibility). \"Who Can Apply? ... Non-profit research centers and academic institutions; University researchers and students\" (eligibility). \"Complete the form below... our team will carefully evaluate your application and inform you of our decision. Please note that Veradigm reserves the right to approve or deny any application\" (rolling form, sponsor discretion). \"If your application is approved, we will provide you with an agreement to sign before data access is granted... restrictions to ensure that the data is used strictly for research purposes\" (DUA). \"This initiative is exclusively available to non-profit university researchers and students who meet our grant criteria.\"",
     "fit": 55
-   }
+   },
+   "promoted_on": "2026-12-10"
   },
   {
    "id": "lilly-research-award-program-pre-competitive-collaborative",
-   "decision": "pending",
+   "decision": "promoted",
    "provides": "funding",
    "provenance": {
     "lens": "industry-data",
@@ -14715,11 +14718,12 @@
     "confidence": "verified",
     "evidence": "The page was read on 2026-12-07 through a headless-browser render (plain curl returned a Cloudflare challenge). Quotes: \"The Lilly Research Award Program (LRAP) provides Lilly scientists who are working on basic and applied research projects with an avenue to partner with global external researchers\" (establishes the mechanism and its worldwide external scope). \"may include development of new models, methods, or techniques, validation of disease targets and/or biomarkers, or approaches to improve existing preclinical models\" (establishes the funded scope). \"Research proposals must be initiated by Lilly scientists and then prepared jointly by the Lilly scientist sponsoring the project and an external investigator\" (establishes the sponsor gate). \"Novelty... Expertise of the external investigator... Feasibility\" (establishes the review criteria). \"approximately 45 days from the close of each application cycle\" (establishes that cycles exist, with no dates given). \"Email LRAP@lilly.com\" (establishes the contact).",
     "fit": 52
-   }
+   },
+   "promoted_on": "2026-12-10"
   },
   {
    "id": "nrg-oncology-ancillary-projects-data-sharing-application",
-   "decision": "pending",
+   "decision": "promoted",
    "provides": "data",
    "provenance": {
     "lens": "consortia",
@@ -14782,7 +14786,8 @@
     "confidence": "verified",
     "evidence": "Program page: \"Investigators who wish to use data from one or more NRG Oncology studies must submit the Ancillary Projects Application Form. Projects are reviewed by the Ancillary Projects Committee on a quarterly basis.\" The review cycle table lists \"October 1, 2026 / January 2027 / February 2027; January 1, 2027 / April 2027 / May 2027; April 1 2027 / July 2027 / August 2027; July 1, 2027 / October 2027 / November 2026 [sic]\". Policy v3 (July 9, 2026): \"NRG members, as well as qualified non-members with a member sponsor, are encouraged to apply\"; \"is not funded under NRG Oncology's NCI grants. It is expected that investigators requesting approval of an Ancillary Project will provide a source of funding and/or resources\"; \"Exceptions to the funding requirement may be granted for NCORP pilot project awardees, NRG early career mentored fellows, and for NRG Health Care Access Fellows\"; \"Proposals to use scans of already digitized pathology slides are to be submitted as an Ancillary Project request\"; \"Principal Investigators with an approved Ancillary Project may not submit another Ancillary Project application until the findings ... have been presented\". The decisions log PDF lists NRG-NSABP B-47, Jul 2025: \"Prediction of benefit from targeted HER2 therapy in breast cancer by deep learning analysis of H&E-stained whole slide images\" (labelled \"Brain\" in the disease column, likely a PDF error), plus B-40 projects from Feb 2024 and Jul 2026.",
     "fit": 88
-   }
+   },
+   "promoted_on": "2026-12-10"
   },
   {
    "id": "asci-young-physician-scientist-award-2028-cycle",
@@ -14914,6 +14919,340 @@
     "confidence": "verified",
     "evidence": "Grants.gov synopsis (opportunity 360646, read 2026-12-07): 'Posted Date: Dec 03, 2026'; 'Current Closing Date for Applications: Jan 25, 2030'; 'Award Ceiling: $300,000'; 'Expected Number of Awards: 4'; package opening date 2026-12-25. Full announcement attachment (PAR-28-066-Full-Announcement.html): 'Open Date (Earliest Submission Date) December 25, 2026'; due dates 'January 25, 2027 *', 'May 25, 2027 *', 'September 25, 2027 *' ... through 'January 25, 2030'; 'Expiration Date January 26, 2030'; 'Application budgets are limited to $300K direct costs per year, not including consortium F&A costs'; 'The maximum project period allowed is 5 years'; 'Clinical Trial? Not Allowed'; 'Multiple PD(s)/PI(s) are NOT allowed. The PD/PI of the application must be a postdoctoral, non-independent, or newly independent investigator (defined as within the first one year of a tenure-track faculty position or equivalent at a U.S. based institution at the time of application submission) who also has Early Stage Investigator status' (this is the clause that rules the PI out); 'Recipients are required to commit at least three person-months (25%) of their research effort each year'; 'Early Stage Investigator Visionary Award Recipients are not eligible for concurrent or subsequent Research Career Development Awards'. Participating ICs listed: NEI, NIA, NIAID, NIMHD, FIC (no NCI).",
     "fit": 12
+   }
+  },
+  {
+   "id": "bcm-ventures-proof-of-concept-commercial-pilot-fund",
+   "decision": "pending",
+   "provides": "funding",
+   "provenance": {
+    "lens": "bcm-internal",
+    "found_on": "2026-12-10",
+    "run": "discovery",
+    "finder_summary": "This is a BCM-internal $50K fund that has paid for software and imaging-AI tools as well as therapeutics (one first-cohort award was a CT-radiomics prediction model). A commercializable computational product from the PI's real-world-data or ctDNA/MRD work, such as an EHR-based or ctDNA-based risk or response-prediction tool or an assay for HER2 heterogeneity, could compete for it.",
+    "proven": "Has made awards. The FY24 BCM Ventures annual report names a first cohort of five funded projects (CT radiomics for vertebral fracture prediction, a fetoscope device, electroretinogram glial profiling, a synthetic biologic and RNA nanostructures). The BCM Department of Medicine 2025 annual report records a 2024-2025 Proof-of-Concept Award to a Rheumatology faculty member and a $50,000 BCM Ventures POC award to a Gastroenterology faculty member, so at least three cycles have been funded."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "Both PDFs were downloaded with curl and read with pdftotext. They confirm the fund's existence, the $50K award size and the first cohort of five, and the Department of Medicine report shows later 2024-2025 and 2025 awards, so the fund is plausibly an annual cycle. Neither page posts a deadline, an application process or eligibility criteria. The \"annual\" cycle is inferred, and whether a 2026-27 call exists is unconfirmed. No held record in grants.json covers BCM Ventures POC; the nearest are other BCM-internal pilots (Duncan CC pilot funds, junior faculty seed award, CIBR seed), which are different mechanisms. The URL is an annual report, not a dedicated program page."
+   },
+   "record": {
+    "id": "bcm-ventures-proof-of-concept-commercial-pilot-fund",
+    "sponsor": "BCM Ventures",
+    "sponsor_full": "Baylor College of Medicine Ventures / BCM Innovation Institute (commercialization office), funded by the Reppert Family gift and Kristen and Christopher D. Wallis",
+    "program": "BCM Ventures Proof-of-Concept (POC) commercial pilot fund",
+    "url": "https://cdn.bcm.edu/sites/default/files/2024-11/bcm-ventures-annual-report-2024.pdf",
+    "status": "active",
+    "first_seen": "2026-12-10",
+    "last_verified": "2026-12-10",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "institutional",
+    "tier": "early-career",
+    "focus": [
+     "pilot",
+     "computational",
+     "translational"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": 50000,
+    "award_text": "$50,000 per project for proof-of-concept studies to reduce commercialization risk; first cohort was five projects.",
+    "duration_years": null,
+    "indirects": "Not stated (internal BCM fund; indirects presumably not applicable)",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "not-posted",
+    "cycle": "annual",
+    "typical_month": "unknown (internal cycle; not publicly posted)",
+    "verdict": "needs-check",
+    "flags": [
+     "internal-bcm",
+     "no-public-call",
+     "commercialization-required",
+     "url-is-annual-report-not-program-page",
+     "contact-office-for-cycle"
+    ],
+    "track_gate": null,
+    "career_cap": null,
+    "limited_submission": false,
+    "eligibility": "An internal BCM Ventures commercial pilot fund for BCM faculty inventors. The FY24 annual report states no degree, rank, track or clinical-duty restriction. The fund supports proof-of-concept studies \"with an emphasis on technologies that have strong commercial potential\", so an invention disclosure or IP pathway through BCM Ventures is in practice expected. First-cohort awardees included MD clinician-faculty such as neurosurgeons and maternal-fetal medicine physicians.",
+    "notes": "BCM Ventures runs a commercial pilot fund for proof-of-concept studies. The Reppert Family gift and Kristen and Christopher D. Wallis paid for it, and each selected project receives $50,000 to reduce commercialization risk. It is disease-agnostic and has funded software and imaging-AI work: one of its five first-cohort projects was a CT-radiomics fracture-prediction model. A commercializable computational tool from the PI's real-world-data or ctDNA/MRD work, such as a response or risk-prediction model, or an assay for HER2 heterogeneity, could therefore compete. The trap is that this is not a research grant. Hypothesis-driven science without a disclosed invention and a market case will not fit, and the cycle is not publicly posted, so the PI will not find a deadline online. The FY24 report also lists \"a leadership approved and board vetted process\" for the fund as an FY25 goal, so how to apply may have changed since. Next step: file or update an invention disclosure with BCM Ventures, then email innovationinstitute@bcm.edu to ask when the next POC cohort is due.",
+    "confidence": "verified",
+    "evidence": "BCM Ventures annual report 2024 (p.18): \"The Reppert Family Gift and Kristen and Christopher D. Wallis: Empowered BCM Ventures to create a commercial pilot fund dedicated to proof-of-concept (POC) studies, with an emphasis on technologies that have strong commercial potential.\" / \"First Cohort Selection: Five projects have been selected to receive pilot awards.\" / \"Funding Allocation: Each project will receive $50,000 for POC studies...\" The first-cohort projects listed include \"CT Radiomics predict new or progression of compression fracture in tumor infiltrated thoracolumbar vertebrae\" and \"General Purpose Fetoscope\". The FY25 goals (p.24) say: \"Create a leadership approved and board vetted process for the venture philanthropy fund and Proof-of-concept fund.\" BCM Department of Medicine 2025 annual report: \"Seed funding included a $50,000 proof-of-concept award from BCM Ventures to Dr. Andrew Sninsky\" and \"Dr. David Corry was a recipient of BCM's 2024–2025 Proof-of-Concept Award.\" Together these establish that the fund is real, recurring and paid $50K in later cycles.",
+    "fit": 55
+   }
+  },
+  {
+   "id": "uthealth-ccts-pilot-projects-program-3",
+   "decision": "reject",
+   "provides": "funding",
+   "provenance": {
+    "lens": "tmc-local",
+    "found_on": "2026-12-10",
+    "run": "discovery",
+    "finder_summary": "Its preclinical-to-investigator-initiated-trial pilot track fits the PI's trials and translational angles, and it rewards exactly the BCM–MDACC/UTHealth/Rice collaboration this profile can form, but only through a partner-institution lead PI.",
+    "proven": "Annual NCATS CTSA pilot program with a dated 2026-2027 RFA and a cycle that has closed; the page states it awards yearly. Named awardees were not retrieved."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": true,
+    "duplicate_of": "uthealth-ccts-pilot-projects-program-2",
+    "reason": "Duplicate of rejected candidate uthealth-ccts-pilot-projects-program-2 (same URL, same CCTS pilot program reworded); kept as reject so it is not resurfaced. Shares its URL with candidate(s) uthealth-ccts-pilot-projects-program-2 under a different program name; step 3 checks it is a distinct call before promoting. curl returned a Cloudflare challenge; the page was rendered with read_page.py and its text confirmed the award, tracks, partner list and closed status. The 2026-2027 RFA PDF (uth.edu/ccts/assets/docs/UTH-CCTS_NCATS-Pilot-Funding-RFA_2026-2027.pdf) returned 403 to WebFetch, a Cloudflare HTML page to curl, and 0 characters to the headless renderer. The partner-institution PI requirement, the no-R01 rule, the two-partner requirement, the $25K figure and the 2026-02-16 deadline therefore come only from a search-result snippet and are unconfirmed. No held record in grants.json is the same mechanism. CTPH and other UTHealth pilots are held, but none are the CCTS Pilot Projects program."
+   },
+   "record": {
+    "id": "uthealth-ccts-pilot-projects-program-3",
+    "sponsor": "UTHealth CCTS",
+    "sponsor_full": "UTHealth Houston Center for Clinical and Translational Sciences (NCATS CTSA hub)",
+    "program": "CCTS Pilot Projects program (NCATS pilot funding: junior faculty, preclinical-to-IIT, and community engagement pilots)",
+    "url": "https://www.uth.edu/ccts/education-training/pilot-projects",
+    "status": "active",
+    "first_seen": "2026-12-10",
+    "last_verified": "2026-12-10",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "institutional",
+    "tier": "early-career",
+    "focus": [
+     "pilot",
+     "translational",
+     "iit",
+     "equity"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": 50000,
+    "award_text": "Up to $50,000 per pilot grant (program page). A search-result snippet of the 2026-2027 NCATS pilot RFA PDF described 3-4 grants of up to $25,000 each; the PDF could not be read to reconcile this.",
+    "duration_years": 1,
+    "indirects": "Not stated on the program page; internal CTSA pilot funds typically carry no indirects (unconfirmed).",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "not-posted",
+    "cycle": "annual",
+    "typical_month": "February (2026-2027 RFA deadline was 2026-02-16 per search-result snippet; awards start July 1)",
+    "verdict": "needs-check",
+    "flags": [
+     "non-partner-institution: BCM not a CCTS partner; lead PI must be at partner institution (per RFA snippet)",
+     "collaborator-route-only",
+     "award-amount-conflict: page $50K vs RFA snippet $25K",
+     "rfa-pdf-unreadable (Cloudflare/403)",
+     "next-cycle-not-posted",
+     "no-prior-R01-equivalent"
+    ],
+    "track_gate": null,
+    "career_cap": "Junior faculty / no prior substantial independent award (R01-equivalent), per RFA snippet; unconfirmed from PDF",
+    "limited_submission": false,
+    "eligibility": "The program page funds junior faculty clinical and translational pilots, preclinical pilots generating preliminary data for investigator-initiated trials, and community engagement pilots; basic-science studies and already-funded studies are excluded. Teams from CCTS partner institutions (UTHealth Houston schools, MD Anderson, UT Tyler HSC, UTRGV, Rice, Texas Tech Health El Paso, Memorial Hermann) are encouraged. Per a search snippet of the RFA PDF (not directly readable), the PI must hold a faculty appointment at a CCTS partner institution, must not hold an R01-equivalent large grant, and proposals must involve at least two partner institutions. BCM is not a partner, so the PI could participate only as a collaborator on a partner-led team.",
+    "notes": "The UTHealth Houston CCTS (NCATS CTSA hub) runs an annual pilot program of up to $50,000 covering junior-faculty clinical/translational pilots, preclinical pilots that generate preliminary data for investigator-initiated trials, and community engagement pilots. The IIT-enabling and community-engagement tracks touch the PI's trial and equity angles, and its partner list (MD Anderson, Rice, UTHealth, Memorial Hermann) matches the PI's natural Houston collaborators. The trap is institutional: Baylor College of Medicine is not a CCTS partner, and the RFA (seen only via a search snippet) requires the PI to hold a faculty appointment at a partner institution and to involve at least two partner institutions, so the PI cannot lead. The award size is also inconsistent between the page ($50,000) and the RFA snippet (3-4 grants of up to $25,000). The 2026 cycle closed (deadline 2026-02-16); the next RFA is expected around early 2027 but no date is posted. Next step: only pursue if an MD Anderson or UTHealth junior faculty partner will serve as lead PI with the PI as co-investigator, and watch the page from January 2027 for the new RFA.",
+    "confidence": "verified",
+    "evidence": "Program page (rendered 2026-12-10): \"The CCTS Pilot Projects program annually awards grants of up to $50,000 to be used as pilot funding initiatives that support clinical and translational research. These include junior faculty pilot awards for independent clinical and translational research projects, hypothesis-driven preclinical research pilot awards to generate preliminary data for investigator-initiated trials, and community engagement pilot awards...\" establishes the award, tracks and annual cycle. \"Basic-science studies and studies for which the applicant currently has funding will not be considered. Proposals that involve collaborative teams from CCTS institutions/schools (UTHealth Houston schools, UT MD Anderson Cancer Center, UT Tyler Health Science Center, UT Rio Grande Valley, Rice University, Texas Tech Health El Paso, and Memorial Hermann Health System) are encouraged.\" establishes the partner list (no BCM). \"The 2026 deadline has passed. Watch this page to participate in the next round of submissions.\" establishes that the cycle is closed and the next one is not posted.",
+    "fit": 42
+   }
+  },
+  {
+   "id": "cancer-grand-challenges-team-awards-2",
+   "decision": "reject",
+   "provides": "funding",
+   "provenance": {
+    "lens": "national-quiet",
+    "found_on": "2026-12-10",
+    "run": "discovery",
+    "finder_summary": "The PI could join a team as a co-investigator or clinical lead, for example on a challenge about treatment resistance, ctDNA or early detection. That would bring in Rice, MDACC or international computational collaborators on a scale no single-PI mechanism offers.",
+    "proven": "Teams were funded in 2022, 2024 and 2026 (five new teams in 2026 per NCI and CRUK). Examples are Team eDyNAmiC (ecDNA) and Team PROSPECT (early-onset colorectal cancer)."
+   },
+   "verification": {
+    "real": true,
+    "active": false,
+    "eligible_plausible": true,
+    "duplicate_of": "cancer-grand-challenges-team-awards",
+    "reason": "Duplicate of pending candidate cancer-grand-challenges-team-awards (same mechanism, found on a cancer.gov blog page rather than the sponsor site). Fetched the candidate NCI page in full, plus the official challenges, apply and process pages, with curl. The candidate's claims about award size and open team eligibility hold. Its projection of a March 2027 announcement with June 2027 EOIs is not supported. NCI states the joint rounds envisioned in the initial agreement are complete and the partnership is under evaluation. The latest call was a targeted gastroesophageal call, and no challenges are open. No held record in grants.json is the same mechanism; one held TOUCH record mentions the SAMBAI team only in passing. Could not confirm the duration, the indirect-cost policy, any future timeline, or whether CRUK will continue open calls without NCI. active is set to false because the program is no longer reliably recurring on the stated cadence."
+   },
+   "record": {
+    "id": "cancer-grand-challenges-team-awards-2",
+    "sponsor": "Cancer Grand Challenges",
+    "sponsor_full": "Cancer Grand Challenges (co-founded by Cancer Research UK and the US National Cancer Institute)",
+    "program": "Cancer Grand Challenges team awards (biennial global open call, up to $25m / GBP 20m per team)",
+    "url": "https://www.cancer.gov/news-events/cancer-currents-blog/2026/cancer-grand-challenges-toughest-problems",
+    "status": "active",
+    "first_seen": "2026-12-10",
+    "last_verified": "2026-12-10",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "foundation",
+    "tier": "program-large",
+    "focus": [
+     "translational",
+     "basic",
+     "computational"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": 25000000,
+    "award_text": "Up to $25m per team over several years. Shortlisted teams receive seed funding to develop a full application.",
+    "duration_years": null,
+    "indirects": "Not stated on the pages reviewed",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "not-posted",
+    "cycle": "unknown",
+    "typical_month": "Historically, challenges were announced around March of odd years and expressions of interest were due around June. That pattern is now uncertain.",
+    "verdict": "needs-check",
+    "flags": [
+     "no-open-call",
+     "next-round-uncertain-NCI-partnership-under-evaluation",
+     "not-breast-specific",
+     "team-science-member-role-only",
+     "challenge-topics-set-by-sponsor",
+     "last-call-targeted-gastroesophageal"
+    ],
+    "track_gate": null,
+    "career_cap": null,
+    "limited_submission": false,
+    "eligibility": "Cancer Grand Challenges invites the global research community to self-assemble international, interdisciplinary teams and submit a short Expression of Interest against challenges posed by CRUK and NCI. The pages set no degree, rank or tenure restriction for team members. Teams have team leads, members, at least one patient advocate, and early-career Future Leaders. A BCM assistant professor with clinical duties could plausibly join as a co-investigator or clinical member. Leading a team would be unrealistic.",
+    "notes": "Cancer Grand Challenges is the CRUK-NCI team-science initiative. It funds large international, interdisciplinary teams against specific challenges that the sponsors pose, with up to $25m per team. The program is real and well funded. For the PI, the only realistic route is a member or clinical-investigator role on a team that a senior lead assembles, and only if a future challenge fits ER+/HER2+ disease, treatment resistance, ctDNA or real-world data. The trap is to assume the biennial open call will continue on its old schedule. NCI's September 2026 post says the three joint funding rounds 'envisioned in their initial agreement' are complete and that NCI is 'currently evaluating' the partnership. The apply page lists no open challenges, and the most recent call was a targeted call on gastroesophageal cancer. The PI should not budget effort for this program. The next step is to subscribe to the Cancer Grand Challenges newsletter and recheck the apply page in early 2027 for any new challenge set before contacting MDACC or Rice team builders.",
+    "confidence": "verified",
+    "evidence": "NCI Cancer Currents post (dated September 21, 2026): 'The first teams supported through the NCI-CRUK partnership were announced in 2022, followed by additional teams in 2024 and 2026.' and 'NCI and Cancer Research UK have completed three joint funding rounds as envisioned in their initial agreement. NCI is currently evaluating these early efforts to determine the next chapter of its partnership with CRUK.' These establish that the program is real and that its continuation is uncertain. The cancergrandchallenges.org/challenges page says: 'Every two years ... We then have an open call, inviting the global research community to self-assemble interdisciplinary teams ... awarded up to $25m each.' This establishes the award size and the open team eligibility. The cancergrandchallenges.org/apply-for-a-challenge page says: 'There are currently no challenges open for applications. Applications for the most recent targeted Cancer Grand Challenges funding call on gastroesophageal cancers have now closed.' This establishes that no call is open and no deadline is posted.",
+    "fit": 30
+   }
+  },
+  {
+   "id": "pcori-open-competition-implementation-findings-from-pcori-s",
+   "decision": "pending",
+   "provides": "funding",
+   "provenance": {
+    "lens": "federal-adjacent",
+    "found_on": "2026-12-10",
+    "run": "discovery",
+    "finder_summary": "A breast medical oncologist could lead a multi-health-system Texas Medical Center project to scale telehealth early palliative care for metastatic breast cancer patients who face access barriers. That fits the PI's health-equity and real-world-implementation angles, and none of the six held PCORI records covers it.",
+    "proven": "A recurring PCORI implementation program: each release names new PCORI evidence to implement, and PCORI has funded Dissemination and Implementation awards over many cycles. The PCORI funding page lists 60 items under its Dissemination and Implementation filter."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "I fetched the announcement page with curl (HTTP 200) and the full PFA PDF, and every date, the budget, the duration, and the eligibility match the candidate's claims. None of the seven held PCORI records is an implementation or D&I award (they are Broad Pragmatic, Digital Health, Engagement capacity, Methods, PLACER, and an engagement award), so this is not a duplicate. I marked the cycle semiannual because PCORI normally releases this PFA in several cycles a year, but this page confirms only the Cycle 1 2027 release. The PFA does not state an indirect-cost rate. Fit is moderate: the money and the equity angle are strong, and the deadline is close, but the award is not breast-specific, it has no ER+/HER2+ angle, and the multi-health-system implementation bar is high for an MD-only clinician investigator."
+   },
+   "record": {
+    "id": "pcori-open-competition-implementation-findings-from-pcori-s",
+    "sponsor": "PCORI",
+    "sponsor_full": "Patient-Centered Outcomes Research Institute",
+    "program": "Open Competition: Implementation of Findings From PCORI's Research Investments PCORI Funding Announcement — Cycle 1 2027",
+    "url": "https://www.pcori.org/funding-opportunities/announcement/open-competition-implementation-findings-pcoris-research-investments-pcori-funding-announcement-cycle-1-2027",
+    "status": "active",
+    "first_seen": "2026-12-10",
+    "last_verified": "2026-12-10",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "organization",
+    "tier": "program-large",
+    "focus": [
+     "equity",
+     "clinical"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": 1800000,
+    "award_text": "Up to $1.8 million total direct costs; maximum project period up to 4 years. PCORI has about $50 million this fiscal year across all Dissemination and Implementation Awards (Limited Competition, Open Competition, and the Health Systems Implementation Initiative).",
+    "duration_years": 4,
+    "indirects": "The cap applies to direct costs only. Indirect costs follow PCORI's standard budget guidance, and the PFA does not state a rate.",
+    "loi_deadline": "2027-01-06",
+    "full_deadline": "2027-05-04",
+    "next_deadline": "2027-01-06",
+    "deadline_status": "open",
+    "cycle": "semiannual",
+    "typical_month": "LOI January (Cycle 1); PFA opens November; full application May by invitation",
+    "verdict": "eligible",
+    "flags": [
+     "not-breast-specific",
+     "loi-required",
+     "invitation-only-full-application",
+     "multi-health-system-buy-in-required",
+     "evidence-area-restricted",
+     "implementation-not-research"
+    ],
+    "track_gate": null,
+    "career_cap": null,
+    "limited_submission": false,
+    "eligibility": "Nonprofit and for-profit organizations may apply, and US-based applicants need a Federal Employer Identification Number. Individuals may not apply. The competition is open: applicants need no prior PCORI funding and no link to the source studies. Projects must implement one of the four evidence areas named for Cycle 1 2027 and show leadership and frontline buy-in from implementation sites across multiple health systems. A full application is by invitation only, after the LOI is accepted.",
+    "notes": "PCORI's Open Competition Implementation PFA, Cycle 1 2027, funds projects that scale up evidence from PCORI-funded research. One of the four eligible evidence areas is telehealth early palliative care for patients with advanced cancer. The PFA explicitly lets projects go beyond NSCLC to patients with other advanced solid tumors treated in outpatient settings, so a metastatic breast cancer program qualifies. That matches the PI's cancer health equity angle, because the PFA stresses reaching patients who face rural, mobility, or time-toxicity barriers. It also touches the real-world-data angle through the required rigorous evaluation of reach and outcomes. The trap is that this is an implementation award, not research. It needs a framework-guided, multicomponent strategy, documented buy-in from several health systems, and regional or national stakeholder partners. A single-clinic pilot or a hypothesis-driven study will not be reviewed favorably. The PI would likely need to co-lead with BCM palliative care and implementation-science colleagues, with sites such as Harris Health, MDACC, or Houston Methodist. The next step is to request a program-staff call at least two weeks before the LOI deadline of 2027-01-06 (so by about 2026-12-23) and line up letters of commitment from the health systems.",
+    "confidence": "verified",
+    "evidence": "Primary page (fetched 2026-12-10, status \"Open\"): \"Letter of Intent Deadline Jan. 6, 2027, 5 pm (ET) ... Application Deadline May 4, 2027, 5 pm (ET) ... Awards Announced December 2027 ... Earliest Start Date April 2028\" (dates). \"Total Direct Costs Up to $1.8 million  Maximum Project Period Up to four years\" (award size). \"Early Palliative Care for Patients With Advanced Cancer ... telehealth and in-person palliative care showed equivalent patient quality of life outcomes\" (eligible evidence area). \"PCORI does not require applicants to have been associated with the PCORI-funded studies ... nor do they need to have received any previous PCORI funding\" (open eligibility). \"Applicants must demonstrate commitment and buy-in ... from proposed implementation sites across multiple health systems\" (multi-system requirement). PFA PDF: \"Projects may expand the focus beyond people diagnosed with NSCLC to include patients with other advanced solid tumors being treated in outpatient settings\" (breast cancer qualifies). \"Individuals are not permitted to apply\" (applicant is the organization). \"Applicants that would like to schedule a call with program staff ... should do so at least two weeks prior to the LOI deadline.\"",
+    "fit": 68
+   }
+  },
+  {
+   "id": "pcori-engagement-award-convening-support-spring-2027-cycle",
+   "decision": "pending",
+   "provides": "funding",
+   "provenance": {
+    "lens": "federal-adjacent",
+    "found_on": "2026-12-10",
+    "run": "discovery",
+    "finder_summary": "A small, achievable award the PI could use to convene Houston-area patients, advocates and TMC partners around equitable access to breast cancer trials and real-world evidence, building the base for later PCORI Broad Pragmatic Studies applications. Only the Engagement Capacity Building award is held; this is a separate Engagement Award track.",
+    "proven": "The Eugene Washington PCORI Engagement Award Program runs recurring Spring and Fall cycles, with Fall 2026 and Spring 2027 Convening Support cycles both listed on pcori.org. It is a long-running PCORI program that has made awards across many cycles."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "I read the PCORI page with curl, and it confirmed every claimed date, the $125,000 total-cost cap, the one-year term and the scope limits. It is a preannouncement, so I set deadline_status to forecast even though the dates are stated. The held PCORI records cover Capacity Building (Fall 2026), Advancing the Science of Engagement, Broad Pragmatic Studies and other PFAs. None of them is the Convening Support track, so this is not a duplicate. I could not confirm the organizational applicant eligibility or the indirect-cost rules because the full PFA has not been released. I took the page at its word that there are no investigator-level limits. The Fall 2026 Convening Support cycle mentioned by the finder (LOI 2026-10-01) has already passed and was not checked separately."
+   },
+   "record": {
+    "id": "pcori-engagement-award-convening-support-spring-2027-cycle",
+    "sponsor": "PCORI",
+    "sponsor_full": "Patient-Centered Outcomes Research Institute — Eugene Washington PCORI Engagement Award Program",
+    "program": "Engagement Award: Convening Support — Spring 2027 Cycle",
+    "url": "https://www.pcori.org/funding-opportunities/announcement/engagement-award-convening-support-spring-2027-cycle",
+    "status": "active",
+    "first_seen": "2026-12-10",
+    "last_verified": "2026-12-10",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "organization",
+    "tier": "early-career",
+    "focus": [
+     "equity",
+     "pilot"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": 125000,
+    "award_text": "Award total costs may not exceed $125,000 (direct + indirect costs); maximum project period one year.",
+    "duration_years": 1,
+    "indirects": "Included within the $125,000 total-cost cap (\"direct + indirect costs\"); the indirect rate itself is not stated on the preannouncement page.",
+    "loi_deadline": "2027-04-01",
+    "full_deadline": "2027-07-12",
+    "next_deadline": "2027-04-01",
+    "deadline_status": "forecast",
+    "cycle": "semiannual",
+    "typical_month": "April (LOI, Spring cycle) and October (LOI, Fall cycle); invited applications due in July and January",
+    "verdict": "eligible",
+    "flags": [
+     "preannouncement only; PFA opens 2027-02-02",
+     "LOI required; full application by invitation only",
+     "not a research grant; does not fund research studies",
+     "funds cannot be used to develop grant applications",
+     "not disease-specific",
+     "earliest start 2028-01-01",
+     "organizational eligibility terms not yet published for this cycle"
+    ],
+    "track_gate": null,
+    "career_cap": null,
+    "limited_submission": false,
+    "eligibility": "The preannouncement funds convenings, meetings and conferences that bring patients, families, caregivers and the broader healthcare community together around patient-centered comparative clinical effectiveness research (CER). It does not fund research studies, and funds cannot be used to develop funding proposals or grant applications. The page states no investigator career-stage, degree or track restrictions; organizational eligibility is set out in the PFA, which opens 2027-02-02 and was not yet available. A Letter of Intent is required and the full application is by invitation only.",
+    "notes": "The Eugene Washington PCORI Engagement Award: Convening Support, Spring 2027 Cycle, pays up to $125,000 total costs for one year of convenings, meetings or conferences on patient-centered CER. It is a separate track from the held Capacity Building record. For the PI it fits the health-equity angle only: a Houston convening of patients, advocates and Texas Medical Center partners on equitable access to breast cancer trials and real-world evidence would be responsive and could build the partnership base that a later PCORI Broad Pragmatic Studies application needs. The trap is that the program does not fund research and explicitly bars using the money to develop funding proposals or grant applications, so the convening must be framed as discussing CER priorities, sharing engagement methods or disseminating PCORI-funded results, not as planning a grant. The page is a preannouncement: the PFA opens 2027-02-02, the LOI is due 2027-04-01 at 5 pm ET, invited applications are due 2027-07-12, and the earliest start is 2028-01-01. The PI should line up community and advocacy partners before February, read the PFA when it posts to confirm organizational eligibility and budget rules, and submit the LOI by 2027-04-01.",
+    "confidence": "verified",
+    "evidence": "Primary page (read 2026-12-10, status \"Upcoming\", \"Last reviewed: Nov. 19, 2026\"): \"Letter of Intent (LOI) Deadline April 1, 2027; 5 pm (ET)\"; \"Application Deadline July 12, 2027, 5 pm (ET) (By invitation only)\"; \"Online System Opens Feb. 2, 2027, 9 am (ET)\"; \"Earliest Start Date Jan. 1, 2028\" (establishes dates). \"Award total costs may not exceed $125,000 (direct + indirect costs)\"; \"Maximum Project Period One year\" (award terms). \"The Engagement Award Program does not fund research studies.\" and \"funds cannot be used to develop funding proposals, grant applications or similar requests for project or research funding\" (scope limits). \"PCORI intends to release the Spring 2027 Cycle funding announcements ... in February 2027\" and \"This preannouncement is provided to allow potential applicants additional time\" (forecast status).",
+    "fit": 48
    }
   }
  ]

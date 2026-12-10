@@ -1,8 +1,34 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-10",
  "seeded": false,
  "pages_watched": 130,
  "signals": [
+  {
+   "kind": "rfp_changed",
+   "ids": [
+    "natera-signatera-iit-collaboration"
+   ],
+   "url": "https://biopharma.natera.com/",
+   "lines_added": [
+    "act Us Search Biopharma Solutions MRD-Guided Trial Strategy Real-world Data Studies &amp; Evidence Partner With Us Explore BioPharma Solutions Biopharma Solutio",
+    "e most comprehensive ecosystem of precision diagnostics and real-world data Molecular Residual Disease Assays Signatera &trade; Genome Tumor-informed Ultrasensi",
+    "f 523 genes. Reflex liquid CGP to complement tumor-informed ctDNA monitoring. 6 Explore more Data &amp; Trial Solutions MIIRA&trade; Real-World Data (RWD)",
+    "ing. 6 Explore more Data &amp; Trial Solutions MIIRA&trade; Real-World Data (RWD) Largest multi-modal RWD platform in early-stage cancer, linking Signatera MRD",
+    "presented at ESMO View Presentations Launch of AFT-NAVIGATE breast cancer trial Global, randomized, Phase III Trial evaluating Genentech&#8217;s oral SERD w",
+    "rma Solutions Biopharma Solutions MRD-Guided Trial Strategy Real-world Data Studies &amp; Evidence Partner With Us Harness the signals that push oncology care f",
+    "the leader in MRD Natera&#8217;s precision diagnostics and real-world data portfolio power development decisions that can change cancer&#8217;s trajectory Buil"
+   ],
+   "lines_removed": [
+    "NA monitoring. 6 Explore more Data & Trial Solutions MIIRA™ Real-World Data (RWD) Largest multi-modal RWD platform in early-stage cancer, linking Signatera MRD",
+    "d with the leader in MRD Natera’s precision diagnostics and real-world data portfolio power development decisions that can change cancer’s trajectory Build with",
+    "e most comprehensive ecosystem of precision diagnostics and real-world data Molecular Residual Disease Assays Signatera ™ Genome Tumor-informed Ultrasensitive M",
+    "f 523 genes. Reflex liquid CGP to complement tumor-informed ctDNA monitoring. 6 Explore more Data & Trial Solutions MIIRA™ Real-World Data (RWD) Largest mu",
+    "ip navigation Biopharma Solutions MRD-Guided Trial Strategy Real-world Data Studies & Evidence Partner With Us Biopharma Solutions MRD-Guided Trial Strategy Rea",
+    "presented at ESMO View Presentations Launch of AFT-NAVIGATE breast cancer trial Global, randomized, Phase III Trial evaluating Genentech&#39;s oral SERD wit",
+    "rtner With Us Biopharma Solutions MRD-Guided Trial Strategy Real-world Data Studies & Evidence Partner With Us Harness the signals that push oncology care forwa"
+   ],
+   "detail": "+7 / -7 RFP-related passages since 2026-12-07"
+  },
   {
    "kind": "dates_changed",
    "ids": [
@@ -10,12 +36,12 @@
    ],
    "url": "https://investor.myriad.com/news-releases/news-release-detail/25596/",
    "dates_added": [
-    "2026-12-04"
+    "2026-12-09"
    ],
    "dates_removed": [
-    "2026-12-03"
+    "2026-12-04"
    ],
-   "detail": "+1 / -1 dates since 2026-12-04"
+   "detail": "+1 / -1 dates since 2026-12-07"
   },
   {
    "kind": "blocked",
@@ -24,45 +50,7 @@
    ],
    "url": "https://ir.arvinas.com/",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 22 run(s) in a row."
-  },
-  {
-   "kind": "dates_changed",
-   "ids": [
-    "nih-pragmatic-trials-health-care-systems-par-28-010"
-   ],
-   "url": "https://simpler.grants.gov/opportunity/106cd2d3-4fa8-4b20-a519-4eed2b256b3c",
-   "dates_added": [
-    "2026-12-04",
-    "2029-11-09",
-    "2030-01-08"
-   ],
-   "dates_removed": [
-    "2026-04-29",
-    "2026-05-13",
-    "2026-11-24",
-    "2027-02-23",
-    "2027-12-01"
-   ],
-   "detail": "+3 / -5 dates since 2026-12-04"
-  },
-  {
-   "kind": "rfp_changed",
-   "ids": [
-    "nih-pragmatic-trials-health-care-systems-par-28-010"
-   ],
-   "url": "https://simpler.grants.gov/opportunity/106cd2d3-4fa8-4b20-a519-4eed2b256b3c",
-   "lines_added": [
-    "ffective interventions and implementation strategies are in real-world health care or public health settings. Pragmatic trials are often conducted in different",
-    "gov Summary Jump to documents The purpose of this Notice of Funding Opportunity (NOFO) is to generate empirical evidence from a clinical trial to inform the use of evide"
-   ],
-   "lines_removed": [
-    "ational Institutes of Health intends to publish a Notice of Funding Opportunity (NOFO), Pragmatic and Implementation Trials Conducted in Health Care Settings This fundin",
-    "mplementation Trials Conducted in Health Care Settings This funding opportunity will support large-scale pragmatic trials that test intervention effectiveness in routine",
-    "risks of biomedical or behavioral interventions. To enhance real-world relevance and generalizability, applicants are encouraged to: 1) Select care settings whe",
-    "t dates Forecasted post date : November 24, 2026 Forecasted application due date : February 23, 2027 Forecasted award date : December 1, 2027 Forecasted project star"
-   ],
-   "detail": "+2 / -4 RFP-related passages since 2026-12-04"
+   "detail": "blocked (403); a model must read this page. Failed 23 run(s) in a row."
   },
   {
    "kind": "dates_changed",
@@ -70,12 +58,27 @@
     "uthealth-tx-apcd-research-data-access"
    ],
    "url": "https://sph.uth.edu/research/centers/center-for-health-care-data/texas-all-payor-claims-database",
-   "dates_added": [],
-   "dates_removed": [
-    "2026-12-04",
-    "2026-12-05"
+   "dates_added": [
+    "2027-01-14"
    ],
-   "detail": "+0 / -2 dates since 2026-12-04"
+   "dates_removed": [
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09"
+   ],
+   "detail": "+1 / -3 dates since 2026-12-07"
+  },
+  {
+   "kind": "rfp_changed",
+   "ids": [
+    "uthealth-tx-apcd-research-data-access"
+   ],
+   "url": "https://sph.uth.edu/research/centers/center-for-health-care-data/texas-all-payor-claims-database",
+   "lines_added": [],
+   "lines_removed": [
+    "imin Chen: Synthetic Mammograms for Predicting Cohort-Level Breast Density and Risk Chan 10:00:00 AM - 12:30:00 PM UTH-SPH, Room 856 Dec 08 2026 Dec 08, 202"
+   ],
+   "detail": "+0 / -1 RFP-related passages since 2026-12-07"
   },
   {
    "kind": "unreachable",
@@ -84,7 +87,7 @@
    ],
    "url": "https://standuptocancer.org/science/grant-opportunities/",
    "http": 502,
-   "detail": "unreachable (502); a model must read this page. Failed 10 run(s) in a row."
+   "detail": "unreachable (502); a model must read this page. Failed 11 run(s) in a row."
   },
   {
    "kind": "unreachable",
@@ -93,7 +96,23 @@
    ],
    "url": "https://standuptocancer.org/what-we-do/scientific-initiatives/",
    "http": 502,
-   "detail": "unreachable (502); a model must read this page. Failed 10 run(s) in a row."
+   "detail": "unreachable (502); a model must read this page. Failed 11 run(s) in a row."
+  },
+  {
+   "kind": "rfp_changed",
+   "ids": [
+    "bcrf-aacr-career-development-award"
+   ],
+   "url": "https://www.aacr.org/grants/breast-cancer-research-foundation-aacr-career-development-awards/",
+   "lines_added": [
+    "000 USD Grant Term 3 Years Start of Grant Term July 1, 2027 Letter of Intent Deadline December 15, 2026 3:00 PM (ET) Letter of Intent Notification Date February 2027",
+    "27 Letter of Intent Deadline December 15, 2026 3:00 PM (ET) Letter of Intent Notification Date February 2027 Application Deadline April 1, 2027 1:00 PM (ET) Decision"
+   ],
+   "lines_removed": [
+    "000 USD Grant Term 3 Years Start of Grant Term July 1, 2027 Letter of Intent Deadline December 15, 2026 1:00 PM (ET) Letter of Intent Notification Date February 2027",
+    "27 Letter of Intent Deadline December 15, 2026 1:00 PM (ET) Letter of Intent Notification Date February 2027 Application Deadline April 1, 2027 1:00 PM (ET) Decision"
+   ],
+   "detail": "+2 / -2 RFP-related passages since 2026-12-07"
   },
   {
    "kind": "blocked",
@@ -102,22 +121,7 @@
    ],
    "url": "https://www.abbvie.com/science/clinical-trials/investigator-initiated-studies.html",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 51 run(s) in a row."
-  },
-  {
-   "kind": "dates_changed",
-   "ids": [
-    "aim-ahead-schare-training-program-cohort-2"
-   ],
-   "url": "https://www.aim-ahead.net/complete-feed/call-for-applications-released-aim-ahead-schare-training-program-cohort-2/",
-   "dates_added": [
-    "2026-12-04",
-    "2027-04-14"
-   ],
-   "dates_removed": [
-    "2026-09-29"
-   ],
-   "detail": "+2 / -1 dates since 2026-12-04"
+   "detail": "blocked (403); a model must read this page. Failed 52 run(s) in a row."
   },
   {
    "kind": "blocked",
@@ -126,7 +130,7 @@
    ],
    "url": "https://www.allianceforclinicaltrialsinoncology.org/clinical-trials-research/trial-pathways/alliance-foundation-trials-aft/",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 3 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 4 run(s) in a row."
   },
   {
    "kind": "rfp_changed",
@@ -135,35 +139,43 @@
    ],
    "url": "https://www.astrazeneca.com/partnering/externally-sponsored-scientific-research.html",
    "lines_added": [
-    "es. Infectious Diseases Substance Mechanism of action ESR - Areas of interest Fluenz / FluMist (LAIV) Make a submission Live Attenuated Influenza Vaccine Please contac"
+    "nce) DLBCL: Non-interventional/RWE studies, per local needs Camizestrant Make a submission Selective estrogen receptor degrader (SERD) and complete ER antagonist"
    ],
    "lines_removed": [
-    "(LAIV) Make a submission Live Attenuated Influenza Vaccine Areas of interest (but considered on a case-by-case basis): Role of children in the transmission of influen",
-    "es. Infectious Diseases Substance Mechanism of action ESR - Areas of interest Fluenz / FluMist (LAIV) Make a submission Live Attenuated Influenza Vaccine Areas of inte"
+    "TCE, or ADCs) in earlier lines of DLBCL, ideally chemo-free Camizestrant Make a submission Selective estrogen receptor degrader (SERD) and complete ER antagonist"
    ],
-   "detail": "+1 / -2 RFP-related passages since 2026-12-04"
+   "detail": "+1 / -1 RFP-related passages since 2026-12-07"
   },
   {
-   "kind": "now_readable",
+   "kind": "dates_changed",
    "ids": [
     "cprit-rei",
     "cprit-rft",
     "cprit-rrs"
    ],
    "url": "https://www.cprit.texas.gov/funding-opportunities",
-   "dates": [
-    "2026-06-23",
-    "2026-08-05",
+   "dates_added": [],
+   "dates_removed": [
     "2026-09-01",
     "2026-09-04",
-    "2026-09-16",
-    "2026-11-12",
-    "2026-11-23",
-    "2026-12-08",
-    "2027-05-20",
-    "2027-06-21"
+    "2026-12-08"
    ],
-   "detail": "readable again after 12 failed run(s); 10 dates on the page, no baseline to compare."
+   "detail": "+0 / -3 dates since 2026-12-07"
+  },
+  {
+   "kind": "rfp_changed",
+   "ids": [
+    "cprit-rei",
+    "cprit-rft",
+    "cprit-rrs"
+   ],
+   "url": "https://www.cprit.texas.gov/funding-opportunities",
+   "lines_added": [],
+   "lines_removed": [
+    "nd creativity. Award: Up to $2 million over a 5-year period Letter of Intent Due: September 4, 2026 Review Cycle Fiscal Year 2027 - Cycle 2 RFA Release August 05, 202",
+    "or expertise. Award: Up to $6 million over a 5-year period Letter of Intent Due: September 4, 2026 Review Cycle Fiscal Year 2027 - Cycle 2 RFA Release August 05, 202"
+   ],
+   "detail": "+0 / -2 RFP-related passages since 2026-12-07"
   },
   {
    "kind": "dates_changed",
@@ -172,26 +184,25 @@
    ],
    "url": "https://www.daiichisankyo-esr.com/",
    "dates_added": [
-    "2026-12-07"
+    "2026-12-10"
    ],
    "dates_removed": [
-    "2026-12-04"
+    "2026-12-07"
    ],
-   "detail": "+1 / -1 dates since 2026-12-04"
+   "detail": "+1 / -1 dates since 2026-12-07"
   },
   {
    "kind": "rfp_changed",
    "ids": [
-    "earlier-org-medical-research-grant"
+    "exact-sciences-research-grants"
    ],
-   "url": "https://www.earlier.org/",
+   "url": "https://www.exactsciences.com/grants",
    "lines_added": [
-    "--> Home | Earlier.org | Early Breast Cancer Detection top of page earlier.org Legacy Upside Down Pink Ribbon Meet Shirley Sher"
+    "Liver test Oncotype DX Breast DCIS Score® test Oncotype DX Breast Recurrence Score® test Oncotype DX Colon Recurrence Score® test Riskguard® test Science S",
+    "ect™ test OncoExTra® test Oncoguard® Liver test Oncotype DX Breast DCIS Score® test Oncotype DX Breast Recurrence Score® test Oncotype DX Colon Recurrence S"
    ],
-   "lines_removed": [
-    "Home | Earlier.org | Early Breast Cancer Detection top of page earlier.org Legacy Upside Down Pink Ribbon Meet Shirley Sher"
-   ],
-   "detail": "+1 / -1 RFP-related passages since 2026-12-04"
+   "lines_removed": [],
+   "detail": "+2 / -0 RFP-related passages since 2026-12-07"
   },
   {
    "kind": "blocked",
@@ -200,7 +211,19 @@
    ],
    "url": "https://www.grants-contributions.bayer.com/home/investigator-institution-initiated-research/pharmaceuticals-investigator-institution-initiated-research/",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 25 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 26 run(s) in a row."
+  },
+  {
+   "kind": "dates_changed",
+   "ids": [
+    "nih-nci-opportunities-collaborative-research-at-clinical"
+   ],
+   "url": "https://www.grants.gov/search-results-detail/359659",
+   "dates_added": [],
+   "dates_removed": [
+    "2025-12-08"
+   ],
+   "detail": "+0 / -1 dates since 2026-12-07"
   },
   {
    "kind": "blocked",
@@ -209,7 +232,7 @@
    ],
    "url": "https://www.komen.org/breast-cancer-research/grants/opportunities/",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 2 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 3 run(s) in a row."
   },
   {
    "kind": "blocked",
@@ -218,26 +241,41 @@
    ],
    "url": "https://www.lillyinvestigatorresearch.com/",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 51 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 52 run(s) in a row."
   },
   {
-   "kind": "blocked",
+   "kind": "now_readable",
    "ids": [
     "pcori-advancing-science-engagement-research-funding"
    ],
    "url": "https://www.pcori.org/funding-opportunities/announcement/advancing-science-engagement-research-pcori-funding-announcement-cycle-1-2027",
+   "dates": [
+    "2026-11-17",
+    "2026-12-01",
+    "2027-01-06",
+    "2027-02-16",
+    "2027-05-04"
+   ],
+   "detail": "readable again after 1 failed run(s); 5 dates on the page, no baseline to compare."
+  },
+  {
+   "kind": "blocked",
+   "ids": [
+    "pcori-broad-pragmatic-studies-cycle3-2026"
+   ],
+   "url": "https://www.pcori.org/funding-opportunities/announcement/broad-pragmatic-studies-pcori-funding-announcement-cycle-3-2026",
    "http": 403,
    "detail": "blocked (403); a model must read this page. Failed 1 run(s) in a row."
   },
   {
    "kind": "now_readable",
    "ids": [
-    "pcori-broad-pragmatic-studies-cycle3-2026"
+    "pcori-improving-methods-cycle3-2026"
    ],
-   "url": "https://www.pcori.org/funding-opportunities/announcement/broad-pragmatic-studies-pcori-funding-announcement-cycle-3-2026",
+   "url": "https://www.pcori.org/funding-opportunities/announcement/improving-methods-conducting-patient-centered-comparative-clinical-effectiveness-research-pcori-funding-announcement-cycle-3-2026",
    "dates": [
     "2026-08-04",
-    "2026-08-13",
+    "2026-08-19",
     "2026-09-09",
     "2026-10-14",
     "2027-01-12"
@@ -247,21 +285,12 @@
   {
    "kind": "blocked",
    "ids": [
-    "pcori-improving-methods-cycle3-2026"
-   ],
-   "url": "https://www.pcori.org/funding-opportunities/announcement/improving-methods-conducting-patient-centered-comparative-clinical-effectiveness-research-pcori-funding-announcement-cycle-3-2026",
-   "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 1 run(s) in a row."
-  },
-  {
-   "kind": "blocked",
-   "ids": [
     "pfizer-competitive-grants-program",
     "pfizer-atirmociclib-breast-cancer-rfp-2027"
    ],
    "url": "https://www.pfizer.com/about/programs-policies/grants/competitive-grants",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 2 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 3 run(s) in a row."
   },
   {
    "kind": "blocked",
@@ -270,38 +299,40 @@
    ],
    "url": "https://www.pfizer.com/about/programs-policies/grants/investigator-sponsored-research",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 2 run(s) in a row."
-  },
-  {
-   "kind": "now_readable",
-   "ids": [
-    "zymeworks-investigator-research"
-   ],
-   "url": "https://www.zymeworks.com/partners/",
-   "dates": [],
-   "detail": "readable again after 1 failed run(s); 0 dates on the page, no baseline to compare."
+   "detail": "blocked (403); a model must read this page. Failed 3 run(s) in a row."
   },
   {
    "kind": "new_federal_opportunity",
    "ids": [],
-   "url": "https://www.grants.gov/search-results-detail/362108",
-   "opportunity": "PAR-28-010",
+   "url": "https://www.grants.gov/search-results-detail/362276",
+   "opportunity": "PAR-28-069",
    "agency": "HHS-NIH11",
-   "title": "Pragmatic Trials Conducted in Health Care and Public Health Settings (UG3/UH3 Clinical Trial Required)",
-   "close": "11/09/2029",
+   "title": "NCI Research Specialist Award for Core and Laboratory-based Scientists (R50 Clinical Trial Not Allowed)",
+   "close": "02/15/2029",
    "status": "posted",
-   "detail": "PAR-28-010 (HHS-NIH11, posted) not previously seen"
+   "detail": "PAR-28-069 (HHS-NIH11, posted) not previously seen"
   },
   {
    "kind": "new_federal_opportunity",
    "ids": [],
-   "url": "https://www.grants.gov/search-results-detail/361522",
-   "opportunity": "PAR-28-087",
+   "url": "https://www.grants.gov/search-results-detail/361831",
+   "opportunity": "RFA-AI-28-030",
    "agency": "HHS-NIH11",
-   "title": "Clinical Trials Conducted within NIH-Funded Clinical Trial Research Networks (UG3/UH3 Clinical Trial Required)",
-   "close": "11/07/2029",
+   "title": "Cooperative Program for Modeling Clinical Transplantation (CPMCT) (U01 Clinical Trial Not Allowed)",
+   "close": "03/08/2027",
    "status": "posted",
-   "detail": "PAR-28-087 (HHS-NIH11, posted) not previously seen"
+   "detail": "RFA-AI-28-030 (HHS-NIH11, posted) not previously seen"
+  },
+  {
+   "kind": "new_federal_opportunity",
+   "ids": [],
+   "url": "https://www.grants.gov/search-results-detail/360385",
+   "opportunity": "RFA-NS-28-017",
+   "agency": "HHS-NIH11",
+   "title": "HEAL Initiative: Pain Management Effectiveness Research Network: Clinical Trial Planning and Implementation Cooperative Agreement (UG3/UH3 Clinical Trial Required)",
+   "close": "09/28/2028",
+   "status": "posted",
+   "detail": "RFA-NS-28-017 (HHS-NIH11, posted) not previously seen"
   }
  ]
 }
