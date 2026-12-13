@@ -31,14 +31,14 @@ Priority order:
    record back, and the site shows the passed date as "N days ago" until someone does.
 2. Anything `confidence: "projected"` or `"unverified"` whose `typical_month` has now arrived.
 3. Anything whose `last_verified` is more than 60 days old.
-4. **DOD CDMRP BCRP** every run. As of 2026-12-10 FY27 is still unappropriated (CDMRP's BCRP
+4. **DOD CDMRP BCRP** every run. As of 2026-12-13 FY27 is still unappropriated (CDMRP's BCRP
    funding page lists only FY26, and Grants.gov has no `HT942527BCRP` number). Every FY26 deadline
    has passed: the CDMRP page says "The application submission deadlines for FY26 funding
    opportunities have passed", and the round-2 Breakthrough L1/L2 and Clinical Research Extension
    notices (application 2026-11-18) are closed. Check `cdmrp.health.mil/funding/bcrp` and Grants.gov.
 5. **CPRIT** every run at `cprit.texas.gov/funding-opportunities`. The FY27 Cycle 2
-   academic-research window (2026-09-16 to the extended 2026-12-08) has closed: as of 2026-12-10
-   the listing shows only four open academic RFAs, and the Cycle 2 records (CIA, CPRA, CFSA, CTNA,
+   academic-research window has closed: the revised RFAs (rev 9/16/26) give 2026-11-18 as the
+   closing date, not the 2026-12-08 held until 2026-12-13. As of 2026-12-13 the listing shows only four open academic RFAs, and the Cycle 2 records (CIA, CPRA, CFSA, CTNA,
    RTAWD, TRTA, TREC) hold `next_deadline: null`, `closed-projected`. RRS, RFT and REI are open
    with continuous receipt 2026-06-23 to 2027-06-21 (revised RFAs R-27.1-*_rev dated 2026-11-21;
    the old RRS, RFT and REI PDF addresses return 404). RRCTA is on its 27.2 cycle (closes

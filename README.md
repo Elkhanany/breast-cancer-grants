@@ -6,7 +6,7 @@ investigator-initiated trials.
 
 **→ [breast-cancer-grants.pages.dev](https://breast-cancer-grants.pages.dev/)**
 
-381 mechanisms across six funder buckets: government, state, institutional, foundation,
+385 mechanisms across six funder buckets: government, state, institutional, foundation,
 trial funding, and professional organizations.
 
 The site opens on the **faculty view**. A second view, **For fellows**, holds the 29 mechanisms a

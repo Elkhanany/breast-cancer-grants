@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10",
+ "generated": "2026-12-13",
  "candidates": [
   {
    "id": "bslmc-macdonald-research-fund",
@@ -14923,7 +14923,7 @@
   },
   {
    "id": "bcm-ventures-proof-of-concept-commercial-pilot-fund",
-   "decision": "pending",
+   "decision": "promoted",
    "provides": "funding",
    "provenance": {
     "lens": "bcm-internal",
@@ -14985,7 +14985,8 @@
     "confidence": "verified",
     "evidence": "BCM Ventures annual report 2024 (p.18): \"The Reppert Family Gift and Kristen and Christopher D. Wallis: Empowered BCM Ventures to create a commercial pilot fund dedicated to proof-of-concept (POC) studies, with an emphasis on technologies that have strong commercial potential.\" / \"First Cohort Selection: Five projects have been selected to receive pilot awards.\" / \"Funding Allocation: Each project will receive $50,000 for POC studies...\" The first-cohort projects listed include \"CT Radiomics predict new or progression of compression fracture in tumor infiltrated thoracolumbar vertebrae\" and \"General Purpose Fetoscope\". The FY25 goals (p.24) say: \"Create a leadership approved and board vetted process for the venture philanthropy fund and Proof-of-concept fund.\" BCM Department of Medicine 2025 annual report: \"Seed funding included a $50,000 proof-of-concept award from BCM Ventures to Dr. Andrew Sninsky\" and \"Dr. David Corry was a recipient of BCM's 2024–2025 Proof-of-Concept Award.\" Together these establish that the fund is real, recurring and paid $50K in later cycles.",
     "fit": 55
-   }
+   },
+   "promoted_on": "2026-12-13"
   },
   {
    "id": "uthealth-ccts-pilot-projects-program-3",
@@ -15124,7 +15125,7 @@
   },
   {
    "id": "pcori-open-competition-implementation-findings-from-pcori-s",
-   "decision": "pending",
+   "decision": "promoted",
    "provides": "funding",
    "provenance": {
     "lens": "federal-adjacent",
@@ -15186,11 +15187,12 @@
     "confidence": "verified",
     "evidence": "Primary page (fetched 2026-12-10, status \"Open\"): \"Letter of Intent Deadline Jan. 6, 2027, 5 pm (ET) ... Application Deadline May 4, 2027, 5 pm (ET) ... Awards Announced December 2027 ... Earliest Start Date April 2028\" (dates). \"Total Direct Costs Up to $1.8 million  Maximum Project Period Up to four years\" (award size). \"Early Palliative Care for Patients With Advanced Cancer ... telehealth and in-person palliative care showed equivalent patient quality of life outcomes\" (eligible evidence area). \"PCORI does not require applicants to have been associated with the PCORI-funded studies ... nor do they need to have received any previous PCORI funding\" (open eligibility). \"Applicants must demonstrate commitment and buy-in ... from proposed implementation sites across multiple health systems\" (multi-system requirement). PFA PDF: \"Projects may expand the focus beyond people diagnosed with NSCLC to include patients with other advanced solid tumors being treated in outpatient settings\" (breast cancer qualifies). \"Individuals are not permitted to apply\" (applicant is the organization). \"Applicants that would like to schedule a call with program staff ... should do so at least two weeks prior to the LOI deadline.\"",
     "fit": 68
-   }
+   },
+   "promoted_on": "2026-12-13"
   },
   {
    "id": "pcori-engagement-award-convening-support-spring-2027-cycle",
-   "decision": "pending",
+   "decision": "promoted",
    "provides": "funding",
    "provenance": {
     "lens": "federal-adjacent",
@@ -15252,6 +15254,274 @@
     "notes": "The Eugene Washington PCORI Engagement Award: Convening Support, Spring 2027 Cycle, pays up to $125,000 total costs for one year of convenings, meetings or conferences on patient-centered CER. It is a separate track from the held Capacity Building record. For the PI it fits the health-equity angle only: a Houston convening of patients, advocates and Texas Medical Center partners on equitable access to breast cancer trials and real-world evidence would be responsive and could build the partnership base that a later PCORI Broad Pragmatic Studies application needs. The trap is that the program does not fund research and explicitly bars using the money to develop funding proposals or grant applications, so the convening must be framed as discussing CER priorities, sharing engagement methods or disseminating PCORI-funded results, not as planning a grant. The page is a preannouncement: the PFA opens 2027-02-02, the LOI is due 2027-04-01 at 5 pm ET, invited applications are due 2027-07-12, and the earliest start is 2028-01-01. The PI should line up community and advocacy partners before February, read the PFA when it posts to confirm organizational eligibility and budget rules, and submit the LOI by 2027-04-01.",
     "confidence": "verified",
     "evidence": "Primary page (read 2026-12-10, status \"Upcoming\", \"Last reviewed: Nov. 19, 2026\"): \"Letter of Intent (LOI) Deadline April 1, 2027; 5 pm (ET)\"; \"Application Deadline July 12, 2027, 5 pm (ET) (By invitation only)\"; \"Online System Opens Feb. 2, 2027, 9 am (ET)\"; \"Earliest Start Date Jan. 1, 2028\" (establishes dates). \"Award total costs may not exceed $125,000 (direct + indirect costs)\"; \"Maximum Project Period One year\" (award terms). \"The Engagement Award Program does not fund research studies.\" and \"funds cannot be used to develop funding proposals, grant applications or similar requests for project or research funding\" (scope limits). \"PCORI intends to release the Spring 2027 Cycle funding announcements ... in February 2027\" and \"This preannouncement is provided to allow potential applicants additional time\" (forecast status).",
+    "fit": 48
+   },
+   "promoted_on": "2026-12-13"
+  },
+  {
+   "id": "tmc-innovation-accelerator-cancer-medical-devices",
+   "decision": "pending",
+   "provides": "in-kind (prototyping and computational-simulation cores, mentorship, regulatory and business curriculum, SBIR/STTR grant-writing support)",
+   "provenance": {
+    "lens": "tmc-local",
+    "found_on": "2026-12-13",
+    "run": "discovery",
+    "finder_summary": "This is an in-kind TMC route for a clinician co-inventor who wants to turn a ctDNA/MRD or organoid/microfluidic assay idea (for example, HER2-heterogeneity or endocrine-resistance testing) into a prototype with SBIR/STTR support. It is not a cash grant, and it fits the PI only moderately.",
+    "proven": "The page lists an active 2026 cohort of early-stage companies and academic researchers. CPRIT grant RP250457 funds the program, and Houston InnovationMap reported the roughly $3M CPRIT award to the TMC Foundation for the accelerator. It is a sibling of the held TMCi Accelerator for Cancer Therapeutics."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "The page was fetched with curl and its text was confirmed. The program exists, a 2026 cohort is listed, and the CPRIT grant ID matches. The page gives no cash amount, application deadline, cohort length, or explicit eligibility criteria such as Texas residency or rank. The roughly $3M figure comes from the candidate's press citation, not the page itself. The annual cycle is inferred from the cohort labeling. The held tmci-act record is a sibling therapeutics accelerator, not the same mechanism, so it is not marked as a duplicate. The verdict is needs-check because eligibility depends on the PI having a device concept and on cohort timing, neither of which the page confirms."
+   },
+   "record": {
+    "id": "tmc-innovation-accelerator-cancer-medical-devices",
+    "sponsor": "TMC Innovation",
+    "sponsor_full": "Texas Medical Center Innovation (TMCi), Medical Device Labs @ TMC; funded by CPRIT grant RP250457 to the Texas Medical Center Foundation",
+    "program": "Accelerator for Cancer Medical Devices (ACMD)",
+    "url": "https://www.tmc.edu/innovation/medical-device-labs-tmc/acmd/",
+    "status": "active",
+    "first_seen": "2026-12-13",
+    "last_verified": "2026-12-13",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "institutional",
+    "tier": "early-career",
+    "focus": [
+     "translational",
+     "pilot",
+     "computational"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": null,
+    "award_text": "In-kind only, no cash amount stated: CPRIT Prototyping Core (high-resolution micro-scale 3D printing for organoid chips, microfluidics, cell sorting), Computational Simulation Core with a dedicated computational engineer, business/regulatory/device-translation curriculum, one-on-one mentorship, and SBIR/STTR grant-writing and regulatory consulting support. Underlying CPRIT grant RP250457 to TMC Foundation (press: about $3M).",
+    "duration_years": null,
+    "indirects": "Not applicable (in-kind program; no funds flow to the participant's institution)",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "not-posted",
+    "cycle": "annual",
+    "typical_month": "unknown; annual cohort (2026 cohort listed); info sessions \"check back\"",
+    "verdict": "needs-check",
+    "flags": [
+     "in-kind-only",
+     "no-cash-award",
+     "device-focused",
+     "no-deadline-posted",
+     "texas-cprit-funded",
+     "commercialization-not-research",
+     "ip-disclosure-check-with-BCM-licensing"
+    ],
+    "track_gate": null,
+    "career_cap": null,
+    "limited_submission": false,
+    "eligibility": "The page states the program helps \"researchers, entrepreneurs, and clinicians develop new cancer-focused medical devices,\" and its cohorts consist of early-stage companies and academic researchers. The CPRIT funding and committee language point to Texas-based innovators, though no explicit institutional, rank or track restriction is stated on the page. A participant needs a cancer-focused medical device concept (hardware, microfluidic, organoid chip, or similar), not a drug or a pure software/data project.",
+    "notes": "The Accelerator for Cancer Medical Devices (ACMD) is a CPRIT-funded (RP250457) TMC Innovation cohort program housed in Medical Device Labs @ TMC. It helps researchers, entrepreneurs, and clinicians take cancer-focused devices from prototype toward commercialization. It provides in-kind support: a micro-scale 3D printing prototyping core suited to organoid chips and microfluidics, a dedicated computational simulation engineer, regulatory and business curricula, mentorship, and SBIR/STTR grant-writing help. For the PI it fits only if a concrete device concept exists, for example a microfluidic or organoid-chip assay for HER2 heterogeneity or endocrine-resistance testing, ideally co-developed with a Rice or UTHealth engineer. The main trap is treating it as a research grant. It carries no cash award and will not fund EHR/ctDNA analytics, trials, or equity work. It is a separate mechanism from the held TMCi Accelerator for Cancer Therapeutics (tmci-act), which covers therapeutics rather than devices. No application window or info-session date is posted. The PI should email the program manager (mnoland@tmc.edu) about the 2027 cohort timing and talk to the BCM licensing office before disclosing any patentable idea.",
+    "confidence": "verified",
+    "evidence": "Primary page (fetched 2026-12-13): \"The program helps researchers, entrepreneurs, and clinicians develop new cancer-focused medical devices through hands-on training, expert mentorship, and technical support.\" (eligible population) / \"This program is supported by the Cancer Prevention and Research Institute of Texas (CPRIT), Grant ID RP250457.\" (funding source) / \"Early-stage companies and academic researchers participating ... 2026 Cohort\" (active, academic participants admitted) / \"Support for grant writing, including SBIR/STTR and regulatory consulting.\" and \"Computational Simulation Core support with a dedicated computational engineer for in silico modeling\" (in-kind benefits) / \"Please check back for upcoming info session dates to learn more about ACMD.\" (no deadline posted) / Advisory committee includes \"Feibi Zheng, M.D., M.B.A., FACS, Assistant Professor of Surgery ... Baylor College of Medicine.\"",
+    "fit": 38
+   }
+  },
+  {
+   "id": "bcsc-collaborative-research-projects-custom-datasets-scc",
+   "decision": "pending",
+   "provides": "data",
+   "provenance": {
+    "lens": "consortia",
+    "found_on": "2026-12-13",
+    "run": "discovery",
+    "finder_summary": "This national breast-imaging registry network covers about 8% of the US population and links risk factors, imaging, pathology and outcomes. It gives the PI a real-world-data and health-equity substrate, for example tumor subtype, interval cancers or disparities in diagnostic pathways, that a computational aim in a K, R or foundation application can cite.",
+    "proven": "Long-running NCI-funded consortium. Current funding cycle 2022-2027, per the site's personnel pages. Extensive publication list and recent outside collaborations, for example the ABUS vs HHUS and advanced-cancer-risk MRI studies featured on the site."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "I fetched the primary page with curl on 2026-12-13 and it is live. Every claimed field matches the page: the rolling process, the conditions, the cost tiers, the timelines and the free public-use datasets. The page gives no deadlines and no eligibility restrictions by career stage or degree. A grep of grants.json for BCSC found no held record. I did not open the linked Guide to Working with BCSC Data PDF. I also could not confirm whether the 2022-2027 NCI cycle will be renewed, or how well BCSC tumor-level variables such as ER/PR/HER2 cover the PI's translational questions. The ER/HER2 fit is rated low because the consortium's scope is screening and imaging."
+   },
+   "record": {
+    "id": "bcsc-collaborative-research-projects-custom-datasets-scc",
+    "sponsor": "BCSC",
+    "sponsor_full": "Breast Cancer Surveillance Consortium (NCI-funded network of breast imaging registries; Statistical Coordinating Center at Kaiser Permanente Washington Health Research Institute)",
+    "program": "BCSC collaborative research projects: custom datasets and SCC analysis via concept proposal to the BCSC Steering Committee (plus free public-use datasets)",
+    "url": "https://www.bcsc-research.org/index.php/about/working-with-bcsc",
+    "status": "active",
+    "first_seen": "2026-12-13",
+    "last_verified": "2026-12-13",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "government",
+    "tier": "mid-size",
+    "focus": [
+     "computational",
+     "equity"
+    ],
+    "breast_specific": true,
+    "er_her2_fit": "low",
+    "award_usd": null,
+    "award_text": "Not a grant. A data and analysis resource paid for by the requester: custom datasets cost about $12,000-18,000 (simple), $18,000-30,000 (moderate) or $30,000 and up (complex) in direct costs, plus Kaiser Permanente Washington Health Research Institute indirects. Public-use datasets are free and need no approval.",
+    "duration_years": null,
+    "indirects": "Not applicable as an award. The requester pays the KPWHRI standard indirect rate on top of the quoted direct costs for dataset preparation and analysis.",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "rolling",
+    "cycle": "rolling",
+    "typical_month": "any (rolling; allow 6-8 weeks for budget consultation plus 2-8 months for dataset preparation)",
+    "verdict": "eligible",
+    "flags": [
+     "not-a-grant",
+     "requester-pays",
+     "data-resource",
+     "steering-committee-approval",
+     "screening-focused-scope",
+     "public-use-datasets-free"
+    ],
+    "track_gate": null,
+    "career_cap": null,
+    "limited_submission": false,
+    "eligibility": "External investigators may collaborate with BCSC on funded research about breast cancer screening quality and related outcomes, working with one or more BCSC investigators and the Statistical Coordinating Center. The BCSC PIs must judge the question to be of high scientific or public-health value, BCSC data must be able to address it, it must not overlap significantly with current or planned BCSC research, and funding must cover the BCSC investigators' effort and the SCC's dataset preparation and analysis costs. The page sets no career-stage, degree or track restrictions. Registry and vital-status data from some sites cannot leave the SCC, so the SCC may have to run the analysis. Manuscripts need Steering Committee approval before submission.",
+    "notes": "The Breast Cancer Surveillance Consortium is an NCI-funded network of community breast-imaging registries, with a Statistical Coordinating Center at Kaiser Permanente Washington. Through it, outside investigators can get custom datasets and analyses by way of a concept proposal to the BCSC Steering Committee. It is a data substrate, not funding. The PI would have to budget $12,000-30,000 or more in direct costs, plus KPWHRI indirects and BCSC co-investigator effort, inside some other grant such as a K, an R or a foundation award. For the PI it is most useful for angle 1 (real-world data) and angle 4 (equity), for example disparities in diagnostic pathways, interval cancers or subtype distribution across community populations. Its mission is screening and imaging quality, though, so a treatment, ctDNA or HER2-heterogeneity question will fit poorly and may not pass the \"high value to BCSC\" test. Two traps: the PI should not list this as a funding source, and should not assume registry or vital-status data can be moved to BCM, because some sites require the SCC to run the analysis. Next steps: explore the free public-use datasets and the Data Explorer to test feasibility, then email kpwa.scc@kp.org at least 2-3 months before any grant deadline that would cite BCSC, to agree on a concept proposal and get a budget quote.",
+    "confidence": "verified",
+    "evidence": "\"The BCSC shares custom datasets and conducts data analyses as part of funded research collaborations.\" (establishes that this is a collaboration and data mechanism, not a grant). \"Your BCSC contact will work with you to develop a brief concept proposal for review by the BCSC Steering Committee. If your concept proposal is approved, ... a full, detailed proposal for review.\" (the process). \"Funding is available to support the collaboration of a BCSC investigator or investigators and to cover the costs of dataset preparation (and analysis if relevant) at the SCC.\" (the requester must bring funding). \"a simple dataset ... is about $12,000-18,000 in direct costs. Moderately complex datasets ... are typically $18,000-$30,000. Complex datasets ... are about $30,000 and up.\" and \"Institutional indirect costs will be added at the standard Kaiser Permanente Washington Health Research Institute rate.\" (the cost). \"Please allow 6-8 weeks for consultation ... Preparing the dataset will then take about 2-8 months\" (the timeline). \"a set of downloadable public use datasets are freely available. No formal approval process or consultation with the BCSC is required\" (the free option). \"BCSC sites are in counties comprising approximately 8% of the nation's population.\" The menu lists \"Registry and SCC Personnel From Current Funding Cycle, 2022-2027\".",
+    "fit": 48
+   }
+  },
+  {
+   "id": "hope-foundation-trial-specific-education-funds",
+   "decision": "pending",
+   "provides": "funding",
+   "provenance": {
+    "lens": "consortia",
+    "found_on": "2026-12-13",
+    "run": "discovery",
+    "finder_summary": "If the PI chairs or co-chairs a SWOG breast trial through the held SWOG concept route, this rolling, uncompetitive pot can pay for site education and accrual-equity outreach at activation, which supports both the investigator-initiated trial and the health-equity angles.",
+    "proven": "Listed among the Hope Foundation's active research-support programs with a live application form. No awardee list is published, so the number of awards made could not be confirmed."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": false,
+    "duplicate_of": null,
+    "reason": "I fetched the page with curl, and it confirmed every claimed field. A live application form is present. It is a distinct mechanism from the held hope-foundation-swog-trial-support (STrS) record, which already names this fund as a companion, so I did not mark it as a duplicate. eligible_plausible is false for now because the PI does not chair an activated or soon-to-activate SWOG trial. The PI could become eligible only through the SWOG concept route. I could not confirm how many awards have been made or the PI's SWOG membership status. The page states no indirect-cost policy and no award duration."
+   },
+   "record": {
+    "id": "hope-foundation-trial-specific-education-funds",
+    "sponsor": "Hope Foundation",
+    "sponsor_full": "The Hope Foundation for Cancer Research (philanthropic partner of SWOG Cancer Research Network)",
+    "program": "Trial-Specific Education Funds (SWOG trials with complex design or registration potential)",
+    "url": "https://thehopefoundation.org/programs/trial-specific-education-funds/",
+    "status": "active",
+    "first_seen": "2026-12-13",
+    "last_verified": "2026-12-13",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "organization",
+    "tier": "early-career",
+    "focus": [
+     "iit",
+     "cooperative-group",
+     "equity"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": 5000,
+    "award_text": "Up to $5,000 for trial-specific education interventions (group meeting events, webinars, printed materials, etc.); SWOG staff help choose delivery format.",
+    "duration_years": null,
+    "indirects": "unstated (budget covers specific education items; no indirects described)",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "rolling",
+    "cycle": "rolling",
+    "typical_month": "n/a (rolling; window is from near activation to 12 months after activation)",
+    "verdict": "needs-check",
+    "flags": [
+     "requires SWOG study chair/leadership role",
+     "trial must be near or within 12 months of activation",
+     "small award",
+     "companion of held hope-foundation-swog-trial-support",
+     "requires Committee Chair and Executive Officer sign-off"
+    ],
+    "track_gate": null,
+    "career_cap": "none",
+    "limited_submission": false,
+    "eligibility": "Open to Study Chairs/Leadership of a SWOG study deemed to have non-standard endpoints, complicated design, and/or FDA registration potential. The trial must be nearing activation or within 12 months of activation. The application requires confirmed support from the associated SWOG Committee Chair and Executive Officer. The program targets trials lacking industry funding for educational interventions.",
+    "notes": "Trial-Specific Education Funds is a small, rolling Hope Foundation pot of up to $5,000. It pays for site education on complex SWOG trials, such as group meeting events, webinars and printed materials. It is relevant to the PI only downstream of the held SWOG Breast Committee concept route. The PI would need to be study chair or in study leadership of a SWOG trial with non-standard endpoints, a complicated design or FDA registration potential, and that trial would need to be near activation or within 12 months of it. The trap is treating this as research funding. It cannot seed a concept and gives no salary or project money. It is only an accrual and education add-on, and it needs sign-off from the Committee Chair and Executive Officer. Industry-funded trials are deprioritized, which suits an investigator-initiated trial without industry money. Next step: record it as a companion to the held SWOG Trial Support record, and apply only once a SWOG breast trial led by the PI has an activation date. Accrual-equity outreach materials would be a natural use.",
+    "confidence": "verified",
+    "evidence": "Program page (fetched 2026-12-13): \"Studies that are deemed to have non-standard endpoints, complicated design, and/or FDA registration potential are eligible for up to $5,000 in support funding.\" (award, scope). \"Interventions may include: Group meeting events, Webinars, Printed materials, etc.\" (uses). \"Note: Trial must be nearing activation or within 12 months since activation.\" (timing window). Form fields: \"Committee Chair has confirmed support...\" and \"Executive Officer has confirmed support...\" (required sign-offs). \"This program was designed for trials lacking industry dollars supporting educational interventions.\" Sidebar: \"Applicant Type: Study Chairs/Leadership. Deadline: Rolling. Award: Up to $5,000.\"",
+    "fit": 30
+   }
+  },
+  {
+   "id": "m-d-anderson-foundation-medical-health-grants-texas-center",
+   "decision": "pending",
+   "provides": "funding",
+   "provenance": {
+    "lens": "critic",
+    "found_on": "2026-12-13",
+    "run": "discovery",
+    "finder_summary": "This is a Houston philanthropy route the database does not hold. It already funds research at BCM's Lester and Sue Smith Breast Center, so a breast-center proposal for ctDNA or registry infrastructure, or for equity outreach, could go through BCM Development.",
+    "proven": "A BCM news release (Sep 10, 2020, SPORE renewal) lists \"M.D. Anderson Foundation\" among the funders of research at the Lester and Sue Smith Breast Center. Third-party 990 summaries name BCM as a recent grantee."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "The page was fetched with curl and its full text read. It confirms the Foundation exists, its TMC medical focus, organizational-only eligibility and the board-review process. It does not state any deadline, cycle, award amount, duration or indirect-cost policy, and the YourCause portal requires sign-in, so none of these could be confirmed. Third-party 990 figures and the 2020 BCM news release naming the Foundation as a Smith Breast Center funder were not re-verified on the primary page. grants.json, with 381 records, has no M. D. Anderson Foundation record. The Nancy Owens and Kleberg records are different funders, so this is not a duplicate. The verdict is needs-check because eligibility depends on BCM choosing to submit through its institutional development channel."
+   },
+   "record": {
+    "id": "m-d-anderson-foundation-medical-health-grants-texas-center",
+    "sponsor": "M.D. Anderson Foundation",
+    "sponsor_full": "M. D. Anderson Foundation (Houston private foundation, separate from UT MD Anderson Cancer Center)",
+    "program": "Medical and health grants with a Texas Medical Center focus (institutional proposals via online application)",
+    "url": "https://www.mdandersonfoundation.org/",
+    "status": "active",
+    "first_seen": "2026-12-13",
+    "last_verified": "2026-12-13",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "foundation",
+    "tier": "mid-size",
+    "focus": [
+     "pilot",
+     "equity",
+     "computational"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": null,
+    "award_text": "The sponsor states no amount. Third-party 990 summaries, which the sponsor did not publish and which were not re-verified here, report about $6.2M across about 80 grants in 2024, with a median near $50K.",
+    "duration_years": null,
+    "indirects": "Not stated",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "not-posted",
+    "cycle": "unknown",
+    "typical_month": "Not stated. The page refers to an \"applicable deadline\" followed by a directors' meeting, but publishes no dates. The portal requires sign-in.",
+    "verdict": "needs-check",
+    "flags": [
+     "institutional-applicant-only",
+     "no-published-deadline",
+     "no-published-award-size",
+     "relationship-mediated",
+     "not-a-research-RFA",
+     "routes-through-BCM-development"
+    ],
+    "track_gate": null,
+    "career_cap": null,
+    "limited_submission": false,
+    "eligibility": "Only organizations that are tax-exempt for federal tax purposes are reviewed, and the Foundation rarely funds organizations whose primary focus is not Houston and Harris County. It almost never funds organizations that regrant the money, for example as endowments. Medical and health giving has a particular focus on the Texas Medical Center. An individual cannot apply, so BCM would have to submit as the organization.",
+    "notes": "The M. D. Anderson Foundation is the Houston private foundation, managed through JPMorgan, that helped create the Texas Medical Center. It is separate from UT MD Anderson Cancer Center. It makes discretionary grants in four areas, the first being \"Medical and Health with a particular focus on the Texas Medical Center.\" It is not a research RFA. It has no published deadline, award size or review criteria, and four directors decide, sometimes holding decisions until near year end. The PI cannot apply as an individual. A proposal would have to come from BCM as the tax-exempt organization, most likely as Smith Breast Center infrastructure or a community equity-outreach project put forward through BCM Development or Foundation Relations. The trap is to treat this as a competitive investigator grant, or to confuse it with MD Anderson Cancer Center internal funding. The Foundation also states it does not take meetings unless it initiates them. The next step is for the PI to ask the Smith Breast Center director and BCM Foundation Relations whether BCM has an active M. D. Anderson Foundation relationship and its submission timing. If it does, the PI could ask whether a ctDNA/real-world-data registry or equity initiative could be included in the next institutional request.",
+    "confidence": "verified",
+    "evidence": "From mdandersonfoundation.org, read 2026-12-13: \"Medical and Health with a particular focus on the Texas Medical Center\" (funding category). \"The Foundation rarely makes grants to organizations that do not have their primary focus on Houston and Harris County.\" and \"Only those applications submitted by organizations which are tax exempt for Federal tax purposes will be reviewed.\" (organizational eligibility). \"The four directors generally review proposals at the meeting after the applicable deadline... sometimes postpone the decision closer to the end of the year when we more accurately know our funding capacity. Unless we initiate, we do not accept oral presentations or meetings.\" (process, no dates). The \"Apply Online\" link goes to bbgm-apply.yourcausegrants.com/apply/programs/592d37ee-..., which shows only a sign-in page. The page also says the Foundation led to \"the recruitment of Baylor College of Medicine\" to the medical center.",
     "fit": 48
    }
   }

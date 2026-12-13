@@ -1,6 +1,37 @@
 {
  "entries": [
   {
+   "date": "2026-12-13",
+   "kind": "update",
+   "summary": "102 records re-verified; Gateway's shared LOI moved to 2027-05-07; five CPRIT Cycle 2 closing dates corrected to 2026-11-18; 4 added (PCORI Methods Cycle 1 2027 plus 3 promotions); 4 candidates surfaced.",
+   "added": 4,
+   "changed": 37,
+   "retired": 0,
+   "details": [
+    "cprit-trec: loi 2026-09-04 -> 2026-09-04, full 2026-12-08 -> 2026-11-18, next None -> None, status closed-projected -> closed-projected",
+    "cprit-cia: loi None -> None, full 2026-12-08 -> 2026-11-18, next None -> None, status closed-projected -> closed-projected",
+    "cprit-cpra: loi None -> None, full 2026-12-08 -> 2026-11-18, next None -> None, status closed-projected -> closed-projected",
+    "cprit-rtawd: loi None -> None, full 2026-12-08 -> 2026-11-18, next None -> None, status closed-projected -> closed-projected",
+    "cprit-ctna: loi None -> None, full 2026-12-08 -> 2026-11-18, next None -> None, status closed-projected -> closed-projected",
+    "gateway-ecog-acrin-joint-program: loi 2026-11-06 -> 2027-05-07, full None -> None, next None -> 2027-05-07, status closed-projected -> open",
+    "gateway-nci-spore-p20-program: loi 2026-11-06 -> 2027-05-07, full None -> None, next None -> 2027-05-07, status closed-projected -> open",
+    "gateway-traditional-grant-program: loi 2026-11-06 -> 2027-05-07, full None -> None, next None -> 2027-05-07, status open -> open",
+    "cprit-iira: confidence projected -> verified",
+    "cprit-iiracca: confidence projected -> verified",
+    "aacr-mbcga-male-breast-cancer-grant: eligibility now posted on the AACR page",
+    "binaytara-implementation-science-research-award: next 2026-12-11 -> null, open -> closed-projected (abstract gate passed; lapsed, stage-2 date disputed: 2027-02-15 vs none, not written)",
+    "komen-inflammatory-breast-cancer-research-grant-biological: confidence verified -> unverified (page refused 3+ runs in a row)",
+    "lilly-investigator-initiated-research: confidence verified -> unverified (page refused 3+ runs in a row)",
+    "pfizer-competitive-grants-program: confidence verified -> unverified (page refused 3+ runs in a row)",
+    "pfizer-investigator-sponsored-research: confidence projected -> unverified (page refused 3+ runs in a row)",
+    "rising-tide-ccr-open-call: award_text from Nov 2026 Funding Guidelines (USD 500k-1M per trial, co-funding required, no indirects)",
+    "added pcori-improving-methods-cycle1-2027 (LOI 2027-01-06, application 2027-05-04, up to $750k direct)",
+    "promoted pcori-open-competition-implementation-findings-from-pcori-s (next 2027-01-06)",
+    "promoted pcori-engagement-award-convening-support-spring-2027-cycle (next 2027-04-01)",
+    "promoted bcm-ventures-proof-of-concept-commercial-pilot-fund (next None)"
+   ]
+  },
+  {
    "date": "2026-12-10",
    "kind": "update",
    "summary": "130 records re-verified; BWF IRSA, NCI R50s, Damon Runyon-Rachleff and AACR-MBCGA male breast cancer grant now have posted deadlines, CPRIT Cycle 2 and Blavatnik lapsed, PAR-25-095 retired, 5 candidates promoted and 1 record added.",
