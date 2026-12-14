@@ -3,8 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="A continuously refreshed database of breast cancer translational and clinical research funding, with deadlines, eligibility, and source links.">
-<style>html{color-scheme:light dark}img{max-width:100%}[hidden]{display:none!important}</style>
+<meta name="description" content="A continuously refreshed database of breast cancer research funding for faculty, and of travel, research and career awards for oncology fellows, with deadlines, eligibility, and source links.">
+<meta name="color-scheme" content="light dark">
+<style>html{color-scheme:light dark}:root[data-theme="light"]{color-scheme:light}:root[data-theme="dark"]{color-scheme:dark}img{max-width:100%}[hidden]{display:none!important}</style>
+<script>/* before first paint, so a saved theme never flashes the other one */
+try{var t=localStorage.getItem('bcgr.theme.v1');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23002060'/%3E%3Cpath d='M9 23 L16 8 L23 23' stroke='%23fff' stroke-width='2.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='16' cy='18' r='2.4' fill='%23fff'/%3E%3C/svg%3E">
 <title>Breast Cancer Grant Runway</title>
 </head>
@@ -22,6 +25,7 @@
   --crit:#8C2D2D; --crit-bg:#FAEDED; --soon:#8A5A08; --soon-bg:#FBF3E4;
   --range:#2B4A8A; --range-bg:#EDF1F9; --later:#5F6775; --later-bg:#F1F3F6;
   --ok:#1F5C3A; --ok-bg:#EAF3EE;
+  --on-accent:#FFFFFF; --thead:#002060; --thead-fg:#FFFFFF; --thead-hover:#2B4A8A; --mark:#FBE3A1;
   --shadow:0 1px 2px rgba(20,26,38,.05), 0 4px 14px rgba(20,26,38,.05);
   --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
   --sans:"Instrument Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
@@ -35,6 +39,7 @@
   --crit:#E58A8A; --crit-bg:#2C1618; --soon:#DDAE5B; --soon-bg:#2A2114;
   --range:#8FAEE0; --range-bg:#16223A; --later:#9BA6B8; --later-bg:#182030;
   --ok:#79C79B; --ok-bg:#12241B;
+  --on-accent:#0C1220; --thead:#1B2740; --thead-fg:#EEF2F8; --thead-hover:#26324B; --mark:#5C4714;
   --shadow:0 1px 2px rgba(0,0,0,.3), 0 4px 14px rgba(0,0,0,.25);
 }}
 :root[data-theme="dark"]{
@@ -45,6 +50,7 @@
   --crit:#E58A8A; --crit-bg:#2C1618; --soon:#DDAE5B; --soon-bg:#2A2114;
   --range:#8FAEE0; --range-bg:#16223A; --later:#9BA6B8; --later-bg:#182030;
   --ok:#79C79B; --ok-bg:#12241B;
+  --on-accent:#0C1220; --thead:#1B2740; --thead-fg:#EEF2F8; --thead-hover:#26324B; --mark:#5C4714;
   --shadow:0 1px 2px rgba(0,0,0,.3), 0 4px 14px rgba(0,0,0,.25);
 }
 *{box-sizing:border-box}
@@ -63,11 +69,44 @@ body{margin:0;background:var(--ground);color:var(--body);font-family:var(--sans)
 .audpick button{appearance:none;border:0;background:transparent;color:var(--muted);
   font-family:var(--sans);font-size:12px;font-weight:600;padding:7px 15px;cursor:pointer}
 .audpick button+button{border-left:1px solid var(--line-strong)}
-.audpick button[aria-pressed="true"]{background:var(--navy);color:#fff}
+.audpick button[aria-pressed="true"]{background:var(--navy);color:var(--on-accent)}
 .audpick button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
 .viewnote{margin:0 0 16px;padding:11px 14px;border:1px solid var(--line);
   border-left:3px solid var(--navy);border-radius:0 8px 8px 0;background:var(--panel-2);
   font-size:12.5px;line-height:1.5;color:var(--body)}
+
+/* ---------- theme toggle ---------- */
+.mast-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.themetoggle{appearance:none;display:inline-flex;align-items:center;gap:7px;flex:none;cursor:pointer;
+  font-family:var(--sans);font-size:12px;font-weight:600;color:var(--muted);background:var(--panel-2);
+  border:1px solid var(--line-strong);border-radius:99px;padding:5px 12px 5px 9px;margin-top:-4px;transition:.12s}
+.themetoggle:hover{color:var(--body);border-color:var(--accent-soft)}
+.themetoggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.themetoggle[aria-pressed="true"]{color:var(--body);border-color:var(--accent-soft)}
+.themetoggle .sun{display:none}
+.themetoggle[aria-pressed="true"] .sun{display:block}
+.themetoggle[aria-pressed="true"] .moon{display:none}
+
+/* ---------- search ---------- */
+.searchbar{position:relative;margin:0 0 8px}
+.searchbar input{width:100%;font:inherit;font-size:15px;padding:12px 74px 12px 40px;
+  border:1px solid var(--line-strong);border-radius:6px;background:var(--panel);color:var(--body);
+  box-shadow:var(--shadow)}
+.searchbar input::placeholder{color:var(--faint)}
+.searchbar input:focus{outline:2px solid var(--accent);outline-offset:-1px;border-color:var(--accent)}
+.searchbar>svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--muted)}
+.searchbar kbd{position:absolute;right:12px;top:50%;transform:translateY(-50%);font-family:var(--mono);
+  font-size:11px;color:var(--faint);border:1px solid var(--line-strong);border-bottom-width:2px;
+  border-radius:4px;padding:1px 6px;background:var(--panel-2);pointer-events:none}
+.qsum{min-height:20px;margin:0 0 16px;font-size:12.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}
+.qsum b{color:var(--body);font-weight:600}
+.qsum .hint{color:var(--faint)}
+.qsum code{font-size:11px}
+.linkbtn{font:inherit;font-weight:600;cursor:pointer;border:0;background:transparent;color:var(--accent);
+  text-decoration:underline;text-underline-offset:2px;padding:0}
+.linkbtn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+mark{background:var(--mark);color:inherit;border-radius:2px;padding:0 1px}
+@media (max-width:700px){.searchbar kbd{display:none}.searchbar input{padding-right:12px}}
 
 /* ---------- masthead ---------- */
 header.mast{border-bottom:1px solid var(--line);background:var(--panel);
@@ -92,7 +131,7 @@ h1 em{font-style:italic;color:var(--accent)}
 .trackpick button{font:inherit;font-size:11.5px;font-weight:600;padding:5px 11px;border:0;cursor:pointer;
   background:var(--panel);color:var(--muted);border-right:1px solid var(--line);transition:.12s}
 .trackpick button:last-child{border-right:0}
-.trackpick button[aria-pressed="true"]{background:var(--accent);color:#fff}
+.trackpick button[aria-pressed="true"]{background:var(--accent);color:var(--on-accent)}
 .trackpick button:hover:not([aria-pressed="true"]){background:var(--panel-3);color:var(--body)}
 .trackpick button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
 
@@ -130,11 +169,6 @@ svg.rw{display:block;min-width:900px}
 
 /* ---------- controls ---------- */
 .controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:14px}
-.search{flex:1 1 260px;min-width:200px;position:relative}
-.search input{width:100%;font:inherit;font-size:13.5px;padding:9px 12px 9px 32px;
-  border:1px solid var(--line-strong);border-radius:3px;background:var(--panel);color:var(--body)}
-.search input:focus{outline:2px solid var(--accent);outline-offset:-1px;border-color:var(--accent)}
-.search svg{position:absolute;left:10px;top:50%;transform:translateY(-50%);opacity:.45}
 select{font:inherit;font-size:12.5px;padding:8px 10px;border:1px solid var(--line-strong);
   border-radius:3px;background:var(--panel);color:var(--body);cursor:pointer}
 select:focus{outline:2px solid var(--accent);outline-offset:-1px}
@@ -142,9 +176,7 @@ select:focus{outline:2px solid var(--accent);outline-offset:-1px}
 .chip{font:inherit;font-size:11.5px;font-weight:500;padding:5px 11px;border-radius:99px;cursor:pointer;
   border:1px solid var(--line-strong);background:var(--panel);color:var(--muted);transition:.12s}
 .chip:hover{border-color:var(--accent-soft);color:var(--body)}
-.chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
-:root[data-theme="dark"] .chip[aria-pressed="true"]{color:#0C1220}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .chip[aria-pressed="true"]{color:#0C1220}}
+.chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:var(--on-accent)}
 .chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .chip .c{font-family:var(--mono);opacity:.6;margin-left:5px;font-size:10.5px}
 
@@ -163,16 +195,14 @@ select:focus{outline:2px solid var(--accent);outline-offset:-1px}
   color:var(--accent);text-decoration:underline;padding:3px 4px;margin-left:auto}
 #clearall:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 tbody tr.row:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
-thead th:focus-visible{outline:2px solid #fff;outline-offset:-3px}
+thead th:focus-visible{outline:2px solid var(--thead-fg);outline-offset:-3px}
 .tablewrap{border:1px solid var(--line);border-radius:3px;overflow:auto;background:var(--panel);
   max-height:calc(100vh - 40px);overscroll-behavior:contain}
 table{width:100%;border-collapse:collapse;font-size:13px;min-width:940px}
-thead th{position:sticky;top:0;z-index:2;background:var(--navy);color:#fff;text-align:left;
+thead th{position:sticky;top:0;z-index:2;background:var(--thead);color:var(--thead-fg);text-align:left;
   font-size:10.5px;font-family:var(--mono);letter-spacing:.09em;text-transform:uppercase;
   font-weight:500;padding:10px 12px;white-space:nowrap;cursor:pointer;user-select:none}
-:root[data-theme="dark"] thead th{background:#1B2740;color:var(--ink)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) thead th{background:#1B2740;color:var(--ink)}}
-thead th:hover{background:var(--accent)}
+thead th:hover{background:var(--thead-hover)}
 thead th .ar{opacity:.5;margin-left:3px}
 tbody tr.row{border-top:1px solid var(--line);cursor:pointer}
 tbody tr.row:hover{background:var(--panel-2)}
@@ -235,10 +265,10 @@ footer b{color:var(--muted);font-weight:600}
   padding:11px 16px;background:var(--panel);border:1px solid var(--line);border-radius:3px;margin-bottom:22px}
 .clbar .lhs{font-size:12.5px;color:var(--muted)}
 .clbar .lhs b{color:var(--body);font-weight:600}
-#changetoggle{font:inherit;font-size:11.5px;font-weight:600;padding:6px 12px;cursor:pointer;
+#changetoggle,#newtoggle{font:inherit;font-size:11.5px;font-weight:600;padding:6px 12px;cursor:pointer;
   border:1px solid var(--line-strong);border-radius:3px;background:var(--panel-2);color:var(--body)}
-#changetoggle:hover{border-color:var(--accent-soft)}
-#changetoggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#changetoggle:hover,#newtoggle:hover{border-color:var(--accent-soft)}
+#changetoggle:focus-visible,#newtoggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 #changepane{background:var(--panel);border:1px solid var(--line);border-radius:3px;
   padding:16px 20px;margin:-14px 0 22px}
 #newpane{background:var(--panel);border:1px solid var(--line);border-radius:3px;padding:6px 20px 10px;margin:-14px 0 22px}
@@ -265,14 +295,21 @@ code{font-family:var(--mono);font-size:.92em;background:var(--panel-3);padding:1
 
 <header class="mast">
   <div class="mast-in">
-    <p class="eyebrow">Baylor College of Medicine &middot; Data refreshed <span id="gen">loading…</span></p>
+    <div class="mast-top">
+      <p class="eyebrow">Baylor College of Medicine &middot; Data refreshed <span id="gen">loading…</span></p>
+      <button id="themetoggle" class="themetoggle" aria-pressed="false" aria-label="Dark mode" title="Switch between light and dark">
+        <svg class="moon" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M13.5 9.6A5.6 5.6 0 0 1 6.4 2.5a5.6 5.6 0 1 0 7.1 7.1z"/></svg>
+        <svg class="sun" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="8" cy="8" r="3"/><path d="M8 1.2v1.6M8 13.2v1.6M1.2 8h1.6M13.2 8h1.6M3.2 3.2l1.1 1.1M11.7 11.7l1.1 1.1M3.2 12.8l1.1-1.1M11.7 4.3l1.1-1.1"/></svg>
+        <span>Dark mode</span>
+      </button>
+    </div>
     <h1>Breast cancer grant <em>runway</em></h1>
     <p class="sub" id="sub">Loading…</p>
     <div class="profile">
       <div class="pf"><span class="k">View</span>
         <span class="audpick" role="group" aria-label="Who this view is for">
-          <button data-aud="faculty" aria-pressed="true">For me</button>
-          <button data-aud="fellow" aria-pressed="false">For fellows</button>
+          <button data-aud="faculty" aria-pressed="true">Faculty &middot; my profile</button>
+          <button data-aud="fellow" aria-pressed="false">Fellows &amp; trainees</button>
         </span>
       </div>
       <div class="pf pf-faculty"><span class="k">Faculty year</span><span class="v">7+ &middot; first appt 2020 or earlier</span></div>
@@ -285,8 +322,16 @@ code{font-family:var(--mono);font-size:.92em;background:var(--panel-3);padding:1
         </span>
       </div>
       <div class="pf"><span class="k">Showing</span><span class="v" id="count">—</span></div>
-      <div class="pf" style="color:var(--faint);font-size:11px">profile saved in this browser only</div>
+      <div class="pf pf-faculty" style="color:var(--faint);font-size:11px">profile saved in this browser only</div>
     </div>
+    <div class="searchbar" role="search">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg>
+      <input id="q" type="search" autocomplete="off" spellcheck="false"
+        placeholder="Search programs, sponsors, eligibility, opportunity numbers…"
+        aria-label="Search opportunities" aria-describedby="qsum">
+      <kbd aria-hidden="true">/</kbd>
+    </div>
+    <div class="qsum" id="qsum" aria-live="polite"></div>
   </div>
 </header>
 
@@ -298,7 +343,7 @@ code{font-family:var(--mono);font-size:.92em;background:var(--panel-3);padding:1
   <div id="changepane" hidden></div>
 
   <div class="clbar" id="newbar" hidden>
-    <div class="lhs"><b id="newcount">0</b> newly surfaced <span id="newnoun">mechanisms</span> from the discovery sweep, verified on a primary page and awaiting promotion at a later run.<span id="sigline"></span></div>
+    <div class="lhs"><b id="newcount">0</b> newly surfaced <span id="newnoun">mechanisms</span><span id="newmatch"></span> from the discovery sweep, verified on a primary page and awaiting promotion at a later run.<span id="sigline"></span></div>
     <button id="newtoggle" aria-expanded="false" aria-controls="newpane">Show them</button>
   </div>
   <div id="newpane" hidden></div>
@@ -316,10 +361,6 @@ code{font-family:var(--mono);font-size:.92em;background:var(--panel-3);padding:1
   <p class="viewnote" id="viewnote" hidden></p>
 
   <div class="controls">
-    <div class="search">
-      <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg>
-      <input id="q" type="search" placeholder="Search sponsor, program, eligibility, opportunity number…" aria-label="Search opportunities">
-    </div>
     <select id="sort" aria-label="Sort by">
       <option value="fit">Sort: best fit</option>
       <option value="date">Sort: soonest deadline</option>
@@ -360,15 +401,16 @@ code{font-family:var(--mono);font-size:.92em;background:var(--panel-3);padding:1
       </tr></thead>
       <tbody id="tb"></tbody>
     </table>
-    <div class="empty" id="empty" hidden><div class="big">Nothing matches those filters</div><div>Every filter currently applied is listed above the table &mdash; remove one, or use <b>Clear all</b>.</div></div>
+    <div class="empty" id="empty" hidden><div class="big">Nothing matches those filters</div><div>Every filter currently applied is listed above the table &mdash; remove one, or use <b>Clear all</b>.</div><div class="qsum" id="emptyhint" style="justify-content:center;margin:10px 0 0"></div></div>
   </div>
 
   <footer>
-    <b>How to read this.</b> Fit weights ER+/HER2+ relevance, overlap with your four research angles, award ceiling, deadline proximity, and eligibility standing. It ranks; it does not decide.
+    <span class="pf-faculty"><b>How to read this.</b> Fit weights ER+/HER2+ relevance, overlap with your four research angles, award ceiling, deadline proximity, and eligibility standing. It ranks; it does not decide.</span>
+    <span class="pf-fellow" hidden><b>For fellows.</b> Records come from breast-specific funders and from the pan-cancer societies a fellow meets first &mdash; ASCO / Conquer Cancer, AACR, ASH, ESMO, SITC, NIH. Each shows the sponsor's own stage rule under <i>Who applies</i>. Check citizenship rules on the sponsor page before investing effort: several federal and foundation awards exclude visa holders. To share this view, copy the address bar; it opens straight to the fellows list, search included.</span>
     <b>Confidence.</b> <span style="font-family:var(--mono)">verified</span> means a date was read on the sponsor's own page, program announcement PDF, or Grants.gov on <span data-generated>3 September 2026</span>. <span style="font-family:var(--mono)">projected</span> means only the prior cycle was found and the date is inferred. <span style="font-family:var(--mono)">unverified</span> means the page could not be reached, usually a login wall — the mechanism is real, the timing is not established. Open every source link before committing effort.
-    <b>Two federal corrections.</b> DOD BCRP Breakthrough Levels 3 and 4 show a 30 September 2026 full-application deadline, but the pre-application closed 12 June and entry is shut unless one was filed. FY27 BCRP is not appropriated and has no dates. <b>Your appointment track</b> gates twenty awards in both directions and is the single highest-leverage thing to confirm.
+    <span class="pf-faculty"><b>Two federal corrections.</b> DOD BCRP Breakthrough Levels 3 and 4 show a 30 September 2026 full-application deadline, but the pre-application closed 12 June and entry is shut unless one was filed. FY27 BCRP is not appropriated and has no dates. <b>Your appointment track</b> gates twenty awards in both directions and is the single highest-leverage thing to confirm.</span>
     <b>Programs that stop</b> are marked retired with a date rather than deleted, so a discontinued mechanism is never silently researched again.
-    <b>Your eligibility profile</b> is stored in this browser only and is never committed to the repository.
+    <b>Your settings</b> &mdash; appointment track and light or dark theme &mdash; are stored in this browser only and are never committed to the repository.
   </footer>
 </main>
 <div class="tip" id="tip" aria-hidden="true"></div>

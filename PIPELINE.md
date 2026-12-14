@@ -15,7 +15,7 @@ order of operations, command by command, is [ROUTINE.md](ROUTINE.md).
    │ 1 crawl              │   │ 2 discover               │   │ 3 refresh                │
    │   notice, not decide │   │   find what we lack      │   │   the definitive update  │
    │                      │   │                          │   │                          │
-   │ tools/watch.py       │──►│ 8 search lenses, each    │──►│ REFRESH.md: reads        │
+   │ tools/watch.py       │──►│ 10 search lenses, each   │──►│ REFRESH.md: reads        │
    │  · ~100 sponsor pages│   │ blind to the others      │   │ signals.json and         │
    │  · Grants.gov API    │   │  · BCM intramural        │   │ candidates.json          │
    │  · date-set diff     │   │  · Rice / MDACC / TMC    │   │                          │
@@ -25,11 +25,14 @@ order of operations, command by command, is [ROUTINE.md](ROUTINE.md).
    │                      │   │  · consortia / coop grps │   │ date is read twice       │
    │ writes signals.json  │   │  · physician-scientist   │   │                          │
    │ may fix a clear date │   │  · federal-adjacent      │   │ promotes verified finds  │
-   │                      │   │                          │   │ from earlier runs        │
+   │                      │   │  · fellows: travel       │   │ from earlier runs        │
+   │                      │   │  · fellows: research     │   │                          │
+   │                      │   │                          │   │ retires what stopped     │
    │                      │   │ every find verified on   │   │                          │
-   │                      │   │ its primary page, then a │   │ retires what stopped     │
-   │                      │   │ critic asks what the     │   │                          │
-   │                      │   │ local lenses missed      │   │                          │
+   │                      │   │ its primary page, then   │   │                          │
+   │                      │   │ two critics ask what the │   │                          │
+   │                      │   │ local and fellows lenses │   │                          │
+   │                      │   │ missed                   │   │                          │
    │                      │   │                          │   │                          │
    │                      │   │ writes candidates.json   │   │ writes grants.json       │
    └──────────────────────┘   └──────────────────────────┘   └────────────┬─────────────┘
@@ -38,25 +41,24 @@ order of operations, command by command, is [ROUTINE.md](ROUTINE.md).
                                             │
                               5  one commit, pushed to GitHub main
                                             │
-                              Cloudflare Pages rebuilds (validate.py && node --check app.js)
+                              GitHub Pages rebuilds (validate.py && node --check app.js)
                                             │
-                              breast-cancer-grants.pages.dev, minutes later
+                              elkhanany.github.io/breast-cancer-grants, minutes later
 ```
 
 ## Where it runs
 
 A Claude Code scheduled task on the web fires every other day at about 02:00 America/Chicago and
 starts a fresh session each time. The session clones GitHub `main` into a scratch directory,
-ignoring whatever checkout it was started with, and pushes back to GitHub `main` only. Cloudflare
-Pages builds every push to `main` with `python3 tools/validate.py && node --check app.js` and
-serves the result at https://breast-cancer-grants.pages.dev/; a failed build publishes nothing,
-so the site stays on the last good deploy. The same push also runs
-`.github/workflows/pages.yml`, which republishes the older GitHub Pages copy at
-elkhanany.github.io/breast-cancer-grants/. To keep one site, switch GitHub Pages off in the
-repository's settings and, at the same time, disable the "Deploy to GitHub Pages" workflow in the
-Actions tab (or delete `.github/workflows/pages.yml` in a commit of your own); otherwise every push
-afterwards shows a failed check. The routine never touches `.github/`. Pages that refuse plain fetches are read with `tools/read_page.py`, headless
-Chromium. The session needs the open web and write access to the GitHub repository through
+ignoring whatever checkout it was started with, and pushes back to GitHub `main` only. Every push
+to `main` runs `.github/workflows/pages.yml`, which checks the data with
+`python3 tools/validate.py` and `node --check app.js` and publishes the public site,
+https://elkhanany.github.io/breast-cancer-grants/; a failed build publishes nothing, so the site
+stays on the last good deploy. Cloudflare Pages builds the same push, with the same two checks,
+into a mirror at https://breast-cancer-grants.pages.dev/. GitHub Pages is the address to share.
+To retire the mirror, disconnect the repository in the Cloudflare dashboard; nothing in the
+repository depends on it. The routine never touches `.github/`. Pages that refuse plain fetches
+are read with `tools/read_page.py`, headless Chromium. The session needs the open web and write access to the GitHub repository through
 Claude's GitHub app. ROUTINE.md step 0 checks the open web, and that GitHub accepts the session's
 credentials, before anything changes; a branch rule that refuses the push itself can only show at
 step 5, which reports it and pushes nothing else.
@@ -116,12 +118,18 @@ browser does the same job). When a blocked page becomes readable again the signa
 
 ## 2. Discover — find what the set lacks
 
-Eight lenses search independently, each told what the database already holds so it does not
+Ten lenses search independently, each told what the database already holds so it does not
 return it, each required to fetch a primary page before naming a find, each capped at eight.
-Every candidate then goes to a separate verifying agent that re-derives every field from the
-primary page and fills a complete grant-shaped record, in the database's voice. A final critic
-looks only at the two local lenses — BCM intramural and Texas Medical Center collaboration —
-and searches for what both missed, because those are the least indexed and the most valuable.
+Eight search for the PI, on breast cancer; two search for fellows, pan-cancer. Every candidate
+then goes to a separate verifying agent that re-derives every field from the primary page and
+fills a complete grant-shaped record, in the database's voice. The verifier screens two
+applicants: the PI (`verdict`, `fit`, `eligible_plausible`, exactly as before) and a US
+hematology/oncology fellow (`audience`, `audience_note`, `award_type`,
+`fellow_eligible_plausible`). Two critics then run side by side. One looks only at the two local
+lenses — BCM intramural and Texas Medical Center collaboration — and searches for what both
+missed, because those are the least indexed and the most valuable. The other walks the trainee
+awards of the societies a fellow meets first (ASCO / Conquer Cancer, AACR, ASH, ESMO, SITC,
+SABCS, ACS, Damon Runyon, NIH, LLS, Komen, BCRF) and returns what the fellows lenses missed.
 
 Verified finds land in `candidates.json`. They appear on the site as soon as the run's push
 deploys, under "Newly surfaced", marked as awaiting promotion, so nothing is hidden while it waits
@@ -156,6 +164,19 @@ The lenses, in the order they matter to this profile:
 7. **Federal-adjacent** — AIM-AHEAD, NIMHD, FDA real-world-evidence BAAs, Moonshot RFAs, PCORI cycles
    not yet held. Grants.gov is the source of truth for anything federal.
 
+The two fellows lenses serve a different reader: any US hematology/oncology fellow, not the PI.
+Their disease scope is pan-cancer, because a fellow's first awards are mostly society-wide; breast
+cancer still comes first in each list. A trainee-only award is `ruled-out` for the PI and lands
+in the fellows view only.
+
+9. **Fellows: travel and meetings** — merit, scholar-in-training, travel and abstract-achievement
+   awards, and selective workshops with tuition and travel covered: SABCS, ASH, ESMO, SITC, the
+   ASCO symposia, AACR special conferences, cooperative-group meetings.
+10. **Fellows: research and career** — trainee research grants, fellowships and transition awards:
+   ASH RTAF and Scholar, AACR fellowships, ACS and Damon Runyon fellowships, NIH F32, K99/R00 and
+   the Loan Repayment Program, LLS, and breast foundations with a trainee route. Citizenship rules
+   are recorded, never used to exclude.
+
 ## 3. Refresh — verify, enrich, promote
 
 Follows [REFRESH.md](REFRESH.md) exactly. Two things matter most:
@@ -167,8 +188,9 @@ contact, a recent relevant awardee. A date that moved is re-read by a second, in
 before it is written; a disagreement is reported rather than resolved.
 
 **Promotion.** Each entry in `candidates.json` with `decision: "pending"` whose verification
-shows `real`, `active` and `eligible_plausible` and whose `confidence` is not `unverified` is
-copied into `grants.json` with `first_seen` set to today, and its `decision` becomes
+shows `real` and `active`, whose `confidence` is not `unverified`, and that one of the two
+applicants can hold (`eligible_plausible` for the PI, or `fellow_eligible_plausible` with
+`"fellow"` in the record's `audience`) is copied into `grants.json` with `first_seen` set to today, and its `decision` becomes
 `"promoted"`. A find is never promoted by the run that found it, so it spends at least two days
 on the site first. Entries marked `"reject"` are left alone forever. To stop a promotion, set
 `decision` to `"reject"` in `candidates.json` on GitHub `main` before the next run; to force
@@ -182,7 +204,7 @@ one, set it to `"promote"`.
 - Nothing is deleted. Programs that stop are retired with a date and reason.
 - The repository is public. Records are written in neutral third person ("the PI") and never
   carry personal career detail.
-- `python3 tools/validate.py` must exit 0 before any commit. The push is the deploy: Cloudflare
-  Pages rebuilds the site from GitHub `main`, running the same validator first.
+- `python3 tools/validate.py` must exit 0 before any commit. The push is the deploy: GitHub Pages
+  rebuilds the site from GitHub `main`, running the same validator first.
 - Every run reports in a few lines: what closes within 30 days, what moved (old → new), what is
   new, what was promoted. If nothing, it says so in two lines.

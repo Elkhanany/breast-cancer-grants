@@ -9,7 +9,71 @@ const FOCI = [['computational','Computational / RWD'],['iit','Investigator trial
 const FLABEL = Object.fromEntries(FOCI);
 /* Audience is the view, not a facet: a record is shown only in the views it belongs to.
    Absent `audience` means faculty-only, which is what every record meant before this. */
-const AUDS = [['faculty','For me'],['fellow','For fellows']];
+const AUDS = [['faculty','Faculty'],['fellow','Fellows & trainees']];
+/* The fellows view filters by kind of award rather than by the PI's four research angles. */
+const TYPES = [['travel','Travel & meetings'],['research','Research grants'],
+               ['career','Career development'],['training','Fellowships & training']];
+const TYLABEL = Object.fromEntries(TYPES);
+/* `award_type` is set by the routine (REFRESH.md 5c); until a record has one, guess from its
+   name. Order matters: a "Young Investigator Symposium" travel award is travel, not career. */
+function guessType(g){
+  const t=[g.program, (g.focus||[]).join(' ')].join(' ').toLowerCase();
+  if(/travel|merit award|scholar-in-training|scholar in training|abstract|symposium|meeting|unit visit|congress/.test(t)) return 'travel';
+  if(/young investigator|career|transition|k99|k08|k23|development award|scholar award|training award/.test(t)) return 'career';
+  if(/fellowship|training|course|workshop|institute|mentor|supplement/.test(t)) return 'training';
+  return 'research';
+}
+
+/* ---------- theme ---------- */
+/* An explicit choice is stored per browser; without one the page follows the system setting.
+   The <head> applies a stored choice before first paint. */
+const THEME_KEY = 'bcgr.theme.v1';
+const darkMQ = window.matchMedia ? matchMedia('(prefers-color-scheme: dark)') : null;
+const effTheme = () => document.documentElement.getAttribute('data-theme') || (darkMQ && darkMQ.matches ? 'dark' : 'light');
+function themeChrome(){
+  const b=document.getElementById('themetoggle'); if(!b) return;
+  b.setAttribute('aria-pressed', String(effTheme()==='dark'));
+}
+function toggleTheme(){
+  const next = effTheme()==='dark' ? 'light' : 'dark';
+  document.documentElement.setAttribute('data-theme', next);
+  try { localStorage.setItem(THEME_KEY, next); } catch(e){}
+  themeChrome();
+}
+if(darkMQ && darkMQ.addEventListener) darkMQ.addEventListener('change', themeChrome);
+
+/* ---------- search ---------- */
+/* Word-prefix matching on folded text: "ash" finds ASH but not Washington, "k99/r00" finds
+   K99/R00, "her2" finds HER2-low. Quotes keep a phrase together; a leading minus excludes. */
+const nz = s => ' '+String(s??'').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'')
+  .replace(/[^a-z0-9]+/g,' ').trim()+' ';
+function parseQ(s){
+  const out=[], re=/(-?)"([^"]*)"?|(-?)(\S+)/g; let m;
+  while((m=re.exec(s||''))){
+    const neg=!!(m[1]||m[3]), t=nz(m[2]!==undefined?m[2]:m[4]).trim();
+    if(t) out.push({t,neg});
+  }
+  return out;
+}
+let Q=[], HL=null;
+function setQ(raw){
+  q=(raw||'').trim(); Q=parseQ(q);
+  const words=[...new Set(Q.filter(t=>!t.neg).flatMap(t=>t.t.split(' ')))].sort((a,b)=>b.length-a.length);
+  HL = words.length ? new RegExp('(^|[^a-z0-9])('+words.map(w=>w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')','gi') : null;
+}
+const hit = hay => Q.every(t => t.neg ? !hay.includes(' '+t.t) : hay.includes(' '+t.t));
+/* Escape, then mark every word the search matched at a word start. */
+function hl(text){
+  const s=String(text??'');
+  if(!HL) return esc(s);
+  let out='', last=0, m; HL.lastIndex=0;
+  while((m=HL.exec(s))){
+    const st=m.index+m[1].length;
+    out+=esc(s.slice(last,st))+'<mark>'+esc(m[2])+'</mark>'; last=st+m[2].length;
+    if(HL.lastIndex===m.index) HL.lastIndex++;
+  }
+  return out+esc(s.slice(last));
+}
 
 /* Profile lives in this browser only. Nothing personal is ever committed to the repo. */
 const PROFILE_KEY = 'bcgr.profile.v1';
@@ -34,13 +98,19 @@ function normalize(raw){
     cy:g.cycle, fit:g.er_her2_fit, fo:g.focus||[], bs:g.breast_specific, cap:g.career_cap,
     lim:g.limited_submission, el:g.eligibility, n:g.notes, cf:g.confidence, u:g.url, ev:g.evidence,
     st:g.status, ro:g.retired_on, rr:g.retired_reason, lv:g.last_verified, fs:g.first_seen,
-    au:(g.audience && g.audience.length ? g.audience : ['faculty']), an:g.audience_note
+    au:(g.audience && g.audience.length ? g.audience : ['faculty']), an:g.audience_note,
+    ty:(g.award_type && TYLABEL[g.award_type]) ? g.award_type : guessType(g),
+    hay:nz([g.id,g.sponsor,g.sponsor_full,g.program,g.eligibility,g.notes,g.evidence,g.career_cap,
+      g.award_text,g.url,(g.focus||[]).join(' '),g.audience_note,(g.flags||[]).join(' '),g.track_gate,
+      (CATS.find(c=>c[0]===g.category)||[])[1],g.cycle,g.typical_month,g.tier,
+      TYLABEL[g.award_type]||'', g.breast_specific?'breast-specific':'',
+      (g.audience||[]).includes('fellow') ? 'fellow fellows trainee' : ''].filter(Boolean).join(' '))
   }));
 }
 
 let track=PROFILE.track, sortBy='fit', verd='live', tier='', q='';
 let aud='faculty';
-let cats=new Set(), foci=new Set(), month=null, urg=null;
+let cats=new Set(), foci=new Set(), types=new Set(), bsOnly=false, month=null, urg=null;
 const open=new Set();
 
 /* Track re-resolution: the gate direction decides whether a gated award is live for him. */
@@ -60,12 +130,7 @@ const esc = s => String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>'
 const fmt = s => { if(!s) return null; const [y,m,d]=s.split('-');
   return d+' '+['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+m-1]+' '+y; };
 
-function matchQ(r){
-  if(!q) return true;
-  const h=[r.s,r.sf,r.p,r.el,r.n,r.ev,r.cap,r.amtx,r.u,r.fo.join(' ')]
-    .filter(Boolean).join(' ').toLowerCase();
-  return q.split(/\s+/).every(t=>h.includes(t));
-}
+function matchQ(r){ return !Q.length || hit(r.hay); }
 /* skip names one dimension to ignore, so a facet never counts itself out of existence. */
 function pool(skip){
   return DATA.filter(r=>{
@@ -77,7 +142,11 @@ function pool(skip){
     else if(verd!=='all' && v!==verd) return false;
     if(skip!=='tier') if(tier && r.t!==tier) return false;
     if(skip!=='cat') if(cats.size && !cats.has(r.c)) return false;
-    if(skip!=='focus') if(foci.size && !r.fo.some(f=>foci.has(f))) return false;
+    if(skip!=='focus'){
+      if(aud==='fellow'){ if(types.size && !types.has(r.ty)) return false; }
+      else if(foci.size && !r.fo.some(f=>foci.has(f))) return false;
+    }
+    if(skip!=='bs') if(aud==='fellow' && bsOnly && !r.bs) return false;
     if(skip!=='urg') if(urg && band(r.do)!==urg) return false;
     if(skip!=='month') if(month && (r.d||'').slice(0,7)!==month) return false;
     if(!matchQ(r)) return false;
@@ -151,6 +220,13 @@ function chips(){
   const forCats=pool('cat'), forFoci=pool('focus');
   document.getElementById('cats').innerHTML = CATS.map(([k,l])=>
     `<button class="chip" data-cat="${k}" aria-pressed="${cats.has(k)}">${l}<span class="c">${forCats.filter(r=>r.c===k).length}</span></button>`).join('');
+  if(aud==='fellow'){
+    const forBs=pool('bs');
+    document.getElementById('focus').innerHTML = TYPES.map(([k,l])=>
+      `<button class="chip" data-type="${k}" aria-pressed="${types.has(k)}">${l}<span class="c">${forFoci.filter(r=>r.ty===k).length}</span></button>`).join('')
+      + `<button class="chip" data-bs="1" aria-pressed="${bsOnly}">Breast-specific only<span class="c">${forBs.filter(r=>r.bs).length}</span></button>`;
+    return;
+  }
   document.getElementById('focus').innerHTML = FOCI.map(([k,l])=>
     `<button class="chip" data-focus="${k}" aria-pressed="${foci.has(k)}">${l}<span class="c">${forFoci.filter(r=>r.fo.includes(k)).length}</span></button>`).join('');
 }
@@ -169,6 +245,8 @@ function activebar(){
   if(urg) t.push(['urg','Urgency',BANDLABEL[urg]]);
   cats.forEach(c=>t.push(['cat:'+c,'Bucket',(CATS.find(x=>x[0]===c)||[])[1]||c]));
   foci.forEach(f=>t.push(['focus:'+f,'Angle',FLABEL[f]||f]));
+  types.forEach(k=>t.push(['type:'+k,'Kind',TYLABEL[k]||k]));
+  if(bsOnly) t.push(['bs','Scope','breast-specific']);
   if(tier) t.push(['tier','Tier',TLABEL[tier]||tier]);
   if(verd!=='live' && aud!=='fellow') t.push(['verd','Eligibility',VLABEL[verd]||verd]);
   el.hidden = !t.length;
@@ -179,10 +257,29 @@ function activebar(){
 }
 function clearAll(){
   /* The audience is a view, not a filter, so Clear all leaves it alone. */
-  q=''; month=null; urg=null; tier=''; verd = aud==='fellow' ? 'all' : 'live'; cats.clear(); foci.clear();
+  setQ(''); month=null; urg=null; tier=''; verd = aud==='fellow' ? 'all' : 'live';
+  cats.clear(); foci.clear(); types.clear(); bsOnly=false;
   document.getElementById('q').value='';
   document.getElementById('tier').value='';
-  document.getElementById('verd').value='live';
+  document.getElementById('verd').value=verd;
+  syncURL();
+}
+/* Keep the search, drop everything else: what "show the hidden matches" means. */
+function clearFilters(){
+  month=null; urg=null; tier=''; cats.clear(); foci.clear(); types.clear(); bsOnly=false;
+  verd = 'all';
+  document.getElementById('tier').value='';
+  document.getElementById('verd').value=verd;
+}
+/* The view and the search live in the address, so a link opens the same list. */
+function syncURL(){
+  try {
+    const p=new URLSearchParams(location.search);
+    if(aud==='fellow') p.set('view','fellows'); else p.delete('view');
+    if(q) p.set('q',q); else p.delete('q');
+    const s=p.toString();
+    history.replaceState(null,'',location.pathname+(s?'?'+s:'')+location.hash);
+  } catch(e){}
 }
 /* The sort <select> and the clickable headers drive the same state; keep them in step. */
 const ASC={date:1,sponsor:1};
@@ -200,7 +297,8 @@ function keepFocus(fn){
   const a=document.activeElement, d=a&&a.dataset||{};
   const sel = d.aud ? `[data-aud="${d.aud}"]`
     : d.urg ? `[data-urg="${d.urg}"]` : d.cat ? `[data-cat="${d.cat}"]`
-    : d.focus ? `[data-focus="${d.focus}"]`
+    : d.focus ? `[data-focus="${d.focus}"]` : d.type ? `[data-type="${d.type}"]` : d.bs ? '[data-bs]'
+    : d.act ? `#qsum [data-act="${d.act}"]`
     : (a&&a.classList&&a.classList.contains('row')) ? `tr.row[data-i="${d.i}"]` : null;
   fn();
   if(sel){ const n=document.querySelector(sel); if(n) n.focus(); }
@@ -209,16 +307,18 @@ const SUB = {
   faculty: n => `<b>${n} funding mechanisms</b> across foundations, trial funders, professional organizations, `
     + `BCM institutional, CPRIT, and federal sponsors — scored against ER+/HER2+ translational and clinical work, `
     + `screened against your career stage, and dated from each sponsor's own page.`,
-  fellow: n => `<b>${n} opportunities open to fellows</b> — travel and meeting awards, career development awards, `
-    + `young investigator awards, SPORE career-enhancement routes, and research fellowships. `
-    + `Eligibility here is the sponsor's, not yours: a record appears if a trainee may apply. `
-    + `Fit and the appointment-track screen are scored for your own profile, so both are set aside in this view.`
+  fellow: n => `<b>${n} opportunities open to fellows and trainees</b> — travel and meeting awards, research grants, `
+    + `career development and young investigator awards, and fellowships, from breast cancer funders and from the `
+    + `pan-cancer societies (ASCO, AACR, ASH, ESMO, SITC). A record appears if the sponsor lets a trainee apply, `
+    + `and shows the sponsor's own stage rule. Fit and the appointment-track screen belong to one faculty profile, `
+    + `so both are set aside here.`
 };
 function audienceChrome(){
   const fellows = aud==='fellow';
   document.querySelectorAll('[data-aud]').forEach(b=>
     b.setAttribute('aria-pressed', String(b.dataset.aud===aud)));
   document.querySelectorAll('.pf-faculty').forEach(n=>{ n.hidden = fellows; });
+  document.querySelectorAll('.pf-fellow').forEach(n=>{ n.hidden = !fellows; });
   const tw=document.querySelector('.tablewrap'); if(tw) tw.classList.toggle('fellows', fellows);
   const eh=document.getElementById('eligHead');
   if(eh) eh.textContent = fellows ? 'Who applies' : 'Eligibility';
@@ -233,7 +333,8 @@ function audienceChrome(){
       + 'Awards that admit both a trainee and a faculty applicant appear in both views; '
       + 'awards that bar faculty appear only here. '
       + 'Confirm the stage rule on the sponsor page before a fellow invests effort — several of '
-      + 'these programs publish the year limits only in a PDF.'; }
+      + 'these programs publish the year limits only in a PDF. '
+      + 'Filter by kind of award below; the address bar link opens straight to this view.'; }
 }
 function setAudience(a){
   if(a===aud) return;
@@ -244,11 +345,39 @@ function setAudience(a){
   else { verd='live'; sortBy='fit'; }
   document.getElementById('verd').value=verd;
   document.getElementById('sort').value=sortBy;
-  month=null; urg=null; tier=''; cats.clear(); foci.clear();
+  month=null; urg=null; tier=''; cats.clear(); foci.clear(); types.clear(); bsOnly=false;
   document.getElementById('tier').value='';
-  audienceChrome(); syncSort(); redraw();
+  audienceChrome(); syncSort(); syncURL(); redraw();
 }
-function redraw(){ strip(); chips(); runway(); wireRunway(); render(); }
+function redraw(){ strip(); chips(); runway(); wireRunway(); render(); newly(); }
+
+/* What the search found, and where the matches it is not showing went. An empty table must
+   never hide that the fellows view, a filter, or the newly surfaced list has the answer. */
+function searchSummary(shown){
+  const el=document.getElementById('qsum'), eh=document.getElementById('emptyhint');
+  if(!q){
+    if(el) el.innerHTML='<span class="hint">Press <code>/</code> to search. Try <code>ASH travel</code>, '
+      + '<code>HER2</code> or <code>"young investigator"</code>; quotes keep a phrase together and a leading '
+      + 'minus excludes a word (<code>-pediatric</code>).</span>';
+    if(eh) eh.innerHTML='';
+    return;
+  }
+  const other = aud==='fellow' ? 'faculty' : 'fellow';
+  const live = r => r.st!=='retired' && matchQ(r);
+  const inView = DATA.filter(r=>r.au.includes(aud) && live(r)).length;
+  const hidden = verd==='retired' ? 0 : Math.max(0, inView-shown);
+  const elsewhere = DATA.filter(r=>!r.au.includes(aud) && live(r)).length;
+  const retired = verd==='retired' ? 0 : DATA.filter(r=>r.au.includes(aud) && r.st==='retired' && matchQ(r)).length;
+  const cands = viewCands().filter(matchCand).length;
+  const parts=[`<span><b>${shown}</b> match${shown===1?'':'es'} in ${aud==='fellow'?'the fellows view':'your faculty view'}</span>`];
+  if(hidden) parts.push(`<button class="linkbtn" data-act="unfilter">${hidden} more hidden by filters</button>`);
+  if(elsewhere) parts.push(`<button class="linkbtn" data-act="otherview">${elsewhere} only in the ${other==='fellow'?'fellows':'faculty'} view</button>`);
+  if(cands) parts.push(`<button class="linkbtn" data-act="cands">${cands} newly surfaced</button>`);
+  if(retired) parts.push(`<button class="linkbtn" data-act="retired">${retired} retired</button>`);
+  const html=parts.join('<span class="hint">&middot;</span>');
+  if(el) el.innerHTML=html;
+  if(eh) eh.innerHTML = shown ? '' : parts.slice(1).join('<span class="hint">&middot;</span>');
+}
 
 /* ---------- table ---------- */
 function render(){
@@ -259,6 +388,7 @@ function render(){
   const sub=document.getElementById('sub'); if(sub) sub.innerHTML=SUB[aud](universe);
   const tb=document.getElementById('tb');
   document.getElementById('empty').hidden = rows.length>0;
+  searchSummary(rows.length);
   tb.innerHTML = rows.map(r=>{
     const i=r.idx, v=resolve(r), b=band(r.do);
     const stripe={crit:'var(--crit)',soon:'var(--soon)',range:'var(--range)',later:'var(--line-strong)',roll:'var(--ok)',past:'var(--line-strong)'}[b];
@@ -272,8 +402,10 @@ function render(){
     let html=`<tr class="row" data-i="${i}" tabindex="0" role="button" aria-expanded="${open.has(i)}">
       <td class="stripe" style="background:${stripe}"></td>
       <td><div class="fitbar"><div class="track"><div class="fill" style="width:${Math.min(100,r.f/1.4).toFixed(0)}%"></div></div><span class="num">${r.f.toFixed(0)}</span></div></td>
-      <td class="prog"><div class="pname">${esc(r.p)}</div><div class="psponsor">${esc(r.sf)}</div>
-        <div class="tags">${r.bs?'<span class="tag hi">breast-specific</span>':''}${
+      <td class="prog"><div class="pname">${hl(r.p)}</div><div class="psponsor">${hl(r.sf)}</div>
+        <div class="tags">${aud==='fellow'?`<span class="tag hi">${esc(TYLABEL[r.ty])}</span>${
+          r.au.includes('faculty')?'':'<span class="tag">trainees only</span>'}`:''}${
+          r.bs?'<span class="tag hi">breast-specific</span>':''}${
           r.fit==='high'?'<span class="tag hi">ER+/HER2+</span>':''}${
           r.fo.map(f=>`<span class="tag">${esc(FLABEL[f]||f)}</span>`).join('')}${
           r.lim?'<span class="tag">limited submission</span>':''}${
@@ -305,9 +437,9 @@ function detail(r,v){
     ? `<div class="${v==='ruled-out'?'warn':'gate'}"><b>${v==='ruled-out'?'Screened out:':'Flag:'}</b> ${esc(r.rs.join('; '))}.</div>` : '';
   return `<tr class="detail"><td colspan="${aud==='fellow'?6:7}"><div class="dt"><div>
       ${dead}${warn}${gate}${both}${ruled}
-      ${r.an?`<h4>Why a fellow can apply</h4><p>${esc(r.an)}</p>`:''}
-      <h4>Eligibility</h4><p>${esc(r.el)}</p>
-      ${r.n?`<h4>What to know</h4><p>${esc(r.n)}</p>`:''}
+      ${r.an?`<h4>Why a fellow can apply</h4><p>${hl(r.an)}</p>`:''}
+      <h4>Eligibility</h4><p>${hl(r.el)}</p>
+      ${r.n?`<h4>What to know</h4><p>${hl(r.n)}</p>`:''}
       ${r.ev?`<h4>Source line</h4><p class="ev">${esc(r.ev)}</p>`:''}
       ${r.u?`<h4>Sponsor page</h4><a class="src" href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.u)} ↗</a>`:''}
     </div><div class="facts"><dl>
@@ -318,6 +450,7 @@ function detail(r,v){
       <dt>Indirects</dt><dd>${esc(r.ic||'unstated')}</dd>
       <dt>Cycle</dt><dd>${esc(r.cy)}</dd>
       <dt>Stage cap</dt><dd>${esc(r.cap||'none')}</dd>
+      ${aud==='fellow'?`<dt>Kind</dt><dd>${esc(TYLABEL[r.ty])}</dd>`:''}
       <dt>ER+/HER2+</dt><dd>${esc(r.fit)} fit</dd>
       <dt>Confidence</dt><dd>${esc(r.cf)}</dd>
       <dt>Last checked</dt><dd>${fmt(r.lv)||'—'}</dd>
@@ -332,6 +465,19 @@ document.addEventListener('click', e=>{
   if(st){ urg = urg===st.dataset.urg ? null : st.dataset.urg; strip(); render(); return; }
   const ch=e.target.closest('[data-cat]');
   if(ch){ cats.has(ch.dataset.cat)?cats.delete(ch.dataset.cat):cats.add(ch.dataset.cat); chips(); render(); return; }
+  const ty=e.target.closest('[data-type]');
+  if(ty){ const k=ty.dataset.type; types.has(k)?types.delete(k):types.add(k); redraw(); return; }
+  if(e.target.closest('[data-bs]')){ bsOnly=!bsOnly; redraw(); return; }
+  if(e.target.closest('#themetoggle')){ toggleTheme(); return; }
+  const act=e.target.closest('[data-act]');
+  if(act){ const a=act.dataset.act;
+    if(a==='unfilter'){ clearFilters(); redraw(); }
+    else if(a==='otherview'){ setAudience(aud==='fellow'?'faculty':'fellow'); }
+    else if(a==='retired'){ clearFilters(); verd='retired'; document.getElementById('verd').value=verd; redraw(); }
+    else if(a==='cands'){ const pane=document.getElementById('newpane'), nt=document.getElementById('newtoggle');
+      pane.hidden=false; nt.setAttribute('aria-expanded','true'); nt.textContent='Hide';
+      document.getElementById('newbar').scrollIntoView({behavior:'smooth',block:'start'}); }
+    return; }
   const cf=e.target.closest('[data-focus]');
   if(cf){ foci.has(cf.dataset.focus)?foci.delete(cf.dataset.focus):foci.add(cf.dataset.focus); chips(); render(); return; }
   const av=e.target.closest('[data-aud]');
@@ -347,13 +493,15 @@ document.addEventListener('click', e=>{
   if(th){ sortBy=th.dataset.sort; syncSort(); render(); return; }
   const rm=e.target.closest('[data-clear]');
   if(rm){ const k=rm.dataset.clear;
-    if(k==='q'){ q=''; document.getElementById('q').value=''; }
+    if(k==='q'){ setQ(''); document.getElementById('q').value=''; syncURL(); }
     else if(k==='month') month=null;
     else if(k==='urg') urg=null;
     else if(k==='tier'){ tier=''; document.getElementById('tier').value=''; }
     else if(k==='verd'){ verd='live'; document.getElementById('verd').value='live'; }
     else if(k.startsWith('cat:')) cats.delete(k.slice(4));
     else if(k.startsWith('focus:')) foci.delete(k.slice(6));
+    else if(k.startsWith('type:')) types.delete(k.slice(5));
+    else if(k==='bs') bsOnly=false;
     redraw(); return; }
   if(e.target.closest('#clearall')){ clearAll(); redraw(); return; }
   const nt=e.target.closest('#newtoggle');
@@ -363,12 +511,29 @@ document.addEventListener('click', e=>{
 });
 document.addEventListener('keydown', e=>{
   if(e.key!=='Enter' && e.key!==' ') return;
-  const hit=e.target.closest('.st, tr.row, th[data-sort], [data-aud]');
-  if(!hit) return;
+  const el=e.target.closest('.st, tr.row, th[data-sort], [data-aud], .chip, #qsum [data-act]');
+  if(!el) return;
   e.preventDefault();            // Space would otherwise scroll the page
-  keepFocus(()=>hit.click());
+  keepFocus(()=>el.click());
 });
-document.getElementById('q').addEventListener('input', e=>{ q=e.target.value.trim().toLowerCase(); render(); });
+/* "/" or Ctrl/Cmd+K jumps to the search from anywhere that is not already a text field. */
+document.addEventListener('keydown', e=>{
+  const typing = e.target.closest && e.target.closest('input, textarea, select, [contenteditable="true"]');
+  if((e.key==='/' && !typing && !e.ctrlKey && !e.metaKey && !e.altKey) || (e.key.toLowerCase()==='k' && (e.ctrlKey||e.metaKey))){
+    e.preventDefault(); const i=document.getElementById('q'); i.focus(); i.select();
+  }
+});
+let qTimer=null;
+const qin=document.getElementById('q');
+qin.addEventListener('input', e=>{
+  clearTimeout(qTimer);
+  qTimer=setTimeout(()=>{ setQ(e.target.value); syncURL(); redraw(); }, 120);
+});
+qin.addEventListener('keydown', e=>{
+  if(e.key==='Escape'){ if(qin.value){ e.preventDefault(); qin.value=''; setQ(''); syncURL(); redraw(); } else qin.blur(); }
+  else if(e.key==='Enter'){ e.preventDefault(); clearTimeout(qTimer); setQ(qin.value); syncURL(); redraw();
+    document.querySelector('.tablewrap').scrollIntoView({behavior:'smooth',block:'start'}); }
+});
 document.getElementById('sort').addEventListener('change', e=>{ sortBy=e.target.value; syncSort(); render(); });
 document.getElementById('verd').addEventListener('change', e=>{ verd=e.target.value; render(); });
 document.getElementById('tier').addEventListener('change', e=>{ tier=e.target.value; render(); });
@@ -393,35 +558,51 @@ function wireRunway(){
     document.querySelector('.tablewrap').scrollIntoView({behavior:'smooth',block:'start'});
   });
 }
-/* Discovery finds wait here, visible, until a later run's refresh promotes them into the main set. */
+/* Discovery finds wait here, visible, until a later run's refresh promotes them into the main set.
+   Each view shows the finds its own reader could apply for, and the search narrows them too. */
+const candAud = x => { const a=(x.record||{}).audience; return a && a.length ? a : ['faculty']; };
+const viewCands = () => CANDIDATES.filter(x=>candAud(x).includes(aud));
+function matchCand(x){
+  if(!Q.length) return true;
+  if(!x._hay){ const r=x.record||{};
+    x._hay=nz([x.id,r.sponsor,r.sponsor_full,r.program,r.eligibility,r.notes,r.url,r.award_text,r.audience_note,
+      r.career_cap,(r.focus||[]).join(' '),x.provides,(x.provenance||{}).lens].filter(Boolean).join(' ')); }
+  return hit(x._hay);
+}
 function newly(){
   const bar=document.getElementById('newbar'), pane=document.getElementById('newpane');
   if(!bar||!pane) return;
-  const n=CANDIDATES.length;
+  const list=viewCands().filter(matchCand), n=list.length;
   // blocked/unreachable pages recur on every run by design; only substantive signals earn a mention
   const pend=SIGNALS && SIGNALS.signals ? SIGNALS.signals.filter(s=>!['baseline','blocked','unreachable'].includes(s.kind)).length : 0;
   const sl=document.getElementById('sigline');
   if(sl) sl.innerHTML = pend ? `<span class="sigline">${pend} watch signal${pend===1?'':'s'} from the crawl on ${esc(fmt(SIGNALS.generated)||SIGNALS.generated)}, read by that run's refresh.</span>` : '';
-  bar.hidden = !n && !pend;
+  bar.hidden = !n && (!pend || aud==='fellow');   // the crawl's signals are about the faculty set
   document.getElementById('newcount').textContent=n;
   document.getElementById('newnoun').textContent = n===1?'mechanism':'mechanisms';
-  if(!n){ pane.innerHTML='<p style="color:var(--muted);font-size:13px;margin:10px 0">Nothing new is waiting.</p>'; return; }
-  pane.innerHTML = CANDIDATES.map(x=>{
+  const nm=document.getElementById('newmatch');
+  if(nm) nm.textContent = q ? ' matching your search' : aud==='fellow' ? ' open to fellows' : '';
+  if(!n){ pane.innerHTML=`<p style="color:var(--muted);font-size:13px;margin:10px 0">${q?'No newly surfaced find matches the search.':'Nothing new is waiting.'}</p>`; return; }
+  pane.innerHTML = list.map(x=>{
     const r=x.record||{}, v=x.verification||{}, pv=x.provenance||{};
     const nd = r.next_deadline ? `${fmt(r.next_deadline)} (${days(r.next_deadline)} days)` : (r.deadline_status||'not posted');
     return `<div class="cand"><div>
       <div class="lens">${esc(pv.lens||'discovery')} &middot; found ${esc(fmt(pv.found_on)||pv.found_on||'')} &middot; ${esc(r.confidence||'unverified')}</div>
-      <div class="name">${esc(r.program||x.id)}</div>
-      <div class="who">${esc(r.sponsor_full||r.sponsor||'')}</div>
-      ${r.notes?`<p>${esc(r.notes)}</p>`:''}
+      <div class="name">${hl(r.program||x.id)}</div>
+      <div class="who">${hl(r.sponsor_full||r.sponsor||'')}</div>
+      ${aud==='fellow'&&r.audience_note?`<p><b>Why a fellow can apply.</b> ${hl(r.audience_note)}</p>`:''}
+      ${r.notes?`<p>${hl(r.notes)}</p>`:''}
       ${r.url?`<a class="src" href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.url)} &#8599;</a>`:''}
     </div><div class="facts"><dl>
       <dt>Next date</dt><dd>${esc(nd)}</dd>
       <dt>Award</dt><dd>${esc(r.award_text||money(r.award_usd))}</dd>
       <dt>Provides</dt><dd>${esc(x.provides||'funding')}</dd>
       <dt>Bucket</dt><dd>${esc((CATS.find(c=>c[0]===r.category)||[])[1]||r.category||'')}</dd>
-      <dt>Screen</dt><dd>${esc(r.verdict||'needs-check')}</dd>
-      <dt>Verified</dt><dd>${v.real?'real':'?'} &middot; ${v.active?'active':'inactive?'} &middot; ${v.eligible_plausible?'eligible':'eligibility?'}</dd>
+      ${aud==='fellow'
+        ? `<dt>Kind</dt><dd>${esc(TYLABEL[r.award_type]||TYLABEL[guessType(r)])}</dd>
+      <dt>Verified</dt><dd>${v.real?'real':'?'} &middot; ${v.active?'active':'inactive?'} &middot; ${v.fellow_eligible_plausible?'a fellow can apply':'stage rule?'}</dd>`
+        : `<dt>Screen</dt><dd>${esc(r.verdict||'needs-check')}</dd>
+      <dt>Verified</dt><dd>${v.real?'real':'?'} &middot; ${v.active?'active':'inactive?'} &middot; ${v.eligible_plausible?'eligible':'eligibility?'}</dd>`}
     </dl></div></div>`; }).join('');
 }
 
@@ -438,12 +619,20 @@ function changelog(){
 }
 
 function boot(){
+  themeChrome();
+  /* ?view=fellows and ?q= open the page on a shared list. */
+  try {
+    const p=new URLSearchParams(location.search), v=(p.get('view')||'').toLowerCase();
+    if(v==='fellows'||v==='fellow'){ aud='fellow'; verd='all'; sortBy='date';
+      document.getElementById('verd').value=verd; document.getElementById('sort').value=sortBy; }
+    if(p.get('q')){ document.getElementById('q').value=p.get('q'); setQ(p.get('q')); }
+  } catch(e){}
   document.querySelectorAll('[data-track]').forEach(b=>
     b.setAttribute('aria-pressed', String(b.dataset.track===PROFILE.track)));
   const g=document.getElementById('gen'); if(g) g.textContent=fmt(GENERATED)||GENERATED;
   audienceChrome();
   document.querySelectorAll('[data-generated]').forEach(n=>n.textContent=fmt(GENERATED)||GENERATED);
-  syncSort(); redraw(); changelog(); newly();
+  syncSort(); redraw(); changelog();
 }
 
 /* no-cache forces revalidation, so a refresh lands immediately instead of sitting

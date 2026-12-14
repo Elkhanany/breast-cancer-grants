@@ -1,10 +1,10 @@
 export const meta = {
   name: 'bc-grants-discovery',
-  description: 'Find less-advertised but proven breast cancer funding: BCM internal, Rice/MDACC/TMC, national, industry, consortia',
+  description: 'Find less-advertised but proven breast cancer funding (BCM, TMC, national, industry, consortia) and fellow-level travel and research awards, pan-cancer',
   phases: [
-    { title: 'Discover', detail: 'seven lenses search independently' },
+    { title: 'Discover', detail: 'eight faculty lenses and two fellows lenses search independently' },
     { title: 'Verify', detail: 'each candidate checked against its primary source' },
-    { title: 'Critique', detail: 'what did the local lenses miss?' },
+    { title: 'Critique', detail: 'what did the local lenses and the fellows lenses miss?' },
   ],
 }
 
@@ -35,16 +35,37 @@ THE INVESTIGATOR (never name or identify them; write "the PI"):
 - Institution: Texas Medical Center. Natural collaborators: Rice University, MD Anderson (MDACC),
   UTHealth Houston, Houston Methodist, Gulf Coast Consortia.`
 
+// The second audience. A composite, not a person: the site's fellows view serves any trainee
+// who finds it, so nothing here is personal and nothing is BCM-only.
+const TRAINEE = `
+THE TRAINEE (a composite of who uses the fellows view, not a person; never name anyone):
+- A hematology/oncology or medical oncology fellow, MD or MD/PhD, in years 1-3 of an ACGME
+  fellowship or in a postdoctoral research year after it, at a US academic medical center.
+  Baylor College of Medicine's program is the home case, but the view serves any US fellow, so
+  national awards matter more than local ones.
+- Also in scope when an award admits them alongside fellows: internal medicine residents bound
+  for oncology, postdoctoral clinical research fellows, and clinical instructors who are not yet
+  on the faculty.
+- Many fellows hold visas. Never exclude an award for a citizenship or permanent-residency rule;
+  record the rule plainly in eligibility and audience_note so a fellow on a visa sees it at once.
+- Disease scope is pan-cancer. A fellow's first awards are mostly society-wide (ASCO / Conquer
+  Cancer, AACR, ASH, ESMO, SITC, ACS, NCI), so an award is in scope if a hematology/oncology
+  fellow could hold it for any solid-tumor or hematologic-malignancy project. Breast-specific
+  awards still come first. Skip only awards restricted to another specialty (radiation
+  oncology, surgery, pathology, pediatrics, non-oncology medicine) with no route for a
+  medical or hematology/oncology fellow.`
+
 const RULES = `
 ${PROFILE}
 
-THE DATABASE already holds 228 mechanisms. Their ids, sponsors, programs and URLs are in
-${ROOT}/data/grants.json — read it before searching so you do not return what is already held.
+THE DATABASE already holds several hundred mechanisms. Their ids, sponsors, programs and URLs are
+in ${ROOT}/data/grants.json — read it before searching so you do not return what is already held.
 Do not return: anything whose URL or program name matches a held record; NIH parent
 announcements already present; DOD BCRP or CPRIT mechanisms (all held); anything requiring a PhD
-with no MD path; anything that forbids clinical duties; postdoctoral fellowships; awards limited
-to institutions other than BCM (e.g. MD Anderson-internal-only) UNLESS they have an external
-collaborator route, in which case say so explicitly.
+with no MD path; anything that forbids clinical duties; awards only a trainee can hold
+(postdoctoral, fellow-only, resident and trainee travel awards: the two fellows lenses cover
+those); awards limited to institutions other than BCM (e.g. MD Anderson-internal-only) UNLESS
+they have an external collaborator route, in which case say so explicitly.
 
 WHAT COUNTS AS A FIND: a real, currently operating funding mechanism (2026-2027 cycle, or a
 reliably recurring one) that a BCM breast medical oncologist at this stage could realistically
@@ -177,6 +198,73 @@ a plain fetch — if WebFetch and read_page.py both show nothing, say so in lens
 Never write any file inside ${ROOT}; use only your scratch directory.` },
 ]
 
+// The fellows lenses. Same method and the same database; a different applicant and a wider
+// disease scope. Breast-specific trainee awards still rank first in every list.
+const FELLOW_RULES = `
+${TRAINEE}
+
+THE DATABASE already holds several hundred mechanisms, about thirty of them open to fellows. Their
+ids, sponsors, programs, URLs and an "audience" key (["fellow"] or ["faculty","fellow"] marks an
+award a trainee may hold) are in ${ROOT}/data/grants.json — read it before searching so you do not
+return what is already held.
+
+WHAT COUNTS AS A FIND: a real, currently operating award (2026-2027 cycle, or a reliably
+recurring one) that THE TRAINEE could apply for, or that a mentor applies for on the trainee's
+behalf, that is NOT already held. Pan-cancer awards count; say so in why_relevant and put
+breast-specific finds first. "Proven" means it has made awards: an awardee list, a press release,
+a prior cycle page.
+
+METHOD: use WebSearch to find candidates, then WebFetch the sponsor's own award page for each
+before returning it. ${FETCH} Return ONLY candidates you fetched a primary page for. A society's
+awards index lists many programs: return each award a fellow can hold as its own candidate, with
+the award's own page as url where it has one. Hard cap: 8 candidates. If the lens yields nothing
+new, return an empty list.
+
+For each candidate report the primary URL, what the page says about dates, award size, the stage
+rule (years of training, "within N years of", "may not hold a faculty appointment"), any
+citizenship rule, and one sentence on why it matters to a fellow. category is "organization" for a
+professional society, "foundation" for a foundation, "government" for NIH/NCI, "institutional"
+for a BCM or other institutional award; tier is "early-career". If a find is really new
+information about a HELD record, return it with overlaps_existing_id set.
+Never write any file inside ${ROOT}; use only your scratch directory.`
+
+LENSES.push(
+  { key: 'fellow-travel', cap: 8, prompt: `${FELLOW_RULES}
+
+LENS: TRAVEL, MEETING, ABSTRACT AND SCHOLAR-IN-TRAINING AWARDS FOR FELLOWS. The awards that pay a
+trainee's way to present at a meeting, or into a workshop or visiting program. Search by the
+names these awards go by: "merit award", "scholar-in-training", "travel award", "travel grant",
+"abstract achievement award", "trainee award", "young investigator travel". Held already: the
+Conquer Cancer Merit Award, the AACR Scholar-in-Training family, the two ECOG-ACRIN travel routes
+and the ESMO unit visits — check those for new cycles only. Not represented at all, and first to
+check: the San Antonio Breast Cancer Symposium (SABCS) awards for trainees and early-career
+presenters; ASH Abstract Achievement Awards and other ASH trainee meeting awards; ESMO travel
+grants for its Congress and for ESMO Breast Cancer; SITC trainee and early-career travel awards;
+ASCO Breast Cancer Symposium and the ASCO disease-site symposia merit awards; AACR special
+conference and San Antonio scholar awards; IASLC, MASCC and other oncology societies' trainee
+travel awards; the AACR/ASCO Methods in Clinical Cancer Research Workshop and similar selective
+workshops whose tuition and travel are covered; cooperative-group (SWOG, Alliance, NRG) trainee
+meeting scholarships; NCCN trainee programs. Breast-specific meetings first.` },
+
+  { key: 'fellow-research', cap: 8, prompt: `${FELLOW_RULES}
+
+LENS: RESEARCH GRANTS, FELLOWSHIPS AND CAREER-TRANSITION AWARDS A FELLOW CAN HOLD, PAN-CANCER.
+Held already: the Conquer Cancer YIA and its special competitions, the AACR-Conquer Cancer YIA,
+Damon Runyon Physician-Scientist Training Award, Komen Career Transition Award, Hope Funds,
+the TBBCF fellowship, the SITC and ESMO fellowships — check those for new cycles only. Not held,
+and first to check: ASH Research Training Award for Fellows (RTAF), ASH Scholar Award (fellow
+route), ASH Minority Hematology Fellow Award and the ASH Clinical Research Training Institute;
+AACR research fellowships for postdoctoral and clinical research fellows; American Cancer
+Society postdoctoral fellowships; Damon Runyon Fellowship Award; Doris Duke physician-scientist
+fellowship support; Burroughs Wellcome Career Awards for Medical Scientists; NIH F32 and K99/R00
+for clinical fellows, and the NIH Loan Repayment Program, which a fellow can hold; LLS Career
+Development Program fellow tiers; Lymphoma Research Foundation and other disease foundations'
+fellow awards; breast-specific trainee grants (METAvivor, Breast Cancer Alliance, BCRF, Pink
+Ribbon or other breast foundations with a trainee route); and mentor-applied supplements that
+fund a fellow (NCI diversity and re-entry supplements, society mentorship grants). Record any
+citizenship rule in eligibility.` },
+)
+
 // Optional ninth lens: a pasted funding digest (e.g. the BCM Office of Research FOA Weekly
 // Digest). Supplied as args.digest; absent on scheduled runs, so cached lens prompts are unchanged.
 if (typeof args.digest === 'string' && args.digest.trim()) {
@@ -233,7 +321,11 @@ const VERIFY_SCHEMA = {
   properties: {
     real: { type: 'boolean', description: 'the program exists and the URL is its primary page' },
     active: { type: 'boolean', description: 'accepting applications in 2026-27, or reliably recurring' },
-    eligible_plausible: { type: 'boolean', description: 'a BCM MD assistant professor, 7+ yrs, with clinical duties could apply or be named' },
+    eligible_plausible: { type: 'boolean', description: 'THE PI (a BCM MD assistant professor, 7+ yrs, with clinical duties) could apply or be named' },
+    fellow_eligible_plausible: { type: 'boolean', description: 'THE TRAINEE (a US hematology/oncology fellow, MD) could apply, or a mentor could apply for one' },
+    audience: { type: 'array', items: { type: 'string', enum: ['faculty', 'fellow'] }, description: 'who the SPONSOR admits: ["faculty"], ["fellow"] (bars faculty), or ["faculty","fellow"]' },
+    audience_note: { type: ['string', 'null'], description: 'when audience includes "fellow": one sentence on why a trainee may apply, with the stage rule and any citizenship rule; else null' },
+    award_type: { type: 'string', enum: ['travel', 'research', 'career', 'training'], description: 'travel = travel, meeting, abstract or visit award; research = research or pilot grant; career = career-development, young-investigator or transition award; training = fellowship salary, training program, course, workshop or mentored supplement' },
     duplicate_of_held_id: { type: 'string', description: 'id of a held record if this is really the same mechanism; else empty' },
     loi_deadline: { type: ['string', 'null'], description: 'YYYY-MM-DD or null' },
     full_deadline: { type: ['string', 'null'] },
@@ -260,11 +352,27 @@ const VERIFY_SCHEMA = {
     evidence: { type: 'string', description: 'verbatim quote(s) from the primary page with what they establish' },
     reason: { type: 'string', description: 'why you reached these conclusions; what you could not confirm' },
   },
-  required: ['real', 'active', 'eligible_plausible', 'duplicate_of_held_id', 'loi_deadline', 'full_deadline',
+  required: ['real', 'active', 'eligible_plausible', 'fellow_eligible_plausible', 'audience', 'audience_note',
+             'award_type', 'duplicate_of_held_id', 'loi_deadline', 'full_deadline',
              'next_deadline', 'deadline_status', 'cycle', 'typical_month', 'award_usd', 'award_text', 'duration_years',
              'indirects', 'eligibility', 'career_cap', 'limited_submission', 'track_gate', 'verdict', 'flags', 'focus',
              'breast_specific', 'er_her2_fit', 'fit', 'confidence', 'notes', 'evidence', 'reason'],
 }
+
+// Every verifier, whichever lens the find came from, fills the PI's screen and the trainee's.
+const AUDIENCE_RULES = `
+TWO APPLICANTS, TWO SETS OF FIELDS. verdict, flags, track_gate, fit and eligible_plausible are
+about THE PI above and nobody else. audience, audience_note and fellow_eligible_plausible are about
+who the SPONSOR admits and about THE TRAINEE:
+${TRAINEE}
+- audience: ["fellow"] when the page bars faculty ("faculty are not eligible", "postdoctoral
+  only", "may not hold a faculty appointment", "trainees only"); ["faculty","fellow"] when it admits
+  a trainee and a faculty applicant (most young-investigator awards: final-year fellow or first-year
+  faculty), or when a mentor applies to fund a trainee; ["faculty"] otherwise.
+- A trainee-only award is verdict "ruled-out" for THE PI, with a flag such as "trainee-only:
+  faculty may not apply", and eligible_plausible false. That is correct: the fellows view shows it.
+- For THE PI the disease scope stays breast cancer: a pan-cancer or hematology award is
+  er_her2_fit "low" unless breast work fits it well, and fit is scored for THE PI as always.`
 
 const norm = s => (s || '').toLowerCase().replace(/https?:\/\/(www\.)?/, '').replace(/[^a-z0-9]+/g, ' ').trim()
 const heldUrls = new Set(HELD.map(h => norm(h.url)))
@@ -310,7 +418,9 @@ CANDIDATE (from lens "${L.key}"):
 Never write any file inside ${ROOT}; use only your scratch directory.
 Fill every field of the schema from what you can establish. Dates as YYYY-MM-DD or null; never
 guess a date the page does not state — use deadline_status "not-posted" and typical_month instead.
-Write notes and eligibility in neutral third person ("the PI"). Never name the investigator.`,
+Write notes and eligibility in neutral third person ("the PI", "a fellow"). Never name the
+investigator.
+${AUDIENCE_RULES}`,
         { label: `verify:${L.key}:${c.sponsor.slice(0, 22)}`, phase: 'Verify', schema: VERIFY_SCHEMA })
         .then(v => v ? { lens: L.key, candidate: c, v } : null)
     )).then(vs => ({ lens: L.key, notes: found.lens_notes, verified: vs.filter(Boolean) }))
@@ -321,15 +431,21 @@ const lenses = results.filter(Boolean)
 const kept = lenses.flatMap(r => r.verified).filter(x => x.v.real)
 log(`${kept.length} candidates survive verification as real programs`)
 
-// Local lenses are the user's stated priority: ask what they missed.
+// Two completeness critics, in parallel. The local lenses are the owner's stated priority and the
+// least indexed; the fellows lenses are the newest and the easiest to leave half-swept, because a
+// society's awards index hides each trainee award one click down.
 phase('Critique')
-const localFound = lenses.filter(r => r.lens === 'bcm-internal' || r.lens === 'tmc-local')
+const foundBy = keys => lenses.filter(r => keys.includes(r.lens))
   .flatMap(r => r.verified).map(x => `${x.candidate.sponsor}: ${x.candidate.program}`)
-const critique = await agent(`${RULES}
+const listed = xs => xs.map(s => '  - ' + s).join('\n') || '  (nothing new)'
+const localFound = foundBy(['bcm-internal', 'tmc-local'])
+const fellowFound = foundBy(['fellow-travel', 'fellow-research'])
+const [critique, fellowCritique] = await parallel([
+  () => agent(`${RULES}
 
 Two lenses just searched for BCM-internal and Texas Medical Center / Houston collaboration funding
 and found these (after removing what the database already held):
-${localFound.map(s => '  - ' + s).join('\n') || '  (nothing new)'}
+${listed(localFound)}
 
 The database's held local/institutional records are in ${ROOT}/data/grants.json — grep it for
 bcm, baylor, duncan, smith, cprit, rice, anderson, houston, tmc, gulf coast, cullen, methodist.
@@ -339,25 +455,37 @@ Houston-philanthropy funding routes are missing from BOTH lists? Search for them
 primary page for each before naming it. Start with the Duncan Cancer Center's curated list,
 https://www.bcm.edu/academic-centers/dan-l-duncan-comprehensive-cancer-center/new-funding-opportunities
 — any breast-relevant listing there that is neither held nor in the list above is a miss.
-Return only what you confirmed exists. Same schema and same 8-candidate cap.`, { label: 'critic:local-gaps', phase: 'Critique', schema: FINDS_SCHEMA })
+Return only what you confirmed exists. Same schema and same 8-candidate cap.`, { label: 'critic:local-gaps', phase: 'Critique', schema: FINDS_SCHEMA }),
 
-let extra = []
-if (critique && critique.candidates.length) {
-  const fresh = critique.candidates.filter(c => {
-    const ku = norm(c.url), kp = norm(c.sponsor + ' ' + c.program)
-    if (heldUrls.has(ku) || heldProgs.has(kp) || seen.has(ku) || seen.has(kp)) return false
-    seen.add(ku); seen.add(kp); return true
-  })
-  log(`critic surfaced ${fresh.length} additional local candidates`)
-  extra = (await parallel(fresh.map(c => () =>
-    agent(`${PROFILE}
+  () => agent(`${FELLOW_RULES}
+
+Two lenses just searched for travel, meeting and research awards a fellow can hold, and found
+these (after removing what the database already held):
+${listed(fellowFound)}
+
+The database's held trainee records carry an "audience" key containing "fellow" in
+${ROOT}/data/grants.json; read them first.
+
+You are the completeness critic for fellows. Walk the trainee awards of the societies and funders
+a hematology/oncology fellow meets first, one awards page each: ASCO / Conquer Cancer, AACR, ASH,
+ESMO, SITC, the San Antonio Breast Cancer Symposium, the American Cancer Society, Damon Runyon,
+NIH / NCI (F32, K99/R00, Loan Repayment Program), the Leukemia & Lymphoma Society, Susan G.
+Komen and the Breast Cancer Research Foundation. For each, list every award its own page says a
+fellow, resident or postdoctoral trainee may hold, and return the ones that are neither held nor
+in the list above. Breast-specific misses first. WebFetch a primary page for each before naming
+it. Return only what you confirmed exists. Same schema and same 8-candidate cap.`, { label: 'critic:fellow-gaps', phase: 'Critique', schema: FINDS_SCHEMA }),
+])
+
+const verifyCritic = (c, lens) => agent(`${PROFILE}
 
 VERIFY THIS CANDIDATE against its primary source, today ${TODAY}. WebFetch ${c.url} and re-derive
 every field from what the page says. ${FETCH} Check ${ROOT}/data/grants.json for a held record that is the
 same mechanism and set duplicate_of_held_id if so. Never guess a date the page does not state.
-Neutral third person ("the PI"); never name the investigator.
+Neutral third person ("the PI", "a fellow"); never name the investigator.
 
-CANDIDATE (from the completeness critic):
+${AUDIENCE_RULES}
+
+CANDIDATE (from the ${lens === 'critic' ? 'local' : 'fellows'} completeness critic):
   ${c.sponsor} — ${c.sponsor_full}: ${c.program}
   url: ${c.url}
   claimed dates: ${c.dates_text}
@@ -365,14 +493,25 @@ CANDIDATE (from the completeness critic):
   claimed eligibility: ${c.eligibility_text}
   why relevant: ${c.why_relevant}
   proven: ${c.proven}`,
-      { label: `verify:critic:${c.sponsor.slice(0, 22)}`, phase: 'Critique', schema: VERIFY_SCHEMA })
-      .then(v => v ? { lens: 'critic', candidate: c, v } : null)
-  ))).filter(Boolean).filter(x => x.v.real)
+  { label: `verify:${lens}:${c.sponsor.slice(0, 22)}`, phase: 'Critique', schema: VERIFY_SCHEMA })
+  .then(v => v ? { lens, candidate: c, v } : null)
+
+const extra = []
+for (const [crit, lens] of [[critique, 'critic'], [fellowCritique, 'fellow-critic']]) {
+  if (!crit || !crit.candidates.length) continue
+  const fresh = crit.candidates.slice(0, 8).filter(c => {
+    const ku = norm(c.url), kp = norm(c.sponsor + ' ' + c.program)
+    if (heldUrls.has(ku) || heldProgs.has(kp) || seen.has(ku) || seen.has(kp)) return false
+    seen.add(ku); seen.add(kp); return true
+  })
+  log(`${lens} surfaced ${fresh.length} additional candidates`)
+  extra.push(...(await parallel(fresh.map(c => () => verifyCritic(c, lens)))).filter(Boolean).filter(x => x.v.real))
 }
 
 return {
   today: TODAY,
   lenses: lenses.map(r => ({ lens: r.lens, notes: r.notes, found: r.verified.length })),
   critic_notes: critique ? critique.lens_notes : null,
+  fellow_critic_notes: fellowCritique ? fellowCritique.lens_notes : null,
   candidates: [...kept, ...extra],
 }
