@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-13",
+ "generated": "2026-12-14",
  "seeded": false,
- "pages_watched": 136,
+ "pages_watched": 138,
  "signals": [
   {
    "kind": "blocked",
@@ -10,10 +10,10 @@
    ],
    "url": "https://beonemedicines.com/science/clinical-trials/investigator-initiated-trial/",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 1 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 2 run(s) in a row."
   },
   {
-   "kind": "unreachable",
+   "kind": "now_readable",
    "ids": [
     "dod-bcrp-breakthrough-l1-l2-fy26-round1",
     "dod-bcrp-clinical-research-extension-fy26-round1",
@@ -21,38 +21,8 @@
     "dod-bcrp-transformative-consortium-development-fy26"
    ],
    "url": "https://cdmrp.health.mil/funding/archive/BCRPArchive.aspx",
-   "http": 0,
-   "detail": "unreachable (0); a model must read this page. Failed 1 run(s) in a row."
-  },
-  {
-   "kind": "dates_changed",
-   "ids": [
-    "gateway-ecog-acrin-joint-program",
-    "gateway-nci-spore-p20-program",
-    "gateway-traditional-grant-program"
-   ],
-   "url": "https://gatewaycr.smapply.org/prog/gfcr_all_grant_programs/",
-   "dates_added": [
-    "2027-05-07"
-   ],
-   "dates_removed": [
-    "2026-11-06",
-    "2026-11-30",
-    "2027-03-06"
-   ],
-   "detail": "+1 / -3 dates since 2026-12-10"
-  },
-  {
-   "kind": "dates_changed",
-   "ids": [
-    "nci-cpc-planning-r34"
-   ],
-   "url": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-104.html",
-   "dates_added": [],
-   "dates_removed": [
-    "2025-10-25"
-   ],
-   "detail": "+0 / -1 dates since 2026-10-24"
+   "dates": [],
+   "detail": "readable again after 1 failed run(s); 0 dates on the page, no baseline to compare."
   },
   {
    "kind": "dates_changed",
@@ -61,12 +31,12 @@
    ],
    "url": "https://investor.myriad.com/news-releases/news-release-detail/25596/",
    "dates_added": [
-    "2026-12-11"
+    "2026-12-14"
    ],
    "dates_removed": [
-    "2026-12-09"
+    "2026-12-11"
    ],
-   "detail": "+1 / -1 dates since 2026-12-10"
+   "detail": "+1 / -1 dates since 2026-12-13"
   },
   {
    "kind": "blocked",
@@ -75,7 +45,7 @@
    ],
    "url": "https://ir.arvinas.com/",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 24 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 25 run(s) in a row."
   },
   {
    "kind": "dates_changed",
@@ -83,11 +53,11 @@
     "uthealth-tx-apcd-research-data-access"
    ],
    "url": "https://sph.uth.edu/research/centers/center-for-health-care-data/texas-all-payor-claims-database",
-   "dates_added": [],
-   "dates_removed": [
-    "2026-12-10"
+   "dates_added": [
+    "2027-01-13"
    ],
-   "detail": "+0 / -1 dates since 2026-12-10"
+   "dates_removed": [],
+   "detail": "+1 / -0 dates since 2026-12-13"
   },
   {
    "kind": "unreachable",
@@ -96,7 +66,7 @@
    ],
    "url": "https://standuptocancer.org/science/grant-opportunities/",
    "http": 502,
-   "detail": "unreachable (502); a model must read this page. Failed 12 run(s) in a row."
+   "detail": "unreachable (502); a model must read this page. Failed 13 run(s) in a row."
   },
   {
    "kind": "unreachable",
@@ -105,29 +75,30 @@
    ],
    "url": "https://standuptocancer.org/what-we-do/scientific-initiatives/",
    "http": 502,
-   "detail": "unreachable (502); a model must read this page. Failed 12 run(s) in a row."
+   "detail": "unreachable (502); a model must read this page. Failed 13 run(s) in a row."
   },
   {
-   "kind": "rfp_changed",
-   "ids": [
-    "bcrf-aacr-career-development-award"
-   ],
-   "url": "https://www.aacr.org/grants/breast-cancer-research-foundation-aacr-career-development-awards/",
-   "lines_added": [],
-   "lines_removed": [
-    "eeting Abstracts Upcoming Meetings Liver Cancer San Antonio Breast Cancer Symposium Cancer Biology-informed Radioligand Therapy Lung Cancer Targeting RAS Im",
-    "pcoming Meetings Upcoming Meetings Liver Cancer San Antonio Breast Cancer Symposium Cancer Biology-informed Radioligand Therapy Lung Cancer Targeting RAS Im"
-   ],
-   "detail": "+0 / -2 RFP-related passages since 2026-12-10"
-  },
-  {
-   "kind": "blocked",
+   "kind": "now_readable",
    "ids": [
     "abbvie-investigator-initiated-studies"
    ],
    "url": "https://www.abbvie.com/science/clinical-trials/investigator-initiated-studies.html",
-   "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 53 run(s) in a row."
+   "dates": [],
+   "detail": "readable again after 53 failed run(s); 0 dates on the page, no baseline to compare."
+  },
+  {
+   "kind": "dates_changed",
+   "ids": [
+    "aim-ahead-schare-training-program-cohort-2"
+   ],
+   "url": "https://www.aim-ahead.net/complete-feed/call-for-applications-released-aim-ahead-schare-training-program-cohort-2/",
+   "dates_added": [
+    "2026-12-14"
+   ],
+   "dates_removed": [
+    "2026-11-19"
+   ],
+   "detail": "+1 / -1 dates since 2026-12-13"
   },
   {
    "kind": "blocked",
@@ -136,36 +107,23 @@
    ],
    "url": "https://www.allianceforclinicaltrialsinoncology.org/clinical-trials-research/trial-pathways/alliance-foundation-trials-aft/",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 5 run(s) in a row."
-  },
-  {
-   "kind": "dates_changed",
-   "ids": [
-    "nci-r50-research-specialist"
-   ],
-   "url": "https://www.cancer.gov/grants-training/grants-funding/funding-opportunities/r50",
-   "dates_added": [
-    "2027-01-12"
-   ],
-   "dates_removed": [],
-   "detail": "+1 / -0 dates since 2026-11-01"
+   "detail": "blocked (403); a model must read this page. Failed 6 run(s) in a row."
   },
   {
    "kind": "rfp_changed",
    "ids": [
-    "nci-r50-research-specialist"
+    "cprit-rei",
+    "cprit-rft",
+    "cprit-rrs"
    ],
-   "url": "https://www.cancer.gov/grants-training/grants-funding/funding-opportunities/r50",
+   "url": "https://www.cprit.texas.gov/funding-opportunities",
    "lines_added": [
-    "IH application instructions. All applicants should read the funding opportunity completely before applying. I applied to a previous R50 PAR. Can I resubmit to this PAR?",
-    "held by others for career continuity. On This Page Current Funding Opportunities Clinician Scientist Award - R50 Testimonials Lab/Core - R50 Recipient Testimonials Lab/Co",
-    "ls Lab/Core R50 - Frequently Asked Questions (FAQs) Current Funding Opportunities The R50 program consists of two funding opportunities. PAR-28-069 : NCI Research Speciali",
-    "rrent Funding Opportunities The R50 program consists of two funding opportunities. PAR-28-069 : NCI Research Specialist Award for Core and Laboratory-based Scientists (R50"
+    "ss GMP Resource Page Apply for Funding CPRIT offers several funding opportunities for promising cancer research, product development, and prevention programs. All funding"
    ],
    "lines_removed": [
-    "ement The R50 program currently has two forecasts of future funding opportunities. PAR-27-088 : NCI Research Specialist Award for Core and Laboratory-based Scientists (R50"
+    "y Now Grants Process Apply for Funding CPRIT offers several funding opportunities for promising cancer research, product development, and prevention programs. All funding"
    ],
-   "detail": "+4 / -1 RFP-related passages since 2026-11-01"
+   "detail": "+1 / -1 RFP-related passages since 2026-12-13"
   },
   {
    "kind": "dates_changed",
@@ -174,39 +132,12 @@
    ],
    "url": "https://www.daiichisankyo-esr.com/",
    "dates_added": [
-    "2026-12-13"
+    "2026-12-15"
    ],
    "dates_removed": [
-    "2026-12-10"
+    "2026-12-13"
    ],
-   "detail": "+1 / -1 dates since 2026-12-10"
-  },
-  {
-   "kind": "rfp_changed",
-   "ids": [
-    "earlier-org-medical-research-grant"
-   ],
-   "url": "https://www.earlier.org/",
-   "lines_added": [
-    "Home | Earlier.org | Early Breast Cancer Detection top of page earlier.org Legacy Upside Down Pink Ribbon Meet Shirley Sher"
-   ],
-   "lines_removed": [
-    "--> Home | Earlier.org | Early Breast Cancer Detection top of page earlier.org Legacy Upside Down Pink Ribbon Meet Shirley Sher"
-   ],
-   "detail": "+1 / -1 RFP-related passages since 2026-12-10"
-  },
-  {
-   "kind": "rfp_changed",
-   "ids": [
-    "exact-sciences-research-grants"
-   ],
-   "url": "https://www.exactsciences.com/grants",
-   "lines_added": [],
-   "lines_removed": [
-    "Liver test Oncotype DX Breast DCIS Score® test Oncotype DX Breast Recurrence Score® test Oncotype DX Colon Recurrence Score® test Riskguard® test Science S",
-    "ect™ test OncoExTra® test Oncoguard® Liver test Oncotype DX Breast DCIS Score® test Oncotype DX Breast Recurrence Score® test Oncotype DX Colon Recurrence S"
-   ],
-   "detail": "+0 / -2 RFP-related passages since 2026-12-10"
+   "detail": "+1 / -1 dates since 2026-12-13"
   },
   {
    "kind": "blocked",
@@ -215,7 +146,7 @@
    ],
    "url": "https://www.grants-contributions.bayer.com/home/investigator-institution-initiated-research/pharmaceuticals-investigator-institution-initiated-research/",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 27 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 28 run(s) in a row."
   },
   {
    "kind": "blocked",
@@ -224,7 +155,7 @@
    ],
    "url": "https://www.komen.org/breast-cancer-research/grants/opportunities/",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 4 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 5 run(s) in a row."
   },
   {
    "kind": "blocked",
@@ -233,7 +164,7 @@
    ],
    "url": "https://www.lilly.com/science/partners/research-award-program",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 1 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 2 run(s) in a row."
   },
   {
    "kind": "blocked",
@@ -242,17 +173,43 @@
    ],
    "url": "https://www.lillyinvestigatorresearch.com/",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 53 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 54 run(s) in a row."
+  },
+  {
+   "kind": "rfp_changed",
+   "ids": [
+    "novartis-investigator-initiated-trials"
+   ],
+   "url": "https://www.novartis.com/healthcare-professionals/investigator-initiated-trials-studies-clinical-and-investigator-initiated-research-non-clinical",
+   "lines_added": [
+    "autoimmune diseases on patients; comorbidities; studies of real-world treatment patterns (incl. e.g. overuse of corticosteroids, delays in systemic therapies i",
+    "ew clinical outcome measures or PROs for clinical trials or real-world practice use across autoimmune diseases Studies employing digital or AI based technologie",
+    "fferent dosing regimens as currently investigated Iptacopan Areas of interest by product: Studies evaluating factors associated with or predictive of treatment outcome"
+   ],
+   "lines_removed": [
+    "ope: Use of asciminib in ABL-independent diseases Iptacopan Areas of interest by product: Studies evaluating factors associated with or predictive of treatment outcome",
+    "unology Ianalumab Disease: ITP and B cell mediated diseases Areas of interest by product Proposals related to the combination of Ianalumab and other Thrombopoietin-Rec"
+   ],
+   "detail": "+3 / -2 RFP-related passages since 2026-12-13"
+  },
+  {
+   "kind": "blocked",
+   "ids": [
+    "pcori-improving-methods-cycle1-2027"
+   ],
+   "url": "https://www.pcori.org/funding-opportunities/announcement/improving-methods-conducting-patient-centered-comparative-clinical-effectiveness-research-pcori-funding-announcement-cycle-1-2027",
+   "http": 403,
+   "detail": "blocked (403); a model must read this page. Failed 1 run(s) in a row."
   },
   {
    "kind": "now_readable",
    "ids": [
-    "pcori-broad-pragmatic-studies-cycle3-2026"
+    "pcori-improving-methods-cycle3-2026"
    ],
-   "url": "https://www.pcori.org/funding-opportunities/announcement/broad-pragmatic-studies-pcori-funding-announcement-cycle-3-2026",
+   "url": "https://www.pcori.org/funding-opportunities/announcement/improving-methods-conducting-patient-centered-comparative-clinical-effectiveness-research-pcori-funding-announcement-cycle-3-2026",
    "dates": [
     "2026-08-04",
-    "2026-08-13",
+    "2026-08-19",
     "2026-09-09",
     "2026-10-14",
     "2027-01-12"
@@ -262,21 +219,12 @@
   {
    "kind": "blocked",
    "ids": [
-    "pcori-improving-methods-cycle3-2026"
-   ],
-   "url": "https://www.pcori.org/funding-opportunities/announcement/improving-methods-conducting-patient-centered-comparative-clinical-effectiveness-research-pcori-funding-announcement-cycle-3-2026",
-   "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 1 run(s) in a row."
-  },
-  {
-   "kind": "blocked",
-   "ids": [
     "pfizer-competitive-grants-program",
     "pfizer-atirmociclib-breast-cancer-rfp-2027"
    ],
    "url": "https://www.pfizer.com/about/programs-policies/grants/competitive-grants",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 4 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 5 run(s) in a row."
   },
   {
    "kind": "blocked",
@@ -285,49 +233,27 @@
    ],
    "url": "https://www.pfizer.com/about/programs-policies/grants/investigator-sponsored-research",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 4 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 5 run(s) in a row."
   },
   {
-   "kind": "unreachable",
+   "kind": "now_readable",
    "ids": [
     "zymeworks-investigator-research"
    ],
    "url": "https://www.zymeworks.com/partners/",
-   "http": 0,
-   "detail": "unreachable (0); a model must read this page. Failed 1 run(s) in a row."
+   "dates": [],
+   "detail": "readable again after 1 failed run(s); 0 dates on the page, no baseline to compare."
   },
   {
    "kind": "new_federal_opportunity",
    "ids": [],
-   "url": "https://www.grants.gov/search-results-detail/364371",
-   "opportunity": "RFA-CA-28-007",
+   "url": "https://www.grants.gov/search-results-detail/361439",
+   "opportunity": "PAR-28-044",
    "agency": "HHS-NIH11",
-   "title": "Cancer Prevention-Interception Targeted Agent Discovery Program (CAP-IT) Centers (U54 Clinical Trial Not Allowed)",
-   "close": "",
-   "status": "forecasted",
-   "detail": "RFA-CA-28-007 (HHS-NIH11, forecasted) not previously seen"
-  },
-  {
-   "kind": "new_federal_opportunity",
-   "ids": [],
-   "url": "https://www.grants.gov/search-results-detail/364369",
-   "opportunity": "RFA-CA-28-008",
-   "agency": "HHS-NIH11",
-   "title": "Cancer Prevention-Interception Targeted Agent Discovery Program (CAP-IT) Data and Resource Coordination Center (CAP-IT DRCC) (U24 Clinical Trial Not Allowed)",
-   "close": "",
-   "status": "forecasted",
-   "detail": "RFA-CA-28-008 (HHS-NIH11, forecasted) not previously seen"
-  },
-  {
-   "kind": "new_federal_opportunity",
-   "ids": [],
-   "url": "https://www.grants.gov/search-results-detail/360546",
-   "opportunity": "RFA-OD-27-007",
-   "agency": "HHS-NIH11",
-   "title": "High-Priority Research in Tobacco Regulatory Science (R01 Clinical Trial Optional)",
-   "close": "02/11/2028",
+   "title": "Cancer Center Support Grants (CCSGs) for NCI-designated Cancer Centers (P30 Clinical Trial Optional)",
+   "close": "09/25/2029",
    "status": "posted",
-   "detail": "RFA-OD-27-007 (HHS-NIH11, posted) not previously seen"
+   "detail": "PAR-28-044 (HHS-NIH11, posted) not previously seen"
   }
  ]
 }

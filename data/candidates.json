@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13",
+ "generated": "2026-12-14",
  "candidates": [
   {
    "id": "bslmc-macdonald-research-fund",
@@ -11916,7 +11916,7 @@
   },
   {
    "id": "asco-aacr-methods-clinical-cancer-research-workshop",
-   "decision": "pending",
+   "decision": "promoted",
    "provides": "training + protocol development mentorship (IRB-ready investigator-initiated trial protocol); not funding",
    "provenance": {
     "lens": "physician-scientist",
@@ -11929,8 +11929,9 @@
     "real": true,
     "active": true,
     "eligible_plausible": false,
+    "fellow_eligible_plausible": true,
     "duplicate_of": null,
-    "reason": "Every claim in the finder's summary was confirmed against the live pages (application page, site home page, travel page), read with curl. One addition the finder missed: the travel page states the participant costs, a $2,900 junior faculty registration fee plus travel and hotel. Verdict is ruled-out because the PI's 2019-2020 fellowship completion falls before the April 30, 2021 cutoff; the special-circumstances clause is real but discretionary, so eligible_plausible is false. Deadline status is \"forecast\" because the dates are posted but marked subject to change and the portal does not open until January 15, 2027. Could not confirm how often exceptions are granted, or whether ASCO/AACR or BCM offer any fee support. No Vail Workshop record exists in /tmp/bc-grants/data/grants.json (text search for \"vail\" and \"Methods in Clinical\" found no matching record), so this is not a duplicate. Fit is low: high relevance to the trials angle, but no funding and the PI is ineligible as written."
+    "reason": "I fetched both vailworkshop.org pages with curl on 2026-12-14. Both show the 2027 cycle, and the claimed facts match them. The PI's fellowship ended in 2019-2020, before the April 30, 2021 cutoff, so the PI is ruled out. The deadline appears on the page but is marked subject to change and the portal is not open yet, so I set the status to forecast. Neither page states a citizenship rule. I found no held record for this workshop in grants.json."
    },
    "record": {
     "id": "asco-aacr-methods-clinical-cancer-research-workshop",
@@ -11940,7 +11941,7 @@
     "url": "https://vailworkshop.org/general-information/",
     "status": "active",
     "first_seen": "2026-11-13",
-    "last_verified": "2026-11-13",
+    "last_verified": "2026-12-14",
     "retired_on": null,
     "retired_reason": null,
     "category": "organization",
@@ -11953,9 +11954,9 @@
     "breast_specific": false,
     "er_her2_fit": "low",
     "award_usd": null,
-    "award_text": "No monetary award. A weeklong training workshop (July 25-29, 2027, The Hythe, Vail, Colorado) producing an IRB-ready clinical trial protocol with informed consent documents, with one-on-one faculty and biostatistician mentoring. It costs the participant money: junior faculty pay a $2,900 registration fee (fellows $2,500) plus their own travel and hotel ($269++ per night plus a $20 nightly resort fee).",
+    "award_text": "No cash award. Selection into a 5-day workshop (July 25-29, 2027, The Hythe, Vail, CO). Fellows pay a $2,500 registration fee and junior faculty pay $2,900; the fees cover most meals. Participants pay their own air and ground travel and hotel ($269++ per night plus a $20 nightly resort fee), and must stay at The Hythe for the nights of July 25-29.",
     "duration_years": null,
-    "indirects": "Not applicable (no funding; participant pays a registration fee)",
+    "indirects": "Not applicable (no funds awarded)",
     "loi_deadline": null,
     "full_deadline": "2027-03-17",
     "next_deadline": "2027-03-17",
@@ -11964,24 +11965,27 @@
     "typical_month": "March (portal opens mid-January; workshop late July)",
     "verdict": "ruled-out",
     "flags": [
-     "not-funding",
-     "career-cap-exceeded",
-     "fellowship-completion-cutoff-2021-04-30",
-     "special-circumstances-exception-by-email",
-     "participant-pays-registration-fee",
-     "dates-subject-to-change",
-     "portal-not-yet-open",
-     "resource-for-mentees"
+     "career-stage: junior faculty must have completed fellowship after 2021-04-30; the PI finished in 2019-2020",
+     "unfunded: participants pay registration fee, travel and hotel",
+     "dates subject to change",
+     "fellow-view: strong fit for any US hem/onc fellow"
     ],
     "track_gate": null,
-    "career_cap": "Junior faculty must have completed fellowship no earlier than April 30, 2021 (and by July 25, 2027) and hold Assistant Professor, Instructor or Lecturer rank",
+    "career_cap": "Junior faculty: fellowship completed after April 30, 2021. Fellows: fellowship completion after July 29, 2027.",
     "limited_submission": false,
-    "eligibility": "Two categories. Fellows: MD, DO, PharmD or similar, completing fellowship after July 29, 2027 (about 60-65 selected). Junior Faculty: Assistant Professor, Instructor or Lecturer who completed fellowship between April 30, 2021 and July 25, 2027 (about 10-15 selected). Individuals outside both categories \"may be accepted under special circumstances\" and are encouraged to contact the organizers before applying. The protocol must be new and not yet written or IRB-submitted; one recommendation letter and a feasibility questionnaire from a supervisor, department head or mentor are required.",
-    "notes": "The ASCO/AACR Methods in Clinical Cancer Research Workshop (the Vail Workshop) is a weeklong protocol-development course, not a grant: each participant leaves with an IRB-ready trial protocol and consent documents after daily critique from clinical trialists and biostatisticians. It maps directly onto the PI's investigator-initiated-trial angle, and one of the three 2027 codirectors is at MD Anderson. The PI is outside the junior faculty window as written: fellowship completion in 2019-2020 precedes the April 30, 2021 cutoff, and the PI is plainly not a fellow. The only route in is the stated special-circumstances exception, which requires contacting the organizers (dean.post@aacr.org) before applying; nothing on the page indicates how often it is granted. The trap is treating this as funding or as open to any assistant professor: it pays nothing, charges junior faculty $2,900 plus travel and lodging, and rejects protocols that are already written or IRB-submitted. The 2027 portal opens January 15, 2027 with a March 17, 2027 deadline, both marked subject to change. Next step: if the PI has an unwritten ER+/HER2+ or ADC trial concept, send a short eligibility inquiry before January; otherwise treat this as a recommendation for the PI's fellows and junior colleagues, with the PI writing the mentor letter.",
+    "eligibility": "Fellows are clinical fellows from any oncology subspecialty or radiology who will complete fellowship after July 29, 2027. Junior faculty must hold an Assistant Professor, Instructor or Lecturer appointment and must have completed fellowship after April 30, 2021 (the window runs April 30, 2021 to July 25, 2027). Applicants submit a new, unwritten clinical trial concept, a schema, a feasibility statement, a CV, a personal statement, and a recommendation letter with a feasibility questionnaire from a mentor, program supervisor or department head. No citizenship rule is stated.",
+    "notes": "The ASCO/AACR Methods in Clinical Cancer Research Workshop (the Vail Workshop) is a selective, week-long course in clinical trial design. Each participant arrives with a new trial concept and leaves with a written protocol. It gives no money. Fellows pay $2,500, junior faculty pay $2,900, and everyone pays their own travel and their own hotel room at The Hythe. The PI is ruled out: the junior-faculty track requires fellowship completion after April 30, 2021, and the PI finished in 2019-2020. The PI should not apply but could serve as a mentor or recommender. For the fellows view it is a top pan-cancer training opportunity. A fellow finishing after July 29, 2027 with a breast investigator-initiated trial concept would fit well, but the concept must be new and unwritten, and small enough to run with local resources (generally not phase III or adjuvant). The 2027 portal opens January 15, 2027 and closes March 17, 2027 (dates subject to change), so a fellow should line up a mentor letter and drug-access evidence early.",
     "confidence": "verified",
-    "evidence": "https://vailworkshop.org/general-information/ (fetched 2026-11-13): \"2027 Application Timeline (Dates are subject to change) January 15, 2027 – Application portal opens; March 17, 2027 – Application Deadline; March 18-May 27, 2027 – Applications reviewed and scored by faculty; May 28, 2027 – Applicants notified of acceptance status\" (dates). \"Junior Faculty (Those who have completed their fellowships between April 30, 2021 and July 25, 2027) ... approximately 10-15 junior faculty ... who hold an appointment at the level of Assistant Professor, Instructor, or Lecturer; and completed their fellowships no earlier than April 30, 2021.\" (career cap). \"Individuals not meeting the eligibility criteria for either category may be accepted under special circumstances and are an encouraged to reach out before completing an application.\" (exception route). \"Applications with protocols that are already written and submitted to an Institutional Review Board are not permissible and will be administratively withdrawn.\" (new protocol only). \"approximately one-half of the applicants accepted each year\" (selectivity). \"For all other questions about the Workshop, including eligibility, please contact Dean Post, at dean.post@aacr.org.\" Site home page: \"July 25-29, 2027 The Hythe Vail, Colorado\"; codirectors Tari A. King, Nolan A. Wages, Timothy A. Yap (MD Anderson); \"The hallmark of the Workshop is the production of an institutional review board (IRB)-ready clinical trial protocol with informed consent documents\"; \"a letter of commitment from the collaborating company ... IS STRONGLY ENCOURAGED\"; 2026 donors Lilly, Merck & Co., Inc., Society of Surgical Oncology. https://vailworkshop.org/registration-travel-and-accommodations/: \"The 10-15 junior faculty selected will be required to pay a $2,900 registration fee ... responsible for their own travel (air and ground) and hotel accommodations at The Hythe\"; \"The per night room cost for Workshop attendees is $269++ per night\".",
-    "fit": 22
-   }
+    "evidence": "Registration page: \"Fellows (Those who will complete their fellowships after July 29, 2027) ... approximately 60-65 clinical fellows from any oncology subspecialty or radiology\"; \"required to pay a $2,500 registration fee ... fellows will be responsible for their own travel (air and ground) and hotel accommodations at The Hythe\"; \"Junior Faculty (Those who have completed their fellowships between April 30, 2021 and July 25, 2027) ... Assistant Professor, Instructor, or Lecturer ... $2,900 registration fee\"; \"$269++ per night\". General-information page: \"2027 Application Timeline (Dates are subject to change) January 15, 2027 – Application portal opens March 17, 2027 – Application Deadline ... May 28, 2027 – Applicants notified\"; \"Applications with protocols that are already written and submitted to an Institutional Review Board are not permissible\".",
+    "fit": 20,
+    "audience": [
+     "faculty",
+     "fellow"
+    ],
+    "audience_note": "Clinical fellows from any oncology subspecialty or radiology who will complete fellowship after July 29, 2027 may apply (about 60-65 selected), alongside 10-15 junior faculty who finished fellowship after April 30, 2021; neither the registration page nor the application page states a citizenship or residency rule.",
+    "award_type": "training"
+   },
+   "promoted_on": "2026-12-15"
   },
   {
    "id": "nci-ctep-formulary-company-supplied-agents",
@@ -15260,7 +15264,7 @@
   },
   {
    "id": "tmc-innovation-accelerator-cancer-medical-devices",
-   "decision": "pending",
+   "decision": "promoted",
    "provides": "in-kind (prototyping and computational-simulation cores, mentorship, regulatory and business curriculum, SBIR/STTR grant-writing support)",
    "provenance": {
     "lens": "tmc-local",
@@ -15324,11 +15328,12 @@
     "confidence": "verified",
     "evidence": "Primary page (fetched 2026-12-13): \"The program helps researchers, entrepreneurs, and clinicians develop new cancer-focused medical devices through hands-on training, expert mentorship, and technical support.\" (eligible population) / \"This program is supported by the Cancer Prevention and Research Institute of Texas (CPRIT), Grant ID RP250457.\" (funding source) / \"Early-stage companies and academic researchers participating ... 2026 Cohort\" (active, academic participants admitted) / \"Support for grant writing, including SBIR/STTR and regulatory consulting.\" and \"Computational Simulation Core support with a dedicated computational engineer for in silico modeling\" (in-kind benefits) / \"Please check back for upcoming info session dates to learn more about ACMD.\" (no deadline posted) / Advisory committee includes \"Feibi Zheng, M.D., M.B.A., FACS, Assistant Professor of Surgery ... Baylor College of Medicine.\"",
     "fit": 38
-   }
+   },
+   "promoted_on": "2026-12-15"
   },
   {
    "id": "bcsc-collaborative-research-projects-custom-datasets-scc",
-   "decision": "pending",
+   "decision": "promoted",
    "provides": "data",
    "provenance": {
     "lens": "consortia",
@@ -15390,7 +15395,8 @@
     "confidence": "verified",
     "evidence": "\"The BCSC shares custom datasets and conducts data analyses as part of funded research collaborations.\" (establishes that this is a collaboration and data mechanism, not a grant). \"Your BCSC contact will work with you to develop a brief concept proposal for review by the BCSC Steering Committee. If your concept proposal is approved, ... a full, detailed proposal for review.\" (the process). \"Funding is available to support the collaboration of a BCSC investigator or investigators and to cover the costs of dataset preparation (and analysis if relevant) at the SCC.\" (the requester must bring funding). \"a simple dataset ... is about $12,000-18,000 in direct costs. Moderately complex datasets ... are typically $18,000-$30,000. Complex datasets ... are about $30,000 and up.\" and \"Institutional indirect costs will be added at the standard Kaiser Permanente Washington Health Research Institute rate.\" (the cost). \"Please allow 6-8 weeks for consultation ... Preparing the dataset will then take about 2-8 months\" (the timeline). \"a set of downloadable public use datasets are freely available. No formal approval process or consultation with the BCSC is required\" (the free option). \"BCSC sites are in counties comprising approximately 8% of the nation's population.\" The menu lists \"Registry and SCC Personnel From Current Funding Cycle, 2022-2027\".",
     "fit": 48
-   }
+   },
+   "promoted_on": "2026-12-15"
   },
   {
    "id": "hope-foundation-trial-specific-education-funds",
@@ -15460,7 +15466,7 @@
   },
   {
    "id": "m-d-anderson-foundation-medical-health-grants-texas-center",
-   "decision": "pending",
+   "decision": "promoted",
    "provides": "funding",
    "provenance": {
     "lens": "critic",
@@ -15523,6 +15529,1789 @@
     "confidence": "verified",
     "evidence": "From mdandersonfoundation.org, read 2026-12-13: \"Medical and Health with a particular focus on the Texas Medical Center\" (funding category). \"The Foundation rarely makes grants to organizations that do not have their primary focus on Houston and Harris County.\" and \"Only those applications submitted by organizations which are tax exempt for Federal tax purposes will be reviewed.\" (organizational eligibility). \"The four directors generally review proposals at the meeting after the applicable deadline... sometimes postpone the decision closer to the end of the year when we more accurately know our funding capacity. Unless we initiate, we do not accept oral presentations or meetings.\" (process, no dates). The \"Apply Online\" link goes to bbgm-apply.yourcausegrants.com/apply/programs/592d37ee-..., which shows only a sign-in page. The page also says the Foundation led to \"the recruitment of Baylor College of Medicine\" to the medical center.",
     "fit": 48
+   },
+   "promoted_on": "2026-12-15"
+  },
+  {
+   "id": "bcm-learning-health-system-lhs-accelerator-project-support",
+   "decision": "pending",
+   "provides": "data",
+   "provenance": {
+    "lens": "bcm-internal",
+    "found_on": "2026-12-14",
+    "run": "discovery",
+    "finder_summary": "In-kind EHR data access and analytic support for the PI's top angle (computational and real-world-data studies of BCM breast cancer patients), with IRB-light access that can produce preliminary data for CPRIT, ACS, or NIH applications.",
+    "proven": "The program is operating, with a named VP-level lead and live infrastructure (SHARE Enclave, Imagine enrollment), but the page gives no list of supported projects."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": true,
+    "fellow_eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "curl retrieved the page, and its text confirms that the program exists and what support it offers. The page states no deadlines, no dollar amount, no application form and no eligibility limits beyond \"investigators and analysts\", so rolling in-kind access is inferred. No record in grants.json matches this mechanism. I could not confirm three things: how project intake works, whether the Epic data covers oncology care at affiliate hospitals, and whether trainees may hold Umbrella access in their own name."
+   },
+   "record": {
+    "id": "bcm-learning-health-system-lhs-accelerator-project-support",
+    "sponsor": "BCM Learning Health System",
+    "sponsor_full": "Baylor College of Medicine Learning Health System (Office of the President) - LHS Accelerator and SHARE Enclave",
+    "program": "LHS Accelerator project support and SHARE Enclave institutional EHR data access (BCM Umbrella protocol)",
+    "url": "https://www.bcm.edu/about-us/leadership/office-of-the-president/learning-health-system/accelerator",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_verified": "2026-12-14",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "institutional",
+    "tier": "mid-size",
+    "focus": [
+     "computational",
+     "pilot",
+     "equity"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "medium",
+    "award_usd": null,
+    "award_text": "No cash award. In-kind support only: help with data and analytics, design and development advice, project management, financial and resource planning, evaluation and impact measurement, and scaling. The SHARE Enclave gives access to BCM Epic EHR data, with database and analytics tools, project folders and an AI/ML sandbox.",
+    "duration_years": null,
+    "indirects": "not applicable (in-kind support)",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "rolling",
+    "cycle": "rolling",
+    "typical_month": "none (ongoing service)",
+    "verdict": "eligible",
+    "flags": [
+     "in-kind only: no cash",
+     "BCM-internal",
+     "no application procedure posted: contact LHS office",
+     "data resource rather than a grant"
+    ],
+    "track_gate": null,
+    "career_cap": null,
+    "limited_submission": false,
+    "eligibility": "The Accelerator offers customized support to BCM healthcare projects, whether research or quality improvement. Under the BCM Umbrella protocol, \"investigators and analysts\" can reach SHARE Enclave data for research and QI projects without separate BRAIN IRB protocols. The page gives no rank, track or citizenship limit and no application procedure. Contacts are listed: the LHS lead and a program manager.",
+    "notes": "The BCM Learning Health System Accelerator is an in-kind support program run from the Office of the President. Through the SHARE Enclave it gives research and QI projects analytics help and access to BCM's Epic EHR data, and the BCM Umbrella protocol removes the need for separate BRAIN IRB protocols. This lines up directly with the PI's top angle, computational and real-world-data work. It could quickly yield cohorts of BCM breast cancer patients (ER+/HER2+ outcomes, endocrine-resistance patterns, disparities across Baylor Medicine's diverse population) to use as preliminary data for CPRIT, ACS, Komen or NIH applications. The trap is to count it as funding: it pays no money, has no cycle, and covers only Baylor Medicine's own Epic data. That may leave out much breast oncology care given at affiliated hospitals such as Ben Taub or St. Luke's, which may run on other systems. Next, the PI should email the LHS contacts listed on the page. The aim is to confirm three things: whether the Umbrella protocol covers oncology cohorts, whether breast clinic patients are captured in the Epic instance, and how to request Accelerator project support. The PI could then pair this access with a cash pilot mechanism such as Duncan Cancer Center pilot funds.",
+    "confidence": "verified",
+    "evidence": "Fetched the page on 2026-12-14. It says the Accelerator \"provides customized support tailored to each project\" and lists data and analytics support, design and development guidance, project management, financial and resource planning, evaluation and impact measurement, and scaling. A second quote: \"This data from across the institution is available to researchers via the Secure Health and Research Exchange (SHARE) Enclave.\" Another passage: \"The BCM Umbrella protocol expedites access to this SHARE Enclave data for investigators and analysts for research and QI projects and allows researchers to bypass the need for separate BRAIN IRB protocols.\" Among the things the page says SHARE facilitates is a \"Sandbox for AI and ML model development\". It describes the Imagine program as aiming to \"enroll over 120,000 Baylor Medicine patients\". Contacts are listed, including the LHS lead.",
+    "fit": 72,
+    "audience": [
+     "faculty",
+     "fellow"
+    ],
+    "audience_note": "The page opens the SHARE Enclave and the BCM Umbrella protocol to \"investigators and analysts\" without any rank limit. A BCM fellow working under a faculty mentor could plausibly use it. It is open only to BCM people, and it states no citizenship rule.",
+    "award_type": "research"
+   }
+  },
+  {
+   "id": "bcm-caroline-wiess-law-scholar-award",
+   "decision": "pending",
+   "provides": "funding",
+   "provenance": {
+    "lens": "bcm-internal",
+    "found_on": "2026-12-14",
+    "run": "discovery",
+    "finder_summary": "A $1M BCM retention award for clinically active physician-scientists that a department chair or cancer center director could nominate the PI for, though it may be dormant and all past scholars have held a PhD.",
+    "proven": "Named scholars appointed 2009-2020 (e.g., appointments in 2014, 2018, 2019, 2020). The page lists no appointment after 2020, so the program may be inactive."
+   },
+   "verification": {
+    "real": true,
+    "active": false,
+    "eligible_plausible": true,
+    "fellow_eligible_plausible": false,
+    "duplicate_of": null,
+    "reason": "Shares its URL with candidate(s) bcm-caroline-wiess-law-scholar, bcm-wiess-law-scholars-caroline-scholar-award-young, bcm-wiess-law-caroline-scholars-program, bcm-caroline-wiess-law-scholars, bcm-wiess-law-scholars-caroline-scholar-award-young-2 under a different program name; step 3 checks it is a distinct call before promoting. I fetched the page with curl on 2026-12-14. It confirms the amount, the duration, the recruitment and retention purpose, and a list of scholars that ends with a 2020 appointment. The finder said all scholars held a PhD, but the page lists one MD-only scholar. The page has no application process, deadline, eligibility rules, or contact, so I could not confirm that the program is active or how nominations work. Active is set false because nothing after 2020 is listed. The program is faculty-only by practice: every listed scholar was faculty, and it serves recruitment and retention, so fellows cannot use it. No matching held record was found in grants.json."
+   },
+   "record": {
+    "id": "bcm-caroline-wiess-law-scholar-award",
+    "sponsor": "BCM",
+    "sponsor_full": "Baylor College of Medicine - Caroline Wiess Law Fund",
+    "program": "Caroline Wiess Law Scholar award (young physician-scientists)",
+    "url": "https://www.bcm.edu/research/baylor-research/faculty-recognition/wiess-law-scholars",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_verified": "2026-12-14",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "institutional",
+    "tier": "program-large",
+    "focus": [
+     "career-development",
+     "translational"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": 1000000,
+    "award_text": "$1 million over three years",
+    "duration_years": 3,
+    "indirects": "Not stated (internal endowed award; indirects unlikely)",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "not-posted",
+    "cycle": "unknown",
+    "typical_month": "unknown (institutional selection; no call published)",
+    "verdict": "needs-check",
+    "flags": [
+     "no open call: recruitment/retention nomination only",
+     "possibly dormant: no appointee listed after 2020",
+     "physician-scientist profile: most past scholars MD-PhD",
+     "PI at 7+ years may exceed 'young' intent"
+    ],
+    "track_gate": null,
+    "career_cap": "\"Young physician-scientists\" (no explicit year cap published)",
+    "limited_submission": true,
+    "eligibility": "BCM internal endowed award for young physician-scientists with the potential to translate scientific discoveries into effective clinical applications. It is used to facilitate recruitment and retention, so selection is by institutional leadership rather than an open application. No degree, rank, or track rule is published; most scholars hold MD-PhD or MBBS-PhD degrees, but one (appointed 2010) is listed as MD only. All listed scholars were faculty at appointment.",
+    "notes": "The Caroline Wiess Law Scholar award is a BCM endowed award, given since 2009, that funds young physician-scientists at $1 million over three years for recruitment and retention. It is the largest internal discretionary research award visible at BCM and has gone repeatedly to Dan L Duncan Comprehensive Cancer Center members, so a cancer-center retention case is the natural route for the PI. The trap is treating it as a grant: there is no call, no deadline, and no application, and the page lists no scholar appointed after 2020, so it may be dormant or simply unpublicized. Most past scholars were MD-PhD bench-translational investigators, though one MD-only scholar shows a PhD is not required. At faculty year 7+ the PI may sit beyond the \"young\" intent, which weakens the case unless framed around retention against an outside offer. Next step: the PI should ask the section chief or the cancer center director whether the fund still makes appointments and what a retention nomination requires.",
+    "confidence": "verified",
+    "evidence": "\"Since 2009, the Caroline Wiess Law Scholar award has facilitated the recruitment and retention of young physician-scientists who have the potential to translate scientific discoveries into effective clinical applications.\" (purpose; institutional selection). \"The award funds researchers for $1 million over three years, with the expectation that the scientists will then have obtained sufficient funding to continue their work.\" (amount, duration). \"Jennifer E. Posey, M.D., Ph.D., assistant professor of molecular & human genetics, was appointed in 2020.\" (latest appointee listed). \"Leonid Metelitsa, M.D., professor of pediatrics - oncology ... was appointed in 2010\" (an MD-only scholar; no PhD rule).",
+    "fit": 45
+   }
+  },
+  {
+   "id": "swog-ctp-industry-funded-trials-pathway",
+   "decision": "pending",
+   "provides": "funding+drug (100% industry-funded trial, run on CTP's own infrastructure; FMI genomic testing partnership)",
+   "provenance": {
+    "lens": "consortia",
+    "found_on": "2026-12-14",
+    "run": "discovery",
+    "finder_summary": "This route gives a SWOG Breast Committee member an industry-funded, non-NCI way to run a multicenter investigator-designed trial with ctDNA correlatives (angles 1 to 3). The live breast trial MONITOR, a ctDNA-guided capivasertib study in HR+ MBC, has early-career clinical and translational co-chairs.",
+    "proven": "21CTP.BREAST01 MONITOR (chair Kevin Kalinsky; clinical co-chair Manali Bhave; translational co-chair Azka Ali), opening Nov 30, 2026. Also a TROPION-Breast03 collaboration with AstraZeneca, a first Preferred Partnership agreement, and a Foundation Medicine strategic collaboration (press releases on swogctp.org/blog)."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": true,
+    "fellow_eligible_plausible": false,
+    "duplicate_of": null,
+    "reason": "I fetched the home, partnering, preferred-partnership, 21CTP.BREAST01 and MONITOR blog pages on swogctp.org with curl. They confirm the industry-funded pathway, the committee-driven origin of trials, the rule against competing with the NCTN, and the SWOG-member-only site rule. There is no applicant call, dollar amount or deadline, so all dates are null and the status is rolling. The pathway is distinct from the held NCI concept route but has the same gate, SWOG membership and the Breast Committee, so I flagged it as related rather than a duplicate. I could not confirm whether BCM is a SWOG member. Fellows have no realistic route to lead a CTP trial, and the pages say nothing about trainees."
+   },
+   "record": {
+    "id": "swog-ctp-industry-funded-trials-pathway",
+    "sponsor": "SWOG CTP",
+    "sponsor_full": "SWOG Clinical Trials Partnerships (LLC formed by The Hope Foundation for Cancer Research, the charitable arm of SWOG Cancer Research Network)",
+    "program": "SWOG CTP industry-funded trials pathway (Preferred Partnership Program and SWOG Committee-Initiated Trials)",
+    "url": "https://www.swogctp.org/",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_verified": "2026-12-14",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "trial-funding",
+    "tier": "program-large",
+    "focus": [
+     "iit",
+     "cooperative-group",
+     "translational",
+     "drug-supply"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "medium",
+    "award_usd": null,
+    "award_text": "No fixed award or call. CTP runs 'Industry-funded (100%) CTP Trials' (Preferred Partnerships Program trials or SWOG committee-initiated trials) on dedicated CTP infrastructure with no federal funding, and also 'distributes industry funding for trial components' of federally funded SWOG trials. Funding is negotiated per trial with the industry partner.",
+    "duration_years": null,
+    "indirects": "n/a - per-trial industry contracts negotiated by CTP; not stated",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "rolling",
+    "cycle": "rolling",
+    "typical_month": "none (rolling; trials arise through SWOG committees and industry negotiation)",
+    "verdict": "needs-check",
+    "flags": [
+     "not a grant: industry-funded trial pathway, no call or award",
+     "requires SWOG membership and committee sponsorship",
+     "requires an industry partner willing to fund",
+     "BCM SWOG membership unconfirmed",
+     "must not compete with NCTN trials",
+     "related to held swog-breast-committee-concept"
+    ],
+    "track_gate": null,
+    "career_cap": "none",
+    "limited_submission": false,
+    "eligibility": "There is no applicant-facing call. Industry partners 'work closely with SWOG research committees under joint scientific and governance structures to propose, design, and deploy clinical trials,' so an investigator's route in is through membership and leadership in a SWOG disease committee (here the Breast Committee). CTP trials 'must not compete with NCI-sponsored trials run by SWOG or other members of the NCTN.' Opening a CTP trial as a site is limited to 'sites that are members of the SWOG Cancer Research Network ONLY'; no degree, rank, track, or clinical-duty rule is stated.",
+    "notes": "SWOG Clinical Trials Partnerships is SWOG's independent LLC for industry-funded trials run entirely outside the NCI framework, either as Preferred Partnerships Program trials built on a company's pipeline or as SWOG committee-initiated trials. It is not a grant: there is no call, deadline or award, and money flows from the industry partner through CTP per trial. For the PI it matters as a second door behind the SWOG Breast Committee route already held (swog-breast-committee-concept): a biomarker-driven or ctDNA-guided concept that NCI would not prioritize, or that a company wants run quickly, can become a multicenter industry-funded SWOG trial. The live breast example, 21CTP.BREAST01 MONITOR (ctDNA-guided capivasertib in first-line HR+/HER2- MBC, activating 30 November 2026), shows CTP naming clinical and translational-medicine co-chairs, which is the realistic entry role for the PI. The trap is treating this as fundable without SWOG standing: sites must be SWOG members, concepts come through committees, and they must not compete with NCTN trials. Next step: confirm BCM's SWOG membership, join the Breast Committee, and ask the committee chairs about a co-chair or translational role on MONITOR or a future CTP concept in endocrine resistance or HER2-heterogeneous ER+ disease.",
+    "confidence": "verified",
+    "evidence": "Home page: 'Our Preferred Partnerships Program designs and runs rigorous, scientifically relevant industry-supported trials with no federal funding'; 'CONDUCTS Industry-funded (100%) CTP Trials ... Preferred Partnerships Program trials ... SWOG committee-initiated trials'; 'CTP distributes industry funding for trial components'; 'CTP industry-funded trials must not compete with NCI-sponsored trials.' Partnering page: 'Our industry partners work closely with SWOG research committees under joint scientific and governance structures to propose, design, and deploy clinical trials.' 21CTP.BREAST01 page: 'Activating 30 November 2026 ... Kevin Kalinsky, MD (Primary Chair) & Manali Bhave, MD (Clinical Co-Chair) & Azka Ali, MD (TM Co-Chair) ... For sites that are members of the SWOG Cancer Research Network ONLY.' Blog (30 Nov 2026): 'The trial is scheduled to open on November 30, 2026.'",
+    "fit": 40
+   }
+  },
+  {
+   "id": "precog-non-nci-funded-trial-pathway-ecog-acrin-investigators",
+   "decision": "pending",
+   "provides": "funding+drug (industry-funded trials, with PrECOG as regulatory sponsor, central labs, and an MDACC biobank)",
+   "provenance": {
+    "lens": "consortia",
+    "found_on": "2026-12-14",
+    "run": "discovery",
+    "finder_summary": "This is ECOG-ACRIN's counterpart to the held Alliance AFT pathway. Its breast portfolio includes AFT-38/PATINA (palbociclib plus anti-HER2 plus endocrine therapy in HR+/HER2+ MBC), so it is a proven vehicle for an industry-backed triple-positive or endocrine-resistance trial with central correlatives (angles 2 and 3).",
+    "proven": "The trials page lists breast studies PrE0102 (fulvestrant plus everolimus), PrE0105, PrE0109/AFT-05 PALLAS, PrE0111/AFT-38 PATINA (HR+/HER2+), and PrE0113 BRACELET-1. PrE0510 and PrE1005 are currently recruiting (2025-2026 NCT numbers)."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": true,
+    "fellow_eligible_plausible": false,
+    "duplicate_of": null,
+    "reason": "The About and Trials pages were fetched directly and confirm the structure, the entry route, the sites, the biobank, and the breast portfolio. The candidate's quote \"funded entirely outside of the public health system\" was not in the visible text of the about page I fetched, so it is not used as evidence. No award amount, deadline, or eligibility rule exists because this is a sponsorship pathway. Verdict is needs-check because use depends on ECOG-ACRIN committee standing and on bringing in an industry partner, and BCM's ECOG-ACRIN membership was not confirmed. Not a duplicate: the held ecog-acrin-breast-concept record covers the NCI-funded NCTN concept route, and the AFT record is the Alliance analog. Fellows cannot apply; trainees would join only as junior co-investigators on a faculty-led concept."
+   },
+   "record": {
+    "id": "precog-non-nci-funded-trial-pathway-ecog-acrin-investigators",
+    "sponsor": "PrECOG",
+    "sponsor_full": "PrECOG, LLC (not-for-profit LLC formed in 2006 by the ECOG Research and Education Foundation)",
+    "program": "PrECOG non-NCI-funded trial pathway for ECOG-ACRIN investigators (industry-collaborative trials under PrECOG IND sponsorship)",
+    "url": "https://www.precogllc.org/about",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_verified": "2026-12-14",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "trial-funding",
+    "tier": "program-large",
+    "focus": [
+     "iit",
+     "translational",
+     "cooperative-group",
+     "drug-supply"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "medium",
+    "award_usd": null,
+    "award_text": "No fixed award. Industry or other non-NCI funding is secured per trial; PrECOG provides IND sponsorship, trial operations, central registration and EDC, DSMB oversight, central laboratories, and the MD Anderson CBPF biobank.",
+    "duration_years": null,
+    "indirects": "Not applicable; trial budgets are negotiated per study with the industry funder and site agreements.",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "rolling",
+    "cycle": "rolling",
+    "typical_month": "none (rolling inquiries; concepts move through ECOG-ACRIN scientific committee meetings)",
+    "verdict": "needs-check",
+    "flags": [
+     "not a grant: trial sponsorship pathway",
+     "requires ECOG-ACRIN scientific committee membership or sponsorship",
+     "industry funder must be secured per trial",
+     "no breast trial currently recruiting on PrECOG portfolio"
+    ],
+    "track_gate": null,
+    "career_cap": null,
+    "limited_submission": false,
+    "eligibility": "PrECOG trial ideas \"arise from the ECOG-ACRIN Cancer Research Group Scientific Committees\" and are proposed by a committee, individual committee members, or via a collaboration with industry partners or other research companies. Participating sites are ECOG-ACRIN and NCTN members. No rank, track, citizenship, or clinical-duty restriction is stated; there is no application form, only a contact route for collaborations.",
+    "notes": "PrECOG, LLC is ECOG-ACRIN's non-NCI arm: it runs industry-collaborative trials as IND sponsor, with central labs and the MD Anderson Central Biorepository and Pathology Facility as its primary solid-tumor biobank. It is a trial-sponsorship pathway, not a grant, with no call, deadline, or award amount. It matters to the PI because its breast history includes PrE0102 (fulvestrant plus everolimus in AI-resistant HR+ MBC) and PrE0111/AFT-38 PATINA in HR+/HER2+ MBC, which makes it a plausible home for an industry-backed triple-positive or endocrine-resistance trial with central correlatives (angles 2 and 3), and the MDACC biobank sits in the PI's own medical center. The trap is to treat it as an open investigator-initiated mechanism: ideas must come through the ECOG-ACRIN scientific committees or an industry partnership, and on today's trials page every breast study is completed or active-not-recruiting, while the recruiting studies are thoracic and myeloma. It parallels the held Alliance AFT record and shares its entry point with the held ECOG-ACRIN Breast Committee concept record, but it is a separate funding and sponsorship structure. The next step is for the PI to confirm BCM's ECOG-ACRIN membership, join the Breast Committee, and bring a concept with an identified industry partner (drug plus funding) to the committee chair, mentioning PrECOG as the sponsor route.",
+    "confidence": "verified",
+    "evidence": "About page (fetched 2026-12-14): \"Ideas for PrECOG clinical trials arise from the ECOG-ACRIN Cancer Research Group Scientific Committees and are proposed by the committee, individual committee members, or via a collaborative relationship with industry partners or other research companies.\" (entry route). \"To inquire further about research collaborations please contact PrECOG.\" (no deadline or call). \"These sites are members of ECOG-ACRIN Cancer Research Group and the NCTN.\" (site requirement). \"PrECOG utilizes central laboratories for consistency in tissue banking and correlative biomarker and patient imaging evaluations.\" \"The Central Biorepository and Pathology Facility (CBPF) at MD Anderson Cancer Center (MDACC) serves as PrECOG's primary biobank.\" Trials page: \"PrE0111 AFT-38 Breast Active, Not Recruiting ... Palbociclib + Anti-HER2 Therapy + Endocrine Therapy ... HR+/HER2-Positive Metastatic Breast Cancer\"; PrE0510 (Thoracic) and PrE1005 (Multiple Myeloma) \"Active, Recruiting\".",
+    "fit": 62
+   }
+  },
+  {
+   "id": "nih-palliative-care-research-across-lifespan-leveraging",
+   "decision": "pending",
+   "provides": "funding",
+   "provenance": {
+    "lens": "federal-adjacent",
+    "found_on": "2026-12-14",
+    "run": "discovery",
+    "finder_summary": "NCI and NIMHD both participate. The PI could use it for an investigator-initiated pragmatic trial or an EHR or real-world-data study of palliative care access and quality in metastatic breast cancer, including disparities in a Harris Health safety-net population. This is an R01 route outside the cancer-control PARs already held.",
+    "proven": "Partly established. The NIH-funded ASCENT Consortium that awardees join is already operating, and this NOFO was posted in October 2026. No awardee list for PAR-27-090 itself exists yet because the first due date is February 2027."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": true,
+    "fellow_eligible_plausible": false,
+    "duplicate_of": null,
+    "reason": "The grants.gov detail page is a JavaScript shell, so I verified through the grants.gov fetchOpportunity API and the attached full-announcement HTML (attachment 355218). Both confirm the posting, dates, participating ICs, budget, project period and eligibility. The first submission date, 2027-02-05, is still in the future, so the status is open with standard NIH cycles. The fetch of the NIH Guide URL returned a different page (PAR-25-292), so that copy was not used. The PI's eligibility is plain: R01 with no career-stage or track restriction. Trainees are not barred in writing, but an R01 PD/PI realistically needs a faculty-level institutional appointment, so fellow eligibility is set false and audience is faculty. No held record covers palliative care or ASCENT; the ARPA-H \"ASCENT-IBO\" record is an unrelated program. Award size per project is not stated."
+   },
+   "record": {
+    "id": "nih-palliative-care-research-across-lifespan-leveraging",
+    "sponsor": "NIH (NIA lead; NCI, NIMHD participating)",
+    "sponsor_full": "National Institutes of Health: NIA, NCI (Division of Cancer Control and Population Sciences and Division of Cancer Prevention), NIMHD, NINR, NICHD, NIMH, NINDS, THRO",
+    "program": "Palliative Care Research Across the Lifespan: Leveraging the Palliative Care Consortium (R01 Clinical Trial Optional) - PAR-27-090",
+    "url": "https://www.grants.gov/search-results-detail/360675",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_verified": "2026-12-14",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "government",
+    "tier": "mid-size",
+    "focus": [
+     "computational",
+     "equity",
+     "clinical",
+     "iit"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": null,
+    "award_text": "R01. Application budgets are not limited but must reflect actual project needs. The maximum project period is 5 years. The budget must cover the required ASCENT Consortium interactions, including attendance at the annual conference, common data elements, and data sharing with the ASCENT Data Coordinating Center. The NOFO does not state a set-aside or the number of awards.",
+    "duration_years": 5,
+    "indirects": "Standard NIH negotiated F&A rate (no cap stated in NOFO)",
+    "loi_deadline": null,
+    "full_deadline": "2027-02-05",
+    "next_deadline": "2027-02-05",
+    "deadline_status": "open",
+    "cycle": "semiannual",
+    "typical_month": "February, June, October (NIH standard R01 dates: new on the 5th; renewal/resubmission on March 5, July 5, November 5)",
+    "verdict": "eligible",
+    "flags": [
+     "palliative-care scope only: project must be palliative care research, not cancer therapy",
+     "Stage I / pilot intervention trials not accepted; intervention must already be developed and tested for feasibility",
+     "ASCENT Consortium letter of support and pre-submission contact required",
+     "NCORP or Pragmatic Trials Collaboratory use needs pre-application network approval",
+     "no foreign subawards",
+     "full R01 competition; PI needs palliative care / health services co-investigators"
+    ],
+    "track_gate": null,
+    "career_cap": null,
+    "limited_submission": false,
+    "eligibility": "Eligible organizations include US higher-education institutions, nonprofits, for-profits, governments and foreign organizations, but no foreign components or foreign subawards are allowed. The PD/PI may be any individual with the skills, knowledge, and resources to carry out the research, with no career-stage, degree, track or citizenship restriction in the NOFO. Applications must include an ASCENT Consortium letter of support and must contact ASCENT before submission. Stage I (intervention development or pilot) trials are out of scope, and drug or device trials requiring an IND are out of scope. Applications that use NCORP, the NIH Pragmatic Trials Collaboratory or IMPACT must show the network's pre-application approval.",
+    "notes": "PAR-27-090 is an NIA-led, multi-IC R01 (Clinical Trial Optional) for palliative care research across the lifespan. NCI (DCCPS and DCP) and NIMHD participate. Awardees join the NIH-funded ASCENT Consortium. It accepts Stage II-V efficacy, effectiveness and implementation trials, as well as observational, health services, methodologic and natural-experiment studies. The NOFO lists causal inference and AI methods, palliative care access, use and quality, and differences in use among groups. That gives the PI a route through angle 1 (EHR and real-world data) and angle 4 (equity), for example a study of palliative care access and timing in metastatic breast cancer in the Harris Health safety-net population. CMS linkage through the NIA LINKAGE program is also an option. The main trap is scope. The science must be palliative care, not breast cancer biology or therapy, so ER+/HER2+ and ADC work fits poorly. Stage I pilot trials and IND-requiring drug trials are excluded. The PI should contact ASCENT now for the required letter of support, and should bring in a palliative care co-PI (BCM, MD Anderson's supportive care group, or UTHealth). The first realistic target is the June 5, 2027 cycle, because February 5, 2027 is only seven weeks away.",
+    "confidence": "verified",
+    "evidence": "From the grants.gov fetchOpportunity API (id 360675) and the attached PAR-27-090 Full Announcement: \"Posted Date October 14, 2026\"; \"Open Date (Earliest Submission Date) January 05, 2027\"; due dates table \"February 05, 2027 * / March 05, 2027 *\", then June/July and October/November each year; \"Expiration Date November 06, 2029\". Participating components include \"National Cancer Institute ( NCI )\" and \"National Institute on Minority Health and Health Disparities ( NIMHD )\". \"Application budgets are not limited but need to reflect the actual needs of the proposed project.\" \"The maximum project period is 5 years.\" \"Any individual(s) with the skills, knowledge, and resources necessary to carry out the proposed research as the Program Director(s)/Principal Investigator(s)... is invited.\" \"This NOFO is not appropriate for applications proposing ... (Stage I of the NIH Stage Model) clinical trial research.\" \"The Research Plan must include a letter of support from the ASCENT Consortium. Applications proposing to leverage NIH-supported trial networks (e.g., NCI Community Oncology Research Program (NCORP), NIH Pragmatic Trials Collaboratory, IMPACT Collaboratory) must demonstrate that pre-application approvals... have been secured.\" The NOFO's scope also includes \"Developing and/or testing new methodological approaches (e.g., causal inference, trial design, incorporating artificial intelligence)\" and \"Understanding and addressing differences in palliative care use and outcomes among different groups.\"",
+    "fit": 68
+   }
+  },
+  {
+   "id": "nih-role-of-work-health-disparities-par-25-292",
+   "decision": "pending",
+   "provides": "funding",
+   "provenance": {
+    "lens": "federal-adjacent",
+    "found_on": "2026-12-14",
+    "run": "discovery",
+    "finder_summary": "This gives the PI's health-equity angle a federal R01 home that is cancer-eligible and not held. One example study would link EHR and registry data on employment type and job loss to delays, adherence, and outcomes in breast cancer treatment, such as adherence to endocrine therapy and toxicity of HER2-directed or ADC regimens, among Houston's low-wage and Hispanic workers.",
+    "proven": "Reissue of PAR-21-275, the prior cycle that made NIMHD awards under the same title. NCI and NIA joined by notice (NOT-AG-24-088), and NINR joined by NOT-NR-25-010."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": true,
+    "fellow_eligible_plausible": false,
+    "duplicate_of": null,
+    "reason": "I fetched the page with curl and rendered it in headless Chromium, which showed the key-dates table. As of 2026-12-14 the next standard new-application date is 2027-02-05 and the FOA expires 2028-01-08. The PI eligibility rule is the standard NIH one, with no track or career-stage limits, so the PI qualifies. The R01 is not a trainee mechanism. Fellows are not formally barred, but no realistic fellow route exists, so audience is faculty only. No held record matches: the held NIMHD and NCI disparity records are PAR-24-273 and PAR-25-243, which are different mechanisms. Cancer appears only as an example condition. The page has no NCI-specific interest section, so NCI's appetite for breast cancer work under this PAR is unconfirmed, and breast-specific fit is low. The page lists no dollar cap."
+   },
+   "record": {
+    "id": "nih-role-of-work-health-disparities-par-25-292",
+    "sponsor": "NIH (NIMHD lead; NCI participating)",
+    "sponsor_full": "National Institutes of Health: NIMHD, NCI, NIDA, NIMH, NIA, NINR",
+    "program": "The Role of Work in Health Disparities in the U.S. (R01 Clinical Trials Optional) - PAR-25-292",
+    "url": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-292.html",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_verified": "2026-12-14",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "government",
+    "tier": "mid-size",
+    "focus": [
+     "equity",
+     "computational",
+     "clinical"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": null,
+    "award_text": "R01; application budgets are not limited but must reflect the actual needs of the project; maximum project period 5 years.",
+    "duration_years": 5,
+    "indirects": "Standard NIH F&A at the institution's negotiated rate (on top of direct costs).",
+    "loi_deadline": null,
+    "full_deadline": "2027-02-05",
+    "next_deadline": "2027-02-05",
+    "deadline_status": "open",
+    "cycle": "semiannual",
+    "typical_month": "February, June, October (new); March, July, November (renewal/resubmission)",
+    "verdict": "eligible",
+    "flags": [
+     "no NCI-specific research-interest section on the page; NCI is listed as participating with program contacts only",
+     "must examine mechanisms of work as SDOH, not just describe disparities",
+     "must focus on NIH-designated health disparity population",
+     "R01 scale: needs preliminary data and a social-science co-investigator",
+     "remaining standard dates through 2027-11-05; expires 2028-01-08"
+    ],
+    "track_gate": null,
+    "career_cap": null,
+    "limited_submission": false,
+    "eligibility": "Any individual with the skills, knowledge, and resources to carry out the research may serve as PD/PI through an eligible US organization, including higher education institutions; foreign organizations and foreign components are not allowed. Projects must focus on one or more NIH-designated US health disparity populations, use a clear conceptual and theoretical model, and examine mechanisms by which work as a social determinant of health contributes to health or health care disparities. Projects that only link hazardous exposures to an outcome, or only describe disparities, are non-responsive. Clinical trials are optional.",
+    "notes": "PAR-25-292 is a trans-NIH R01, led by NIMHD with NCI, NIDA, NIMH, NIA and NINR participating, on how work as a social determinant of health drives or eases health and health care disparities. It fits the PI's equity angle and, through its explicit acceptance of registries and linked administrative data, the real-world-data angle as well. A credible breast project would link EHR and tumor registry data to occupation, job loss, and employment-linked insurance. It would then test whether these mechanisms explain disparities in time to treatment, endocrine therapy adherence, or HER2-directed treatment completion among Hispanic and Black low-wage workers in Houston. The trap is responsiveness: the page rejects projects that only describe disparities or only link exposures to outcomes. It requires a theory-grounded conceptual model, such as the NIMHD Research Framework, and a focus on NIH-designated populations. The page has no NCI-specific interest paragraph, so the PI should email the NCI program contacts listed (Wali, Mahabir) with a one-page concept before writing. The next new-application date is 2027-02-05, which is tight for an R01. June 05, 2027 is more realistic, with a labor or health-economics co-investigator from Rice or UTHealth School of Public Health.",
+    "confidence": "verified",
+    "evidence": "Rendered page: \"Posted Date November 25, 2024\"; \"Open Date (Earliest Submission Date) January 05, 2025\"; due-date table lists \"February 05, 2027 * / March 05, 2027 *\", \"June 05, 2027 * / July 05, 2027 *\", \"October 05, 2027 * / November 05, 2027 *\"; \"Expiration Date January 08, 2028\" (establishes active status and the next deadline). \"Application budgets are not limited but need to reflect the actual needs of the proposed project... The maximum project period is 5 years\" (award). \"Any individual(s) with the skills, knowledge, and resources necessary to carry out the proposed research as the Program Director(s)/Principal Investigator(s)... is invited\" (eligibility). \"National Cancer Institute (NCI)\" listed under Participating Organizations; \"National Institute on Aging (NIA) December 06, 2024 - Participation added (NOT-AG-24-088)\"; \"Announcement Type Reissue of PAR-21-275\". \"of interest are projects that explore whether work can explain the health or health care disparities seen within diseases or conditions (e.g., ... cancer ...)\"; \"Projects may utilize ... registries, surveillance data, and linking to administrative data sets\" (fit). Non-responsive: \"Projects that only describe the existence of health disparities related to work without examining the mechanisms\".",
+    "fit": 80
+   }
+  },
+  {
+   "id": "sabcs-scholar-awards",
+   "decision": "pending",
+   "provides": "funding (travel and registration)",
+   "provenance": {
+    "lens": "fellow-travel",
+    "found_on": "2026-12-14",
+    "run": "discovery",
+    "finder_summary": "This is the main trainee travel award at the field's largest breast cancer meeting, which is co-run by BCM. Any hem/onc fellow presenting a breast abstract at SABCS can apply.",
+    "proven": "The sponsor page lists 2025 recipients. ASCO Post (2021) reported more than two dozen SABCS presenters receiving scholarships. The awards recur every year."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": false,
+    "fellow_eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "I read the primary page directly with curl. It confirms the award categories, the trainee-only eligibility, and the opt-in at abstract submission, and it lists 2025 recipients. No 2027 deadline is posted, and the page itself gives no date for the 2026 abstract deadline. The July 13, 2026 date the finder cited was not confirmed on the primary page, so I left every date null and recorded July as the typical month. The page states no amount for the Coltman, Clinical Science, Basic Science, or Hurria awards. The only stated per-award amount is $500 for the Store awards, so award_usd records that lower bound. No record in grants.json mentions SABCS, so this is not a duplicate. Faculty are excluded by the in-training requirement, so the verdict for the PI is ruled-out."
+   },
+   "record": {
+    "id": "sabcs-scholar-awards",
+    "sponsor": "SABCS",
+    "sponsor_full": "San Antonio Breast Cancer Symposium (UT Health San Antonio Mays Cancer Center / AACR / Baylor College of Medicine)",
+    "program": "SABCS Scholar Awards (Coltman, Clinical Science, Basic Science, Arti Hurria Geriatric Oncology, Young Investigator awards)",
+    "url": "https://sabcs.org/SABCS/Abstracts/Scholar-Awards",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_verified": "2026-12-14",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "organization",
+    "tier": "early-career",
+    "focus": [
+     "career-development",
+     "clinical",
+     "translational"
+    ],
+    "breast_specific": true,
+    "er_her2_fit": "medium",
+    "award_usd": 500,
+    "award_text": "Travel awards to offset attendance costs, with recognition in the program. Coltman Awards (5), SABCS Clinical Science Awards (20), SABCS Basic Science Awards (20), and Arti Hurria Award in Geriatric Oncology (2) have no amount stated on the page. SABCS Store Young Investigators Awards: 24 at $500 each. Partner awards are listed on the same page: AACR Scholar-in-Training (10, AACR Associate members), Male Breast Cancer Global Alliance merit (3), IBC Network Foundation merit ($5,000 in total across 3 abstracts), and Lobular Breast Cancer Alliance merit ($1,000 each, 5 awards, no application needed).",
+    "duration_years": null,
+    "indirects": "Not applicable (travel award)",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "not-posted",
+    "cycle": "annual",
+    "typical_month": "July (opt-in at SABCS abstract submission; exact 2027 date not posted)",
+    "verdict": "ruled-out",
+    "flags": [
+     "trainee-only: faculty may not apply",
+     "requires accepted SABCS abstract presented in person",
+     "program director certification of in-training status",
+     "one-time: no prior award",
+     "2026 cycle closed; 2027 dates not posted",
+     "PI role: mentor/senior author only"
+    ],
+    "track_gate": null,
+    "career_cap": "In-training only (student, resident, clinical fellow, or postdoctoral fellow); no prior SABCS award",
+    "limited_submission": false,
+    "eligibility": "Applicants must be a graduate student, medical student, resident, clinical resident or fellow, or postdoctoral fellow in an official training program at an academic institution, with in-training status certified by the program director. They must be the listed presenter on a submitted SABCS abstract, upload a current CV, register, present the accepted abstract in person, and not have received an award before. Applicants opt in during abstract submission and are then considered for every award they qualify for. No citizenship rule is stated.",
+    "notes": "The SABCS Awards are the symposium's own travel awards for trainees who present abstracts at SABCS. They include the Coltman, Clinical Science, Basic Science, and Arti Hurria Geriatric Oncology awards, store-funded $500 Young Investigator awards, and partner merit awards. Trainees opt in during abstract submission and are then considered for every award they qualify for. The PI is faculty and cannot apply. What the awards offer the PI is mentoring: a fellow who presents ER+/HER2+, real-world-data, or equity work from the PI's projects at SABCS is a strong candidate for a Clinical Science or Coltman award. The main trap is timing. Applicants must opt in when the abstract is submitted, so a fellow who misses the box at the July abstract deadline cannot apply afterward. The award is also given only once per person and requires an in-person presentation and a program-director certification. Next steps: plan fellow-led abstracts in spring 2027, and when the SABCS 2027 abstract call opens, make sure each fellow presenter opts in and has the certification and CV ready.",
+    "confidence": "verified",
+    "evidence": "Primary page (sabcs.org/SABCS/Abstracts/Scholar-Awards, read 2026-12-15): \"Applications for the 2026 Awards are now closed. Award consideration was available as part of the SABCS 2026 abstract submission process.\" (2026 cycle closed; the award is tied to abstract submission). \"Presenters who wish to be considered must opt in during abstract submission.\" \"Be a graduate student, medical student or resident, clinical resident/fellow, or post-doctoral fellow in an official training program at an academic institution\"; \"Provide certification of 'in-training' status from the program director\"; \"Register for SABCS and present the accepted abstract in person\"; \"Not have previously received an award\" (trainee-only eligibility). \"SABCS Clinical Science Awards For clinical scientists-in-training who are actively pursuing clinical or clinical/translational research in breast cancer, 20 awards are available.\" \"This year there were 24 awards available, for $500 each.\" (Store awards). The page lists 2025 recipients for each category (shows the awards recur).",
+    "fit": 20,
+    "audience": [
+     "fellow"
+    ],
+    "audience_note": "The awards are limited to graduate students, medical students, residents, clinical fellows and postdoctoral fellows in an official academic training program, with in-training status certified by the program director. A hem/onc fellow who is the presenter on an accepted SABCS abstract can opt in. The page states no citizenship or residency rule.",
+    "award_type": "travel"
+   }
+  },
+  {
+   "id": "esmo-merit-award-breast-cancer-annual-congress",
+   "decision": "pending",
+   "provides": "funding (travel, accommodation, registration)",
+   "provenance": {
+    "lens": "fellow-travel",
+    "found_on": "2026-12-14",
+    "run": "discovery",
+    "finder_summary": "This is a breast-specific international meeting award a US fellow can win with a first-author abstract. The 2027 deadline is close, around February 2027.",
+    "proven": "ESMO announced its 2026 Merit Award recipients at ESMO Breast Cancer 2026 (OncoDaily). A 2025 recipient also posted publicly about her award."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": true,
+    "fellow_eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "The primary PDF covers the 2026 cycle and was read in full with pdftotext. The 2027 abstracts page on esmo.org, rendered in headless Chromium, confirms the award continues and gives the 2 February 2027 deadline. The verdict is needs-check because of the under-40 age cap: the PI's age cannot be confirmed, and someone who finished fellowship in 2019-2020 could be on either side of 40. No track gate or clinical-duty bar applies. The subsidy amount is not stated anywhere. The 2027 membership-timing clause comes from the 2026 regulations; the full 2027 regulations PDF was not opened. No held ESMO record covers this mechanism; the held ESMO records are fellowships, unit visits and a leadership award."
+   },
+   "record": {
+    "id": "esmo-merit-award-breast-cancer-annual-congress",
+    "sponsor": "ESMO",
+    "sponsor_full": "European Society for Medical Oncology",
+    "program": "ESMO Merit Award for ESMO Breast Cancer Annual Congress",
+    "url": "https://dam.esmo.org/image/upload/v1766414224/ESMO-Breast-Cancer-2026-Abstract-Regulations_i2y0yn.pdf",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_verified": "2026-12-14",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "organization",
+    "tier": "early-career",
+    "focus": [
+     "clinical",
+     "translational",
+     "career-development"
+    ],
+    "breast_specific": true,
+    "er_her2_fit": "high",
+    "award_usd": null,
+    "award_text": "A fixed-amount monetary subsidy toward travel and accommodation, plus complimentary congress registration. The amount is not published.",
+    "duration_years": null,
+    "indirects": "Not applicable (travel subsidy)",
+    "loi_deadline": null,
+    "full_deadline": "2027-02-02",
+    "next_deadline": "2027-02-02",
+    "deadline_status": "open",
+    "cycle": "annual",
+    "typical_month": "January-February (abstract deadline); congress in May",
+    "verdict": "needs-check",
+    "flags": [
+     "age cap: under 40 at application",
+     "ESMO membership required (active 10 working days before abstract deadline per 2026 rules)",
+     "requires accepted first-author abstract",
+     "award amount not published"
+    ],
+    "track_gate": null,
+    "career_cap": "Under age 40 (no career-stage limit)",
+    "limited_submission": false,
+    "eligibility": "The applicant must be the first and presenting author of an abstract submitted to and accepted by ESMO Breast Cancer, and an ESMO member under age 40. Under the 2026 rules, membership had to be active ten working days before the abstract deadline. The applicant opts in during abstract submission and then sends a short questionnaire, a copy of the abstract, a passport or ID copy, and a CV of up to 2 pages. The Scientific Committee selects recipients competitively from accepted abstracts. No citizenship rule is stated.",
+    "notes": "The ESMO Merit Award gives a fixed travel and accommodation subsidy and free registration to selected young first authors at ESMO Breast Cancer. The 2027 congress is 12-14 May 2027 in Milan, and the regular abstract deadline is 2 February 2027 at 14:00 UTC. The meeting is breast-specific and has biomarker, ER+ and HER2 content, so an abstract from any of the PI's four research angles would fit. The award is small and unquantified, so its value is mainly recognition and a cheaper trip. Applicants must be under 40, and the PI's age is not known, so this is the gate to check first. The second trap is ESMO membership. Under the 2026 rules it had to be active ten working days before the deadline, so it should be in place by about mid-January 2027. The opt-in happens only during abstract submission and cannot be added later. For the fellows view, this is a strong first award: a fellow who is first author on a breast abstract qualifies regardless of visa status. Next step: confirm age and ESMO membership by early January 2027, then tick the Merit Award option when submitting the abstract.",
+    "confidence": "verified",
+    "evidence": "2026 Abstract Regulations PDF (primary URL): \"A restricted number of ESMO Merit Awards for the ESMO Breast Cancer 2026 are available, upon application, to first author (= presenter) who submit abstracts considered to be deserving of recognition. Candidates must be ESMO Members under the age of 40 and indicate that they wish to be considered for a Merit Award at the time of submitting the abstract.\" This establishes the eligibility and the opt-in rule. \"A readable photocopy of either identity card or passport\" shows that ID is a document requirement, not a citizenship rule. \"ESMO will provide recipients with a fixed-amount monetary subsidy towards travel and accommodation costs. Complementary registration to the Congress will be offered by ESMO.\" This establishes the award. \"ESMO membership must be active ten (10) working days prior to the abstract submission deadline.\" This establishes the membership timing. ESMO Breast Cancer 2027 abstracts page (esmo.org/meeting-calendar/esmo-breast-cancer-2027/abstracts): \"Tuesday, 2 February 2027, 14:00 UTC\" and \"A restricted number of ESMO Merit Award to the ESMO Breast Cancer 2027 are available ... Candidates must be ESMO Members under the age of 40.\" This establishes that the award recurs in 2027 and the next deadline. The 2027 congress page says it \"will take place from 12 to 14 May 2027, in Milan, Italy\".",
+    "fit": 62,
+    "audience": [
+     "faculty",
+     "fellow"
+    ],
+    "audience_note": "ESMO admits any first and presenting author of an accepted abstract who is an ESMO member under age 40, with no career-stage bar, so a fellow qualifies. The application asks for a copy of an identity card or passport, but no citizenship or residency rule is stated, so a fellow on a visa may apply.",
+    "award_type": "travel"
+   }
+  },
+  {
+   "id": "ash-abstract-achievement-awards-outstanding",
+   "decision": "pending",
+   "provides": "funding (travel)",
+   "provenance": {
+    "lens": "fellow-travel",
+    "found_on": "2026-12-14",
+    "run": "discovery",
+    "finder_summary": "This is the standard meeting award for hem/onc fellows presenting hematologic malignancy work at ASH, and it is pan-cancer within heme. Applying takes only a checkbox and a letter.",
+    "proven": "ASH gives these awards every year. Institutions such as UAB and the University of Kentucky published 2025 award news, and OncoDaily covered fellows who won at ASH 2026."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": false,
+    "fellow_eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "I fetched the primary page with curl on 2026-12-14. The page confirms that the awards are trainee-only, the amounts, the application route, and an early-August deadline, but it gives no exact 2027 date, so deadline_status is not-posted. I did not verify the finder's claim that the 2026 abstract deadline was August 4. The page has an asterisk on travel reimbursement, which may mean reimbursement depends on presenting in person, but the footnote text was not in the extracted content, so that condition is unconfirmed. The page states no citizenship rule. No held record matches: the only ASH hits in grants.json are Mary Kay Ash Foundation records, which are unrelated. The award is ruled out for the PI because faculty are not among the trainee categories."
+   },
+   "record": {
+    "id": "ash-abstract-achievement-awards-outstanding",
+    "sponsor": "ASH",
+    "sponsor_full": "American Society of Hematology",
+    "program": "ASH Abstract Achievement Awards and Outstanding Abstract Achievement Awards",
+    "url": "https://www.hematology.org/awards/achievement-awards",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_verified": "2026-12-14",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "organization",
+    "tier": "early-career",
+    "focus": [
+     "career-development"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": 500,
+    "award_text": "Abstract Achievement Award: $500 to defray annual meeting travel. Outstanding Abstract Achievement Award (top-scoring abstract in each trainee category): $2,000 plus annual meeting travel reimbursement (coach airfare and two hotel nights).",
+    "duration_years": null,
+    "indirects": "None (individual merit/travel award)",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "not-posted",
+    "cycle": "annual",
+    "typical_month": "August (with the ASH annual meeting abstract submission); notification by late October",
+    "verdict": "ruled-out",
+    "flags": [
+     "trainee-only: faculty may not apply",
+     "hematology meeting: ASH abstract required",
+     "fellows-view"
+    ],
+    "track_gate": null,
+    "career_cap": "Trainees only (student, resident, or postdoctoral fellow); faculty not eligible",
+    "limited_submission": false,
+    "eligibility": "Open only to trainees in one of five categories: undergraduate or post-baccalaureate student, medical student, graduate student, resident physician, or postdoctoral (MD or PhD) fellow. The applicant must be first or senior author and presenter of a high-scoring ASH annual meeting abstract. During abstract submission they tick the application box and upload a signed letter on institutional letterhead from the senior investigator or program director confirming trainee status. The senior investigator also confirms the trainee level by email. Named sub-awards add their own criteria.",
+    "notes": "ASH's Abstract Achievement Awards are merit-based travel awards for trainees who present high-scoring abstracts at the ASH annual meeting: $500, or $2,000 plus coach airfare and two hotel nights for the top abstract in each trainee category. The PI is an assistant professor and cannot apply, so the award is ruled out for the PI's own record. It matters to the fellows view, because any hem/onc fellow with a hematologic-malignancy or hematology abstract can apply with a checkbox and a program director letter. The breast-oncology angle fits poorly, since ASH abstracts must be hematology work. One trap is that the application is made only inside the ASH abstract submission system, so missing the abstract deadline in early August loses the award too. Another is that the trainee letter must be signed on letterhead and uploaded with the abstract. Next step: when ASH posts the 2027 abstract deadline, note it in the fellows view and remind mentored fellows to tick the box when they submit.",
+    "confidence": "verified",
+    "evidence": "\"Each year, the American Society of Hematology (ASH) offers the following merit-based awards to support select trainees with high-achieving annual meeting abstracts\" (annual, trainee-only). \"Trainees include ... resident physician, and postdoctoral fellow (MD or PhD)\" (fellows eligible). \"These $500 merit-based awards are provided to trainee investigators with high-scoring annual meeting abstracts, of which they are the first or senior author and presenter to defray travel expenses\" (amount). \"These $2,000 awards ... Awardees also receive annual meeting travel reimbursement* (coach airfare and two nights hotel accommodations)\" (Outstanding award). \"Applicants must also include ... a letter from their senior investigator or program director ... confirming their trainee investigator status\" (letter). \"The ... application deadline is in early August.\" and \"applicants will be notified by late October\" (timing).",
+    "fit": 10,
+    "audience": [
+     "fellow"
+    ],
+    "audience_note": "The awards are only for trainees: undergraduate, medical and graduate students, resident physicians, and postdoctoral (MD or PhD) fellows. A hem/onc fellow qualifies as a postdoctoral fellow if they are first or senior author and presenter of a high-scoring ASH abstract and send a program director or senior investigator letter confirming trainee status. The page states no citizenship or residency rule.",
+    "award_type": "travel"
+   }
+  },
+  {
+   "id": "ash-clinical-research-training-institute",
+   "decision": "pending",
+   "provides": "training workshop + travel/lodging",
+   "provenance": {
+    "lens": "fellow-travel",
+    "found_on": "2026-12-14",
+    "run": "discovery",
+    "finder_summary": "A hem/onc fellow can build a heme-malignancy clinical trial protocol here with mentoring and paid travel. The LOI deadline is December 17, 2026, two days away, so this is the most urgent find.",
+    "proven": "This is a long-running yearly ASH program with past cohorts and regional versions (Latin America, Asia-Pacific, MMENA)."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": false,
+    "fellow_eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "I fetched the apply page and its parent program page with curl on 2026-12-15, and both had full text. Today's LOI deadline, the eligibility rules, the travel coverage, and the one-per-institution cap come from the apply page. The full-application date of 2027-03-04 and the workshop dates come from the parent page's Key Dates section. The finder said finalists are notified in June, which the apply page also states, but the Key Dates list gives the award decision as end of May 2027. The PI is ruled out by the 3-year post-fellowship cap and the hematology-only project scope. No citizenship rule appears. grants.json has no matching CRTI record."
+   },
+   "record": {
+    "id": "ash-clinical-research-training-institute",
+    "sponsor": "ASH",
+    "sponsor_full": "American Society of Hematology",
+    "program": "ASH Clinical Research Training Institute (CRTI)",
+    "url": "https://www.hematology.org/awards/career-enhancement-and-training/clinical-research-training-institute/apply",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_verified": "2026-12-14",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "organization",
+    "tier": "early-career",
+    "focus": [
+     "clinical",
+     "iit",
+     "career-development"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": null,
+    "award_text": "This is a year-long clinical research training and mentoring program with no cash award. ASH pays travel and hotel for the summer workshop (July 31 to August 6, 2027, La Jolla, CA) and the May 2028 final class meeting at ASH headquarters in Washington, DC. Costs for the ASH annual meeting fall to the participant or their institution.",
+    "duration_years": 1,
+    "indirects": "Not applicable (non-monetary training program)",
+    "loi_deadline": "2026-12-17",
+    "full_deadline": "2027-03-04",
+    "next_deadline": "2026-12-17",
+    "deadline_status": "open",
+    "cycle": "annual",
+    "typical_month": "December (LOI); March (invited full application)",
+    "verdict": "ruled-out",
+    "flags": [
+     "career-stage: faculty must be within 3 years of fellowship completion; PI finished 2019-2020",
+     "hematology-only: project must benefit patients with hematologic disorders",
+     "one successful candidate per institution (affiliates included)",
+     "requires ASH membership and ASH-member mentor",
+     "LOI due 2026-12-17",
+     "non-monetary: travel and lodging only"
+    ],
+    "track_gate": null,
+    "career_cap": "North America: in fellowship, or within 3 years of completing fellowship at the application deadline",
+    "limited_submission": false,
+    "eligibility": "North American applicants must be in hematology-related fellowship training or be early-career faculty who finished fellowship within the past three years at the deadline. International applicants have separate rules: a graduation window of 12 or 15 years for fellows, or fellowship completed within 5 years for faculty. Applicants need an MD and/or PhD or an equivalent degree, ASH membership in good standing, English fluency, and a primary mentor who is an ASH member. The project must be patient-oriented clinical research that benefits patients with hematologic disorders, must not have IRB approval or have started enrollment before the workshop, and cannot be exclusively laboratory-based. No more than one candidate per institution, affiliates included, will be selected. The page states no citizenship rule.",
+    "notes": "The ASH Clinical Research Training Institute is a year-long mentored program that teaches clinical research methods and protocol development to hematology fellows and early-career faculty. It has a summer workshop in La Jolla, a session at the ASH annual meeting, and a final class meeting in Washington, DC. The PI is ruled out on two counts. North American faculty must be within three years of finishing fellowship, and the PI finished in 2019-2020. The project must also benefit patients with hematologic disorders, which leaves out breast oncology work. For the fellows view this is a strong, urgent option: a hem/onc fellow with a heme-malignancy or classical hematology clinical protocol can apply, with no citizenship bar. The trap is that the LOI closes 2026-12-17 at 11:59 p.m. ET, and ASH membership must be pending by the LOI. Associate membership had to be requested three weeks before the deadline. Only one candidate per institution is selected, affiliates included. A fellow should line up an ASH-member mentor at once and submit the LOI with an NIH biosketch.",
+    "confidence": "verified",
+    "evidence": "Apply page: \"The ASH Clinical Research Training Institute is accepting Letters of Intent until December 17, 2026 11:59 PM Eastern Time.\" (confirms the LOI is open) | \"For North American applicants: Be in hematology-related fellowship training, or be an early-career faculty member who has completed their fellowship training within the past three years at time of the application deadline.\" (stage rule; excludes the PI) | \"Research projects must include the development or study of new diagnostic methods, therapies, and/or outcome measures that ultimately will benefit patients with hematologic disorders.\" (hematology-only scope) | \"ASH will pay for participants' travel and hotel expenses to attend the summer workshop and spring meeting\" (the benefit) | \"no more than one candidate per institution will be successful\" (institutional cap). Parent page Key Dates: \"Application Deadline (for invited LOI's) March 4, 2027\"; \"Workshop July 31 to August 6, 2027\"; \"Final Class Meeting May 2028\".",
+    "fit": 20,
+    "audience": [
+     "faculty",
+     "fellow"
+    ],
+    "audience_note": "ASH admits North American fellows in any hematology-related fellowship training, including hematology subspecialty training run alongside another program such as combined hem/onc. Early-career faculty also qualify if they finished fellowship within 3 years of the deadline. The page sets no citizenship or residency rule, so a fellow on a visa is not barred. Applicants need ASH membership and an ASH-member primary mentor.",
+    "award_type": "training"
+   }
+  },
+  {
+   "id": "sitc-early-career-investigator-abstract-travel-awards",
+   "decision": "pending",
+   "provides": "funding (travel)",
+   "provenance": {
+    "lens": "fellow-travel",
+    "found_on": "2026-12-14",
+    "run": "discovery",
+    "finder_summary": "This award pays fellows presenting immunotherapy work in any tumor, breast immuno-oncology included, at the main cancer immunotherapy meeting.",
+    "proven": "SITC posts an awardee list each year (sitcancer.org/awards). The Presidential Award was established in 1991."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": false,
+    "fellow_eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "I fetched the page with curl and read it in full. It confirms 41 awards (37 Abstract Travel plus 4 Presidential Travel), the stipend amounts, the eligibility categories and the 2026 dates. The finder's summary was slightly off. The $1,000 honorarium and $1,000 stipend belong to the single Presidential Award winner, while Presidential Travel Award recipients get up to $750. The page gives the meeting as Nov. 6–8, 2026, not Nov. 4–8. The award recurs every year, but 2027 dates are not posted, so I recorded no deadlines. None of the four held SITC records (two fellowships, the Rosenberg Scholars award and the Lunit program) is this travel mechanism, so it is not a duplicate. I did not separately check the awardee list page."
+   },
+   "record": {
+    "id": "sitc-early-career-investigator-abstract-travel-awards",
+    "sponsor": "SITC",
+    "sponsor_full": "Society for Immunotherapy of Cancer",
+    "program": "SITC Early Career Investigator Abstract Travel Awards and Presidential Travel Awards",
+    "url": "https://www.sitcancer.org/2026/abstracts/abstract-submission/abstracts-early-career",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_verified": "2026-12-14",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "organization",
+    "tier": "early-career",
+    "focus": [
+     "translational",
+     "career-development"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": 750,
+    "award_text": "41 Early Career Investigator Awards in 2026: 37 Abstract Travel Awards (up to $750 travel stipend, certificate, poster ribbon) and 4 Presidential Travel Awards (oral presentation in the Presidential Session, up to $750 travel stipend, one-year complimentary SITC membership). The single Presidential Award winner (best oral) receives a $1,000 honorarium, up to $1,000 travel stipend, one-year membership, and a plaque.",
+    "duration_years": null,
+    "indirects": "Not applicable (travel stipend applied to the annual meeting)",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "not-posted",
+    "cycle": "annual",
+    "typical_month": "June (abstract window late April to late June; 2026 closed June 25 at 5 p.m. PT; notifications late July; meeting early November)",
+    "verdict": "ruled-out",
+    "flags": [
+     "career-cap: junior faculty must have 3 or fewer years on staff; the PI has 7+",
+     "requires current SITC membership",
+     "abstract-based travel award",
+     "pan-cancer immunotherapy, not breast-specific",
+     "2027 dates not posted"
+    ],
+    "track_gate": null,
+    "career_cap": "Junior faculty with three or fewer years on staff (total, all institutions); trainees and students",
+    "limited_submission": false,
+    "eligibility": "The primary and presenting author must be a current SITC member and be an undergraduate or graduate student, within postdoctoral or postgraduate training, or junior faculty (instructor or assistant professor) with three or fewer years on staff in total across all institutions and fields. The applicant must submit an abstract by the regular deadline, opt in for award consideration, supply a letter of recommendation, and outline percentage contribution across four areas. Prior Presidential Award winners are ineligible for that award. No citizenship rule is stated.",
+    "notes": "SITC's Early Career Investigator Awards are abstract-based travel awards for the SITC Annual Meeting: 37 Abstract Travel Awards of up to $750 and 4 Presidential Travel Awards with a Presidential Session oral slot, with the best oral receiving the Presidential Award ($1,000 honorarium plus up to $1,000 travel). The PI is ruled out because junior faculty must have three or fewer total years on staff, and the PI is in faculty year 7 or later. For a hematology/oncology fellow presenting any immunotherapy abstract, including breast immuno-oncology or ADC-immune work, this is a realistic first national award. The trap is membership: the presenting author must already be a current SITC member at submission and must opt in for award consideration with a recommendation letter and contribution breakdown. The 2026 window ran April 22 to June 25, 2026; 2027 dates are not yet posted, so a fellow should watch the SITC 2027 abstract page from early spring and secure membership beforehand. A mentor in the PI's group could route trainee immunotherapy abstracts here.",
+    "confidence": "verified",
+    "evidence": "\"Regular Abstracts with primary and presenting authors that are students, postdoctoral research fellows, clinical fellows, or junior faculty with three or fewer years on staff and are current SITC members, may be eligible\" (who qualifies). \"Be a junior faculty (instructor/assistant professor) with three or fewer years on staff (total from all institutions; inclusive of experience in all fields)\" (career cap that excludes the PI). \"April 22, 2026–June 25, 2026 at 5 p.m. PT.\" (2026 window). \"Thirty-seven Abstract Travel Awards ... Up to $750 in travel stipend (applied to SITC 2026)\" (award size). Presidential Award: \"$1,000 honorarium / Up to $1,000 in travel stipend\" (top award). \"Established in 1991\" (longevity).",
+    "fit": 18,
+    "audience": [
+     "faculty",
+     "fellow"
+    ],
+    "audience_note": "SITC admits students, anyone \"within postdoctoral or postgraduate training\" (clinical fellows named explicitly), and junior faculty with three or fewer years on staff, so a hematology/oncology fellow who is a current SITC member and the primary and presenting author qualifies; the page states no citizenship or residency rule.",
+    "award_type": "travel"
+   }
+  },
+  {
+   "id": "mascc-young-investigator-award",
+   "decision": "pending",
+   "provides": "funding (travel, lodging, registration)",
+   "provenance": {
+    "lens": "fellow-travel",
+    "found_on": "2026-12-14",
+    "run": "discovery",
+    "finder_summary": "A fellow with a supportive-care abstract in any cancer can win paid travel and an oral slot, and the January 13, 2027 deadline is close. Common breast topics such as CINV, cardiotoxicity and neuropathy fit.",
+    "proven": "This is a recurring award. MASCC posts awards and scholarship recipients each year, such as its 2025 and 2026 awards pages."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": true,
+    "fellow_eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "The policy page was fetched with curl on the run date and states the award content, eligibility and process verbatim. The January 13, 2027 deadline, which the finder had from OncoDaily, was confirmed on MASCC's own 'Call for Abstracts for the 2027 Annual Meeting' news page. That page also gives the earlier December 16, 2026 deadline for Conference Scholarship applications. The meeting dates and in-person format come from MASCC's 2027 Annual Meeting page. No dollar value is stated, so award_usd is null. A search of grants.json found no MASCC record, so there is no duplicate. Two things could not be confirmed. First, the PI's exact training end date, which decides the seven-year cap. Second, the travel-reimbursement ceiling, which is set by MASCC policy and available from events@mascc.org."
+   },
+   "record": {
+    "id": "mascc-young-investigator-award",
+    "sponsor": "MASCC",
+    "sponsor_full": "Multinational Association of Supportive Care in Cancer",
+    "program": "MASCC Young Investigator Award (Annual Meeting)",
+    "url": "https://mascc.org/about-mascc/recognition/awards-and-scholarships/young-investigator-award-policy/",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_verified": "2026-12-14",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "organization",
+    "tier": "early-career",
+    "focus": [
+     "clinical",
+     "career-development"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": null,
+    "award_text": "Complimentary registration for the MASCC/ISOO Annual Meeting (2027: June 24-26, Rotterdam, in person only), two nights' accommodation, and travel reimbursement under MASCC policy, paid after the recipient attends and presents. Also an oral proffered-paper slot, an Awards Reception certificate, and one year of online MASCC membership. Five awards are made, and the top-ranked recipient is named Outstanding Young Investigator.",
+    "duration_years": null,
+    "indirects": "Not applicable (in-kind meeting travel support)",
+    "loi_deadline": null,
+    "full_deadline": "2027-01-13",
+    "next_deadline": "2027-01-13",
+    "deadline_status": "open",
+    "cycle": "annual",
+    "typical_month": "January",
+    "verdict": "needs-check",
+    "flags": [
+     "career-stage cap: no more than 7 years FTE out of training; PI is borderline (fellowship ended 2019-2020)",
+     "in-person presentation required (Rotterdam, June 24-26, 2027)",
+     "supportive-care abstracts only",
+     "no other abstract-based MASCC award in the same year",
+     "Conference Scholarship abstracts are due earlier, 2026-12-16"
+    ],
+    "track_gate": null,
+    "career_cap": "In training, or no more than 7 years FTE out of training",
+    "limited_submission": false,
+    "eligibility": "Applicants must be in clinical or post-graduate training, or no more than seven years full-time-equivalent out of training. Career disruptions are allowed if the FTE total stays within seven years. Applicants may come from any country and any profession. Each applicant must be first author of an abstract submitted to the Annual Meeting by the regular abstract deadline, must have primarily conducted the research, must answer the Young Investigator questions in the submission, and must register and present in person. MASCC membership is not required. Previous Young Investigator Award recipients cannot apply, and a recipient may not hold any other abstract-based award in the same year.",
+    "notes": "The MASCC Young Investigator Award is an abstract-based meeting award. The first authors of the five top-scored supportive-care abstracts at the MASCC/ISOO Annual Meeting receive free registration, two nights' lodging, travel reimbursement and an oral slot. The 2027 meeting is in person only, in Rotterdam, June 24-26, 2027. The regular abstract deadline, which also covers this award, is 2027-01-13 at 3:00 PM EST. For the PI, the catch is the cap of seven years FTE out of training. A fellowship finished in mid-2020 is about 6.5 years out at the deadline and probably qualifies, but one finished in 2019 likely exceeds the cap. The PI should confirm the exact training end date before attesting eligibility. Fit for the PI is modest. A supportive-care abstract, for example real-world EHR data on CDK4/6-inhibitor or ADC toxicities (ILD, neutropenia, CINV) in ER+/HER2+ disease, would sit within the computational angle. The award is a stronger match for fellows, who qualify outright from any country. A mentor can steer a fellow's toxicity or symptom abstract here by the January deadline. The separate Conference Scholarship track closes earlier, on 2026-12-16.",
+    "confidence": "verified",
+    "evidence": "Policy page: \"The award is open to all junior investigators who have submitted an abstract to the Annual Meeting. Young Investigator Awards are awarded to the first authors of the top five abstracts with the highest scores.\" The award covers \"Complimentary conference registration... Two nights' accommodation... Reimbursement of travel expenses as per current MASCC reimbursement policies... present their abstract as an oral proffered paper.\" Eligibility: \"In training (training is defined as any clinical or post-graduate training), or Out of training for no more than seven years... Applicants may be from any country. Applicants may be from any profession.\" Also: \"Applicants do not have to be members of MASCC, but must register... If an applicant is unable to be present at the Annual Meeting, then the award is forfeited.\" And: \"Abstracts including an application for a Young Investigator Award must be submitted by the regular abstract deadline.\" The MASCC news page 'Call for Abstracts for the 2027 Annual Meeting' gives the date: \"Deadline for all other abstracts (including other awards/scholarships): January 13, 2027 at 3:00 PM EST\". The 2027 meeting page says: \"June 24 – 26, 2027 | Rotterdam, Netherlands... fully in-person meeting.\"",
+    "fit": 42,
+    "audience": [
+     "faculty",
+     "fellow"
+    ],
+    "audience_note": "The award is open to anyone in clinical or post-graduate training or no more than seven years (FTE) out of training, so a hematology/oncology fellow qualifies outright. Applicants may be from any country and any profession, MASCC membership is not required, and the policy states no citizenship or visa rule.",
+    "award_type": "travel"
+   }
+  },
+  {
+   "id": "ash-research-training-award-fellows",
+   "decision": "pending",
+   "provides": "funding",
+   "provenance": {
+    "lens": "fellow-research",
+    "found_on": "2026-12-14",
+    "run": "discovery",
+    "finder_summary": "This is the main one-year research-salary award for hematology/oncology fellows. It is pan-hematologic, open to malignant-hematology projects, and closes in January 2027, so it is the most urgent open find.",
+    "proven": "Long-running ASH program with a previous award recipients page (hematology.org/.../research-training-award-for-fellows/previous-award-recipients)."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": false,
+    "fellow_eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "Both ASH pages were fetched directly with curl on 2026-12-15. The exact January 18, 2027 deadline is confirmed on ASH's own parent program page, not only by the aggregator. The finder's summary left out a material restriction: solid-tumor projects are ineligible, which limits the trainee audience to hematology projects and rules out any breast angle. The PI is barred twice, by the assistant-professor exclusion and by the career-stage cap. Neither page states a citizenship or visa rule, only the US/Canada institution requirement. There is no matching held record in grants.json."
+   },
+   "record": {
+    "id": "ash-research-training-award-fellows",
+    "sponsor": "ASH",
+    "sponsor_full": "American Society of Hematology",
+    "program": "ASH Research Training Award for Fellows (RTAF)",
+    "url": "https://www.hematology.org/awards/career-enhancement-and-training/research-training-award-for-fellows/apply",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_verified": "2026-12-14",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "organization",
+    "tier": "early-career",
+    "focus": [
+     "career-development",
+     "translational",
+     "clinical",
+     "basic"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": 70000,
+    "award_text": "$70,000 for one year (July 1 to June 30). At least $50,000 must go to salary. The remaining $20,000 may cover more salary, fringe (up to 15% of salary), supplies (up to $10,000), travel (up to $5,000), training, publication fees or a computer. No indirect costs. Recipients also get a $1,000 ASH meeting travel honorarium. Up to four recipients a year may win a second year (application due March 15).",
+    "duration_years": 1,
+    "indirects": "Not allowed",
+    "loi_deadline": null,
+    "full_deadline": "2027-01-18",
+    "next_deadline": "2027-01-18",
+    "deadline_status": "open",
+    "cycle": "annual",
+    "typical_month": "January (opens mid-August; award starts July 1)",
+    "verdict": "ruled-out",
+    "flags": [
+     "trainee-only: faculty may not apply",
+     "assistant professors explicitly ineligible",
+     "hematologic conditions only: solid-tumor projects ineligible",
+     "career-stage cap exceeded",
+     "no concurrent K/T32 funding",
+     "ASH Associate membership required 3+ weeks before deadline"
+    ],
+    "track_gate": null,
+    "career_cap": "0-4 years after residency as of the deadline (slightly over 4 considered for the 2027 cycle only); assistant professors excluded",
+    "limited_submission": false,
+    "eligibility": "MD, DO or MD-PhD (or DO-PhD) applicants 0-4 years from completing residency as of the deadline, with exceptions considered for those slightly over 4 years in this one transition cycle. They must be enrolled in an ACGME/RCPSC accredited hematology, hematology/oncology or hematology-related fellowship, or an advanced or second hematology-related fellowship, or be an instructor. They must be ASH Associate members, propose research on a hematologic condition (solid-tumor projects ineligible), have a funded ASH-member mentor, and have 50-75% protected research effort; no concurrent career-development funding (K, T32 and similar). Assistant professors and NIH employees are not eligible. The institution must be in the US or Canada. No citizenship rule is stated.",
+    "notes": "The ASH Research Training Award for Fellows is ASH's one-year, $70,000 research salary award for hematology and hematology/oncology trainees. It requires 50-75% protected research time under a funded mentor who is an ASH member. It does not fit the PI. The PI is an assistant professor more than four years past residency, and assistant professors are explicitly barred. The award also excludes solid-tumor projects, so breast cancer work cannot be funded even through a trainee. For the fellows view it is a strong national option for a hem/onc fellow with a malignant or benign hematology project. The trap is project scope: a fellow working on breast or other solid-tumor oncology is ineligible and should look to Conquer Cancer or AACR instead. The deadline is January 18, 2027, and ASH Associate membership must be applied for at least three weeks earlier, around December 28, 2026. A fellow should secure the mentor, program-director and institutional effort letters now. The PI could serve as a secondary mentor only if a hematology-focused, ASH-member primary mentor leads.",
+    "confidence": "verified",
+    "evidence": "Parent page (hematology.org/.../research-training-award-for-fellows): \"Application Deadline January 18, 2027\"; \"Finalists Interviewed April 2027\"; \"Award Notification June 2027\"; \"The award provides each recipient with $70,000 for a one-year period\"; \"funding is available each year for up to four RTAF recipients to apply for a second year of support\". Apply page: \"between zero and four years from completing residency as of the application deadline\"; \"we will consider exceptions for applicants who are slightly over the four-year mark for this one cycle. The RTAF application will close in January 2027 with a start date of July 2027\"; \"Propose research focused on a hematologic condition (solid tumor projects are not eligible)\"; \"assistant professors and National Institute of Health employees are not eligible to apply\"; \"At least $50,000 is required for salary... Indirect costs are not allowed\"; \"Second year of RTAF funding applications must be submitted by the award deadline of March 15\"; \"The new institution must be an eligible institution in the US or Canada.\"",
+    "fit": 8,
+    "audience": [
+     "fellow"
+    ],
+    "audience_note": "Trainee-only: applicants must be 0-4 years from residency (slightly over 4 considered this cycle only), in an ACGME/RCPSC hematology, hematology/oncology or hematology-related fellowship, an advanced or second fellowship, or an instructor, and assistant professors are barred; the project must address a hematologic condition (solid-tumor projects are ineligible); the pages state no citizenship or visa rule, but the institution must be in the US or Canada, so a fellow on a visa should confirm with awards@hematology.org.",
+    "award_type": "training"
+   }
+  },
+  {
+   "id": "american-cancer-society-acs-postdoctoral-fellowship",
+   "decision": "pending",
+   "provides": "funding",
+   "provenance": {
+    "lens": "fellow-research",
+    "found_on": "2026-12-14",
+    "run": "discovery",
+    "finder_summary": "A pan-cancer, 3-year salary fellowship that admits visa holders. A hem/onc fellow entering protected research years qualifies, because clinical fellowship time is excluded from the eligibility clock. Next deadline is June 1, 2027.",
+    "proven": "Core ACS extramural mechanism, running for decades with twice-yearly cycles."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": false,
+    "fellow_eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "curl returned 406, so I read the primary ACS page with the headless renderer on 2026-12-14/15. Every claimed field matched the page. The page states recurring June 1 and December 1 deadlines with no year. December 1, 2026 has passed, so 2027-06-01 is a projection. award_usd is the 3-year total of stipends and allowances. The page does not address indirects. No held record covers the PF: the held ACS records are RSG, CSDG, Mission Boost, Discovery Boost, Health Research Centers and the Flatiron award. The held RSG notes say the PF falls under ACS's one-mechanism-per-cycle rule. I did not confirm that rule on this page."
+   },
+   "record": {
+    "id": "american-cancer-society-acs-postdoctoral-fellowship",
+    "sponsor": "American Cancer Society",
+    "sponsor_full": "American Cancer Society",
+    "program": "ACS Postdoctoral Fellowship",
+    "url": "https://www.cancer.org/research/we-fund-cancer-research/apply-research-grant/grant-types/postdoctoral-fellowships.html",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_verified": "2026-12-14",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "foundation",
+    "tier": "early-career",
+    "focus": [
+     "career-development",
+     "basic",
+     "translational",
+     "clinical"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": 217500,
+    "award_text": "Up to 3 years (2- or 3-year terms) with progressive stipends of $66,000, $68,000 and $70,000 a year, plus a $4,000 yearly fellowship allowance and an extra $1,500 in the final year for the ACS Postdoctoral Fellows Symposium or a domestic meeting (about $217,500 over 3 years). One or more top-ranked fellowships may get an endowment supplement. Paid parental leave option of 4 to 12 weeks with a term extension.",
+    "duration_years": 3,
+    "indirects": "None stated on the page; the award is a stipend plus fellowship allowance.",
+    "loi_deadline": null,
+    "full_deadline": "2027-06-01",
+    "next_deadline": "2027-06-01",
+    "deadline_status": "closed-projected",
+    "cycle": "semiannual",
+    "typical_month": "June and December (June 1 and December 1)",
+    "verdict": "ruled-out",
+    "flags": [
+     "trainee-only: faculty may not apply",
+     "postdoctoral position required",
+     "visa holders eligible",
+     "pan-cancer",
+     "mentor-pipeline item"
+    ],
+    "track_gate": null,
+    "career_cap": "Terminal degree held 3 years or less (clinical-only training excluded) and/or 3 or fewer years of postdoctoral research training at the time of application. No faculty appointment allowed.",
+    "limited_submission": false,
+    "eligibility": "The applicant must work at a US academic institution or eligible non-profit and hold a postdoctoral position there. Applicants with a faculty appointment (instructor, assistant professor) and research or staff scientists are not eligible. The terminal doctoral degree must have been held 3 years or less (clinical-only training is not counted), and/or the applicant must have 3 or fewer years of postdoctoral research training at the time of application. US citizens and non-US citizens with an appropriate visa or lawful immigration status are eligible. Applicants may submit one PF application per cycle, and ACS's cross-mechanism rule (held RSG record) allows only one of RSG, Mission Boost, CSDG or PF per cycle.",
+    "notes": "The ACS Postdoctoral Fellowship is the society's core 2- to 3-year training award for postdoctoral researchers moving toward independent cancer research careers, with stipends of $66,000 to $70,000 a year plus a $4,000 allowance. The PI cannot apply: the page bars anyone holding a faculty appointment, assistant professors included. It still matters to the PI as a mentor, because a hem/onc fellow or postdoc in the PI's group could hold it for breast cancer work in real-world data, ctDNA or triple-positive biology. For the fellows view, it is one of the few national pan-cancer salary fellowships that accepts visa holders, and clinical-only training does not count against the 3-year window. The trap is the clock: research years after the terminal degree count, and the fellow must hold an actual postdoctoral position, not an instructor title, when applying. The December 1, 2026 deadline has passed. The next one is June 1, 2027, projected from the page's recurring June 1 and December 1 dates. A fellow should confirm eligibility with grant.eligibility@cancer.org at least 6 weeks ahead if research time before fellowship is unclear.",
+    "confidence": "verified",
+    "evidence": "\"Applicants with a faculty appointment (instructor, assistant professor) or who are a research or staff scientist are not eligible.\" (bars the PI; trainee-only). \"Are a US citizen or a non-US citizen with an appropriate visa or lawful immigration status at the time of application\" (visa holders eligible). \"Have had a terminal doctoral degree for 3 years or less (time spent in clinical-only training is not counted) and/or completed 3 or fewer years of postdoctoral research training at the time of application.\" (stage rule). \"Awards are for up to 3 years with recently increased progressive stipends of $66,000, $68,000, and $70,000 a year.\" \"Fellows receive $4,000 a year...\" \"In the last year, an additional $1,500 is added...\" \"Application Deadlines: June 1 and December 1\" (recurring dates).",
+    "fit": 12,
+    "audience": [
+     "fellow"
+    ],
+    "audience_note": "Postdoctoral applicants only: the trainee must hold a postdoctoral position at a US academic institution or eligible non-profit, with the terminal degree held 3 years or less (clinical-only training not counted) and/or 3 or fewer years of postdoctoral research training at the time of application; US citizens and non-US citizens with an appropriate visa or lawful immigration status are both eligible, while anyone with a faculty appointment (instructor, assistant professor) is barred.",
+    "award_type": "training"
+   }
+  },
+  {
+   "id": "damon-runyon-fellowship-award",
+   "decision": "pending",
+   "provides": "funding",
+   "provenance": {
+    "lens": "fellow-research",
+    "found_on": "2026-12-14",
+    "run": "discovery",
+    "finder_summary": "A pan-cancer 4-year fellowship for MD clinical fellows in lab research, open to visa holders. It is separate from the held Physician-Scientist Training Award.",
+    "proven": "Flagship Damon Runyon program with fellows named every cycle for decades."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": false,
+    "fellow_eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "I fetched the primary page with curl on 2026-12-15, and it confirms the claimed stipend, eligibility and the August 14, 2026 deadline. No 2027 date is posted, so the date fields are null. The PI already holds an assistant professorship, which the career cap excludes, so the verdict is ruled-out. grants.json holds the Damon Runyon Physician-Scientist Training, Clinical Investigator and Rachleff Innovation awards but not this fellowship, so it is not a duplicate. award_usd counts stipends plus expense allowances ($300,000) and leaves out the debt repayment and child allowances."
+   },
+   "record": {
+    "id": "damon-runyon-fellowship-award",
+    "sponsor": "Damon Runyon",
+    "sponsor_full": "Damon Runyon Cancer Research Foundation",
+    "program": "Damon Runyon Fellowship Award (Level 2, physician-scientists)",
+    "url": "https://www.damonrunyon.org/for-scientists/application-guidelines/fellowship",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_verified": "2026-12-14",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "foundation",
+    "tier": "early-career",
+    "focus": [
+     "career-development",
+     "basic",
+     "translational"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": 300000,
+    "award_text": "Four-year stipend of $70,000, $72,000, $74,000 and $76,000 ($292,000 total), plus a $2,000 expense allowance each year ($8,000). Also up to $100,000 of medical school debt repayment (the fellow must apply to the NIH LRP first) and $1,000 per dependent child per year. No indirect costs.",
+    "duration_years": 4,
+    "indirects": "None allowed (\"No part of this grant can be used for indirect costs or institutional overhead\").",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "closed-projected",
+    "cycle": "annual",
+    "typical_month": "August (the 2026 cycle closed 2026-08-14 at 4:00 pm ET; the 2027 date is not posted)",
+    "verdict": "ruled-out",
+    "flags": [
+     "trainee-only: faculty may not apply (must apply before initial assistant professorship)",
+     "requires >=80% research effort",
+     "NIH K holders ineligible; K12 must be relinquished",
+     "no indirects",
+     "2026 cycle closed; 2027 date not posted"
+    ],
+    "track_gate": null,
+    "career_cap": "Before the initial assistant professorship appointment (or equivalent)",
+    "limited_submission": false,
+    "eligibility": "Level 2 physician-scientists (MD, MD/PhD, DO or equivalent) must have completed residency and clinical training, be US board eligible by the fellowship start date, and devote at least 80% of their time to the funded research. They may apply at any time before their first assistant professorship appointment or equivalent, and postdoctoral fellows, clinical fellows and clinical instructors are eligible. Holders of NIH K awards cannot apply, K12 holders must give up the K12 if awarded, and those who have already accepted another postdoctoral fellowship award are ineligible (a T32 may be held at application but not alongside the award). Applicants need a tenured or tenure-track Sponsor (mentor). Non-US citizens may apply only for research at a US-based institution.",
+    "notes": "The Damon Runyon Fellowship Award is a four-year postdoctoral fellowship for any area of cancer research. Its Level 2 track is for physician-scientists who have finished clinical training. It pays a stipend rising from $70,000 to $76,000, a $2,000 yearly expense allowance, and up to $100,000 of medical school debt repayment. The PI cannot apply, because applicants must apply before their first assistant professorship and the PI already holds one. The award matters to the PI only as a mentor: a fellow working under the PI or a tenured or tenure-track co-sponsor could apply for a laboratory-based ER+/HER2+ or endocrine-resistance project. The trap for fellows is the 80% research-effort rule, the bar on NIH K holders, and the fact that a fellow who has already accepted another postdoctoral fellowship award is ineligible. Proposals also must offer a new direction, not an extension of graduate work. Next step: watch for the 2027 deadline, probably mid-August, and have fellows pick a sponsor's lab early.",
+    "confidence": "verified",
+    "evidence": "\"Level 2: Physician-scientist applicants (MD, MD/PhD, DDS, DVM, DO or the equivalent) must have completed their residencies and clinical training, must be board eligible in the United States at the start date ... and be able to devote at least 80% of their time\" and \"Applicants may apply at any time prior to their initial assistant professorship appointment (or equivalent); postdoctoral fellows, clinical fellows and clinical instructors are eligible to apply.\" These set the trainee-only audience and rule out the PI. \"Applications are due by 4:00 pm Eastern Time on August 14, 2026\" shows the cycle is closed. The stipend table reads \"Year 1 $70,000 $2,000 ... Year 4 $76,000 $2,000\". \"No part of this grant can be used for indirect costs.\" \"Candidates who are not United States citizens may only apply if they plan to conduct their research in a United States-based institution.\"",
+    "fit": 20,
+    "audience": [
+     "fellow"
+    ],
+    "audience_note": "Level 2 admits MD physician-scientists who have finished residency and clinical training, are US board eligible by the start date, and apply before their first assistant professorship, so postdoctoral fellows, clinical fellows and clinical instructors qualify. Non-US citizens may apply only for research at a US-based institution, and visa holders are not barred.",
+    "award_type": "training"
+   }
+  },
+  {
+   "id": "ash-scholar-award",
+   "decision": "pending",
+   "provides": "funding",
+   "provenance": {
+    "lens": "fellow-research",
+    "found_on": "2026-12-14",
+    "run": "discovery",
+    "finder_summary": "This is the next step after RTAF for a hem/onc fellow in years 4 to 6 after residency (late fellowship or instructor years), for any hematologic project, and visa holders can apply.",
+    "proven": "Long-standing ASH career award with annual classes of scholars."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": false,
+    "fellow_eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "I read the primary ASH page with curl on 2026-12-15. It confirms the tiers, amounts, eligibility windows, the faculty bar on the Fellow tier, the hematology-only scope, the 75% effort rule and that no citizenship bar applies. The only LOI date it names is May 1, 2026, and it posts no 2027 LOI date, so deadlines are null and marked not-posted with a typical month of May. The PI holds an independent assistant professor post, which forces the Junior Faculty tier, and breast oncology is not hematology research, so the verdict is ruled-out. I found no matching held record in grants.json; the only ASH-like hits are Mary Kay Ash Foundation records, which are unrelated. Indirect-cost policy is not stated. I scored the audience as [\"fellow\"] because this candidate is the Fellow Scholar route, even though other tiers of the same program admit faculty."
+   },
+   "record": {
+    "id": "ash-scholar-award",
+    "sponsor": "ASH",
+    "sponsor_full": "American Society of Hematology",
+    "program": "ASH Scholar Award (Fellow Scholar route)",
+    "url": "https://www.hematology.org/awards/career-enhancement-and-training/scholar-award/apply",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_verified": "2026-12-14",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "organization",
+    "tier": "early-career",
+    "focus": [
+     "career-development",
+     "translational",
+     "clinical",
+     "basic"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": 100000,
+    "award_text": "Fellow Scholar: up to $100,000 over 2-3 years in equal quarterly payments. Fellow to Faculty: up to $125,000. Junior Faculty: up to $150,000. Each level can be received once.",
+    "duration_years": 3,
+    "indirects": "Not stated on the page",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "not-posted",
+    "cycle": "annual",
+    "typical_month": "May (LOI); full application by invitation in early June; notification January; start July",
+    "verdict": "ruled-out",
+    "flags": [
+     "trainee-only: faculty may not apply (Fellow tier)",
+     "hematology research only; breast cancer out of scope",
+     "75% research effort expected",
+     "max 2 awards per category per medical school",
+     "next LOI date not posted"
+    ],
+    "track_gate": null,
+    "career_cap": "MD: residency completed at least 4 but fewer than 6 years before the LOI deadline (Fellow tier); no prior R01-equivalent",
+    "limited_submission": false,
+    "eligibility": "The award requires an MD, MD-PhD, PhD or PharmD, ASH membership by the LOI deadline, research in hematology carried out in the US or Canada, and institutional confirmation of at least 75% research effort (lower effort is allowed only with strong justification). The Fellow Scholar tier requires a mentored postdoctoral position with two mentors and, for an MD, residency completed at least 4 but fewer than 6 years before the LOI deadline. Anyone holding an independent assistant professor post must apply at the Junior Faculty tier, and anyone who has already won an R01-equivalent as PI or co-PI is ineligible. No citizenship bar applies, but visa and work-authorization compliance is the applicant's responsibility.",
+    "notes": "The ASH Scholar Award is ASH's long-running bridge award from training to independence, with Fellow ($100,000), Fellow to Faculty ($125,000) and Junior Faculty ($150,000) tiers paid over two to three years. It does not fit the PI. The Fellow tier is closed to independent assistant professors, and proposals must be hematology research, which breast cancer work is not. For the fellows view, the Fellow tier is aimed at trainees 4 to 6 years past residency, so a hem/onc fellow in ACGME years 1-3 will usually be too early and should apply to RTAF instead. It suits a fellow in a post-fellowship research year or a clinical instructor with a hematologic-malignancy project. The trap is the eligibility clock: ASH measures years since residency as of the LOI deadline, and ASH is in a transition year with changing tiers. ASH also caps awards at two per category per medical school, so BCM applicants may need internal coordination. Next step: check the ASH site in early 2027 for the May 2027 LOI date and the start of ASH membership.",
+    "confidence": "verified",
+    "evidence": "\"Provides up to $100,000 over a two- to three-year period in equal quarterly payments over the award term.\" (Fellow tier amount). \"Applicants must be in mentored, postdoctoral training positions ... Two mentors are required.\" and \"MD/DO or MD/DO-PhD applicants must have completed residency at least 4 years but less than 6 years prior to the letter-of-intent deadline.\" (Fellow eligibility). \"Applicants who hold independent faculty level positions (Assistant Professor, or equivalent ...) must apply for the Junior Faculty Award\" (faculty barred from Fellow tier). \"Applicants must submit proposals to conduct research in hematology.\" (scope). \"Any visa, citizenship and/or U.S./Canada work authorization restrictions ... are the responsibility of the applicant.\" (no citizenship bar). \"if you are ineligible for the Scholar Award closing on May 1, 2026 ...\" (last LOI date). \"Eligible applicants will be invited in early June\" and \"notified in January, with the award commencing in July.\" (timeline). \"no more than two awards will be granted per category ... per medical school.\"",
+    "fit": 15,
+    "audience": [
+     "fellow"
+    ],
+    "audience_note": "The Fellow Scholar route admits only mentored postdoctoral trainees (fellow, instructor, research associate or staff scientist) whose residency ended at least 4 but fewer than 6 years before the LOI deadline, so it fits a fellow in a post-fellowship research year or an instructor rather than a fellow in years 1-3 (who should use RTAF); independent assistant professors must use the Junior Faculty tier. There is no citizenship bar, but research must be done in the US or Canada and visa or work-authorization compliance is the applicant's responsibility.",
+    "award_type": "career"
+   }
+  },
+  {
+   "id": "ash-hip-fellow-award",
+   "decision": "pending",
+   "provides": "funding",
+   "provenance": {
+    "lens": "fellow-research",
+    "found_on": "2026-12-14",
+    "run": "discovery",
+    "finder_summary": "An open early-career hematology research award due February 1, 2027 that a first- or second-year hem/onc fellow can hold. The Minority Hematology Fellow Award appears to have been folded into HIP, but the page does not say so.",
+    "proven": "Part of ASH's Hematology Inclusion Pathway, which has made fellow-level awards since its launch. This page does not list past awardees, so confirm."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": false,
+    "fellow_eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "I fetched the primary page and its linked Key Information page today with curl. The dates and the amount match the candidate summary. Two key restrictions were missing from the summary: the research must be in blood science or a hematologic condition, and assistant professors are explicitly barred. Together these rule out the PI. No held record matches; grants.json has no ASH records. The pages do not say whether the Minority Hematology Fellow Award was merged into HIP, and I did not open the past-recipients list. The geography line on the eligibility page contains a typo (\"United States, Canada, or Canada\"); the main page says US, Canada and Mexico."
+   },
+   "record": {
+    "id": "ash-hip-fellow-award",
+    "sponsor": "ASH",
+    "sponsor_full": "American Society of Hematology",
+    "program": "ASH HIP Fellow Award (Hematology Inclusion Pathway)",
+    "url": "https://www.hematology.org/awards/hematology-inclusion-pathway/hip-fellow-award",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_verified": "2026-12-14",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "organization",
+    "tier": "early-career",
+    "focus": [
+     "career-development",
+     "basic",
+     "translational",
+     "clinical",
+     "equity"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": 100000,
+    "award_text": "$100,000 total over two or three years (recipient chooses the term). It covers protected research time and the research project, plus presentation at the ASH Annual Meeting. The award starts July 1.",
+    "duration_years": 3,
+    "indirects": "None. Funds may not go to the institution's overhead or indirect costs, or to mentor salary.",
+    "loi_deadline": null,
+    "full_deadline": "2027-02-01",
+    "next_deadline": "2027-02-01",
+    "deadline_status": "open",
+    "cycle": "annual",
+    "typical_month": "February (application opens mid-August)",
+    "verdict": "ruled-out",
+    "flags": [
+     "trainee-only: faculty may not apply",
+     "assistant professors explicitly ineligible",
+     "blood-science/hematologic research only",
+     "75% research effort required",
+     "HIP diversity/inclusion goals statement required",
+     "no indirects"
+    ],
+    "track_gate": null,
+    "career_cap": "First or second year of fellowship (MD/DO); PhD within 6 years of degree; assistant professors not eligible",
+    "limited_submission": false,
+    "eligibility": "Open to MD/DO or MD/DO-PhD applicants in their first or second year of fellowship before the application deadline, and to PhD postdoctoral fellows within six years of their degree. Applicants need a funded mentor who is an ASH member, program-director support for protected time, and a research project in blood science or a hematologic condition, conducted in the United States, Canada or Mexico. Applicants must answer a HIP question on how they advance the goals of the initiative. Assistant professors and NIH employees are not eligible. Recipients must give at least 75% effort to research. Visa, citizenship and work-authorization limits are the applicant's responsibility.",
+    "notes": "The ASH HIP Fellow Award is part of the Hematology Inclusion Pathway. It pays $100,000 over two or three years to first- or second-year fellows, or early PhD postdocs, who are doing mentored research in blood science. It is ruled out for the PI: ASH says plainly that assistant professors are not eligible, and the PI's breast cancer work falls outside its scope. For the fellows view, it is a strong national option for a hematology/oncology fellow in the first or second year with a hematology or hematologic-malignancy project. A solid-tumor project does not qualify. The main risks are the research scope and the 75% research effort, which a fellow still in the clinical years must arrange with the program director. Applicants must also answer the HIP question on how they advance the initiative's goals. The application opened 2026-08-14 and is due 2027-02-01 at 11:59 p.m. ET, so an interested fellow should confirm an ASH-member mentor with active funding and a program-director letter now. The PI could still act as a co-mentor if the primary mentor is an ASH member working in hematology.",
+    "confidence": "verified",
+    "evidence": "Main page: \"supports first and second year early-career researchers in the United States, Canada, and Mexico\"; \"honorarium of $100,000 over a two- or three-year period\"; Key Dates: \"Application Available August 14, 2026 / Application Deadline February 1, 2027, at 11:59 p.m. Eastern time / Award notification May 2027\". Key Information page: \"MD/DO or MD/DO, PhD applicants must be in their first or second year of fellowship prior to the application deadline\"; \"Propose research focused on blood sciences or a hematologic condition\"; \"assistant professors and National Institute of Health employees are not eligible to apply\"; \"Any visa, citizenship and/or U.S. work authorization restrictions applicable to receiving the ASH Award are the responsibility of the applicant\"; \"Funds may not be used toward salary/benefits for the mentor or toward an institution's overhead or indirect costs\"; \"dedicates at least 75% of his/her full-time professional efforts to research\".",
+    "fit": 20,
+    "audience": [
+     "fellow"
+    ],
+    "audience_note": "Trainee-only: MD/DO applicants must be in the first or second year of fellowship before the 2027-02-01 deadline (PhDs within six years of degree), with an ASH-member mentor, and must propose blood-science or hematologic research. Assistant professors and NIH employees are barred. There is no citizenship bar, but ASH states that any visa, citizenship or US work-authorization limits on receiving the award are the applicant's responsibility.",
+    "award_type": "training"
+   }
+  },
+  {
+   "id": "blood-cancer-united-career-development-program-fellow",
+   "decision": "pending",
+   "provides": "funding",
+   "provenance": {
+    "lens": "fellow-research",
+    "found_on": "2026-12-14",
+    "run": "discovery",
+    "finder_summary": "A mentored 3-year salary award for a hem/onc fellow doing basic or translational blood-cancer research. The next cycle opens in autumn 2027.",
+    "proven": "The page links an active CDP awardee portfolio and yearly CDP Achievement Award winners."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": false,
+    "fellow_eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "curl hit a Cloudflare block, so the primary page was read through the headless-browser reader (HTTP 200). The Fellow Guidelines PDF was downloaded and read as well. The page confirms the closed 2026-2027 cycle, the deadlines, the award amounts and the training windows. The guidelines confirm the open-nationality policy, the MD eligibility clock, the bar on independent faculty and the indirect-cost cap. No 2027-2028 dates are posted, so all deadlines are null and the October-November timing is projected from this cycle. award_usd is the Fellow 3-year maximum, without childcare. The Special Fellow guidelines were not read separately. The Scholar subcategory, which requires tenure track, and Scholar in Clinical Research belong to the same program, but both are blood-cancer-only and are outside this candidate's scope. grants.json holds no Blood Cancer United or LLS CDP record."
+   },
+   "record": {
+    "id": "blood-cancer-united-career-development-program-fellow",
+    "sponsor": "Blood Cancer United (LLS)",
+    "sponsor_full": "Blood Cancer United (formerly The Leukemia & Lymphoma Society)",
+    "program": "Career Development Program - Fellow and Special Fellow",
+    "url": "https://bloodcancerunited.org/research/grants/career-development-program-cdp",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_verified": "2026-12-14",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "foundation",
+    "tier": "early-career",
+    "focus": [
+     "career-development",
+     "basic",
+     "translational"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": 210000,
+    "award_text": "Fellow: 3 years, up to $70,000 per year, of which at least $65,000 per year is the awardee's salary or stipend. Special Fellow: 2 or 3 years, up to $75,000 per year, of which at least $70,000 is salary. Both can add a childcare stipend of up to $3,600 per year. Funds pay salary and fringe only, with no research or lab costs.",
+    "duration_years": 3,
+    "indirects": "Fellow: up to 5% of the total award, capped at $3,500 per year (per the 2026-2027 Fellow Guidelines).",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "closed-projected",
+    "cycle": "annual",
+    "typical_month": "October (eligibility phase), November (LOI and full application); award starts the following October",
+    "verdict": "ruled-out",
+    "flags": [
+     "trainee-only: faculty may not apply",
+     "hematologic-malignancy research only",
+     "outside postdoctoral-years window",
+     "2026-2027 cycle closed",
+     "salary-only award"
+    ],
+    "track_gate": null,
+    "career_cap": "Fellow: 3 years or less of postdoctoral research training by the award start date; Special Fellow: 3 to 5 years; independent faculty excluded",
+    "limited_submission": false,
+    "eligibility": "The Fellow award supports mentored postdoctoral-level trainees with 3 years or less of postdoctoral research training by the award start date. For MD applicants, the clock starts when research is sustained at more than 50% effort. The Special Fellow award covers postdocs and instructors with 3 to 5 years of training who remain in mentored positions. The research must be directly relevant to hematologic malignancies or premalignant conditions, and the Sponsor (mentor) must have relevant blood-cancer experience. The program is open to investigators of any nationality at non-profit academic institutions, and independent faculty may not hold a Fellow award.",
+    "notes": "Blood Cancer United (formerly LLS) runs the Career Development Program, whose Fellow and Special Fellow subcategories pay the salary of a mentored postdoctoral-level trainee doing basic or translational blood-cancer research. A Fellow award is up to $70,000 a year for 3 years, and a Special Fellow award is up to $75,000 a year for 2 to 3 years. Both are open to applicants of any nationality. The PI cannot apply. The PI is independent faculty, is well past the 3- to 5-year postdoctoral window, and works in breast cancer, while the award requires direct relevance to hematologic malignancies. The PI's natural role is as Sponsor or co-mentor for a hem/onc fellow in a blood-cancer lab. For a fellow, the trap is the eligibility clock. For an MD it starts when research effort first exceeds 50%, usually in year 2 or 3 of fellowship, and the window can close fast. A fellow also needs a Sponsor who heads the lab and meets Blood Cancer United's research-support rules. The 2026-2027 cycle closed November 15, 2026. A fellow should expect the next eligibility phase around mid-October 2027 and line up a Sponsor and references by late summer.",
+    "confidence": "verified",
+    "evidence": "From the primary page: \"The Career Development Program (CDP) 2026-2027 cycle is now closed.\" The deadlines table lists \"Eligibility phase deadline October 15, 2026\", \"Letter of intent phase deadline November 1, 2026\", \"Full application phase deadline November 15, 2026\" and \"Award start date October 1, 2027\", which establishes the cycle and that it has passed. On the Fellow award: \"You must have 3 years or less of postdoctoral-level research training by the award start date... Your research must be directly relevant to hematologic malignancies and/or relevant pre-malignant conditions.\" On money: \"This award is for 3 years and the maximum award per year is $70,000. The minimum stipend/salary going directly to the awardee is $65,000/year.\" Special Fellow: \"postdocs and instructors having between 3 and 5 years of postdoctoral research training... the maximum award per year is $75,000\". From the 2026-2027 Fellow Guidelines PDF: \"The program welcomes applications worldwide from appropriate non-profit academic institutions and investigators of any nationality.\" Also: \"For those with an MD, postdoctoral experience is measured when post-MD research training is sustained at greater than 50% of the time. This is generally the 2nd or 3rd year of the Hem/Onc Fellow period.\" Also: \"Fellow awardees cannot be independent faculty members.\" And: \"Indirect costs may be included and cannot exceed 5% of the total award amount requested in the proposal, up to $3,500 per year.\"",
+    "fit": 8,
+    "audience": [
+     "fellow"
+    ],
+    "audience_note": "The Fellow subcategory is for mentored postdoctoral-level trainees (postdoc, fellow or instructor) with 3 years or less of postdoctoral research by the award start date. For an MD, the clock starts only when research reaches more than 50% effort, usually in year 2 or 3 of hem/onc fellowship. Independent faculty may not hold it. The program is open to investigators of any nationality, so a fellow on a visa may apply.",
+    "award_type": "training"
+   }
+  },
+  {
+   "id": "lymphoma-research-foundation-lrf-postdoctoral-fellowship",
+   "decision": "pending",
+   "provides": "funding",
+   "provenance": {
+    "lens": "fellow-research",
+    "found_on": "2026-12-14",
+    "run": "discovery",
+    "finder_summary": "Lymphoma-specific salary support for a hem/onc fellow from the third year of fellowship on, with a clinical-research CDA route as well. Visa holders are eligible except for the Health Equity funds.",
+    "proven": "Fellowships have run since 1992 and CDAs since 2002. LRF posted 'Meet the 2026 Career Development Award and Postdoctoral Fellowship Research Grantees'."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": false,
+    "fellow_eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "I downloaded the RFP PDF and read it directly. It confirms the dates, award amount, no-faculty rule, 24-to-72-month window, 80% effort and citizenship terms. The finder's claim that NIH or US government-based applicants are ineligible is confirmed. The PI is ruled out by the faculty bar and the lymphoma-only scope. The PDF does not cover the companion Clinical Investigator Career Development Award, so its $375,000 amount, 35-50% effort and eligibility are not verified here. The next deadline is not posted. I infer annual recurrence from the FY-numbered RFP and the June-to-September timeline. grants.json holds no matching LRF record."
+   },
+   "record": {
+    "id": "lymphoma-research-foundation-lrf-postdoctoral-fellowship",
+    "sponsor": "Lymphoma Research Foundation",
+    "sponsor_full": "Lymphoma Research Foundation",
+    "program": "LRF Postdoctoral Fellowship Grant (and companion Clinical Investigator Career Development Award)",
+    "url": "https://lymphoma.org/wp-content/uploads/2026/06/3b.-FY2027-Fellowship-RFP.pdf",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_verified": "2026-12-14",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "foundation",
+    "tier": "early-career",
+    "focus": [
+     "career-development",
+     "translational",
+     "basic",
+     "clinical"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": 195000,
+    "award_text": "$195,000 total over three years: up to $60,000 per year for salary and fringe plus $5,000 per year incidental funds for supplies or professional development. No institutional overhead.",
+    "duration_years": 3,
+    "indirects": "None (\"This Grant does not provide for institutional overhead.\")",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "not-posted",
+    "cycle": "annual",
+    "typical_month": "September (RFP released about June 1; deadline early September; notification December; start March to July of the following year)",
+    "verdict": "ruled-out",
+    "flags": [
+     "trainee-only: faculty may not apply",
+     "lymphoma/CLL-only disease scope",
+     "80% research effort, no major patient care",
+     "no indirects",
+     "FY2027 cycle closed 2026-09-03",
+     "one applicant per primary sponsor per cycle"
+    ],
+    "track_gate": null,
+    "career_cap": "No prior or current faculty position. At most 72 months of fellowship or postdoctoral work at award start (temporarily extended by one year). MD applicants need at least 24 months of fellowship completed.",
+    "limited_submission": false,
+    "eligibility": "Applicants need an MD, PhD, or equivalent and must be at a US or Canadian academic or nonprofit institution. MD applicants must have completed at least 24 months of fellowship at award start and no more than 72 months of fellowship or postdoctoral work (temporarily extended by one year). Anyone who holds or previously held a faculty position is ineligible, as are NIH or US government-based applicants. The grantee must spend at least 80% of effort on research without major patient care and may not hold another competitive fellowship or PI-salary grant (T32/K12 excepted). Projects must be lymphoma or CLL research. Citizenship is not required except for Health Equity Initiative funds.",
+    "notes": "The LRF Postdoctoral Fellowship Grant gives $195,000 over three years to advanced fellows and postdoctoral researchers working on hypothesis-driven lymphoma or CLL research. It does not apply to the PI, who holds a faculty appointment and works in breast cancer: the RFP excludes anyone who holds or has held a faculty position and accepts only lymphoma projects. For the fellows view it is a solid national option for a hematology/oncology fellow headed toward a lymphoma career. The applicant must have finished 24 months of fellowship by award start, and visa holders are eligible. The main trap is the 80% research effort with no major patient care, plus a ban on holding another competitive fellowship at the same time (T32/K12 excepted). Each primary sponsor may also support only one applicant per cycle. The FY2027 cycle closed on 2026-09-03. A fellow should watch for the FY2028 RFP around June 2027 and line up a lymphoma mentor before then. The companion Clinical Investigator Career Development Award is not described in this PDF and needs its own check.",
+    "confidence": "verified",
+    "evidence": "\"Application Deadline: September 3, 2026 at 5:00 PM EST\" and \"Earliest Project Start Date: March 1, 2027\" (the cycle is closed). \"provides a total of $195,000 to grantees over three years. $60,000 each year may be allocated to the PI's salary and fringe. Incidental funds of $5,000 per year\" and \"This Grant does not provide for institutional overhead.\" (award terms). \"MD applicants must have completed at least two years (24 months) of their fellowship work at the start of the award period ... should not have completed more than six years (72 months)\" (stage window). \"Individuals who currently or have previously held faculty positions prior to the start date ... are not eligible to apply\" (trainee-only). \"Citizenship or permanent residency is not required for general Fellowship Grant eligibility but may affect eligibility for Health Equity Initiative funds\" (visa rule). \"must spend a minimum of 80 percent of his/her time in research without major patient care\" (effort rule). \"All projects must be focused on hypothesis-driven research in lymphoma\" (disease scope).",
+    "fit": 8,
+    "audience": [
+     "fellow"
+    ],
+    "audience_note": "Postdoctoral-only grant that bars anyone who holds or has held a faculty position. MD applicants must have completed at least 24 months of fellowship and no more than 72 months of fellowship or postdoctoral work by the award start (temporarily extended by one year), so a hem/onc fellow can apply during the second year to start in the third. Citizenship or permanent residency is not required (visa holders must be legal to work in the US or Canada for the grant term); only the Health Equity Initiative funds require US or Canadian citizenship or permanent residency.",
+    "award_type": "training"
+   }
+  },
+  {
+   "id": "aacr-fellows-academy-cancer-research-impact-grants",
+   "decision": "pending",
+   "provides": "funding",
+   "provenance": {
+    "lens": "fellow-research",
+    "found_on": "2026-12-14",
+    "run": "discovery",
+    "finder_summary": "A pan-cancer one-year research grant written for late-stage clinical research fellows (2 or more years) with no citizenship bar. It bridges the gap before a K or first faculty award.",
+    "proven": "Not confirmed. The page does not name prior recipients or say the program recurs, so treat it as possibly a new or one-time program."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": false,
+    "fellow_eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "On 2026-12-15 I fetched the program page with curl and read the linked 2026 guidelines PDF. Every field matches the finder's summary, and the page adds a 5-year degree/residency cap, an AACR membership requirement, and a 50% research effort minimum. The PI is an assistant professor, so the program bars them, giving verdict \"ruled-out\". The award is for trainees only, so the audience is \"fellow\". Indirect costs are not mentioned. Neither the page nor the PDF says whether the program recurs or names past recipients, so the 2027 deadline is unknown and cycle is \"unknown\". None of the held AACR records (all career-development or research grants) is the same mechanism."
+   },
+   "record": {
+    "id": "aacr-fellows-academy-cancer-research-impact-grants",
+    "sponsor": "AACR",
+    "sponsor_full": "American Association for Cancer Research (Fellows of the AACR Academy)",
+    "program": "Fellows of the AACR Academy Cancer Research Impact Grants",
+    "url": "https://www.aacr.org/grants/faacr-academy-cancer-research-impact-grant/",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_verified": "2026-12-14",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "organization",
+    "tier": "early-career",
+    "focus": [
+     "career-development",
+     "translational",
+     "clinical",
+     "basic"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": 75000,
+    "award_text": "$75,000 USD for 1 year, starting October 1, 2026. The money is mainly for the fellow's salary and benefits. The applicant must spend at least 50% effort on research, and up to 50% of the budget may go to non-personnel research costs. The award includes quarterly mentoring from a Fellow of the AACR Academy.",
+    "duration_years": 1,
+    "indirects": "Not stated. The guidelines describe a $75,000 budget and list no indirect-cost line.",
+    "loi_deadline": null,
+    "full_deadline": "2026-06-30",
+    "next_deadline": null,
+    "deadline_status": "closed-projected",
+    "cycle": "unknown",
+    "typical_month": "June",
+    "verdict": "ruled-out",
+    "flags": [
+     "trainee-only: faculty may not apply",
+     "career-cap: within 5 years of degree or residency",
+     "AACR membership required",
+     "recurrence not stated",
+     "50% research effort minimum"
+    ],
+    "track_gate": null,
+    "career_cap": "Within 5 years of the most recent doctoral degree or residency, whichever is later. Never at instructor rank or above.",
+    "limited_submission": false,
+    "eligibility": "Applicants hold a PhD, MD, or MD/PhD. By October 1, 2026 they must have been a postdoctoral fellow for at least 3 years or a clinical research fellow for at least 2 years. The most recent doctoral degree, or the medical residency if it ended later, must have been completed within the past 5 years. Applicants may not be, or have been, an instructor, assistant professor, or higher, except an MD postdoctoral fellow who holds an instructor title only to see patients, who should ask AACR first. There is no citizenship requirement, but the applicant must work under a mentor at a US academic, medical, or research institution. Applicants must be AACR members in good standing by the deadline and may not be federal or for-profit industry employees.",
+    "notes": "The Fellows of the AACR Academy Cancer Research Impact Grant gives $75,000 for one year to postdoctoral and clinical research fellows who are nearing the end of training and moving toward independence. Recipients are also paired with a Fellow of the AACR Academy for quarterly mentoring. The PI cannot apply: the PI holds an assistant professor appointment and is 7 or more years past training, and the program bars anyone who is or has been an instructor or above. For a fellow, the program covers all cancers, places no citizenship limit, and accepts clinical research fellows after 2 years. That fits a third-year hematology/oncology fellow or a fellow in a postdoctoral research year. One trap is the 5-year limit from the later of the MD or the end of residency, which can rule out fellows who took long research gaps. Another is the instructor exception, which covers only an instructor title held to see patients and must be cleared with AACR first. The guidelines say \"2026 Program Guidelines\", the 2026 cycle closed on 2026-06-30, and recurrence is not stated. A mentor such as the PI should watch the AACR funding page in spring 2027 and make sure a candidate fellow holds an AACR membership before the deadline.",
+    "confidence": "verified",
+    "evidence": "From the program page: \"Grant Amount $75,000 USD; Grant Term 1 Year; Start of Grant Term October 1, 2026; Application Deadline June 30, 2026 1:00 PM\" (amount, term, and the closed deadline). \"Have held a mentored research position with the title of postdoctoral fellow for at least 3 years or clinical research fellow for at least 2 years\" (stage rule). \"Applicants with a medical degree must have completed their most recent doctoral degree or medical residency – whichever date is later – within the past five years\" (career cap). \"cannot: Be, or have been, at the rank of instructor, adjunct professor, assistant professor ... or higher\" (bars faculty, so the PI is ruled out). \"Exception: If you are an MD who is considered a postdoctoral fellow but hold the title of instructor so that you can see patients, you may be eligible\" (instructor exception). \"There are no citizenship requirements\" (visa holders may apply). From the guidelines PDF: \"applicants must dedicate at least 50% effort to research\" (effort rule). The PDF header reads \"2026 Program Guidelines and Application Instructions\".",
+    "fit": 8,
+    "audience": [
+     "fellow"
+    ],
+    "audience_note": "Trainee-only: the applicant must have been a clinical research fellow for at least 2 years (or a postdoctoral fellow for at least 3) by October 1, finished the MD or residency (whichever is later) within the past 5 years, and never held an instructor or higher title, except an MD fellow given an instructor title only to see patients. There is no citizenship requirement, so a fellow on a visa may apply, but the work must be done under a mentor at a US institution.",
+    "award_type": "training"
+   }
+  },
+  {
+   "id": "uthealth-houston-ccts-implementation-research-pilot-award",
+   "decision": "pending",
+   "provides": "funding",
+   "provenance": {
+    "lens": "critic",
+    "found_on": "2026-12-14",
+    "run": "discovery",
+    "finder_summary": "This is a small Houston pilot on the health-equity and implementation side (angle 4). It fits the PI only as a BCM collaborator on a team led from MD Anderson, UTHealth or Rice, for example on equitable uptake of ctDNA/MRD testing or trial access. The deadline of 2026-12-31 is about two weeks away.",
+    "proven": "The page describes the awards as annual (\"annually awards two grants\"). A secondary search result cited an earlier May 15, 2026 deadline cycle. No named awardee list was found."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": false,
+    "fellow_eligible_plausible": false,
+    "duplicate_of": null,
+    "reason": "I fetched the primary page with curl, and it confirmed every claimed field: the amount, eligibility, the postdoc bar and the dates. BCM is not among the listed partner institutions, so the PI cannot serve as PI, which gives the verdict ruled-out with a collaborator-only route. Trainees are barred as PI and the award is local, so fellow eligibility is false. The page does not state indirects, duration, whether non-partner co-investigators can be budgeted, or the earlier May 2026 cycle. No held record in grants.json matches this mechanism; the BCM CTPH pilot is a different CTSA hub."
+   },
+   "record": {
+    "id": "uthealth-houston-ccts-implementation-research-pilot-award",
+    "sponsor": "UTHealth Houston CCTS",
+    "sponsor_full": "UTHealth Houston Institute for Implementation Science / Center for Clinical and Translational Sciences (CCTS)",
+    "program": "Implementation Research Pilot Award Program (2027 RFA)",
+    "url": "https://ww2.uth.edu/implementation-science/our-work/initiatives/pilot-program",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_verified": "2026-12-14",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "institutional",
+    "tier": "early-career",
+    "focus": [
+     "equity",
+     "pilot"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": 25000,
+    "award_text": "Two grants a year of up to $25,000 each for pilot implementation research studies.",
+    "duration_years": null,
+    "indirects": "Not stated on the program page.",
+    "loi_deadline": null,
+    "full_deadline": "2026-12-31",
+    "next_deadline": "2026-12-31",
+    "deadline_status": "open",
+    "cycle": "annual",
+    "typical_month": "December",
+    "verdict": "ruled-out",
+    "flags": [
+     "institution-restricted: BCM is not a CCTS partner institution",
+     "collaborator-only route via MDACC/UTHealth/Rice PI",
+     "ESI preference: PI likely past ESI window",
+     "deadline imminent 2026-12-31"
+    ],
+    "track_gate": null,
+    "career_cap": "Strong preference for NIH Early Stage Investigators (preference, not a bar)",
+    "limited_submission": false,
+    "eligibility": "Faculty at a CCTS regional partner institution (UTHealth Houston, UT MD Anderson Cancer Center, UT Tyler Health Science Center, UT Rio Grande Valley, Rice University, Texas Tech Health El Paso) may apply. Priority goes to cross-institutional or regional collaborations, and strong preference goes to applicants who meet the NIH Early Stage Investigator criteria; for this program, a foundation or CPRIT grant of $300,000 or more per year for two or more years counts as a substantial independent award. Postdoctoral fellows are not eligible to apply as PI. No citizenship rule is stated.",
+    "notes": "The UTHealth Houston Institute for Implementation Science, through the CCTS, runs an annual pilot program that funds two awards of up to $25,000 for implementation research aimed at moving proven approaches into practice and promoting equitable outcomes. The 2027 RFA opened 2026-11-02, applications are due 2026-12-31 at 5pm CT, decisions come in March 2027, and the earliest start is 2027-07-01. The topic fits the PI's equity angle, for example equitable uptake of ctDNA/MRD testing or access to trials across Houston safety-net settings. The trap is institutional: only faculty at CCTS partner institutions can be PI, and BCM is not on the list. The PI also likely falls outside the strongly preferred NIH ESI category, being seven or more years into faculty. The PI's only route is as a collaborator on a proposal led by an MD Anderson, UTHealth or Rice investigator, and the page does not say whether non-partner co-investigators can be budgeted. Unless such a partnership already exists, the deadline about two weeks away makes this a watch item for the next annual cycle rather than an active pursuit.",
+    "confidence": "verified",
+    "evidence": "\"The Implementation Research Pilot Award program annually awards two grants of up to $25,000.\" (amount, annual cycle). \"Faculty at a CCTS regional partner institutions (UTHealth Houston, UT MD Anderson Cancer Center, UT Tyler Health Science Center, UT Rio Grande Valley, Rice University, Texas Tech Health El Paso).\" (institutional restriction; BCM absent). \"Strong preference will be given to applicants meeting the Early Stage Investigator (ESI) criteria as defined by NIH.\" \"Postdoctoral fellows are not eligible to apply as PI.\" (faculty-only). \"Applications are due by 5pm CT on December 31, 2026\"; Key Dates: Applications Open November 2, 2026; Award Decisions March 2027; Earliest Start Date July 1, 2027.",
+    "fit": 30
+   }
+  },
+  {
+   "id": "aacr-astrazeneca-start-grant",
+   "decision": "pending",
+   "provides": "funding",
+   "provenance": {
+    "lens": "fellow-critic",
+    "found_on": "2026-12-14",
+    "run": "discovery",
+    "finder_summary": "A pan-cancer, fellow-only grant: a heme/onc fellow within three years of finishing residency can get three years of salary for drug-development research, with one year in industry, and is never ranked against faculty.",
+    "proven": "The AACR's funded-research pages list past START grantees, such as the 2020 recipients Francesca Citron, PharmD, PhD, and Francisca Nunes de Almeida, PhD. The 2027 program guidelines PDF has been posted."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": false,
+    "fellow_eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "The main page and the 2027 Program Guidelines PDF (wp-content/uploads/2026/12/2027-AZ-START-Program-Guidelines.pdf) both confirm the claimed dates, amount, and eligibility rules. The candidate left out one key fact: the 2027 call is limited to cell therapy or radiotherapy, which pushes breast fit down to low and limits which fellows can use it. The PI is ruled out by rank (assistant professor) and by the three-year limit after residency. The held record aacr-astrazeneca-cda-physician-scientists-baselga is a separate faculty career-development award, not the same mechanism, so this is not a duplicate. Funded-research pages listing past grantees were not checked. AACR runs the program as a recurring annual call, but I did not check whether the topic area changes from year to year."
+   },
+   "record": {
+    "id": "aacr-astrazeneca-start-grant",
+    "sponsor": "AACR",
+    "sponsor_full": "American Association for Cancer Research (with AstraZeneca)",
+    "program": "AACR-AstraZeneca Stimulating Therapeutic Advances through Research Training (START) Grant",
+    "url": "https://www.aacr.org/grants/aacr-astrazeneca-stimulating-therapeutic-advances-through-research-training-start-grants/",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_verified": "2026-12-14",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "organization",
+    "tier": "early-career",
+    "focus": [
+     "translational",
+     "basic",
+     "clinical"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": 255000,
+    "award_text": "$255,000 over 3 years for the fellow's salary and benefits. Up to 50% may go to non-personnel direct research costs. No indirect costs. One year must be spent on site at an AstraZeneca facility at 100% effort.",
+    "duration_years": 3,
+    "indirects": "Not allowed",
+    "loi_deadline": null,
+    "full_deadline": "2027-02-10",
+    "next_deadline": "2027-02-10",
+    "deadline_status": "open",
+    "cycle": "annual",
+    "typical_month": "February",
+    "verdict": "ruled-out",
+    "flags": [
+     "trainee-only: faculty may not apply",
+     "career-stage: residency must be completed on or after 2024-07-01",
+     "topic-restricted: cell therapy or radiotherapy only",
+     "industry-year: 12 months on site at AstraZeneca at 100% effort",
+     "no-indirects",
+     "AACR membership required by deadline"
+    ],
+    "track_gate": null,
+    "career_cap": "Most recent doctoral degree or residency completed on or after July 1, 2024. The applicant may never have held an instructor or assistant professor rank or higher.",
+    "limited_submission": false,
+    "eligibility": "As of July 1, 2027, the applicant must hold a doctoral degree and a full-time, mentored position as a postdoctoral fellow, clinical research fellow, or the equivalent, under a mentor at a US academic, medical, or research institution. The most recent doctoral degree or medical residency must have been completed on or after July 1, 2024, with up to 12 months of leave excepted. The applicant must give at least 50% effort to the project during the academic years and 100% effort during the year at AstraZeneca. The applicant cannot be, or have been, an instructor, assistant professor, or higher, except an MD fellow who holds an instructor title only to see patients. There is no citizenship rule, but the applicant must be authorized to work in the US and must be an AACR member by the deadline. The project must apply directly to cell therapy or radiotherapy in cancer.",
+    "notes": "The AACR-AstraZeneca START Grant is a three-year, $255,000 fellowship for a postdoctoral or clinical research fellow. It pays the fellow's salary and requires one year on site at AstraZeneca. The PI is ruled out on two counts: the PI holds an assistant professor rank, and residency ended well before the July 1, 2024 cutoff. The main trap for the fellows view is the topic. For the 2027 cycle, projects must apply directly to cell therapy or radiotherapy in cancer, not to drug development in general as the candidate summary suggested. That suits a hematology/oncology fellow doing CAR-T or other cell therapy work, but it rarely fits a breast endocrine or ADC project. Timing is also tight. A first- or second-year fellow qualifies, but a third-year fellow who finished residency in June 2024 just misses the window. The year at AstraZeneca at 100% effort also means pausing clinic for that year. A fellow who fits should confirm eligibility with the AACR at grants@aacr.org, join the AACR, and apply on ProposalCentral by February 10, 2027.",
+    "confidence": "verified",
+    "evidence": "Main page: \"Grant Amount $255,000 USD; Grant Term 3 Years; Start of Grant Term July 1, 2027; Application Deadline February 10, 2027 1:00 PM; Decision Date April 2027\" (award and dates). \"Research projects must be basic, translational, clinical, or population sciences in nature and must have direct applicability and relevance to the areas of cell therapy or radiotherapy in cancer\" (topic restriction). \"Hold a full-time, mentored research position with the title of postdoctoral fellow, clinical research fellow, or the equivalent\"; \"degree conferral or medical residency completion date is July 1, 2024 or later\"; applicants cannot \"Be, or have been, at the rank of instructor, adjunct professor, assistant professor ... Exception: If you are an MD who is considered a postdoctoral fellow but hold the title of instructor so that you can see patients, you may be eligible\" (fellow only; rules out the PI). \"Applicants must be authorized to work in the United States. Applicants who require a visa must ensure that their visa status and/or work authorization will permit them to complete the project and grant term\" (citizenship rule). 2027 guidelines PDF: \"submit an online application by 1:00 p.m. U.S. Eastern Time on Wednesday, February 10, 2027\"; \"Indirect costs are not allowed\"; \"Up to 50% of the total budget may be allocated for non-personnel direct research expenses.\"",
+    "fit": 20,
+    "audience": [
+     "fellow"
+    ],
+    "audience_note": "The sponsor funds only postdoctoral or clinical research fellows whose most recent doctoral degree or residency was completed on or after July 1, 2024, and bars anyone who is or has been an instructor or assistant professor, except an MD fellow who holds an instructor title only to see patients. There is no citizenship rule, but the applicant must be authorized to work in the US, and a fellow on a visa must make sure the visa covers the full term, including the year on site at AstraZeneca.",
+    "award_type": "training"
+   }
+  },
+  {
+   "id": "eha-ash-translational-research-training-hematology",
+   "decision": "pending",
+   "provides": "training+travel (fully supported course, mentorship, meeting registration)",
+   "provenance": {
+    "lens": "fellow-critic",
+    "found_on": "2026-12-14",
+    "run": "discovery",
+    "finder_summary": "This is the lab-based translational counterpart to ASH CRTI, which is already on the found list, and it is open to fellows training in malignant hematology. It suits a heme/onc fellow with a lab project in a hematologic malignancy.",
+    "proven": "A long-running joint program. The ASH page says 24 scientists are selected each year, and EHA has posted a 2027 cohort schedule."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": false,
+    "fellow_eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "The ASH primary page confirms the program and says EHA runs the 2027 LOI process. Eligibility, dates and the timeline come from the EHA subpages, read with the headless renderer. The 2027-cohort deadlines (LOI June 18, 2026; full application September 3, 2026) have passed. No 2028 timeline is posted, so all deadline fields are null and the status is closed-projected. The claimed May 1 and August 3, 2026 dates did not match the EHA page. The PI is ruled out because the program is hematology-only and lab-based, excludes clinical research, and excludes independent and senior faculty. The PI's MD graduation year is not confirmed, but the 12-year limit very likely excludes the PI too. A search of grants.json for TRTH, EHA and ASH found no matching record."
+   },
+   "record": {
+    "id": "eha-ash-translational-research-training-hematology",
+    "sponsor": "ASH / EHA",
+    "sponsor_full": "American Society of Hematology and European Hematology Association",
+    "program": "EHA-ASH Translational Research Training in Hematology (TRTH)",
+    "url": "https://www.hematology.org/awards/career-enhancement-and-training/translational-research-training-in-hematology",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_verified": "2026-12-14",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "organization",
+    "tier": "early-career",
+    "focus": [
+     "translational",
+     "career-development"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": null,
+    "award_text": "An in-kind training and mentoring program, with no cash award. EHA arranges and covers Spring Course travel (economy airfare up to EUR 1,500 for participants based outside Europe), airport transfers, accommodation and meals. Participants get free full EHA Congress registration, and Congress travel and lodging are reimbursed afterward. There is no registration or application fee. Each year 24 participants are chosen (12 ASH members and 12 EHA members).",
+    "duration_years": 1,
+    "indirects": "Not applicable (in-kind training program, no grant funds)",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "closed-projected",
+    "cycle": "annual",
+    "typical_month": "LOI in June (2027 cohort: June 18, 2026); full application in early September (2027 cohort: September 3, 2026); applications open in late March",
+    "verdict": "ruled-out",
+    "flags": [
+     "hematology-only: lab-based translational hematology projects",
+     "clinical-research projects not considered",
+     "MD within 12 years of graduation",
+     "excludes tenure-track faculty >1 yr and independent PIs",
+     "requires >=2 yrs postdoctoral research experience",
+     "ASH or EHA membership for applicant and mentor",
+     "in-kind training, no cash",
+     "conflicts with ASH CRTI and ASH research awards in the same year",
+     "international travel (Paris) required"
+    ],
+    "track_gate": null,
+    "career_cap": "MD within 12 years of graduation at the full-application deadline; PhD less than 8 years of postdoc experience; no tenure-track faculty with more than 1 year at that level; no PIs or holders of independent funding",
+    "limited_submission": false,
+    "eligibility": "Open to trainees or junior faculty with an MD and/or PhD or a PharmD who do basic or translational research in classical or malignant hematology. MDs must be within 12 years of MD graduation at the full-application deadline. Excluded: principal investigators, established group leaders, holders of independent funding, tenure-track faculty with more than one year at that level, anyone with less than 2 years of postdoctoral research experience, and applicants working mainly on clinical research. Projects must be lab-based translational hematology. The applicant and the mentor must be ASH or EHA members. There is no citizenship rule, but a valid passport and travel permits are required.",
+    "notes": "EHA-ASH TRTH is a nine-month, in-kind training and mentoring program for early-career lab-based translational researchers in classical or malignant hematology. It runs as an 8-day Spring Course in Paris followed by mentoring meetings at the EHA Congress and at ASH. It does not suit the PI: the program accepts only hematology projects and turns away applicants \"working primarily on clinical research projects.\" It also excludes independent PIs and tenure-track faculty with more than a year at that level, and the PI is probably past the 12-year limit since MD graduation. The database should keep it in the fellows view, not the PI's. It fits a heme/onc fellow with a lab-based project in a hematologic malignancy and at least 2 years of postdoctoral research, usually an MD/PhD or a fellow in a research year. The fellow and the mentor must be ASH or EHA members, and the fellow must be able to travel abroad. Trap to avoid: the dates. The 2027 cohort's LOI closed June 18, 2026 and its full application closed September 3, 2026, not the May and August dates claimed earlier. ASH has handed the 2027 LOI process to EHA. Next step for fellows: watch the EHA how-to-apply page for the 2028 timeline, which should open around late March 2027. Do not apply in the same year as ASH CRTI or an ASH research award.",
+    "confidence": "verified",
+    "evidence": "ASH page: \"The 2027 LOI/Application process is managed by EHA this year.\" \"Each year, 24 early-career scientists (12 ASH Members and 12 EHA Members) are selected.\" EHA eligibility page: \"eligible applicants must be a junior faculty or in classical or malignant hematology-related fellowship training\"; \"MD applicants must be within 12 years of graduation at the time of the deadline for full application\"; \"The focus of the TRTH program is on laboratory-based translational research in hematology fields\"; \"Applicants with certain professional credentials will not be considered, such as principal investigators ... tenure-track faculty with more than one year experience at this faculty level\"; \"TRTH is not designed for those with less than 2 years of postdoctoral research experience\"; \"Applicants working primarily on clinical research projects will not be considered.\" EHA how-to-apply page: \"TRTH 2027 timeline Application opens: March 23, 2026 Deadline for LOI submission: June 18, 2026 ... Deadline for Full Application submission: September 3, 2026.\" EHA dates page: \"Spring Course: 12-19 March 2027, Paris\"; \"Up to EUR 1,500 for participants based outside Europe\"; \"You must be in possession of a valid passport and any permits needed to travel abroad.\"",
+    "fit": 12,
+    "audience": [
+     "faculty",
+     "fellow"
+    ],
+    "audience_note": "EHA admits applicants who are \"a junior faculty or in classical or malignant hematology-related fellowship training.\" A heme/onc fellow can apply if they hold an MD within 12 years of graduation, have at least 2 years of postdoctoral research experience, and have a lab-based translational project in hematology or a hematologic malignancy. There is no citizenship rule, but participants must hold a valid passport, arrange their own visas, and travel to Paris, the EHA Congress and ASH, which can be a real hurdle for a fellow on a US visa.",
+    "award_type": "training"
+   }
+  },
+  {
+   "id": "conquer-cancer-annual-meeting-research-award",
+   "decision": "pending",
+   "provides": "funding (travel/merit award) + meeting registration",
+   "provenance": {
+    "lens": "fellow-critic",
+    "found_on": "2026-12-14",
+    "run": "discovery",
+    "finder_summary": "The scope admits internal medicine residents bound for oncology. This is ASCO's resident-level counterpart to the held Merit Award, and it covers oncology research on any tumor type.",
+    "proven": "Formerly the Resident Travel Award. Conquer Cancer's 2025 program book lists AMRA recipients, and eight residents received it in 2022."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": false,
+    "fellow_eligible_plausible": false,
+    "duplicate_of": null,
+    "reason": "Read the live page with headless Chromium (curl returned only a 919-byte shell). All fields come from that page. The only held ASCO record that is similar is conquer-cancer-merit-award, which is a separate mechanism for fellows and early-career abstract presenters, so this is not a duplicate. Next deadline set to the earlier body-text date of 2027-01-11 because the page contradicts itself. Whether a heme/onc fellow could ever qualify was not confirmed, but the stated categories (residency or medical school) exclude them. The 'formerly Resident Travel Award' history was not checked and does not affect the fields."
+   },
+   "record": {
+    "id": "conquer-cancer-annual-meeting-research-award",
+    "sponsor": "Conquer Cancer",
+    "sponsor_full": "Conquer Cancer, the ASCO Foundation / American Society of Clinical Oncology",
+    "program": "Annual Meeting Research Award (AMRA)",
+    "url": "https://www.asco.org/career-development/grants-awards/funding-opportunities/annual-meeting-research-award",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_verified": "2026-12-14",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "foundation",
+    "tier": "early-career",
+    "focus": [
+     "career-development"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": 1500,
+    "award_text": "$1,500 monetary award to support meeting attendance plus complimentary ASCO Annual Meeting registration (Chicago, June 4-8, 2027).",
+    "duration_years": null,
+    "indirects": "None (travel and registration award)",
+    "loi_deadline": null,
+    "full_deadline": "2027-01-11",
+    "next_deadline": "2027-01-11",
+    "deadline_status": "open",
+    "cycle": "annual",
+    "typical_month": "January",
+    "verdict": "ruled-out",
+    "flags": [
+     "trainee-only: faculty may not apply",
+     "residents and medical students only: heme/onc fellows not eligible",
+     "deadline discrepancy: body text Jan 11, 2027 vs Key Dates Jan 12, 2027",
+     "tied to Research Forum abstract submission",
+     "Sunshine Act reportable"
+    ],
+    "track_gate": null,
+    "career_cap": "Medical students and residents only; fellows and faculty not eligible",
+    "limited_submission": false,
+    "eligibility": "Applicants must be enrolled in an ACGME-accredited residency program required for future training in a cancer-related subspecialty (e.g., internal medicine considering medical oncology) or in an MD or DO program at a US medical school. They must be ASCO members (free for residents and students) with a record of good academic standing. Applicants must be US-based and submitting oncology research to the Medical Student & Resident Research Forum; the AMRA application is made as part of that submission. No citizenship or permanent-residency rule is stated.",
+    "notes": "The Annual Meeting Research Award is a Conquer Cancer supplemental merit award for top-ranked presenters at ASCO's Medical Student & Resident Research Forum, paying $1,500 toward attendance plus free Annual Meeting registration. It is restricted to US-based medical students and residents in ACGME residencies leading to a cancer subspecialty, so the PI cannot apply and is ruled out. It is also not a fellows' award: a hematology/oncology fellow already in subspecialty training falls outside the stated categories, and the Conquer Cancer Merit Award is the right mechanism at that stage. The trap is the deadline: the body text says applications close January 11, 2027 at 11:59 PM ET while the Key Dates box says January 12, so plan for January 11. Its value to the PI is as a mentor, steering internal medicine residents bound for oncology who work on the PI's breast cancer real-world data or trial projects to submit to the Research Forum and apply for this award at the same time.",
+    "confidence": "verified",
+    "evidence": "\"Applicants must be U.S.-based medical students or residents who are submitting oncology research to the Research Forum\" (trainee-only audience). \"Be enrolled in an ACGME-accredited residency program required for future training in a cancer related subspecialty (e.g., Internal Medicine considering Medical Oncology...) or enrolled in a DO or MD program at a U.S. medical school\" (stage rule). \"The AMRA includes a $1,500 monetary award to support meeting attendance and complimentary ASCO Annual Meeting registration\" (award). \"Applications are now open through January 11, 2027 at 11:59 PM ET\" vs Key Dates \"Application Open: October 26, 2026 / Application Deadline: January 12, 2027\" (dates). \"Chicago, IL from June 4-8, 2027\" (meeting).",
+    "fit": 8,
+    "audience": [
+     "fellow"
+    ],
+    "audience_note": "The sponsor admits only trainees, namely US-based medical students (MD/DO) and residents in an ACGME-accredited residency leading to a cancer subspecialty (e.g., internal medicine residents considering medical oncology). A fellow already in a hematology/oncology fellowship does not fit the stated categories. No citizenship or permanent-residency rule is stated, only a US-based requirement.",
+    "award_type": "travel"
+   }
+  },
+  {
+   "id": "nci-cancer-prevention-fellowship-program",
+   "decision": "pending",
+   "provides": "funding (stipend) + MPH training",
+   "provenance": {
+    "lens": "fellow-critic",
+    "found_on": "2026-12-14",
+    "run": "discovery",
+    "finder_summary": "A funded postdoctoral year, with an MPH, at NCI for a heme/onc fellow headed toward a career in cancer prevention, screening, or population or early-detection science in any cancer. Breast prevention and risk work is a common track.",
+    "proven": "Established in 1987. The program page refers to its network of program alumni and runs an annual application cycle."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": false,
+    "fellow_eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "I checked the program, eligibility, and guidelines pages, and they confirm the dates, benefits, degree rule, the under-5-year postdoctoral cap, and the citizenship and LMIC rule. The page does not say \"faculty are not eligible.\" I classed the program as trainee-only because it is a full-time postdoctoral fellowship at NCI with an experience cap that a 7+ year faculty member exceeds. The 2026 deadline (Aug 6) has passed, and no 2027 date is posted, so next_deadline is null. The page gives no stipend dollar amount. I could not confirm the claimed \"start of the program in June 2027\" wording in the text I extracted. I also could not confirm whether clinical fellowship years count toward the postdoctoral cap. grants.json holds no CPFP record."
+   },
+   "record": {
+    "id": "nci-cancer-prevention-fellowship-program",
+    "sponsor": "NCI",
+    "sponsor_full": "National Cancer Institute, Division of Cancer Prevention",
+    "program": "NCI Cancer Prevention Fellowship Program (CPFP)",
+    "url": "https://trainatnci.cancer.gov/programs/cpfp",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_verified": "2026-12-14",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "government",
+    "tier": "early-career",
+    "focus": [
+     "career-development",
+     "clinical",
+     "equity"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": null,
+    "award_text": "Up to four years of mentored postdoctoral support at NCI: competitive stipends, relocation expenses, health insurance benefits, and travel allowances, plus a sponsored MPH for domestic fellows without prior public health training. No dollar amount is stated.",
+    "duration_years": 4,
+    "indirects": "Not applicable (intramural NCI fellowship stipend, not a grant to an institution)",
+    "loi_deadline": null,
+    "full_deadline": "2026-08-06",
+    "next_deadline": null,
+    "deadline_status": "closed-projected",
+    "cycle": "annual",
+    "typical_month": "August (application opens in early May, due early August, reference letters due one week later)",
+    "verdict": "ruled-out",
+    "flags": [
+     "trainee-only: postdoctoral fellowship, faculty may not apply",
+     "career-stage cap: <5 years postdoctoral experience",
+     "requires full-time relocation to NCI (Maryland)",
+     "citizenship: US citizen/permanent resident or LMIC citizen only",
+     "2026 cycle closed Aug 6, 2026; next deadline not posted"
+    ],
+    "track_gate": null,
+    "career_cap": "less than 5 years of relevant postdoctoral experience at appointment",
+    "limited_submission": false,
+    "eligibility": "Applicants must hold a PhD, MD, or other doctoral degree in a related discipline, or expect to finish it by the program start. They must have less than 5 years of relevant postdoctoral experience at the time of appointment. They must be US citizens or permanent residents when they apply (an I-551 stamp is acceptable, Employment Authorization documents are not), or citizens of a World Bank low- or lower-middle-income country who show English proficiency and plan a prevention career in their home country. Fellows train full time at NCI in Bethesda, Rockville, or Frederick in cancer prevention, early detection, and population science.",
+    "notes": "The NCI Cancer Prevention Fellowship Program is a cohort-based postdoctoral fellowship at NCI. It gives up to four years of mentored prevention, early-detection, and population-science research, with stipend, benefits, relocation, travel, and an MPH for domestic fellows. It does not fit the PI. The PI is a seventh-year faculty member with clinical duties at BCM, and the program requires full-time postdoctoral training at NCI with less than 5 years of postdoctoral experience. For fellows it is a strong national option for those headed toward prevention, screening, risk, or population science in any cancer, and breast risk work fits well. The main trap is citizenship: only US citizens, permanent residents, or LMIC citizens who commit to return home are eligible, so most fellows on visas cannot apply. A second trap is the experience cap. It is unclear whether clinical fellowship years count as \"relevant postdoctoral experience,\" so a fellow should ask CPFP before applying. The 2026 cycle closed on August 6, 2026. A fellow should watch for the next cycle, which on past timing would open around May 2027, and line up four referees early.",
+    "confidence": "verified",
+    "evidence": "Program page: \"Established in 1987, the NCI Cancer Prevention Fellowship Program (CPFP) supports postdoctoral fellows from diverse fields for up to four years of mentored research and career development, including a Master of Public Health (MPH) degree for those without prior public health training.\" Timeline: \"Application Cycle Opens May 4, 2026 Application Due Date Aug 6, 2026 Reference Letter Due Date Aug 13, 2026.\" Benefits: \"Competitive stipends, relocation expenses, health insurance benefits, and travel allowances.\" Eligibility page: \"Must have less than 5 years of relevant postdoctoral experience at the time of appointment\" and \"Must either be a citizen or permanent resident of the United States at the time you apply ... 'Employment Authorization' documents are not acceptable.; or be a citizen of a World Bank classified low- or lower-middle-income country (LMIC).\" Guidelines: \"complete and submit an application before the deadline, Aug 6, 2026\" and \"4 Letters of Reference.\"",
+    "fit": 20,
+    "audience": [
+     "fellow"
+    ],
+    "audience_note": "CPFP is a full-time postdoctoral fellowship at NCI for doctoral-degree holders with less than 5 years of relevant postdoctoral experience at appointment. A heme/onc fellow, or one finishing fellowship, can apply to start the next cohort. Applicants must be US citizens or permanent residents when they apply (Employment Authorization documents are not accepted), or citizens of a World Bank low- or lower-middle-income country who commit to return home. A fellow on a typical US temporary visa from another country is not eligible.",
+    "award_type": "training"
    }
   }
  ]

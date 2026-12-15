@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-13",
- "count": 385,
+ "generated": "2026-12-15",
+ "count": 390,
  "grants": [
   {
    "id": "aacr-astrazeneca-cda-physician-scientists-baselga",
@@ -127,12 +127,13 @@
    "confidence": "verified",
    "evidence": "Page states 'Application Deadline December 18, 2025 1:00 PM' (application instructions text says 'by 1 p.m. ET on Wednesday, December 17, 2025'), 'Start of Grant Term July 1, 2026', '$50,000 USD', '1 Year'.",
    "fit": 48.5,
-   "program_contact": "AACR, 215-440-9300",
    "audience": [
     "faculty",
     "fellow"
    ],
-   "audience_note": "Explicitly designed to fund a physician-scientist through the fellowship-to-faculty transition."
+   "audience_note": "Explicitly designed to fund a physician-scientist through the fellowship-to-faculty transition.",
+   "award_type": "career",
+   "program_contact": "AACR, 215-440-9300"
   },
   {
    "id": "aacr-hope-scarves-mbc-innovation-discovery",
@@ -441,7 +442,7 @@
    "url": "https://www.abbvie.com/science/clinical-trials/investigator-initiated-studies.html",
    "status": "active",
    "first_seen": "2026-09-03",
-   "last_verified": "2026-12-13",
+   "last_verified": "2026-12-15",
    "retired_on": null,
    "retired_reason": null,
    "category": "trial-funding",
@@ -1019,7 +1020,7 @@
    "url": "https://ir.arvinas.com/",
    "status": "active",
    "first_seen": "2026-09-03",
-   "last_verified": "2026-12-13",
+   "last_verified": "2026-12-15",
    "retired_on": null,
    "retired_reason": null,
    "category": "trial-funding",
@@ -1134,13 +1135,14 @@
    "confidence": "unverified",
    "evidence": "BCM SPORE Programs page: the Career Enhancement Program supports 'promising young investigators at the junior faculty level' in translational breast cancer research and 'typically supports one to two awardees at any one time, who may be either M.D.'s or Ph.D.'…",
    "fit": 54.0,
-   "awards_per_cycle": "One to two awardees at any one time (per the SPORE Programs page; not a per-cycle count)",
-   "program_contact": "Suzanne Fuqua, Ph.D., Director, and C. Kent Osborne, M.D., Co-Director (named on the page; no email addresses are shown there)",
    "audience": [
     "faculty",
     "fellow"
    ],
-   "audience_note": "The Breast SPORE career-enhancement route. It targets junior faculty, so a fellow applies at the transition to a faculty appointment rather than during training - but it is the local career-development award to plan toward."
+   "audience_note": "The Breast SPORE career-enhancement route. It targets junior faculty, so a fellow applies at the transition to a faculty appointment rather than during training - but it is the local career-development award to plan toward.",
+   "award_type": "career",
+   "awards_per_cycle": "One to two awardees at any one time (per the SPORE Programs page; not a per-cycle count)",
+   "program_contact": "Suzanne Fuqua, Ph.D., Director, and C. Kent Osborne, M.D., Co-Director (named on the page; no email addresses are shown there)"
   },
   {
    "id": "bcm-breast-spore-drp",
@@ -1182,12 +1184,13 @@
    "confidence": "unverified",
    "evidence": "BCM SPORE Programs page: the Developmental Research Program aims to 'enable SPORE investigators to rapidly develop new research opportunities which could translate into early benefits for breast cancer patients, and to allow for exploration of new techniques w…",
    "fit": 61.0,
-   "program_contact": "Jeff Rosen, Ph.D., Director, Developmental Research Program (named on the page; no email or phone posted there)",
    "audience": [
     "faculty",
     "fellow"
    ],
-   "audience_note": "The Breast SPORE developmental/pilot route, open to investigators proposing translational breast work. Whether applicants outside the funded SPORE projects may apply is still unconfirmed, so ask the SPORE office first."
+   "audience_note": "The Breast SPORE developmental/pilot route, open to investigators proposing translational breast work. Whether applicants outside the funded SPORE projects may apply is still unconfirmed, so ask the SPORE office first.",
+   "award_type": "research",
+   "program_contact": "Jeff Rosen, Ph.D., Director, Developmental Research Program (named on the page; no email or phone posted there)"
   },
   {
    "id": "bcm-debakey-excellence-research-award",
@@ -1238,7 +1241,7 @@
    "url": "https://www.bcm.edu/academic-centers/dan-l-duncan-comprehensive-cancer-center/membership",
    "status": "active",
    "first_seen": "2026-09-03",
-   "last_verified": "2026-12-07",
+   "last_verified": "2026-12-15",
    "retired_on": null,
    "retired_reason": null,
    "category": "institutional",
@@ -1359,7 +1362,7 @@
    "url": "https://www.aacr.org/grants/breast-cancer-research-foundation-aacr-career-development-awards/",
    "status": "active",
    "first_seen": "2026-09-03",
-   "last_verified": "2026-12-13",
+   "last_verified": "2026-12-15",
    "retired_on": null,
    "retired_reason": null,
    "category": "organization",
@@ -1740,12 +1743,13 @@
    "confidence": "verified",
    "evidence": "BCCR research page: the Sylvia Cappellino faculty grant is 'open to researchers from for-profit or not-for-profit institutions located in New York State'; $50,000 for one year; trainee grant $25,000; 'The Breast Cancer Coalition's Breast Cancer Research Grant …",
    "fit": 51.5,
-   "program_contact": "Silvia Gambacorta-Hoffman, Research Administrator, (585) 473-8177, Silvia@bccr.org",
    "audience": [
     "faculty",
     "fellow"
    ],
-   "audience_note": "Carries a separate trainee grant for pre- and post-doctoral trainees and fellows. Restricted to New York State institutions."
+   "audience_note": "Carries a separate trainee grant for pre- and post-doctoral trainees and fellows. Restricted to New York State institutions.",
+   "award_type": "research",
+   "program_contact": "Silvia Gambacorta-Hoffman, Research Administrator, (585) 473-8177, Silvia@bccr.org"
   },
   {
    "id": "breast-cancer-now-prevention-and-cure",
@@ -2250,13 +2254,14 @@
    "confidence": "verified",
    "evidence": "Page states 'Application Open: July 1, 2026', 'Application Deadline: January 15, 2027', 'Award Term: July 1, 2027 - July 1, 2028'; 'The GO YIA is a one-year grant of $50,000'; 'Non-domestic (non-U.S) Entities (Foreign Institutions) are eligible to apply.'",
    "fit": 76.5,
-   "awards_per_cycle": "Not predetermined by Conquer Cancer",
-   "program_contact": "grants@conquer.org",
    "audience": [
     "faculty",
     "fellow"
    ],
-   "audience_note": "Last year of training through the first two years of a faculty appointment."
+   "audience_note": "Last year of training through the first two years of a faculty appointment.",
+   "award_type": "career",
+   "awards_per_cycle": "Not predetermined by Conquer Cancer",
+   "program_contact": "grants@conquer.org"
   },
   {
    "id": "conquer-cancer-merit-award",
@@ -2298,11 +2303,12 @@
    "confidence": "verified",
    "evidence": "Page shows 'COMING SOON' with no dates; '$1,000 in monetary support'; eligibility 'enrolled in a fellowship/residency/advanced degree training program or in a medical or doctoral degree program'.",
    "fit": 25.0,
-   "awards_per_cycle": "A limited number, based on funding availability",
    "audience": [
     "fellow"
    ],
-   "audience_note": "Faculty are not eligible; trainees only (fellows, residents, students) with an accepted abstract."
+   "audience_note": "Faculty are not eligible; trainees only (fellows, residents, students) with an accepted abstract.",
+   "award_type": "travel",
+   "awards_per_cycle": "A limited number, based on funding availability"
   },
   {
    "id": "conquer-cancer-yia-special-competitions",
@@ -2343,12 +2349,13 @@
    "confidence": "verified",
    "evidence": "Page states 'Application Open: July 1, 2026', 'Application Deadline: March 12, 2027', 'Award Term: July 1, 2027 - July 1, 2028'; lists nine named 2027 competitions with RFPs due January 28, 2027 or March 11, 2027.",
    "fit": 53.5,
-   "program_contact": "grants@conquer.org",
    "audience": [
     "faculty",
     "fellow"
    ],
-   "audience_note": "Same career-stage window as the general YIA."
+   "audience_note": "Same career-stage window as the general YIA.",
+   "award_type": "career",
+   "program_contact": "grants@conquer.org"
   },
   {
    "id": "conquer-cancer-young-investigator-award",
@@ -2389,13 +2396,14 @@
    "confidence": "verified",
    "evidence": "Page states 'Application Open: July 1, 2026', 'Application Deadline: September 11, 2026', 'Award Term: July 1, 2027 - July 1, 2028', grant totals '$50,000'; dedicated 2027 areas include 'Breast cancers'.",
    "fit": 74.5,
-   "awards_per_cycle": "Not predetermined; \"The number of YIA grants in each funding cycle is not predetermined by Conquer Cancer.\"",
-   "program_contact": "grants@conquer.org",
    "audience": [
     "faculty",
     "fellow"
    ],
-   "audience_note": "Last two years of subspecialty training through the first year of a faculty appointment, so a fellow and a brand-new faculty member both qualify."
+   "audience_note": "Last two years of subspecialty training through the first year of a faculty appointment, so a fellow and a brand-new faculty member both qualify.",
+   "award_type": "career",
+   "awards_per_cycle": "Not predetermined; \"The number of YIA grants in each funding cycle is not predetermined by Conquer Cancer.\"",
+   "program_contact": "grants@conquer.org"
   },
   {
    "id": "cprit-cfsa",
@@ -2834,7 +2842,7 @@
    "url": "https://www.cprit.texas.gov/funding-opportunities",
    "status": "active",
    "first_seen": "2026-09-03",
-   "last_verified": "2026-12-13",
+   "last_verified": "2026-12-15",
    "retired_on": null,
    "retired_reason": null,
    "category": "state",
@@ -2877,7 +2885,7 @@
    "url": "https://www.cprit.texas.gov/funding-opportunities",
    "status": "active",
    "first_seen": "2026-09-03",
-   "last_verified": "2026-12-13",
+   "last_verified": "2026-12-15",
    "retired_on": null,
    "retired_reason": null,
    "category": "state",
@@ -2964,7 +2972,7 @@
    "url": "https://www.cprit.texas.gov/funding-opportunities",
    "status": "active",
    "first_seen": "2026-09-03",
-   "last_verified": "2026-12-13",
+   "last_verified": "2026-12-15",
    "retired_on": null,
    "retired_reason": null,
    "category": "state",
@@ -3500,11 +3508,12 @@
    "confidence": "verified",
    "evidence": "Sponsor page: 'Applications are due by 4:00 pm Eastern Time on December 1, 2026'; 'Hold MD or DO degrees (MD/PhDs are explicitly excluded)'; 'no more than three years of postdoctoral research experience.'",
    "fit": 60.599999999999994,
-   "program_contact": "awards@damonrunyon.org (Award Programs)",
    "audience": [
     "fellow"
    ],
-   "audience_note": "Pre-independent only: postdoctoral fellow, clinical fellow or clinical instructor."
+   "audience_note": "Pre-independent only: postdoctoral fellow, clinical fellow or clinical instructor.",
+   "award_type": "career",
+   "program_contact": "awards@damonrunyon.org (Award Programs)"
   },
   {
    "id": "damon-runyon-rachleff-innovation-award",
@@ -3554,7 +3563,7 @@
    "url": "https://cdmrp.health.mil/funding/archive/BCRPArchive.aspx",
    "status": "active",
    "first_seen": "2026-09-03",
-   "last_verified": "2026-12-13",
+   "last_verified": "2026-12-15",
    "retired_on": null,
    "retired_reason": null,
    "category": "government",
@@ -3728,7 +3737,7 @@
    "url": "https://cdmrp.health.mil/funding/archive/BCRPArchive.aspx",
    "status": "active",
    "first_seen": "2026-09-03",
-   "last_verified": "2026-12-13",
+   "last_verified": "2026-12-15",
    "retired_on": null,
    "retired_reason": null,
    "category": "government",
@@ -3813,7 +3822,7 @@
    "url": "https://cdmrp.health.mil/funding/archive/BCRPArchive.aspx",
    "status": "active",
    "first_seen": "2026-09-03",
-   "last_verified": "2026-12-13",
+   "last_verified": "2026-12-15",
    "retired_on": null,
    "retired_reason": null,
    "category": "government",
@@ -3944,7 +3953,7 @@
    "url": "https://cdmrp.health.mil/funding/archive/BCRPArchive.aspx",
    "status": "active",
    "first_seen": "2026-09-03",
-   "last_verified": "2026-12-13",
+   "last_verified": "2026-12-15",
    "retired_on": null,
    "retired_reason": null,
    "category": "government",
@@ -3972,7 +3981,7 @@
    "career_cap": "Associate Professor or above",
    "limited_submission": false,
    "eligibility": "Associate Professor or above. Investigators named as Consortium Director on a pre-application or full application under HT942526BCRPTBCCA are not eligible.",
-   "notes": "GATED: the pre-application deadline was 2026-06-12 and has passed. The 2026-09-30 full application deadline is open only to those who submitted a pre-application. Confirmed on cdmrp.health.mil/funding/bcrp. Plan for the FY27 cycle instead.  //  NOT ELIGIBLE at Assistant Professor rank — recorded so the rank bar is on file and so it can be revisited immediately upon promotion. Small one-year planning grant to assemble a consortium framework and generate preliminary data ahead of a future full Transformative Breast Cancer Consortium Award. FY26 cycle closed 2026-07-08. Requires breast cancer advocate(s) on the team. As of 2026-09-14 the FY26 TBCCDA is archived on Grants.gov (closed 2026-07-08, archived 2026-08-07); the record now sits on the CDMRP BCRP archive page. Grants.gov lists estimated total program funding of $140,000 for this mechanism. The companion full FY26 Transformative Breast Cancer Consortium Award (HT942526BCRPTBCCA, Grants.gov id 362210) is still posted, with closeDate 2026-09-30. For FY26, an investigator may be named Consortium Director on either mechanism but not both. [2026-10-08] Grants.gov shows the FY26 notice as archived. Under the synopsis, an investigator may be Consortium Director on either the TBCCDA or the TBCCA in FY26, but not both. [2026-10-18] Now listed on the sponsor's BCRP archive page, and both deadlines are past. [2026-10-27] Now on the BCRP archive page. The PA says a full Transformative Breast Cancer Consortium Award is anticipated in a future fiscal year; the archive also lists that FY26 TBCCA PDF. Update 2026-10-31: Announcement now sits in the BCRP archive. It states the award is a precursor to a full TBCCA anticipated in a future fiscal year(s). [2026-11-25] The companion FY26 Transformative Breast Cancer Consortium Award (HT942526BCRPTBCCA) is now archived on Grants.gov as well (closed 2026-09-30). [2026-12-04] Correction: the TBCCDA pre-application deadline was 2026-06-24, not 2026-06-12 (the 06-12 date belongs to Breakthrough L3/L4), and the FY26 PA states no Associate Professor rank requirement.",
+   "notes": "GATED: the pre-application deadline was 2026-06-12 and has passed. The 2026-09-30 full application deadline is open only to those who submitted a pre-application. Confirmed on cdmrp.health.mil/funding/bcrp. Plan for the FY27 cycle instead.  //  NOT ELIGIBLE at Assistant Professor rank — recorded so the rank bar is on file and so it can be revisited immediately upon promotion. Small one-year planning grant to assemble a consortium framework and generate preliminary data ahead of a future full Transformative Breast Cancer Consortium Award. FY26 cycle closed 2026-07-08. Requires breast cancer advocate(s) on the team. As of 2026-09-14 the FY26 TBCCDA is archived on Grants.gov (closed 2026-07-08, archived 2026-08-07); the record now sits on the CDMRP BCRP archive page. Grants.gov lists estimated total program funding of $140,000 for this mechanism. The companion full FY26 Transformative Breast Cancer Consortium Award (HT942526BCRPTBCCA, Grants.gov id 362210) is still posted, with closeDate 2026-09-30. For FY26, an investigator may be named Consortium Director on either mechanism but not both. [2026-10-08] Grants.gov shows the FY26 notice as archived. Under the synopsis, an investigator may be Consortium Director on either the TBCCDA or the TBCCA in FY26, but not both. [2026-10-18] Now listed on the sponsor's BCRP archive page, and both deadlines are past. [2026-10-27] Now on the BCRP archive page. The PA says a full Transformative Breast Cancer Consortium Award is anticipated in a future fiscal year; the archive also lists that FY26 TBCCA PDF. Update 2026-10-31: Announcement now sits in the BCRP archive. It states the award is a precursor to a full TBCCA anticipated in a future fiscal year(s). [2026-11-25] The companion FY26 Transformative Breast Cancer Consortium Award (HT942526BCRPTBCCA) is now archived on Grants.gov as well (closed 2026-09-30). [2026-12-04] Correction: the TBCCDA pre-application deadline was 2026-06-24, not 2026-06-12 (the 06-12 date belongs to Breakthrough L3/L4), and the FY26 PA states no Associate Professor rank requirement. [2026-12-15] As of 2026-12-14 the FY26 TBCCDA announcement is still listed only on the BCRP archive page; neither the BCRP program page nor the archive shows an FY27 TBCCDA announcement yet. The existing notes give a pre-application date of 2026-06-12, but the FY26 PDF states June 24, 2026.",
    "confidence": "verified",
    "evidence": "FY26 BCRP Reference Table: Transformative Breast Cancer Consortium Development Award — Eligibility 'Associate Professor or above'; 'Pre-Application (Letter of Intent): June 24, 2026'; 'Application: July 8, 2026'; 'Maximum total costs*: $140,000'.",
    "fit": 0,
@@ -4271,7 +4280,8 @@
     "faculty",
     "fellow"
    ],
-   "audience_note": "ESMO fellowship capped by age (40 or under) rather than by rank."
+   "audience_note": "ESMO fellowship capped by age (40 or under) rather than by rank.",
+   "award_type": "training"
   },
   {
    "id": "esmo-clinical-and-translational-research-unit-visits",
@@ -4317,7 +4327,8 @@
     "faculty",
     "fellow"
    ],
-   "audience_note": "Short educational visits for young oncologists; the visit must be to a European centre."
+   "audience_note": "Short educational visits for young oncologists; the visit must be to a European centre.",
+   "award_type": "travel"
   },
   {
    "id": "esmo-digital-computational-pathology-fellowship",
@@ -4365,7 +4376,8 @@
     "faculty",
     "fellow"
    ],
-   "audience_note": "ESMO fellowship capped by age (40 or under) rather than by rank."
+   "audience_note": "ESMO fellowship capped by age (40 or under) rather than by rank.",
+   "award_type": "training"
   },
   {
    "id": "esmo-jose-baselga-fellowship-clinician-scientists",
@@ -4412,7 +4424,8 @@
     "faculty",
     "fellow"
    ],
-   "audience_note": "ESMO fellowship capped by age (40 or under) rather than by rank, so a fellow qualifies."
+   "audience_note": "ESMO fellowship capped by age (40 or under) rather than by rank, so a fellow qualifies.",
+   "award_type": "training"
   },
   {
    "id": "esmo-leadership-and-career-development-award",
@@ -4968,11 +4981,12 @@
    "confidence": "verified",
    "evidence": "Sponsor eligibility page: 'Step 1 (Letter of Intent): September 24, 2026; Step 2 (Full Application): January 25, 2027'; stipends '$56,000 / $59,000 / $62,000'; 'Maximum 2 years in current sponsor's lab as of September 24, 2026'; postdoctoral appointment requir…",
    "fit": 68.8,
-   "program_contact": "Hope Funds for Cancer Research, 174 Bellevue Avenue, Suite 208, Newport, RI 02840; (401) 847-3286",
    "audience": [
     "fellow"
    ],
-   "audience_note": "Postdoctoral researchers only; the sponsor page states faculty are not eligible."
+   "audience_note": "Postdoctoral researchers only; the sponsor page states faculty are not eligible.",
+   "award_type": "training",
+   "program_contact": "Hope Funds for Cancer Research, 174 Bellevue Avenue, Suite 208, Newport, RI 02840; (401) 847-3286"
   },
   {
    "id": "jktg-foundation-research",
@@ -5058,7 +5072,8 @@
     "faculty",
     "fellow"
    ],
-   "audience_note": "The mentor applies, not the trainee, but the award funds a postdoctoral trainee (four years or less) on a mentor's existing Komen-reviewed project - so this is the route for putting a fellow on funded breast cancer work."
+   "audience_note": "The mentor applies, not the trainee, but the award funds a postdoctoral trainee (four years or less) on a mentor's existing Komen-reviewed project - so this is the route for putting a fellow on funded breast cancer work.",
+   "award_type": "training"
   },
   {
    "id": "komen-career-transition-award",
@@ -5102,11 +5117,12 @@
    "confidence": "projected",
    "evidence": "Komen FY26 CTA LOI Announcement: 'LOI Due: July 24, 2025, by 1 p.m., Eastern Time'; 'Application Due: October 2, 2025, by 1 p.m., Eastern Time'; eligibility: applicants 'may not hold any appointment designated as faculty.'",
    "fit": 65.5,
-   "program_contact": "missiongrantsadmin@komen.org (Komen mission grants administration, listed on the opportunities page)",
    "audience": [
     "fellow"
    ],
-   "audience_note": "Applicants may not hold any appointment designated as faculty; mentored postdoctoral or clinical-fellow rank only."
+   "audience_note": "Applicants may not hold any appointment designated as faculty; mentored postdoctoral or clinical-fellow rank only.",
+   "award_type": "career",
+   "program_contact": "missiongrantsadmin@komen.org (Komen mission grants administration, listed on the opportunities page)"
   },
   {
    "id": "komen-greater-houston-affiliate",
@@ -6578,7 +6594,7 @@
    "url": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-135.html",
    "status": "active",
    "first_seen": "2026-09-03",
-   "last_verified": "2026-10-15",
+   "last_verified": "2026-12-15",
    "retired_on": null,
    "retired_reason": null,
    "category": "government",
@@ -6599,16 +6615,23 @@
    "deadline_status": "open",
    "cycle": "annual",
    "typical_month": "February/June/October",
-   "verdict": "eligible",
-   "flags": [],
+   "verdict": "ruled-out",
+   "flags": [
+    "trainee-only: faculty may not apply"
+   ],
    "track_gate": null,
    "career_cap": "Postdoctoral only; NCI limits to candidates within a defined window of postdoctoral experience",
    "limited_submission": false,
    "eligibility": "Postdoctoral researchers who have NOT yet secured an independent faculty position. NOT applicable to a sitting Assistant Professor.",
-   "notes": "INCLUDED FOR COMPLETENESS ONLY - the PI is already an Assistant Professor and is therefore NOT eligible. Useful to know for recruiting/mentoring postdocs into the PI's lab. NCI-specific dates differ from the NIH parent K99: Oct 14 2026, Feb 17 2027, Jun 15 2027, Oct 14 2027. The older PAR-23-286/287 expire Oct 15 2026; use PAR-25-135/313. The NIH parent K99/R00 (PA-24-193/194) uses standard K dates (Oct 12 2026). Remaining receipt dates after October 14, 2026 are February 17, 2027, June 15, 2027, and October 14, 2027; both PARs expire October 15, 2027. [2026-10-15] The 2026-10-14 receipt date has passed. The remaining due dates under PAR-25-135 and PAR-25-313 are 2027-02-17, 2027-06-15 and 2027-10-14, and both NOFOs expire 2027-10-15.",
+   "notes": "INCLUDED FOR COMPLETENESS ONLY - the PI is already an Assistant Professor and is therefore NOT eligible. Useful to know for recruiting/mentoring postdocs into the PI's lab. NCI-specific dates differ from the NIH parent K99: Oct 14 2026, Feb 17 2027, Jun 15 2027, Oct 14 2027. The older PAR-23-286/287 expire Oct 15 2026; use PAR-25-135/313. The NIH parent K99/R00 (PA-24-193/194) uses standard K dates (Oct 12 2026). Remaining receipt dates after October 14, 2026 are February 17, 2027, June 15, 2027, and October 14, 2027; both PARs expire October 15, 2027. [2026-10-15] The 2026-10-14 receipt date has passed. The remaining due dates under PAR-25-135 and PAR-25-313 are 2027-02-17, 2027-06-15 and 2027-10-14, and both NOFOs expire 2027-10-15. [2026-12-15] PAR-25-135 states the eligibility window outright: no more than 6 years of postdoctoral research experience as of the due date, with a one-year extension for childbirth. It has no citizenship requirement.",
    "confidence": "verified",
    "evidence": "PAR-25-135 Application Due Dates table: \"October 14, 2026 ... February 17, 2027 ... June 15, 2027 ... October 14, 2027\"; \"Expiration Date October 15, 2027\". PAR-25-313 lists the same due dates and expiration.",
    "fit": 74.0,
+   "audience": [
+    "fellow"
+   ],
+   "audience_note": "Trainee-only: the applicant must hold a mentored postdoctoral position with no more than 6 years of postdoctoral research experience at the due date (clinical training without research does not count), and the award lapses if the applicant takes any independent faculty position first. There is no citizenship requirement, so a fellow on a visa may apply.",
+   "award_type": "career",
    "program_contact": "Scientific/Research Contacts (NCI Program Directors, assigned by PI last name): Michael Schmidt, Ph.D. (A-M); Sonia B. Jakowlew, Ph.D. (N-S); Corinne Boulanger-Espeut, Ph.D. (T-Z). Peer review: NCI Referral Officer, 240-276-6390.",
    "awards_per_cycle": "The number of awards is contingent upon NIH appropriations and the submission of a sufficient number of meritorious applications; NCI contributes up to $100,000 per year toward K99-phase salary; total project period may not exceed 5 years."
   },
@@ -7003,7 +7026,7 @@
    "url": "https://grants.nih.gov/grants/guide/pa-files/PA-24-182.html",
    "status": "active",
    "first_seen": "2026-09-03",
-   "last_verified": "2026-12-04",
+   "last_verified": "2026-12-15",
    "retired_on": null,
    "retired_reason": null,
    "category": "government",
@@ -7029,7 +7052,7 @@
    "career_cap": "Mentored award - must not have been PD/PI on an R01-equivalent; intended for investigators not yet independent",
    "limited_submission": false,
    "eligibility": "Clinically trained professional with a health-professional doctoral degree, in a full-time faculty/mentored position, committing >=75% effort (9 person-months) to research. For laboratory/translational research not involving direct patient-oriented research.",
-   "notes": "K-series standard dates: NEW Oct 12 2026, Feb 12 2027, Jun 12 2027; RESUBMISSION Nov 12 2026, Mar 12 2027, Jul 12 2027. NOTE Oct 12 2026 is Columbus Day (federal holiday) - NIH rolls a due date that falls on a weekend or federal holiday to the next business day. so expect Oct 13 2026 in practice; confirm with BCM OSP. For the PI the K23 (patient-oriented) is usually the better fit than K08 unless the aim is bench/ERBB2 amplicon biology. US citizen, non-citizen national, or permanent resident required. NIH-wide policy change effective January 2026: the NIH Unified Funding Strategy replaced institute paylines. NCI's FY2026 policy page states plainly that 'NCI no longer uses paylines to …",
+   "notes": "K-series standard dates: NEW Oct 12 2026, Feb 12 2027, Jun 12 2027; RESUBMISSION Nov 12 2026, Mar 12 2027, Jul 12 2027. NOTE Oct 12 2026 is Columbus Day (federal holiday) - NIH rolls a due date that falls on a weekend or federal holiday to the next business day. so expect Oct 13 2026 in practice; confirm with BCM OSP. For the PI the K23 (patient-oriented) is usually the better fit than K08 unless the aim is bench/ERBB2 amplicon biology. US citizen, non-citizen national, or permanent resident required. NIH-wide policy change effective January 2026: the NIH Unified Funding Strategy replaced institute paylines. NCI's FY2026 policy page states plainly that 'NCI no longer uses paylines to … [2026-12-15] Per NOT-OD-27-008 (2026-11-16), PA-24-182 and PA-24-181 now expire 2027-11-13 instead of 2027-05-08. This adds the 2027-06-12 and 2027-10-12 new-application dates and the 2027-07-12 and 2027-11-12 resubmission dates.",
    "confidence": "verified",
    "evidence": "Due-date table: \"October 12, 2026*\" | \"November 12, 2026*\" ...; \"February 12, 2027*\" | \"March 12, 2027*\". Expiration Date: \"May 08, 2027\".",
    "fit": 67.0
@@ -7042,7 +7065,7 @@
    "url": "https://grants.nih.gov/grants/guide/pa-files/PA-24-185.html",
    "status": "active",
    "first_seen": "2026-09-03",
-   "last_verified": "2026-12-04",
+   "last_verified": "2026-12-15",
    "retired_on": null,
    "retired_reason": null,
    "category": "government",
@@ -7070,7 +7093,7 @@
    "career_cap": "Mentored award - must not have been PD/PI on an R01-equivalent NIH award",
    "limited_submission": false,
    "eligibility": "Clinically trained investigator with a health-professional doctoral degree conducting patient-oriented research (direct interaction with human subjects), >=75% protected effort, with an identified mentor and institutional commitment.",
-   "notes": "BEST-FIT K for this PI if still K-eligible: patient-oriented research explicitly covers IITs, ctDNA/MRD correlative studies, and health-equity/disparities work in MENA/Arab American patients. Use PA-24-184 if the PI will lead an independent clinical trial. Dates: NEW Oct 12 2026, Feb 12 2027, Jun 12 2027; RESUBMISSION Nov 12 2026, Mar 12 2027, Jul 12 2027. Oct 12 2026 is a federal holiday - NIH rolls a due date that falls on a weekend or federal holiday to the next business day. Salary cap and allowable effort vary by IC: check the NCI row of the IC-Specific Information table. NIH-wide policy change effective January 2026: the NIH Unified Funding Strategy replaced institute paylines. NCI's…",
+   "notes": "BEST-FIT K for this PI if still K-eligible: patient-oriented research explicitly covers IITs, ctDNA/MRD correlative studies, and health-equity/disparities work in MENA/Arab American patients. Use PA-24-184 if the PI will lead an independent clinical trial. Dates: NEW Oct 12 2026, Feb 12 2027, Jun 12 2027; RESUBMISSION Nov 12 2026, Mar 12 2027, Jul 12 2027. Oct 12 2026 is a federal holiday - NIH rolls a due date that falls on a weekend or federal holiday to the next business day. Salary cap and allowable effort vary by IC: check the NCI row of the IC-Specific Information table. NIH-wide policy change effective January 2026: the NIH Unified Funding Strategy replaced institute paylines. NCI's… [2026-12-15] Per NOT-OD-27-008 (2026-11-16), PA-24-185 and PA-24-184 now expire 2027-11-13 instead of 2027-05-08. This adds the 2027-06-12 and 2027-10-12 new-application dates and the 2027-07-12 and 2027-11-12 resubmission dates.",
    "confidence": "verified",
    "evidence": "Due date table: 'October 12, 2026 | November 12, 2026 | Not Applicable | March 2027' followed by 'February 12, 2027 | March 12, 2027 | Not Applicable | July 2027'. Expiration Date: 'New Date May 08, 2027 ... per issuance of NOT-OD-24-113'.",
    "fit": 99.0
@@ -7419,7 +7442,7 @@
    "url": "https://www.novartis.com/healthcare-professionals/investigator-initiated-trials-studies-clinical-and-investigator-initiated-research-non-clinical",
    "status": "active",
    "first_seen": "2026-09-03",
-   "last_verified": "2026-12-04",
+   "last_verified": "2026-12-15",
    "retired_on": null,
    "retired_reason": null,
    "category": "trial-funding",
@@ -7493,14 +7516,15 @@
    "confidence": "projected",
    "evidence": "NRG program page: submission deadline 'April 30, 2026' at 5 PM ET with 'Award notification occurs by May 22, 2026'; two-year commitment; applicants submit an application form, a cover letter (maximum 2 pages) describing 'the research proposal/project that they…",
    "fit": 50.0,
-   "awards_per_cycle": "One fellow per NRG disease site / research area; 14 sites listed, Breast Cancer among them",
-   "program_contact": "info@nrgoncology.org (general NRG Oncology address in the page footer; no individual program administrator is named)",
-   "recent_awardee_note": "The page lists 22 fellows from the 2023 and 2024 cohorts by name and credential but publishes no project titles or topics, so no ER+/HER2+ or computational match can be identified from the sponsor's own text.",
    "audience": [
     "faculty",
     "fellow"
    ],
-   "audience_note": "A mentored programme for early-career and new investigators; NRG does not define the stage by years, so a fellow should confirm eligibility with the committee."
+   "audience_note": "A mentored programme for early-career and new investigators; NRG does not define the stage by years, so a fellow should confirm eligibility with the committee.",
+   "award_type": "training",
+   "awards_per_cycle": "One fellow per NRG disease site / research area; 14 sites listed, Breast Cancer among them",
+   "program_contact": "info@nrgoncology.org (general NRG Oncology address in the page footer; no individual program administrator is named)",
+   "recent_awardee_note": "The page lists 22 fellows from the 2023 and 2024 cohorts by name and credential but publishes no project titles or topics, so no ER+/HER2+ or computational match can be identified from the sponsor's own text."
   },
   {
    "id": "nrg-oncology-concept-submission",
@@ -7843,7 +7867,7 @@
    "url": "https://www.pcori.org/funding-opportunities/announcement/improving-methods-conducting-patient-centered-comparative-clinical-effectiveness-research-pcori-funding-announcement-cycle-3-2026",
    "status": "active",
    "first_seen": "2026-09-03",
-   "last_verified": "2026-12-13",
+   "last_verified": "2026-12-15",
    "retired_on": null,
    "retired_reason": null,
    "category": "government",
@@ -7885,7 +7909,7 @@
    "url": "https://www.pcori.org/funding-opportunities/announcement/improving-methods-conducting-patient-centered-comparative-clinical-effectiveness-research-pcori-funding-announcement-cycle-1-2027",
    "status": "active",
    "first_seen": "2026-12-13",
-   "last_verified": "2026-12-13",
+   "last_verified": "2026-12-15",
    "retired_on": null,
    "retired_reason": null,
    "category": "government",
@@ -8170,12 +8194,13 @@
    "confidence": "verified",
    "evidence": "2027 Prevent Cancer Foundation research grant guidelines PDF: 'Grants will be awarded for two years at $50,000 per year, for a total of $100,000'; sole deadline 'May 20, 2026 (Electronic Applications due by 5:00 p.m. ET)'; projects must focus on cancers 'lacki…",
    "fit": 33.0,
-   "program_contact": "General foundation contact only: pcf@preventcancer.org, (703) 836-4412",
    "audience": [
     "faculty",
     "fellow"
    ],
-   "audience_note": "Two tracks: the research grants have no stage restriction and the fellowship track is restricted to postdoctoral-level applicants."
+   "audience_note": "Two tracks: the research grants have no stage restriction and the fellowship track is restricted to postdoctoral-level applicants.",
+   "award_type": "research",
+   "program_contact": "General foundation contact only: pcf@preventcancer.org, (703) 836-4412"
   },
   {
    "id": "puma-biotechnology-ist",
@@ -8505,12 +8530,13 @@
    "confidence": "projected",
    "evidence": "SITC fellowships page: 'SITC Cancer Immunotherapy Fellowship - Award Amount: $100,000; Duration: One year (September 1, 2026 - August 31, 2027); Letter of Intent due April 15, 2026'; 'available to SITC members in good standing or those who have applied for mem…",
    "fit": 26.0,
-   "awards_per_cycle": "One SITC Cancer Immunotherapy Fellowship listed among 2026 recipients",
    "audience": [
     "faculty",
     "fellow"
    ],
-   "audience_note": "A fellowship for developing immunotherapy investigators; SITC publishes the career-stage criteria only in the award-overview PDF, so confirm before applying."
+   "audience_note": "A fellowship for developing immunotherapy investigators; SITC publishes the career-stage criteria only in the award-overview PDF, so confirm before applying.",
+   "award_type": "training",
+   "awards_per_cycle": "One SITC Cancer Immunotherapy Fellowship listed among 2026 recipients"
   },
   {
    "id": "sitc-merck-cancer-immunotherapy-clinical-fellowship",
@@ -8551,12 +8577,13 @@
    "confidence": "projected",
    "evidence": "SITC fellowships page: 'SITC-Merck Cancer Immunotherapy Clinical Fellowship - Award Amount: $50,000; Duration: One year (September 1, 2026 - August 31, 2027); Letter of Intent due April 15, 2026'.",
    "fit": 32.5,
-   "awards_per_cycle": "One SITC-Merck Clinical Fellowship listed among 2026 recipients",
    "audience": [
     "faculty",
     "fellow"
    ],
-   "audience_note": "The 'clinical fellowship' framing suggests a clinical trainee, but SITC publishes the stage criteria only in the award-overview PDF."
+   "audience_note": "The 'clinical fellowship' framing suggests a clinical trainee, but SITC publishes the stage criteria only in the award-overview PDF.",
+   "award_type": "training",
+   "awards_per_cycle": "One SITC-Merck Clinical Fellowship listed among 2026 recipients"
   },
   {
    "id": "sitc-rosenberg-scholars-award",
@@ -8606,7 +8633,7 @@
    "url": "https://standuptocancer.org/science/grant-opportunities/",
    "status": "active",
    "first_seen": "2026-09-03",
-   "last_verified": "2026-12-13",
+   "last_verified": "2026-12-15",
    "retired_on": null,
    "retired_reason": null,
    "category": "trial-funding",
@@ -8648,7 +8675,7 @@
    "url": "https://standuptocancer.org/what-we-do/scientific-initiatives/",
    "status": "active",
    "first_seen": "2026-09-03",
-   "last_verified": "2026-12-13",
+   "last_verified": "2026-12-15",
    "retired_on": null,
    "retired_reason": null,
    "category": "trial-funding",
@@ -8856,13 +8883,14 @@
    "confidence": "verified",
    "evidence": "TBBCF research page (prior cycle): application deadline 'November 21st, 2025' with awards announced 'on or around the first week of February 2026'; '$125,000 distributed over a 2-year period in $25,000 increments'; 'all funds are strictly used for direct suppo…",
    "fit": 65.2,
-   "awards_per_cycle": "No minimum set; board funds as many meritorious fellowships as finances allow. 6 fellows listed for 2026 and 4 for 2025.",
-   "program_contact": "Dr. Nicholas A. Saccomano, Ph.D., Scientific Advisory Board, TBBCF (contact form at tbbcf.org/contact)",
    "audience": [
     "faculty",
     "fellow"
    ],
-   "audience_note": "A research fellowship grant for 'earlier stages of career', which the sponsor does not define numerically."
+   "audience_note": "A research fellowship grant for 'earlier stages of career', which the sponsor does not define numerically.",
+   "award_type": "training",
+   "awards_per_cycle": "No minimum set; board funds as many meritorious fellowships as finances allow. 6 fellows listed for 2026 and 4 for 2025.",
+   "program_contact": "Dr. Nicholas A. Saccomano, Ph.D., Scientific Advisory Board, TBBCF (contact form at tbbcf.org/contact)"
   },
   {
    "id": "the-pink-agenda",
@@ -9751,13 +9779,14 @@
    "confidence": "verified",
    "evidence": "\"Deadlines for submitting proposals are January 7, March 9, May 7, August 7, November 9, 2026.\" (establishes the 2026 cycle and the Nov 9 next deadline). \"Grants up to $50,000 are available for a one-year period. Smaller grant requests are encouraged to allow multiple grant awards.\" (award size and duration). \"Members of the BSLMC professional hospital staff or associated investigators are encouraged to submit proposals for research studies. Health care professionals from other institutions with collaborative research projects involving St. Luke's staff members are encouraged to submit applications.\" (eligibility). \"Before the MacDonald Fund will consider a proposal for financial support, an investigator must obtain approval for the research protocol by a St. Luke's-accepted IRB (BRANY, Baylor, UT, and CHI).\" (IRB-first requirement). \"Projects that have clinical application that have the potential to improve the quality of patient care or safety of hospitalized patients at BSLMC are given highest priority.\" (review priority). Salaries/fringe max $10,000; equipment under $5,000; travel, publications and indirect costs \"will not be approved\" (budget limits). \"Under special situations the MacDonald Fund Committee will approve support for a one-year research fellowship\" at \"$50,000 per year for one year\" (fellowship track).",
    "fit": 80,
-   "program_contact": "Applications submitted to Herbert L. DuPont, M.D., 6501 Fannin St., Suite NA300 (NA332A), Houston, TX 77030, and the BSLMC Office of Research, 3rd floor Neurosensory Building",
-   "awards_per_cycle": "No number posted; the page says \"Smaller grant requests are encouraged to allow multiple grant awards\" and the committee meets 5 times per year.",
    "audience": [
     "faculty",
     "fellow"
    ],
-   "audience_note": "The MacDonald fund runs Fellowship Awards alongside its research grants, for BSLMC professional staff and associated investigators."
+   "audience_note": "The MacDonald fund runs Fellowship Awards alongside its research grants, for BSLMC professional staff and associated investigators.",
+   "award_type": "research",
+   "program_contact": "Applications submitted to Herbert L. DuPont, M.D., 6501 Fannin St., Suite NA300 (NA332A), Houston, TX 77030, and the BSLMC Office of Research, 3rd floor Neurosensory Building",
+   "awards_per_cycle": "No number posted; the page says \"Smaller grant requests are encouraged to allow multiple grant awards\" and the committee meets 5 times per year."
   },
   {
    "id": "bcm-cibr-seed-grant",
@@ -10593,7 +10622,7 @@
    "url": "https://grants.nih.gov/grants/guide/notice-files/NOT-OD-26-081.html",
    "status": "active",
    "first_seen": "2026-09-14",
-   "last_verified": "2026-12-13",
+   "last_verified": "2026-12-15",
    "retired_on": null,
    "retired_reason": null,
    "category": "government",
@@ -10628,10 +10657,16 @@
    "career_cap": null,
    "limited_submission": false,
    "eligibility": "Applicants must hold an MD, PhD, DO, PharmD or equivalent doctoral degree, be US citizens, nationals or permanent residents, and be employed by a domestic nonprofit or government entity. New applicants must have total qualifying educational debt equal to or exceeding 20 percent of institutional annual base salary at award (waived for renewals) and must commit to an average of at least 20 hours per week of qualified clinical research during each quarterly service period; NIH research funding is not required. Qualified research is patient-oriented research with human subjects, epidemiologic, behavioral, outcomes or health-services research, which covers EHR, ctDNA/MRD and registry work. Ineligible are those with a federal judgment lien, an unresolved health-professional service obligation, federal employment over 20 hours per week, any research support or salary from a for-profit organization, or current IRTA/CRTA awards; only one LRP application per fiscal year is allowed.",
-   "notes": "The NIH Extramural Loan Repayment Program for Clinical Researchers (LRP-CR, L30) repays up to $50,000 per year of qualified educational debt for doctoral-level investigators who commit to at least 20 hours per week of clinical research at a domestic nonprofit or government employer. The FY2027 notice NOT-OD-26-081 (released July 13, 2026) confirms the cycle opened September 1, 2026 and closes November 19, 2026 at 11:59 p.m. EST, with awards starting between July 1 and September 30, 2027. It matters to the PI because there is no career-stage cap, NIH funding is not a prerequisite, and EHR, ctDNA/MRD and registry work fits squarely within NIH's definition of clinical research; it is disease-agnostic, so breast or ER+/HER2+ relevance carries no weight in review. The award is personal debt relief rather than research money, so it should be treated as a salary-support complement, not a project grant. The trap is the two hard gates: the PI must still carry educational debt of at least 20 percent of base salary at the time of award, and must be able to document, quarterly, a 50 percent research effort while holding clinical duties; a clinician with less than 50 percent protected research time cannot certify this. A further trap is the exclusion of anyone receiving research support or salary from a for-profit organization, which the PI should reconcile against industry consulting and industry-sponsored trial arrangements. Next step: confirm remaining debt balance and base salary, confirm protected research time is at least 50 percent, then register in the LRP portal, line up the mentor or institutional contact and the BCM business official certification, and submit before November 19, 2026. [2026-10-18] NIH intends to commit about $50 million a year to LRP-CR awards. Peer review is February to April, and awards are anticipated June to August. [Refresh 2026-10-24] The notice states approximately $50 million is committed annually to LRP-CR. Peer review runs February to April, and awards are made June to August. [2026-10-27] Peer review February-April; anticipated award period June-August; change-of-institution and post-submission materials due by January 31. Update 2026-10-31: Notice released 2026-07-13, replaces NOT-OD-25-091; peer review February-April, anticipated awards June-August; NIH intends about $50M annually for LRP-CR. [2026-11-13] NIH's Extramural LRP page (updated October 7, 2026) lists three subcategories only (L30 Clinical, L40 Pediatric, L70 FOCUS); a separate Health Disparities (L60) subcategory is no longer offered. The page also treats being named PI or co-PI on an industry-supported clinical trial as disqualifying; check this before applying. [2026-11-25] The FY2027 receipt window closed November 19, 2026 with no extension posted on the notice or the LRP landing page; no FY2028 dates are published yet, and the prior pattern is a September 1 opening with a mid-November deadline. [2026-11-25] The Extramural LRP page lists three FY2027 subcategories (L30, L40, L70) and no Health Disparities subcategory. Its ineligibility list names anyone receiving research funding or salary from a for-profit organization, \"including an individual identified as a Principal Investigator (PI) or co-PI in an industry/pharma-supported Clinical Trial\", which bears directly on industry-supported investigator-initiated trials. [2026-12-04] The NIH Extramural Nexus (2026-07-30) confirms the consolidation: L32 applicants apply under L30, and the former Health Disparities (L60) pathway is folded into L30, L40 or L70. [2026-12-07] NOT-OD-26-081 now shows as expired because its 2026-11-19 window has closed. NIH states it intends to commit about $50 million each year to LRP-CR awards, and the FY2028 cycle should open around September 1, 2027, under a new notice. [2026-12-07] NIH Extramural Nexus (2026-07-30): the LRP was cut from six subcategories to three (L30, L40, L70 FOCUS); the Health Disparities L60 no longer exists and its applicants are routed to L30, L40 or L70.",
+   "notes": "The NIH Extramural Loan Repayment Program for Clinical Researchers (LRP-CR, L30) repays up to $50,000 per year of qualified educational debt for doctoral-level investigators who commit to at least 20 hours per week of clinical research at a domestic nonprofit or government employer. The FY2027 notice NOT-OD-26-081 (released July 13, 2026) confirms the cycle opened September 1, 2026 and closes November 19, 2026 at 11:59 p.m. EST, with awards starting between July 1 and September 30, 2027. It matters to the PI because there is no career-stage cap, NIH funding is not a prerequisite, and EHR, ctDNA/MRD and registry work fits squarely within NIH's definition of clinical research; it is disease-agnostic, so breast or ER+/HER2+ relevance carries no weight in review. The award is personal debt relief rather than research money, so it should be treated as a salary-support complement, not a project grant. The trap is the two hard gates: the PI must still carry educational debt of at least 20 percent of base salary at the time of award, and must be able to document, quarterly, a 50 percent research effort while holding clinical duties; a clinician with less than 50 percent protected research time cannot certify this. A further trap is the exclusion of anyone receiving research support or salary from a for-profit organization, which the PI should reconcile against industry consulting and industry-sponsored trial arrangements. Next step: confirm remaining debt balance and base salary, confirm protected research time is at least 50 percent, then register in the LRP portal, line up the mentor or institutional contact and the BCM business official certification, and submit before November 19, 2026. [2026-10-18] NIH intends to commit about $50 million a year to LRP-CR awards. Peer review is February to April, and awards are anticipated June to August. [Refresh 2026-10-24] The notice states approximately $50 million is committed annually to LRP-CR. Peer review runs February to April, and awards are made June to August. [2026-10-27] Peer review February-April; anticipated award period June-August; change-of-institution and post-submission materials due by January 31. Update 2026-10-31: Notice released 2026-07-13, replaces NOT-OD-25-091; peer review February-April, anticipated awards June-August; NIH intends about $50M annually for LRP-CR. [2026-11-13] NIH's Extramural LRP page (updated October 7, 2026) lists three subcategories only (L30 Clinical, L40 Pediatric, L70 FOCUS); a separate Health Disparities (L60) subcategory is no longer offered. The page also treats being named PI or co-PI on an industry-supported clinical trial as disqualifying; check this before applying. [2026-11-25] The FY2027 receipt window closed November 19, 2026 with no extension posted on the notice or the LRP landing page; no FY2028 dates are published yet, and the prior pattern is a September 1 opening with a mid-November deadline. [2026-11-25] The Extramural LRP page lists three FY2027 subcategories (L30, L40, L70) and no Health Disparities subcategory. Its ineligibility list names anyone receiving research funding or salary from a for-profit organization, \"including an individual identified as a Principal Investigator (PI) or co-PI in an industry/pharma-supported Clinical Trial\", which bears directly on industry-supported investigator-initiated trials. [2026-12-04] The NIH Extramural Nexus (2026-07-30) confirms the consolidation: L32 applicants apply under L30, and the former Health Disparities (L60) pathway is folded into L30, L40 or L70. [2026-12-07] NOT-OD-26-081 now shows as expired because its 2026-11-19 window has closed. NIH states it intends to commit about $50 million each year to LRP-CR awards, and the FY2028 cycle should open around September 1, 2027, under a new notice. [2026-12-07] NIH Extramural Nexus (2026-07-30): the LRP was cut from six subcategories to three (L30, L40, L70 FOCUS); the Health Disparities L60 no longer exists and its applicants are routed to L30, L40 or L70. [2026-12-15] NIH consolidated the extramural LRP to three subcategories for FY2027: Health Disparities Research (L60) and Clinical Researchers from Disadvantaged Backgrounds (L32) applicants now apply under L30, L40 or L70, with benefits unchanged (NIH Extramural Nexus, July 2026).",
    "confidence": "verified",
    "evidence": "NOT-OD-26-081 (release date \"July 13, 2026\"): application period \"September 1 through November 19, 11:59 p.m. EST\" establishes the open window and deadline; \"$50,000 annually\" and \"at least two years\" for new awards, \"LRP renewal awards are available for one- or two-year periods\" establish award size and duration; \"total qualifying educational debt equal to or in excess of 20 percent of their institutional annual base salary\" and \"This criterion is not applicable to applicants for a renewal award\" establish the debt gate; \"awardees must engage in qualified research for an average of at least 20 hours per week during each quarterly service period\" establishes the effort gate; \"Research funding from NIH is not required to participate in the Extramural LRP\" establishes no funding prerequisite; ineligibility includes \"Individuals who receive any research funding support or salary from a for-profit institution or organization\" and \"No individual may submit more than one LRP application to the NIH in any fiscal year\"; award start \"no earlier than July 1 and no later than September 30 annually\". NIH LRP landing page (grants.nih.gov/funding/funding-categories/lrp): applications open September 1, 2026, \"due\" \"November 19, 2026,\" awards beginning July 1, 2027.",
    "fit": 58,
+   "audience": [
+    "faculty",
+    "fellow"
+   ],
+   "audience_note": "The LRP has no career-stage rule: a fellow with qualifying debt who spends 20+ hours a week on clinical research may apply, and F32 and T32 trainees are named as eligible. Applicants must be US citizens, nationals or permanent residents, so a fellow on a visa cannot apply.",
+   "award_type": "career",
    "awards_per_cycle": "\"NIH intends to commit approximately $50 million annually to fund LRP-CR awards\" (count of awards not stated)",
    "program_contact": "NIH Division of Loan Repayment (LRP website and LRP help email, address obfuscated on the page); IC LRP scientific liaisons"
   },
@@ -11043,7 +11078,7 @@
    "url": "https://researchscholars.gilead.com/solid_tumors_us/program-specifics/overview",
    "status": "active",
    "first_seen": "2026-09-14",
-   "last_verified": "2026-11-25",
+   "last_verified": "2026-12-15",
    "retired_on": null,
    "retired_reason": null,
    "category": "organization",
@@ -11248,7 +11283,7 @@
    "url": "https://www.bcm.edu/academic-centers/dan-l-duncan-comprehensive-cancer-center/new-funding-opportunities",
    "status": "active",
    "first_seen": "2026-09-17",
-   "last_verified": "2026-12-13",
+   "last_verified": "2026-12-15",
    "retired_on": null,
    "retired_reason": null,
    "category": "foundation",
@@ -11621,13 +11656,14 @@
    "confidence": "projected",
    "evidence": "Program page (read 2026-09-14): \"The Young Investigator Symposium is a professional mentoring event that takes place annually at the Fall Group Meeting of the ECOG-ACRIN Cancer Research Group.\" (establishes annual cycle, mentorship not funding). Eligibility: \"Currently in post-graduate training, or has completed post-graduate training within the last 10 years\" and \"at, or working under a mentor at, an institution that is a member of any research group addressing cancer in adults in the National Cancer Institute's National Clinical Trials Network\" (establishes the 10-year cap and NCTN-any-group institutional test). Deadline: \"Thursday, September 17, 2026, at 11:59 PM (Eastern Time)\" (establishes the open 2026 deadline). Support: \"ECOG-ACRIN covers travel and lodging costs associated with meeting attendance.\" and \"Two presenters receive awards of distinction annually.\" (establishes no research funding). Abstract: \"The abstract section must not exceed 2800 characters (approximately 400 words), including spaces\"; \"research that is not entirely duplicative of work already published in the medical literature or presented at a major scientific meeting\"; \"Attach the completed form to an email... Address the email to the Mentoring Program Administrator\" (establishes submission method and novelty requirement). Re-opened 2026-09-17: page still states \"Thursday, September 17, 2026, at 11:59 PM (Eastern Time)\" as the application deadline.",
    "fit": 39,
-   "awards_per_cycle": "Up to 8 presenters selected annually; 2 receive awards of distinction. Travel and lodging covered; no research funding.",
-   "program_contact": "Deborah Deal, Mentoring Program Administrator, ECOG-ACRIN, 215.789.3609",
    "audience": [
     "faculty",
     "fellow"
    ],
-   "audience_note": "Open to applicants currently in post-graduate training, as well as those within ten years of completing it."
+   "audience_note": "Open to applicants currently in post-graduate training, as well as those within ten years of completing it.",
+   "award_type": "training",
+   "awards_per_cycle": "Up to 8 presenters selected annually; 2 receive awards of distinction. Travel and lodging covered; no research funding.",
+   "program_contact": "Deborah Deal, Mentoring Program Administrator, ECOG-ACRIN, 215.789.3609"
   },
   {
    "id": "nih-lrp-focus-l70-fy2027",
@@ -12464,7 +12500,7 @@
    "url": "https://biopharma.natera.com/",
    "status": "active",
    "first_seen": "2026-09-21",
-   "last_verified": "2026-12-10",
+   "last_verified": "2026-12-15",
    "retired_on": null,
    "retired_reason": null,
    "category": "trial-funding",
@@ -12499,7 +12535,7 @@
    "career_cap": null,
    "limited_submission": false,
    "eligibility": "No eligibility criteria are posted. The intake is a web contact form whose role menu includes 'Academic Researcher' and 'Physician' alongside pharma and health-system roles, so a BCM assistant professor with clinical duties can submit an inquiry. There is no degree, rank, career-stage, track or clinical-duty gate because there is no formal program; the investigator's institution would sponsor any resulting IIT and contract with Natera. Nothing on the page restricts geography or disease site.",
-   "notes": "Natera's biopharma site is the only public entry point for Signatera research collaborations; it describes a partnership model built on real-world MRD data linked to clinical information and on trial design and patient identification, with intake by a 'Partner With Us' contact form. It is not a grant: no award amount, funding commitment, eligibility rule, review process or deadline is published anywhere on natera.com, and the sponsored-trials page lists only Natera's own BESPOKE, SCORE and SIGNAL studies with no breast cancer study. It matters to the PI because a tumor-informed MRD assay is the natural selection or endpoint tool for a ctDNA-guided ER+/HER2+ or endocrine-resistance IIT, and academic breast groups have secured Signatera support this way before. The trap is treating this as a funding source: the realistic offer is in-kind testing, and the PI would still need a separate mechanism (foundation, CPRIT, pharma drug supply) to pay for the trial itself, plus BCM industry-contract review that can take months. Next step is to draft a one-page concept (population, ctDNA-based eligibility or endpoint, sample count and timepoints) and submit it through the form under 'Academic Researcher', or better, route it through an existing BCM or Smith Breast Center contact at Natera medical affairs. Pair the ask with a concrete funding application so the collaboration letter can be cited as in-kind support. [2026-12-10] As of 2026-12-10, biopharma.natera.com redirects (302) to https://www.natera.com/biopharma/oncology/, and the 'Partner With Us' intake with the 'Academic Researcher' role is still there.",
+   "notes": "Natera's biopharma site is the only public entry point for Signatera research collaborations; it describes a partnership model built on real-world MRD data linked to clinical information and on trial design and patient identification, with intake by a 'Partner With Us' contact form. It is not a grant: no award amount, funding commitment, eligibility rule, review process or deadline is published anywhere on natera.com, and the sponsored-trials page lists only Natera's own BESPOKE, SCORE and SIGNAL studies with no breast cancer study. It matters to the PI because a tumor-informed MRD assay is the natural selection or endpoint tool for a ctDNA-guided ER+/HER2+ or endocrine-resistance IIT, and academic breast groups have secured Signatera support this way before. The trap is treating this as a funding source: the realistic offer is in-kind testing, and the PI would still need a separate mechanism (foundation, CPRIT, pharma drug supply) to pay for the trial itself, plus BCM industry-contract review that can take months. Next step is to draft a one-page concept (population, ctDNA-based eligibility or endpoint, sample count and timepoints) and submit it through the form under 'Academic Researcher', or better, route it through an existing BCM or Smith Breast Center contact at Natera medical affairs. Pair the ask with a concrete funding application so the collaboration letter can be cited as in-kind support. [2026-12-10] As of 2026-12-10, biopharma.natera.com redirects (302) to https://www.natera.com/biopharma/oncology/, and the 'Partner With Us' intake with the 'Academic Researcher' role is still there. [2026-12-14] Natera's biopharma page now names the ER+ MRD-guided trials (DARE, LEADER, SIGNAL-ER 101) and the Phase III AFT-NAVIGATE launch, which shows the sponsor collaborates on ER+ breast ctDNA-guided studies. It is still a contact-form intake with no posted funding. [2026-12-15] Natera's health-systems page (natera.com/providers/health-systems) lists institutional partnership routes: outcomes and real-world evidence research, biobank analysis, a Data Commons research enablement offering, and investigator-sponsored trial support. No amounts or cycles are posted.",
    "confidence": "verified",
    "evidence": "biopharma.natera.com (fetched 2026-09-17): the page presents two partnership pillars, \"Real World Molecular Intelligence & AI\" and \"Trial Design & Patient Identification\", and a \"Partner With Us\" form collecting name, email, phone, zip, country, role (options include \"Academic Researcher\", \"Physician\") and \"how Natera can assist\"; the form notice reads \"Natera would like to send you information about our products and services.\" The page does not state any funding program, eligibility criteria, deadline or program name. natera.com/info/onctrials/ lists BESPOKE Pan Cancer, SCORE and SIGNAL and a form for \"Participation in a Natera sponsored clinical trial\" and \"Real world evidence generation\"; it states \"Together we can generate real-world clinical evidence that matters\" and has no breast-specific or IIT program language. The Signatera product page links \"Biopharma Partnerships\" to biopharma.natera.com, confirming it is the designated collaboration entry point.",
    "fit": 68
@@ -12552,13 +12588,14 @@
    "confidence": "projected",
    "evidence": "Program page: \"The SWOG Leadership and Project Development Course gives investigators the opportunity to work one-on-one with SWOG's most experienced leaders to develop a rigorous, relevant, and feasible SWOG trial concept.\" (establishes purpose). \"Participants are expected to have previous experience within SWOG or make a future commitment to do so.\" and applicant type \"Early Career Investigators, Physicians, Scientists & Biostatisticians\" (eligibility). \"All costs for the workshop including travel, meals, lodging, materials, and the workshop itself will be free of charge\" and \"intensive mentorship and an online course and culminates in a three-day workshop\" (what is provided). \"4 to 6 investigators are selected each year.\" (selectivity). \"Applications for this program are coming soon.\" with deadline \"June 1\" and opens \"January 1\"; \"2026 course dates: September 16-18\" (cycle and status). \"In the past, these attendees have taken on leadership roles and have gone on to launch dozens of SWOG trials.\" (track record). Programs archive listing: \"Leadership and Project Development Course - Type: Career Development / Mentorship / Travel Support - Applicant Type: Early Career Investigators, Physicians, Scientists & Biostatisticians - Deadline: June 1 - Award: Travel funding and mentorship - Status: Coming Soon\" (corroborates annual cycle and current closed status).",
    "fit": 58,
-   "awards_per_cycle": "4 to 6 investigators selected each year",
-   "program_contact": "The Hope Foundation, Ann Arbor, MI, (734) 492-0277",
    "audience": [
     "faculty",
     "fellow"
    ],
-   "audience_note": "Early-career investigators, physicians, scientists and biostatisticians; the page does not define the stage by years or rank, so a fellow should confirm with the Hope Foundation before applying."
+   "audience_note": "Early-career investigators, physicians, scientists and biostatisticians; the page does not define the stage by years or rank, so a fellow should confirm with the Hope Foundation before applying.",
+   "award_type": "training",
+   "awards_per_cycle": "4 to 6 investigators selected each year",
+   "program_contact": "The Hope Foundation, Ann Arbor, MI, (734) 492-0277"
   },
   {
    "id": "hope-foundation-next-generation-fund",
@@ -13380,7 +13417,7 @@
   {
    "status": "active",
    "first_seen": "2026-10-04",
-   "last_verified": "2026-12-13",
+   "last_verified": "2026-12-15",
    "retired_on": null,
    "retired_reason": null,
    "category": "trial-funding",
@@ -13470,7 +13507,7 @@
   {
    "status": "active",
    "first_seen": "2026-10-04",
-   "last_verified": "2026-12-13",
+   "last_verified": "2026-12-15",
    "retired_on": null,
    "retired_reason": null,
    "category": "trial-funding",
@@ -13506,8 +13543,8 @@
     "zanidatamab investigator studies route through the Jazz record"
    ],
    "eligibility": "Not published. Zymeworks publishes no investigator-sponsored research page, criteria or submission process.",
-   "notes": "NO PUBLIC INVESTIGATOR-SPONSORED RESEARCH PROGRAMME COULD BE FOUND on zymeworks.com on 2026-10-04; the site offers only a partnerships page, a general contact page and an expanded-access policy. Zymeworks discovered zanidatamab, the HER2 bispecific, but development and commercial rights in the US and most markets are held by Jazz Pharmaceuticals, so an investigator-initiated zanidatamab breast study should go through the held jazz-investigator-sponsored-trials record rather than to Zymeworks. Recorded as unverified so the coverage question is not researched from scratch again. [2026-12-07] As of 2026-12-07 the Zymeworks partnering page still names no ISR/IIT program or deadlines. It lists Ziihera (zanidatamab-hrii) as marketed through commercial partners, and its only contact is bd@zymeworks.com for business development, so ISR requests for zanidatamab likely go to the commercial licensee. This last point is an inference the page does not state.",
-   "confidence": "unverified",
+   "notes": "NO PUBLIC INVESTIGATOR-SPONSORED RESEARCH PROGRAMME COULD BE FOUND on zymeworks.com on 2026-10-04; the site offers only a partnerships page, a general contact page and an expanded-access policy. Zymeworks discovered zanidatamab, the HER2 bispecific, but development and commercial rights in the US and most markets are held by Jazz Pharmaceuticals, so an investigator-initiated zanidatamab breast study should go through the held jazz-investigator-sponsored-trials record rather than to Zymeworks. Recorded as unverified so the coverage question is not researched from scratch again. [2026-12-07] As of 2026-12-07 the Zymeworks partnering page still names no ISR/IIT program or deadlines. It lists Ziihera (zanidatamab-hrii) as marketed through commercial partners, and its only contact is bd@zymeworks.com for business development, so ISR requests for zanidatamab likely go to the commercial licensee. This last point is an inference the page does not state. [2026-12-15] As of 2026-12-14 the Zymeworks site still posts no investigator-sponsored research programme; the only contact on the partners page is for business development (bd@zymeworks.com).",
+   "confidence": "verified",
    "evidence": "zymeworks.com home page, read 2026-10-04: no investigator-sponsored research, grants or medical-affairs page is linked; the site states 'Integrating partnerships and collaborations is core to our business strategy' and links /partners/, /contact/ and /expanded-access-policy/ only.",
    "fit": 30.0,
    "program_contact": "bd@zymeworks.com (business development / partnership enquiries only; not an investigator-sponsored research contact)"
@@ -14682,7 +14719,8 @@
     "faculty",
     "fellow"
    ],
-   "audience_note": "Open to clinicians who spend most of their time in clinical care, at about ten hours a week, so it runs alongside clinical training or practice."
+   "audience_note": "Open to clinicians who spend most of their time in clinical care, at about ten hours a week, so it runs alongside clinical training or practice.",
+   "award_type": "training"
   },
   {
    "id": "nih-common-fund-director-s-transformative-research-award",
@@ -14787,7 +14825,7 @@
    "url": "https://iss.gsk.com/User-Guidance.aspx",
    "status": "active",
    "first_seen": "2026-10-26",
-   "last_verified": "2026-12-13",
+   "last_verified": "2026-12-15",
    "retired_on": null,
    "retired_reason": null,
    "category": "organization",
@@ -15078,7 +15116,7 @@
    "url": "https://synthx.rice.edu/2024-synthx-dldccc-seed-grant",
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_verified": "2026-12-01",
+   "last_verified": "2026-12-15",
    "retired_on": null,
    "retired_reason": null,
    "category": "institutional",
@@ -15113,7 +15151,7 @@
    "career_cap": null,
    "limited_submission": false,
    "eligibility": "Teams must include at least one PI from the Rice SynthX Center and at least one PI from the Duncan CCC (BCM). Faculty may be PI or co-PI on only one proposal. Recipients cannot receive another seed award within 2 years. Projects needing IRB approval are not funded until approval is received. The page states no degree requirement and no ban on clinical duties, but it also allows no PI salary. The Rice partner must be a SynthX member.",
-   "notes": "This is a Rice SynthX and Duncan CCC joint seed grant for cancer research. It is run through Rice ENRICH and has had two completed rounds (2024 and 2025). A 2024 winner was a breast intraoperative imaging project with a BCM surgeon as co-PI, so breast work is funded, but the program is not breast-specific. The PI could serve as the BCM PI, but needs a Rice SynthX partner first. Rice Center for Computational Biology, bioengineering or data-science faculty fit the computational and ctDNA/MRD angle. The trap is the award size. The 2024 page says up to $80,000, but the 2025 page shows a $30,000 base with conditional incentives up to $70,000 total, so budget for the smaller figure. The 2024 page also lists the deadline as January 31, 2023, which is a typo. No 2026-27 Duncan call is posted as of 2026-10-28. The 2026 round went to Houston Methodist (call April 27, due May 18, $45,000 per team), so Duncan may alternate or skip. Next step: start Rice partner conversations now and ask synthx@rice.edu or the Duncan CCC grants office when the next call will open. The earlier cycle suggests a December call and a February deadline. UPDATE 2026-11-07: the SynthX page now also lists a 2026 SynthX/HMNCC seed grant cycle with winners announced; no open call. [2026-11-25] Rice's July 16, 2025 release calls the 2025 awards \"the second offering of a two-year seed grant program\" ($90,000 across three Rice-BCM teams; $30,000 base per team per the 2025 guidelines). The SynthX site lists only the 2024 and 2025 Duncan rounds and a 2026 round with Houston Methodist; no 2027 Rice-BCM call is posted, so a third round should not be assumed.",
+   "notes": "This is a Rice SynthX and Duncan CCC joint seed grant for cancer research. It is run through Rice ENRICH and has had two completed rounds (2024 and 2025). A 2024 winner was a breast intraoperative imaging project with a BCM surgeon as co-PI, so breast work is funded, but the program is not breast-specific. The PI could serve as the BCM PI, but needs a Rice SynthX partner first. Rice Center for Computational Biology, bioengineering or data-science faculty fit the computational and ctDNA/MRD angle. The trap is the award size. The 2024 page says up to $80,000, but the 2025 page shows a $30,000 base with conditional incentives up to $70,000 total, so budget for the smaller figure. The 2024 page also lists the deadline as January 31, 2023, which is a typo. No 2026-27 Duncan call is posted as of 2026-10-28. The 2026 round went to Houston Methodist (call April 27, due May 18, $45,000 per team), so Duncan may alternate or skip. Next step: start Rice partner conversations now and ask synthx@rice.edu or the Duncan CCC grants office when the next call will open. The earlier cycle suggests a December call and a February deadline. UPDATE 2026-11-07: the SynthX page now also lists a 2026 SynthX/HMNCC seed grant cycle with winners announced; no open call. [2026-11-25] Rice's July 16, 2025 release calls the 2025 awards \"the second offering of a two-year seed grant program\" ($90,000 across three Rice-BCM teams; $30,000 base per team per the 2025 guidelines). The SynthX site lists only the 2024 and 2025 Duncan rounds and a 2026 round with Houston Methodist; no 2027 Rice-BCM call is posted, so a third round should not be assumed. [2026-12-15] The 2026 SynthX seed round was run with the Houston Methodist Neal Cancer Center, not the DLDCCC: $90,000 to two Rice-Houston Methodist teams (Rice news, 2026-07-02). No BCM route was offered in 2026; watch whether a DLDCCC round returns.",
    "confidence": "verified",
    "evidence": "2024 page: \"SynthX and the Duncan Cancer Center announced two-three seed awards of $80,000: 50% toward RICE and 50% toward BCM.\" and \"Teams must include at least one PI from the Rice SynthX Center and at least one PI from the Duncan Cancer Center.\" and \"Costs that are not allowed: Indirect (F/A) costs; Salary for the PI and/or co-investigators\". 2025 page: \"December 10, 2024 Call for proposals announced; February 24, 2025 Proposal submission deadline\", with a Seed Grant row of $15,000 / $15,000 / $30,000 and \"Maximum Seed Grant Attainable $35,000 $35,000 $70,000\". 2026 page: \"2026 SynthX/HMNCC Seed Grant... Each team will receive $45,000\", with a May 18, 2026 deadline. The site menu lists no 2026 Duncan round.",
    "fit": 62,
@@ -15416,7 +15454,8 @@
     "faculty",
     "fellow"
    ],
-   "audience_note": "Open to students, residents and fellows as well as early-career investigators."
+   "audience_note": "Open to students, residents and fellows as well as early-career investigators.",
+   "award_type": "travel"
   },
   {
    "id": "hope-foundation-swog-ncorp-pilot",
@@ -15773,10 +15812,10 @@
    "sponsor": "BeOne Medicines",
    "sponsor_full": "BeOne Medicines (formerly BeiGene)",
    "program": "Investigator-Initiated Trial (IIT) program",
-   "url": "https://beonemedicines.com/science/clinical-trials/investigator-initiated-trial/",
+   "url": "https://beoneclinicaltrials.com/hcp/investigator-initiated-trial/",
    "status": "active",
    "first_seen": "2026-11-25",
-   "last_verified": "2026-11-25",
+   "last_verified": "2026-12-15",
    "retired_on": null,
    "retired_reason": null,
    "category": "trial-funding",
@@ -15791,7 +15830,7 @@
    "breast_specific": false,
    "er_her2_fit": "medium",
    "award_usd": null,
-   "award_text": "Not stated. The page publishes no award size, no drug-supply terms and no areas of interest; support is negotiated per proposal through the IIT portal.",
+   "award_text": "No dollar amount stated. The page now says \"BeOne supports Investigator-Initiated Trials in the form of study drug and/or financial support\"; an itemized budget is required if funding is requested.",
    "duration_years": null,
    "indirects": "Not stated on the page; set by contract per study.",
    "loi_deadline": null,
@@ -15813,7 +15852,7 @@
    "career_cap": null,
    "limited_submission": false,
    "eligibility": "The page describes an IIT as a study designed and conducted by qualified research investigators who act as the sponsor, alone or with other investigators. The program covers pre-clinical, clinical and non-interventional (real-world evidence) studies. No rank, degree, career-stage, track or citizenship restriction is stated, and no therapeutic areas of interest are listed. Proposals go through BeOne's CyberGrants IIT portal.",
-   "notes": "BeOne Medicines (formerly BeiGene) runs a rolling investigator-initiated trial program that accepts pre-clinical, clinical and non-interventional real-world-evidence proposals through a CyberGrants portal. It matters to the PI because the sponsor is not in the held set and its pipeline page describes breast-relevant investigational assets: a BCL2 inhibitor (BGB-21447) positioned with endocrine therapy with or without a selective CDK4 inhibitor in HR+ breast cancer, and a B7-H4 antibody-drug conjugate (BG-C9074) for solid tumours including breast. The trap is that the IIT page states nothing about award size, drug supply, indirects or areas of interest, and the company has no approved breast cancer product, so support for investigational agents in an IIT is far from assured and usually follows a sponsor-run phase 1 readout. The real-world-evidence route is weak for breast because there is no marketed BeOne breast drug to generate data on. No awardee or supported-study list exists to show a breast IIT has ever been funded. Next step: the PI should contact the BeOne medical science liaison for breast/solid tumours to ask whether the CDK4, BCL2 or B7-H4 ADC programs are open to IIT concepts before investing in a portal submission.",
+   "notes": "BeOne Medicines (formerly BeiGene) runs a rolling investigator-initiated trial program that accepts pre-clinical, clinical and non-interventional real-world-evidence proposals through a CyberGrants portal. It matters to the PI because the sponsor is not in the held set and its pipeline page describes breast-relevant investigational assets: a BCL2 inhibitor (BGB-21447) positioned with endocrine therapy with or without a selective CDK4 inhibitor in HR+ breast cancer, and a B7-H4 antibody-drug conjugate (BG-C9074) for solid tumours including breast. The trap is that the IIT page states nothing about award size, drug supply, indirects or areas of interest, and the company has no approved breast cancer product, so support for investigational agents in an IIT is far from assured and usually follows a sponsor-run phase 1 readout. The real-world-evidence route is weak for breast because there is no marketed BeOne breast drug to generate data on. No awardee or supported-study list exists to show a breast IIT has ever been funded. Next step: the PI should contact the BeOne medical science liaison for breast/solid tumours to ask whether the CDK4, BCL2 or B7-H4 ADC programs are open to IIT concepts before investing in a portal submission. [2026-12-14] The IIT page has moved to https://beoneclinicaltrials.com/hcp/investigator-initiated-trial/ (301 from the held URL). It now states support as study drug and/or financial support and publishes hematology-only Areas of Interest, with solid tumor AOIs 'coming in 2027', so a breast IIT concept has no stated priority area yet.",
    "confidence": "verified",
    "evidence": "IIT page (rendered 2026-11-13): \"An Investigator-Initiated Trial (IIT), also known as an Investigator-Sponsored Trial, is a study that is designed and conducted by qualified research investigators who act as the sponsor, either alone or in collaboration with other investigators. Our IIT program includes pre-clinical, clinical, and non-interventional studies (real world evidence).\" -- establishes scope and the absence of any rank/track rule. \"If you would like to submit a new proposal, please click on the link below for BeOne's IIT Portal.\" -- establishes rolling portal submission; link resolves to https://www.cybergrants.com/pls/cybergrants/ao_login.login?x_gm_id=10452&x_proposal_type_id=92298 (HTTP 200, account_name \"BeOne\"). Pipeline page (https://beonemedicines.com/science/pipeline/): \"BCL2 proteins are often overexpressed in some cancers including 70% overexpression in HR+ breast cancer. The combination of BGB-21447 with endocrine therapy (ET)± a selective CDK4i is hypothesized to have therapeutic potential\" and \"BG-C9074 is a B7-H4 targeting ADC\" with B7-H4 \"upregulated in solid tumors including breast, ovarian, and endometrial cancers\" -- establishes breast relevance of pipeline assets only.",
    "fit": 52
@@ -15880,7 +15919,7 @@
    "url": "https://www.allianceforclinicaltrialsinoncology.org/clinical-trials-research/trial-pathways/alliance-foundation-trials-aft/",
    "status": "active",
    "first_seen": "2026-11-25",
-   "last_verified": "2026-12-13",
+   "last_verified": "2026-12-15",
    "retired_on": null,
    "retired_reason": null,
    "category": "trial-funding",
@@ -16527,7 +16566,7 @@
    "url": "https://www.aim-ahead.net/complete-feed/call-for-applications-released-aim-ahead-schare-training-program-cohort-2/",
    "status": "active",
    "first_seen": "2026-12-01",
-   "last_verified": "2026-12-13",
+   "last_verified": "2026-12-15",
    "retired_on": null,
    "retired_reason": null,
    "category": "government",
@@ -16576,6 +16615,7 @@
     "fellow"
    ],
    "audience_note": "A training programme with no stated career-stage cap.",
+   "award_type": "training",
    "awards_per_cycle": "Cohort of 25 participants",
    "program_contact": "schare-admin@aim-ahead.net (or the AIM-AHEAD SCHARE Helpdesk ticket form)"
   },
@@ -16671,12 +16711,13 @@
    "confidence": "verified",
    "evidence": "Sponsor page 2026-12-04: 'funding of up to $25,000 per project'; 'Only early career hematology/oncology faculty (3 years or less) or fellows are eligible for the research award funding'; 'No U.S. citizenship requirement'. Binaytara call-for-abstracts post of 2026-10-30: 'Researchers can submit their abstracts by December 11, 2026', and 'At the Summit, the organization will award $25,000 in research funding through the Binaytara Implementation Science Research Award.'",
    "fit": 47.0,
-   "program_contact": "Binaytara research awards team via https://binaytara.org/projects/research-grants",
    "audience": [
     "faculty",
     "fellow"
    ],
-   "audience_note": "Open to fellows as well as hematology/oncology faculty within three years of appointment; entry is an SCHD27 abstract."
+   "audience_note": "Open to fellows as well as hematology/oncology faculty within three years of appointment; entry is an SCHD27 abstract.",
+   "award_type": "research",
+   "program_contact": "Binaytara research awards team via https://binaytara.org/projects/research-grants"
   },
   {
    "id": "nih-schare-whole-person-data-grand-challenge",
@@ -16773,6 +16814,7 @@
     "fellow"
    ],
    "audience_note": "Scholar-in-training awards are for people still in training; AACR runs separate Early-Career and Faculty Scholar awards for everyone else.",
+   "award_type": "travel",
    "watch_urls": [
     "https://www.aacr.org/professionals/meetings/aacr-scholar-in-training-awards/"
    ]
@@ -17171,7 +17213,7 @@
    "url": "https://www.lilly.com/science/partners/research-award-program",
    "status": "active",
    "first_seen": "2026-12-10",
-   "last_verified": "2026-12-13",
+   "last_verified": "2026-12-15",
    "retired_on": null,
    "retired_reason": null,
    "category": "trial-funding",
@@ -17403,6 +17445,249 @@
    "confidence": "verified",
    "evidence": "BCM Ventures annual report 2024 (p.18): \"The Reppert Family Gift and Kristen and Christopher D. Wallis: Empowered BCM Ventures to create a commercial pilot fund dedicated to proof-of-concept (POC) studies, with an emphasis on technologies that have strong commercial potential.\" / \"First Cohort Selection: Five projects have been selected to receive pilot awards.\" / \"Funding Allocation: Each project will receive $50,000 for POC studies...\" The first-cohort projects listed include \"CT Radiomics predict new or progression of compression fracture in tumor infiltrated thoracolumbar vertebrae\" and \"General Purpose Fetoscope\". The FY25 goals (p.24) say: \"Create a leadership approved and board vetted process for the venture philanthropy fund and Proof-of-concept fund.\" BCM Department of Medicine 2025 annual report: \"Seed funding included a $50,000 proof-of-concept award from BCM Ventures to Dr. Andrew Sninsky\" and \"Dr. David Corry was a recipient of BCM's 2024–2025 Proof-of-Concept Award.\" Together these establish that the fund is real, recurring and paid $50K in later cycles.",
    "fit": 55
+  },
+  {
+   "id": "helis-foundation-bcm-cancer-research-2027",
+   "sponsor": "Helis Foundation",
+   "sponsor_full": "Diana Helis Henry / Helis Medical Research Foundation (directed research partnership with Baylor College of Medicine)",
+   "program": "Helis Medical Research Foundations cancer research funding 2027 (BCM limited submission: LOI, internal selection, full proposal)",
+   "url": "https://bcm.infoready4.com/#competitionDetail/2075933",
+   "status": "active",
+   "first_seen": "2026-12-15",
+   "last_verified": "2026-12-15",
+   "retired_on": null,
+   "retired_reason": null,
+   "category": "foundation",
+   "tier": "mid-size",
+   "focus": [
+    "translational",
+    "basic",
+    "pilot"
+   ],
+   "breast_specific": false,
+   "er_her2_fit": "medium",
+   "award_usd": 750000,
+   "award_text": "Up to $250,000 total cost per year for 3 years (up to $750,000 total), inclusive of 15% indirect costs. Funding for 2-3 projects starting July 1, 2027. No funds for personnel outside BCM; single PI only, no Co-PIs.",
+   "duration_years": 3,
+   "indirects": "15% indirect costs, included within the $250,000/yr total-cost cap.",
+   "loi_deadline": "2027-01-15",
+   "full_deadline": "2027-03-26",
+   "next_deadline": "2027-01-15",
+   "deadline_status": "open",
+   "cycle": "annual",
+   "typical_month": "January (internal LOI); full proposal late March; oral presentations May; start July 1",
+   "verdict": "eligible",
+   "flags": [
+    "limited submission: internal DLDCCC LOI selection, 2-3 awards",
+    "excludes frank clinical trials and epidemiology; IIT and pure RWD/equity angles do not fit",
+    "single PI only, no Co-PIs; no funds for non-BCM personnel (Rice/MDACC collaborators cannot be paid)",
+    "requires independent PI status; confirm the PI qualifies as an independent investigator",
+    "in-person oral presentation to HMRF RAC on 2027-05-12 if in top 5"
+   ],
+   "track_gate": null,
+   "career_cap": null,
+   "limited_submission": true,
+   "eligibility": "Open to all full-time, regular-rank BCM faculty who are independent principal investigators. Projects must be fundamental, discovery-driven cancer research leading to target validation, new target identification and/or drug development; projects dealing primarily with epidemiology or frank clinical trials are excluded, as are supplements or extensions of ongoing funded research. Single PI only (no Co-PIs) and no funds for personnel outside BCM. Limited institutional submission: a 2-page LOI, 1-page preliminary budget and NIH-style biosketch go as one PDF to the BCM Awards Hub for DLDCCC committee selection.",
+   "notes": "The Helis Medical Research Foundations (Diana Helis Henry and Adrienne Helis Malvin) fund cancer research at BCM through an annual limited-submission competition run by the Dan L Duncan Comprehensive Cancer Center on the BCM Awards Hub (InfoReady). The 2027 call is now posted with an internal LOI deadline of January 15, 2027, and offers up to $250,000 total cost per year for three years to 2-3 projects, which makes it one of the largest internal awards open to the PI with no external competition. It fits the PI's translational angle best: a discovery-driven project on HER2 heterogeneity, endocrine-resistance targets or ADC resistance mechanisms in ER+/HER2+ disease, with target validation framed as the goal. The trap is the exclusion of frank clinical trials and epidemiology, so an investigator-initiated trial, a pure EHR/RWD analysis or an equity study will be rejected. The award also allows only a single PI and no paid personnel outside BCM, so Rice or MD Anderson partners can only contribute unfunded. The PI should draft the 2-page LOI now, confirm independent-PI status with the DLDCCC (Dean Edwards for scientific questions), and pair with a BCM basic-science lab for wet-lab support budgeted inside BCM. The standing record helis-foundation-bcm-project-funding keeps the mechanism; this record is the posted 2027 cycle.",
+   "confidence": "verified",
+   "evidence": "InfoReady competition 2075933 (\"Helis Medical Research Foundations 2027 - 1. Pre-Applications\"): \"Internal Submission Deadline: Friday, January 15, 2027 at 5:00 pm\"; \"Category: Sponsored Funding Programs - Limited Submission\"; \"Number of Possible Awardees: 3\"; \"Total Funding: $750,000\". Description: \"This opportunity is open to all full-time, regular rank BCM faculty who are independent principal investigators (PI). Projects will be considered for 3 years of support and may request up to $250,000 of total cost per year. The total cost is inclusive of 15% indirect costs.\" \"Projects dealing primarily with epidemiology or frank clinical trials will not be considered.\" \"Due date for full proposals: 5:00 PM March 26th, 2027.\" \"Funding of up to 2-3 projects to start July 1st, 2027.\" \"HMRF does not permit funds to support personnel outside of BCM and projects can only have a PI, no Co-PIs.\"",
+   "fit": 96
+  },
+  {
+   "id": "asco-aacr-methods-clinical-cancer-research-workshop",
+   "sponsor": "ASCO/AACR",
+   "sponsor_full": "American Society of Clinical Oncology and American Association for Cancer Research",
+   "program": "ASCO/AACR Methods in Clinical Cancer Research Workshop (Vail Workshop)",
+   "url": "https://vailworkshop.org/general-information/",
+   "status": "active",
+   "first_seen": "2026-12-15",
+   "last_verified": "2026-12-14",
+   "retired_on": null,
+   "retired_reason": null,
+   "category": "organization",
+   "tier": "early-career",
+   "focus": [
+    "iit",
+    "clinical",
+    "career-development"
+   ],
+   "breast_specific": false,
+   "er_her2_fit": "low",
+   "award_usd": null,
+   "award_text": "No cash award. Selection into a 5-day workshop (July 25-29, 2027, The Hythe, Vail, CO). Fellows pay a $2,500 registration fee and junior faculty pay $2,900; the fees cover most meals. Participants pay their own air and ground travel and hotel ($269++ per night plus a $20 nightly resort fee), and must stay at The Hythe for the nights of July 25-29.",
+   "duration_years": null,
+   "indirects": "Not applicable (no funds awarded)",
+   "loi_deadline": null,
+   "full_deadline": "2027-03-17",
+   "next_deadline": "2027-03-17",
+   "deadline_status": "forecast",
+   "cycle": "annual",
+   "typical_month": "March (portal opens mid-January; workshop late July)",
+   "verdict": "ruled-out",
+   "flags": [
+    "career-stage: junior faculty must have completed fellowship after 2021-04-30; the PI finished in 2019-2020",
+    "unfunded: participants pay registration fee, travel and hotel",
+    "dates subject to change",
+    "fellow-view: strong fit for any US hem/onc fellow"
+   ],
+   "track_gate": null,
+   "career_cap": "Junior faculty: fellowship completed after April 30, 2021. Fellows: fellowship completion after July 29, 2027.",
+   "limited_submission": false,
+   "eligibility": "Fellows are clinical fellows from any oncology subspecialty or radiology who will complete fellowship after July 29, 2027. Junior faculty must hold an Assistant Professor, Instructor or Lecturer appointment and must have completed fellowship after April 30, 2021 (the window runs April 30, 2021 to July 25, 2027). Applicants submit a new, unwritten clinical trial concept, a schema, a feasibility statement, a CV, a personal statement, and a recommendation letter with a feasibility questionnaire from a mentor, program supervisor or department head. No citizenship rule is stated.",
+   "notes": "The ASCO/AACR Methods in Clinical Cancer Research Workshop (the Vail Workshop) is a selective, week-long course in clinical trial design. Each participant arrives with a new trial concept and leaves with a written protocol. It gives no money. Fellows pay $2,500, junior faculty pay $2,900, and everyone pays their own travel and their own hotel room at The Hythe. The PI is ruled out: the junior-faculty track requires fellowship completion after April 30, 2021, and the PI finished in 2019-2020. The PI should not apply but could serve as a mentor or recommender. For the fellows view it is a top pan-cancer training opportunity. A fellow finishing after July 29, 2027 with a breast investigator-initiated trial concept would fit well, but the concept must be new and unwritten, and small enough to run with local resources (generally not phase III or adjuvant). The 2027 portal opens January 15, 2027 and closes March 17, 2027 (dates subject to change), so a fellow should line up a mentor letter and drug-access evidence early.",
+   "confidence": "verified",
+   "evidence": "Registration page: \"Fellows (Those who will complete their fellowships after July 29, 2027) ... approximately 60-65 clinical fellows from any oncology subspecialty or radiology\"; \"required to pay a $2,500 registration fee ... fellows will be responsible for their own travel (air and ground) and hotel accommodations at The Hythe\"; \"Junior Faculty (Those who have completed their fellowships between April 30, 2021 and July 25, 2027) ... Assistant Professor, Instructor, or Lecturer ... $2,900 registration fee\"; \"$269++ per night\". General-information page: \"2027 Application Timeline (Dates are subject to change) January 15, 2027 – Application portal opens March 17, 2027 – Application Deadline ... May 28, 2027 – Applicants notified\"; \"Applications with protocols that are already written and submitted to an Institutional Review Board are not permissible\".",
+   "fit": 20,
+   "audience": [
+    "faculty",
+    "fellow"
+   ],
+   "audience_note": "Clinical fellows from any oncology subspecialty or radiology who will complete fellowship after July 29, 2027 may apply (about 60-65 selected), alongside 10-15 junior faculty who finished fellowship after April 30, 2021; neither the registration page nor the application page states a citizenship or residency rule.",
+   "award_type": "training"
+  },
+  {
+   "id": "tmc-innovation-accelerator-cancer-medical-devices",
+   "sponsor": "TMC Innovation",
+   "sponsor_full": "Texas Medical Center Innovation (TMCi), Medical Device Labs @ TMC; funded by CPRIT grant RP250457 to the Texas Medical Center Foundation",
+   "program": "Accelerator for Cancer Medical Devices (ACMD)",
+   "url": "https://www.tmc.edu/innovation/medical-device-labs-tmc/acmd/",
+   "status": "active",
+   "first_seen": "2026-12-15",
+   "last_verified": "2026-12-13",
+   "retired_on": null,
+   "retired_reason": null,
+   "category": "institutional",
+   "tier": "early-career",
+   "focus": [
+    "translational",
+    "pilot",
+    "computational"
+   ],
+   "breast_specific": false,
+   "er_her2_fit": "low",
+   "award_usd": null,
+   "award_text": "In-kind only, no cash amount stated: CPRIT Prototyping Core (high-resolution micro-scale 3D printing for organoid chips, microfluidics, cell sorting), Computational Simulation Core with a dedicated computational engineer, business/regulatory/device-translation curriculum, one-on-one mentorship, and SBIR/STTR grant-writing and regulatory consulting support. Underlying CPRIT grant RP250457 to TMC Foundation (press: about $3M).",
+   "duration_years": null,
+   "indirects": "Not applicable (in-kind program; no funds flow to the participant's institution)",
+   "loi_deadline": null,
+   "full_deadline": null,
+   "next_deadline": null,
+   "deadline_status": "not-posted",
+   "cycle": "annual",
+   "typical_month": "unknown; annual cohort (2026 cohort listed); info sessions \"check back\"",
+   "verdict": "needs-check",
+   "flags": [
+    "in-kind-only",
+    "no-cash-award",
+    "device-focused",
+    "no-deadline-posted",
+    "texas-cprit-funded",
+    "commercialization-not-research",
+    "ip-disclosure-check-with-BCM-licensing"
+   ],
+   "track_gate": null,
+   "career_cap": null,
+   "limited_submission": false,
+   "eligibility": "The page states the program helps \"researchers, entrepreneurs, and clinicians develop new cancer-focused medical devices,\" and its cohorts consist of early-stage companies and academic researchers. The CPRIT funding and committee language point to Texas-based innovators, though no explicit institutional, rank or track restriction is stated on the page. A participant needs a cancer-focused medical device concept (hardware, microfluidic, organoid chip, or similar), not a drug or a pure software/data project.",
+   "notes": "The Accelerator for Cancer Medical Devices (ACMD) is a CPRIT-funded (RP250457) TMC Innovation cohort program housed in Medical Device Labs @ TMC. It helps researchers, entrepreneurs, and clinicians take cancer-focused devices from prototype toward commercialization. It provides in-kind support: a micro-scale 3D printing prototyping core suited to organoid chips and microfluidics, a dedicated computational simulation engineer, regulatory and business curricula, mentorship, and SBIR/STTR grant-writing help. For the PI it fits only if a concrete device concept exists, for example a microfluidic or organoid-chip assay for HER2 heterogeneity or endocrine-resistance testing, ideally co-developed with a Rice or UTHealth engineer. The main trap is treating it as a research grant. It carries no cash award and will not fund EHR/ctDNA analytics, trials, or equity work. It is a separate mechanism from the held TMCi Accelerator for Cancer Therapeutics (tmci-act), which covers therapeutics rather than devices. No application window or info-session date is posted. The PI should email the program manager (mnoland@tmc.edu) about the 2027 cohort timing and talk to the BCM licensing office before disclosing any patentable idea.",
+   "confidence": "verified",
+   "evidence": "Primary page (fetched 2026-12-13): \"The program helps researchers, entrepreneurs, and clinicians develop new cancer-focused medical devices through hands-on training, expert mentorship, and technical support.\" (eligible population) / \"This program is supported by the Cancer Prevention and Research Institute of Texas (CPRIT), Grant ID RP250457.\" (funding source) / \"Early-stage companies and academic researchers participating ... 2026 Cohort\" (active, academic participants admitted) / \"Support for grant writing, including SBIR/STTR and regulatory consulting.\" and \"Computational Simulation Core support with a dedicated computational engineer for in silico modeling\" (in-kind benefits) / \"Please check back for upcoming info session dates to learn more about ACMD.\" (no deadline posted) / Advisory committee includes \"Feibi Zheng, M.D., M.B.A., FACS, Assistant Professor of Surgery ... Baylor College of Medicine.\"",
+   "fit": 38
+  },
+  {
+   "id": "bcsc-collaborative-research-projects-custom-datasets-scc",
+   "sponsor": "BCSC",
+   "sponsor_full": "Breast Cancer Surveillance Consortium (NCI-funded network of breast imaging registries; Statistical Coordinating Center at Kaiser Permanente Washington Health Research Institute)",
+   "program": "BCSC collaborative research projects: custom datasets and SCC analysis via concept proposal to the BCSC Steering Committee (plus free public-use datasets)",
+   "url": "https://www.bcsc-research.org/index.php/about/working-with-bcsc",
+   "status": "active",
+   "first_seen": "2026-12-15",
+   "last_verified": "2026-12-13",
+   "retired_on": null,
+   "retired_reason": null,
+   "category": "government",
+   "tier": "mid-size",
+   "focus": [
+    "computational",
+    "equity"
+   ],
+   "breast_specific": true,
+   "er_her2_fit": "low",
+   "award_usd": null,
+   "award_text": "Not a grant. A data and analysis resource paid for by the requester: custom datasets cost about $12,000-18,000 (simple), $18,000-30,000 (moderate) or $30,000 and up (complex) in direct costs, plus Kaiser Permanente Washington Health Research Institute indirects. Public-use datasets are free and need no approval.",
+   "duration_years": null,
+   "indirects": "Not applicable as an award. The requester pays the KPWHRI standard indirect rate on top of the quoted direct costs for dataset preparation and analysis.",
+   "loi_deadline": null,
+   "full_deadline": null,
+   "next_deadline": null,
+   "deadline_status": "rolling",
+   "cycle": "rolling",
+   "typical_month": "any (rolling; allow 6-8 weeks for budget consultation plus 2-8 months for dataset preparation)",
+   "verdict": "eligible",
+   "flags": [
+    "not-a-grant",
+    "requester-pays",
+    "data-resource",
+    "steering-committee-approval",
+    "screening-focused-scope",
+    "public-use-datasets-free"
+   ],
+   "track_gate": null,
+   "career_cap": null,
+   "limited_submission": false,
+   "eligibility": "External investigators may collaborate with BCSC on funded research about breast cancer screening quality and related outcomes, working with one or more BCSC investigators and the Statistical Coordinating Center. The BCSC PIs must judge the question to be of high scientific or public-health value, BCSC data must be able to address it, it must not overlap significantly with current or planned BCSC research, and funding must cover the BCSC investigators' effort and the SCC's dataset preparation and analysis costs. The page sets no career-stage, degree or track restrictions. Registry and vital-status data from some sites cannot leave the SCC, so the SCC may have to run the analysis. Manuscripts need Steering Committee approval before submission.",
+   "notes": "The Breast Cancer Surveillance Consortium is an NCI-funded network of community breast-imaging registries, with a Statistical Coordinating Center at Kaiser Permanente Washington. Through it, outside investigators can get custom datasets and analyses by way of a concept proposal to the BCSC Steering Committee. It is a data substrate, not funding. The PI would have to budget $12,000-30,000 or more in direct costs, plus KPWHRI indirects and BCSC co-investigator effort, inside some other grant such as a K, an R or a foundation award. For the PI it is most useful for angle 1 (real-world data) and angle 4 (equity), for example disparities in diagnostic pathways, interval cancers or subtype distribution across community populations. Its mission is screening and imaging quality, though, so a treatment, ctDNA or HER2-heterogeneity question will fit poorly and may not pass the \"high value to BCSC\" test. Two traps: the PI should not list this as a funding source, and should not assume registry or vital-status data can be moved to BCM, because some sites require the SCC to run the analysis. Next steps: explore the free public-use datasets and the Data Explorer to test feasibility, then email kpwa.scc@kp.org at least 2-3 months before any grant deadline that would cite BCSC, to agree on a concept proposal and get a budget quote.",
+   "confidence": "verified",
+   "evidence": "\"The BCSC shares custom datasets and conducts data analyses as part of funded research collaborations.\" (establishes that this is a collaboration and data mechanism, not a grant). \"Your BCSC contact will work with you to develop a brief concept proposal for review by the BCSC Steering Committee. If your concept proposal is approved, ... a full, detailed proposal for review.\" (the process). \"Funding is available to support the collaboration of a BCSC investigator or investigators and to cover the costs of dataset preparation (and analysis if relevant) at the SCC.\" (the requester must bring funding). \"a simple dataset ... is about $12,000-18,000 in direct costs. Moderately complex datasets ... are typically $18,000-$30,000. Complex datasets ... are about $30,000 and up.\" and \"Institutional indirect costs will be added at the standard Kaiser Permanente Washington Health Research Institute rate.\" (the cost). \"Please allow 6-8 weeks for consultation ... Preparing the dataset will then take about 2-8 months\" (the timeline). \"a set of downloadable public use datasets are freely available. No formal approval process or consultation with the BCSC is required\" (the free option). \"BCSC sites are in counties comprising approximately 8% of the nation's population.\" The menu lists \"Registry and SCC Personnel From Current Funding Cycle, 2022-2027\".",
+   "fit": 48
+  },
+  {
+   "id": "m-d-anderson-foundation-medical-health-grants-texas-center",
+   "sponsor": "M.D. Anderson Foundation",
+   "sponsor_full": "M. D. Anderson Foundation (Houston private foundation, separate from UT MD Anderson Cancer Center)",
+   "program": "Medical and health grants with a Texas Medical Center focus (institutional proposals via online application)",
+   "url": "https://www.mdandersonfoundation.org/",
+   "status": "active",
+   "first_seen": "2026-12-15",
+   "last_verified": "2026-12-13",
+   "retired_on": null,
+   "retired_reason": null,
+   "category": "foundation",
+   "tier": "mid-size",
+   "focus": [
+    "pilot",
+    "equity",
+    "computational"
+   ],
+   "breast_specific": false,
+   "er_her2_fit": "low",
+   "award_usd": null,
+   "award_text": "The sponsor states no amount. Third-party 990 summaries, which the sponsor did not publish and which were not re-verified here, report about $6.2M across about 80 grants in 2024, with a median near $50K.",
+   "duration_years": null,
+   "indirects": "Not stated",
+   "loi_deadline": null,
+   "full_deadline": null,
+   "next_deadline": null,
+   "deadline_status": "not-posted",
+   "cycle": "unknown",
+   "typical_month": "Not stated. The page refers to an \"applicable deadline\" followed by a directors' meeting, but publishes no dates. The portal requires sign-in.",
+   "verdict": "needs-check",
+   "flags": [
+    "institutional-applicant-only",
+    "no-published-deadline",
+    "no-published-award-size",
+    "relationship-mediated",
+    "not-a-research-RFA",
+    "routes-through-BCM-development"
+   ],
+   "track_gate": null,
+   "career_cap": null,
+   "limited_submission": false,
+   "eligibility": "Only organizations that are tax-exempt for federal tax purposes are reviewed, and the Foundation rarely funds organizations whose primary focus is not Houston and Harris County. It almost never funds organizations that regrant the money, for example as endowments. Medical and health giving has a particular focus on the Texas Medical Center. An individual cannot apply, so BCM would have to submit as the organization.",
+   "notes": "The M. D. Anderson Foundation is the Houston private foundation, managed through JPMorgan, that helped create the Texas Medical Center. It is separate from UT MD Anderson Cancer Center. It makes discretionary grants in four areas, the first being \"Medical and Health with a particular focus on the Texas Medical Center.\" It is not a research RFA. It has no published deadline, award size or review criteria, and four directors decide, sometimes holding decisions until near year end. The PI cannot apply as an individual. A proposal would have to come from BCM as the tax-exempt organization, most likely as Smith Breast Center infrastructure or a community equity-outreach project put forward through BCM Development or Foundation Relations. The trap is to treat this as a competitive investigator grant, or to confuse it with MD Anderson Cancer Center internal funding. The Foundation also states it does not take meetings unless it initiates them. The next step is for the PI to ask the Smith Breast Center director and BCM Foundation Relations whether BCM has an active M. D. Anderson Foundation relationship and its submission timing. If it does, the PI could ask whether a ctDNA/real-world-data registry or equity initiative could be included in the next institutional request.",
+   "confidence": "verified",
+   "evidence": "From mdandersonfoundation.org, read 2026-12-13: \"Medical and Health with a particular focus on the Texas Medical Center\" (funding category). \"The Foundation rarely makes grants to organizations that do not have their primary focus on Houston and Harris County.\" and \"Only those applications submitted by organizations which are tax exempt for Federal tax purposes will be reviewed.\" (organizational eligibility). \"The four directors generally review proposals at the meeting after the applicable deadline... sometimes postpone the decision closer to the end of the year when we more accurately know our funding capacity. Unless we initiate, we do not accept oral presentations or meetings.\" (process, no dates). The \"Apply Online\" link goes to bbgm-apply.yourcausegrants.com/apply/programs/592d37ee-..., which shows only a sign-in page. The page also says the Foundation led to \"the recruitment of Baylor College of Medicine\" to the medical center.",
+   "fit": 48
   }
  ]
 }
