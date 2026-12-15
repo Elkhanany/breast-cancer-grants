@@ -77,7 +77,8 @@ function hl(text){
 
 /* Profile lives in this browser only. Nothing personal is ever committed to the repo. */
 const PROFILE_KEY = 'bcgr.profile.v1';
-const DEFAULT_PROFILE = { track:'unknown', facultyYear:2020, fellowshipYear:2020 };
+/* Career-stage numbers are not shown on the page; the routine's discovery profile carries them. */
+const DEFAULT_PROFILE = { track:'unknown' };
 function loadProfile(){
   try { return Object.assign({}, DEFAULT_PROFILE, JSON.parse(localStorage.getItem(PROFILE_KEY)||'{}')); }
   catch(e){ return Object.assign({}, DEFAULT_PROFILE); }
