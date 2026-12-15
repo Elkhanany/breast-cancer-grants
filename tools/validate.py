@@ -27,6 +27,8 @@ TIER = {"early-career", "mid-size", "program-large"}
 # Optional. Absent means ["faculty"], which is what every record meant before the
 # fellows view existed, so the default must stay faculty-only.
 AUDIENCE = {"faculty", "fellow"}
+# Optional. Drives the fellows view's chips; absent means the site guesses from the program name.
+AWARD_TYPE = {"travel", "research", "career", "training"}
 
 errors = []
 warnings = []
@@ -88,6 +90,12 @@ def main():
             elif set(aud) - AUDIENCE:
                 err(f"{gid}: audience {sorted(set(aud) - AUDIENCE)} not in {sorted(AUDIENCE)}; "
                     f"the view switch cannot select it")
+
+        at = g.get("award_type")
+        if at is not None and at not in AWARD_TYPE:
+            err(f"{gid}: award_type {at!r} not in {sorted(AWARD_TYPE)}; the fellows chips cannot select it")
+        if g.get("status") == "active" and "fellow" in (aud or []) and not g.get("audience_note"):
+            warn(f"{gid}: open to fellows but has no audience_note (REFRESH.md step 5c)")
 
         if not isinstance(g.get("focus"), list):
             err(f"{gid}: focus must be a list")

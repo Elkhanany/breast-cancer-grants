@@ -122,10 +122,13 @@ For each entry in `data/candidates.json`:
 
 - `decision: "reject"` — leave it. Never promote, never delete; it stops the same find being
   re-surfaced.
-- `decision: "promote"`, or `"pending"` with `verification.real`, `verification.active` and
-  `verification.eligible_plausible` all true and `record.confidence` not `"unverified"` — open
-  `record.url` yourself once more, then copy `record` into `grants.json` with `first_seen` set to
-  today and `status: "active"`. Set the candidate's `decision` to `"promoted"` and add
+- `decision: "promote"`, or `"pending"` with `verification.real` and `verification.active` true,
+  `record.confidence` not `"unverified"`, and either applicant able to apply:
+  `verification.eligible_plausible` (the PI), or `verification.fellow_eligible_plausible` with
+  `"fellow"` in `record.audience` (a fellow; step 5c) — open `record.url` yourself once more, then
+  copy `record` into `grants.json` with `first_seen` set to today and `status: "active"`. A
+  candidate written before the fellows route existed has no `fellow_eligible_plausible`; read it
+  as false. Set the candidate's `decision` to `"promoted"` and add
   `promoted_on`. Count it in the changelog's `added`.
 - anything else stays `"pending"` and is re-examined next pass.
 - a `verification.reason` that opens with "Shares its URL with" or "Possible revival of retired
@@ -144,7 +147,9 @@ The site has two views. `audience` on a record decides which it appears in: `["f
 default when the key is absent), `["fellow"]`, or both. It records **who the sponsor admits**,
 not who ought to look at it — so it stays true as the PI's own stage moves.
 
-Set it whenever a run touches a record whose eligibility names a trainee:
+Discovery fills it on every find (ROUTINE.md step 2): the verifier records who the sponsor
+admits, beside the PI's own screen. Set it by hand whenever a run touches a held record whose
+eligibility names a trainee:
 
 - A programme that **bars faculty** — "faculty are not eligible", "may not hold any appointment
   designated as faculty", "postdoctoral only", "pre-independent" — is `["fellow"]`. Also set
@@ -157,17 +162,33 @@ Set it whenever a run touches a record whose eligibility names a trainee:
   a way to fund a fellow.
 - Set `audience_note` to one sentence on why a trainee may apply. The fellows view prints it
   under "Why a fellow can apply", and it is the place to record an eligibility rule that is
-  published only in a PDF.
+  published only in a PDF. Put a citizenship or permanent-residency rule here too: many fellows
+  hold visas, and NIH F, K99 and LRP awards exclude them.
+- Set `award_type` on every record a fellow may hold. It drives the fellows view's chips:
+  `travel` (travel, meeting, abstract, scholar-in-training and unit-visit awards), `research`
+  (research and pilot grants), `career` (career-development, young-investigator and transition
+  awards), `training` (fellowship salary, training programmes, courses, workshops, and mentor-applied
+  supplements). Records that predate the field have none; the site guesses from the program name
+  until a run sets it, and ROUTINE.md step 3 backfills them.
 
 Leave `audience` off everything else. An absent key means faculty-only, which is what every
 record meant before the view existed, so the default must never change.
 
+**Scope for fellows is pan-cancer.** The PI's own table stays on breast cancer: a pan-cancer
+award is `er_her2_fit: "low"` and is scored for the PI as it always was. A fellow's first awards
+are mostly society-wide, though, so a trainee award is in scope for any solid-tumor or
+hematologic-malignancy project a hematology/oncology fellow could propose: ASCO / Conquer Cancer, AACR, ASH, ESMO, SITC,
+ACS, Damon Runyon, NIH. Breast-specific trainee awards still come first. Skip only awards a
+medical or hematology/oncology fellow cannot hold (radiation oncology, surgery, pathology,
+pediatrics, non-oncology medicine).
+
 **What the view still needs.** Travel and meeting awards are the thinnest axis: the set holds the
 Conquer Cancer Merit Award, the AACR Scholar-in-Training family, the two ECOG-ACRIN travel
 routes and the ESMO unit visits, and little else. SABCS, ASH and the disease-specific societies
-are not represented at all. Discovery should look for trainee travel awards by name — "scholar
-in training", "merit award", "travel award", "abstract achievement" — alongside the usual
-research-grant sweep. Two faculty-side AACR awards surfaced while adding the travel family and
+are not represented at all. Discovery now runs two lenses for this, `fellow-travel` (travel,
+meeting, abstract and scholar-in-training awards, searched by those names) and `fellow-research`
+(trainee research grants, fellowships and transition awards), plus a fellows critic that walks
+each major society's awards page; rewrite this paragraph as they fill the gaps. Two faculty-side AACR awards surfaced while adding the travel family and
 are not yet held: the AACR Early-Career Scholar and AACR Faculty Scholar in the Field of Cancer
 Research awards.
 
@@ -191,7 +212,7 @@ Before committing, in `data/grants.json`:
   freshness-focused site advertise a stale date.
 - Set `count` to the exact length of the `grants` array.
 
-Cloudflare's build runs `tools/validate.py`, which asserts `count == len(grants)`; if they
+The Pages build runs `tools/validate.py`, which asserts `count == len(grants)`; if they
 disagree the build fails and the site stays on the previous deploy, so nothing from that run
 ships. This is the single most likely way to break the site.
 
@@ -222,8 +243,9 @@ In the routine this is ROUTINE.md step 5: one commit for the whole run, pushed t
 Run it exactly as step 5 writes it (the folder prelude, the validation re-run, the push-target
 guard, then the push), never as a bare `git push` typed from another folder.
 
-**The push is the deploy.** Cloudflare Pages builds GitHub `main` on every push and publishes
-https://breast-cancer-grants.pages.dev/ within minutes; a commit that is never pushed changes
+**The push is the deploy.** The GitHub Pages workflow builds GitHub `main` on every push and
+publishes https://elkhanany.github.io/breast-cancer-grants/ within minutes (Cloudflare Pages
+mirrors it at https://breast-cancer-grants.pages.dev/); a commit that is never pushed changes
 nothing that anyone can see. If the push is rejected because `main` moved, rebase once and push
 again. Never force-push.
 

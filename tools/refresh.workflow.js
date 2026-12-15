@@ -39,7 +39,11 @@ While on the page, capture enrichment the sponsor posts and nothing else: awards
 success rate, a program officer or contact, one recent awardee whose project is near ER+/HER2+
 breast cancer, computational/real-world data, investigator-initiated trials, or health equity.
 Leave a field null rather than guess. Write in neutral third person ("the PI"); never name anyone
-other than sponsor staff listed publicly as contacts.`
+other than sponsor staff listed publicly as contacts.
+Many records are awards a fellow may hold (a travel award, a young-investigator award, a trainee
+fellowship). For those, a changed stage rule ("within N years of", "may not hold a faculty
+appointment") or citizenship rule is an eligibility_change: report it, because the site prints
+the stage rule to fellows.`
 
 const DIFF_SCHEMA = {
   type: 'object',

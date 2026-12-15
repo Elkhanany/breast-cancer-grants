@@ -2,10 +2,11 @@
 
 The whole pipeline is one scheduled run. Every other day at about 2 AM Central a fresh Claude
 Code cloud session clones GitHub `main`, crawls, discovers, refreshes, validates, commits once and
-pushes. The push is the deploy: Cloudflare Pages rebuilds https://breast-cancer-grants.pages.dev/
-from GitHub `main` within minutes. This file is the order of operations, complete enough to run
-from top to bottom. Why each step works the way it does is in [PIPELINE.md](PIPELINE.md); step 3
-is [REFRESH.md](REFRESH.md).
+pushes. The push is the deploy: GitHub Pages rebuilds the public site,
+https://elkhanany.github.io/breast-cancer-grants/, from GitHub `main` within minutes, and
+Cloudflare Pages keeps a mirror at https://breast-cancer-grants.pages.dev/. This file is the order
+of operations, complete enough to run from top to bottom. Why each step works the way it does is
+in [PIPELINE.md](PIPELINE.md); step 3 is [REFRESH.md](REFRESH.md).
 
 It replaces three jobs that ran in the Claude desktop app on the owner's PC:
 `bc-grants-daily-watch` (daily), `bc-grants-refresh` (Mon/Thu) and `bc-grants-discovery` (Wed).
@@ -62,7 +63,7 @@ git clone --branch main https://github.com/Elkhanany/breast-cancer-grants.git /t
 
 6. Never print .git/config, a remote URL or a credential. Never force-push.
 
-End with ROUTINE.md's step 6 report, including whether the deploy to https://breast-cancer-grants.pages.dev/ was confirmed.
+End with ROUTINE.md's step 6 report, including whether the deploy to https://elkhanany.github.io/breast-cancer-grants/ was confirmed.
 ```
 
 ## Ground rules
@@ -274,6 +275,7 @@ VFIELDS = ("focus", "breast_specific", "er_her2_fit", "award_usd", "award_text",
            "verdict", "flags", "track_gate", "career_cap", "limited_submission", "eligibility", "notes",
            "confidence", "evidence")
 MATERIAL = ("loi_deadline", "full_deadline", "next_deadline", "deadline_status", "confidence")
+AUDIENCE_KEYS = ("audience", "audience_note", "award_type")
 
 def slug(sponsor, program):
     words = []
@@ -297,7 +299,18 @@ def fit_of(v):
 
 def verification(v, note=""):
     return {"real": v["real"], "active": v["active"], "eligible_plausible": v["eligible_plausible"],
+            "fellow_eligible_plausible": bool(v.get("fellow_eligible_plausible")),
             "duplicate_of": None, "reason": note + v["reason"]}
+
+def set_audience(rec, v):
+    """Who the sponsor admits. Absent means ["faculty"], so a faculty-only find carries no key, as
+    REFRESH.md step 5c requires; a find a fellow may hold carries all three, after `fit`."""
+    for k in AUDIENCE_KEYS:
+        rec.pop(k, None)
+    aud = [a for a in ("faculty", "fellow") if a in (v.get("audience") or [])] or ["faculty"]
+    if aud != ["faculty"]:
+        rec["audience"], rec["audience_note"] = aud, v.get("audience_note")
+        rec["award_type"] = v.get("award_type") or None
 
 added, enrich, reverified, flagged, skipped = [], [], [], [], []
 for x in res.get("candidates") or []:
@@ -320,12 +333,14 @@ for x in res.get("candidates") or []:
         # since it was found can be promoted instead of waiting on a stale verification.
         r, old = rep["record"], rep["verification"]
         changed = (any(old.get(k) != v.get(k) for k in ("active", "eligible_plausible"))
+                   or bool(old.get("fellow_eligible_plausible")) != bool(v.get("fellow_eligible_plausible"))
                    or any(r.get(k) != v.get(k) for k in MATERIAL))
         if (rep["decision"] == "pending" and v.get("confidence") != "unverified" and changed
                 and rep["id"] not in reverified):
             for k in VFIELDS:
                 r[k] = v.get(k)
             r["fit"], r["last_verified"] = fit_of(v), today
+            set_audience(r, v)
             rep["verification"] = verification(v)
             reverified.append(rep["id"])
         else:
@@ -349,6 +364,7 @@ for x in res.get("candidates") or []:
     for k in VFIELDS:
         rec[k] = v.get(k)
     rec["fit"] = fit_of(v)
+    set_audience(rec, v)
     new = {"id": cid, "decision": "pending", "provides": c["provides"],
            "provenance": {"lens": x["lens"], "found_on": today, "run": "discovery",
                           "finder_summary": c["why_relevant"], "proven": c["proven"]},
@@ -367,6 +383,7 @@ with open("data/candidates.json", "w", encoding="utf-8") as fh:
 with open(f"{RUN}/enrich.json", "w", encoding="utf-8") as fh:
     json.dump(enrich, fh, indent=1, ensure_ascii=False)
 print(f"+{len(added)} candidates:", ", ".join(added) or "none")
+print(f"  of which open to fellows: {sum(1 for c in cands if c['id'] in added and 'fellow' in (c['record'].get('audience') or []))}")
 print(f"{len(enrich)} enrichments for held records (step 3 reads each):",
       ", ".join(sorted({e['held_id'] for e in enrich})) or "none")
 print(f"{len(reverified)} pending candidates re-verified:", ", ".join(reverified) or "none")
@@ -381,11 +398,17 @@ The merge follows every discovery commit so far:
 
 - **Shape.** Each find becomes `{id, decision: "pending", provides, provenance: {lens, found_on,
   run: "discovery", finder_summary, proven}, verification: {real, active, eligible_plausible,
-  duplicate_of: null, reason}, record}`. `record` is a complete grant-shaped record in
+  fellow_eligible_plausible, duplicate_of: null, reason}, record}`. `record` is a complete grant-shaped record in
   `grants.json`'s field order, with `status: "active"` and `first_seen` and `last_verified` set to
   today. The finder supplies sponsor, sponsor_full, program, url, category, tier, provides,
   `finder_summary` (its `why_relevant`) and `proven`. The verifier supplies everything else,
   `evidence` and `reason` included. `fit` is clamped to 0–140.
+- **Two applicants.** `eligible_plausible`, `verdict` and `fit` are the PI's; `fellow_eligible_plausible`
+  is a US hematology/oncology fellow's. A find the sponsor opens to trainees gets `audience`,
+  `audience_note` and `award_type` after `fit`, as REFRESH.md step 5c describes. A faculty-only find
+  carries none of the three, so the default stays faculty-only. The two fellows lenses
+  (`fellow-travel`, `fellow-research`) and the fellows critic (`fellow-critic`) search pan-cancer;
+  every other lens stays on breast cancer.
 - **Identity.** The old merges were made by a model that judged identity; `duplicate_of` is null on
   every candidate they wrote. Here two things establish it: an id the verifier
   (`duplicate_of_held_id`) or the finder (`overlaps_existing_id`) names, or the same sponsor and
@@ -548,6 +571,9 @@ candidate with a "Possible revival" note, so it is judged at promotion, below.
 **New opportunities.** REFRESH.md step 5's search is what step 2 just did. Skip it.
 
 **Promotion.** REFRESH.md step 5b, for candidates whose `provenance.found_on` is before today
+only. A find passes on either applicant: `eligible_plausible` for the PI, or
+`fellow_eligible_plausible` with `"fellow"` in `record.audience`. A trainee-only award is
+`ruled-out` for the PI and is promoted on the second route; it then appears in the fellows view
 only. A find spends at least one run on the site under "Newly surfaced", so the owner can set
 `"reject"` before it enters the curated set. The desktop pipeline gave the same window between
 Wednesday's sweep and Thursday's refresh. A candidate whose `verification.reason` begins with a
@@ -561,6 +587,10 @@ note from the merge needs one more check before promotion:
   announced cycle, and name the retired id in the promoted record's `notes`. The retired record
   stays retired, because nothing is deleted and its history stands.
 
+**Fellows backfill.** Every active record whose `audience` contains `"fellow"` and that has no
+`award_type` gets one this run (REFRESH.md step 5c), read from the record's own program name and
+eligibility; no page is needed. It counts as `changed`. Once none is left, this costs nothing.
+
 **Top-level fields and changelog.** REFRESH.md steps 7 and 8. `generated` is today and `count`
 is exact on every run, with README.md's count updated when it moves. Prepend one changelog entry
 for the whole run, `"kind": "update"`, covering step 1's date moves and this step's changes. Write
@@ -573,7 +603,8 @@ cd /tmp/bc-grants || exit 1; export TZ=America/Chicago TODAY=$(TZ=America/Chicag
 python3 tools/validate.py && node --check app.js
 ```
 
-Both must exit 0. This is the command Cloudflare's build runs, so a run that passes here deploys.
+Both must exit 0. This is the command the GitHub Pages workflow (and the Cloudflare mirror's build)
+runs, so a run that passes here deploys.
 Fix the data, never the validator.
 
 Warnings do not block the build, but one blocks this commit. `next_deadline ... has passed` means
@@ -623,22 +654,29 @@ git push origin HEAD:main
   a `403` from the git proxy, a permission prompt or denial): do not rebase, do not push any other
   branch, do not open a pull request, do not retry. Report the local commit's short hash and the
   exact error. Never force-push. Never push anywhere but GitHub `main`.
-- **The push is the deploy.** Cloudflare Pages builds GitHub `main` on every push with
-  `python3 tools/validate.py && node --check app.js` and publishes
-  https://breast-cancer-grants.pages.dev/ within minutes. A failed build publishes nothing, and the
-  site stays on the previous deploy.
+- **The push is the deploy.** `.github/workflows/pages.yml` builds GitHub `main` on every push with
+  `python3 tools/validate.py` and `node --check app.js` and publishes
+  https://elkhanany.github.io/breast-cancer-grants/ within minutes. Cloudflare Pages builds the same
+  push into its mirror, https://breast-cancer-grants.pages.dev/. A failed build publishes nothing,
+  and the site stays on the previous deploy. The routine never touches `.github/`.
 - **Confirm the deploy** before reporting it. Poll the live data for up to ten minutes; the
-  commit hash in the query string gets past any cache:
+  commit hash in the query string gets past any cache. GitHub Pages is the public address and the
+  one that must be confirmed; the mirror is checked once after it.
 
   ```bash
   cd /tmp/bc-grants || exit 1; export TZ=America/Chicago TODAY=$(TZ=America/Chicago date +%F)
-  URL="https://breast-cancer-grants.pages.dev/data/grants.json?cb=$(git rev-parse --short HEAD)"
-  timeout 600 bash -c 'until curl -sS --max-time 30 "$0" | python3 -c "import json,os,sys; sys.exit(json.load(sys.stdin).get(\"generated\") != os.environ[\"TODAY\"])" 2>/dev/null; do sleep 30; done' "$URL" \
-    && echo "deploy confirmed" || echo "pushed, deploy not yet visible on pages.dev"
+  CB=$(git rev-parse --short HEAD)
+  CHECK='import json,os,sys; sys.exit(json.load(sys.stdin).get("generated") != os.environ["TODAY"])'
+  URL="https://elkhanany.github.io/breast-cancer-grants/data/grants.json?cb=$CB"
+  timeout 600 bash -c 'until curl -sS --max-time 30 "$0" | python3 -c "$1" 2>/dev/null; do sleep 30; done' "$URL" "$CHECK" \
+    && echo "deploy confirmed" || echo "pushed, deploy not yet visible on GitHub Pages"
+  curl -sS --max-time 30 "https://breast-cancer-grants.pages.dev/data/grants.json?cb=$CB" | python3 -c "$CHECK" 2>/dev/null \
+    && echo "mirror current" || echo "mirror not yet current"
   ```
 
-  Not visible means a build still running, a failed build, or Cloudflare not building GitHub
-  `main`; say which you can tell from the page, and never claim a deploy you did not see.
+  Not visible means a build still running, a failed build, or the Pages workflow disabled; say
+  which you can tell from the page, and never claim a deploy you did not see. A mirror that lags
+  is a note in the report, not a failure.
 
 ## 6. Report
 
@@ -646,12 +684,13 @@ The session's last message, in a few lines, as PIPELINE.md's guardrails require:
 
 - What closes within 30 days, soonest first.
 - What moved, old → new.
-- What is new: records recorded from signals, and candidates added (by lens).
-- What was promoted.
+- What is new: records recorded from signals, and candidates added (by lens). Name the ones open
+  to fellows separately, so the fellows view's growth is visible run by run.
+- What was promoted, faculty and fellows.
 - Then only if any: disputed readings, pages nothing could read, enrichments queued, coverage
   gaps, steps that failed or were skipped, and whether the browser path worked.
 - The commit's short hash, "pushed to GitHub main", and "deploy confirmed" or "pushed, deploy not
-  yet visible on pages.dev"; or why nothing was pushed.
+  yet visible on GitHub Pages"; or why nothing was pushed.
 
 If nothing changed and nothing closes within 30 days, say exactly that in two lines.
 
