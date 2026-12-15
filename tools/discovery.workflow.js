@@ -79,6 +79,11 @@ METHOD: use WebSearch to find candidates, then WebFetch the sponsor's own page f
 returning it. ${FETCH} Return ONLY candidates you fetched a primary page for. Prefer fewer, real finds over
 many speculative ones. Hard cap: 8 candidates. If a lens genuinely yields nothing new, return an
 empty list — that is a valid, useful answer.
+FRESH CALLS: the sponsors named in your lens are where to start, not the whole search. A new
+program never appears on a list written before it existed, so also run at least two searches of
+your own for calls posted or announced in the last 90 days (for example "request for applications
+2027", "new funding opportunity", "now accepting applications", with breast cancer and your lens's subject), and
+return anything real and not held that they turn up.
 
 For each candidate report the primary URL, what the page actually says about dates, award size,
 eligibility, and one sentence on why it matters to THIS profile. If a find is really new
@@ -219,6 +224,11 @@ before returning it. ${FETCH} Return ONLY candidates you fetched a primary page 
 awards index lists many programs: return each award a fellow can hold as its own candidate, with
 the award's own page as url where it has one. Hard cap: 8 candidates. If the lens yields nothing
 new, return an empty list.
+FRESH CALLS: the sponsors named in your lens are where to start, not the whole search. A new
+program never appears on a list written before it existed, so also run at least two searches of
+your own for calls posted or announced in the last 90 days (for example "request for applications
+2027", "new funding opportunity", "now accepting applications", with "fellow", "trainee" or "travel award" and your lens's subject), and
+return anything real and not held that they turn up.
 
 For each candidate report the primary URL, what the page says about dates, award size, the stage
 rule (years of training, "within N years of", "may not hold a faculty appointment"), any

@@ -120,6 +120,8 @@ browser does the same job). When a blocked page becomes readable again the signa
 
 Ten lenses search independently, each told what the database already holds so it does not
 return it, each required to fetch a primary page before naming a find, each capped at eight.
+Every lens also searches for calls posted in the last 90 days beyond the sponsors its prompt
+names, because a new program cannot be on a list written before it existed.
 Eight search for the PI, on breast cancer; two search for fellows, pan-cancer. Every candidate
 then goes to a separate verifying agent that re-derives every field from the primary page and
 fills a complete grant-shaped record, in the database's voice. The verifier screens two

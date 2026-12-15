@@ -219,6 +219,10 @@ scriptPath: /tmp/bc-grants/tools/discovery.workflow.js
 args:       {"today": "<TODAY>", "root": "/tmp/bc-grants"}
 ```
 
+If the Workflow tool refuses the path (it did on 2026-12-15, for a script inside the clone), pass the
+file's contents as `script` instead, read with `cat` and unchanged, with the same `args`. It is the
+same script either way, and the task's prompt authorizes it.
+
 Write the object it returns, unchanged, to `/tmp/bc-grants-run/discovery.json`. If the tool result
 says it was saved to a file, copy the JSON from that file rather than retyping it. Then merge:
 
@@ -533,6 +537,8 @@ scriptPath: /tmp/bc-grants/tools/refresh.workflow.js
 args:       {"today": "<TODAY>", "due": [ ...due.json... ], "root": "/tmp/bc-grants"}
 ```
 
+The same fallback applies: if the path is refused, pass the file's contents as `script`.
+
 **Apply** what it returns, as REFRESH.md says:
 
 - `confirmed`: two independent reads agree; write the dates, `next_deadline`, `deadline_status`,
@@ -684,8 +690,11 @@ The session's last message, in a few lines, as PIPELINE.md's guardrails require:
 
 - What closes within 30 days, soonest first.
 - What moved, old → new.
-- What is new: records recorded from signals, and candidates added (by lens). Name the ones open
-  to fellows separately, so the fellows view's growth is visible run by run.
+- What is new: records recorded from signals, and candidates added (by lens). Give two counts,
+  candidates open to faculty and candidates open to fellows, and name the fellows' ones, so both
+  sides of the site are visibly growing run by run. If the faculty lenses added no candidate this
+  run, say so in its own line: one empty run is normal, but two in a row mean the lenses are only
+  re-reading their own lists and need a look.
 - What was promoted, faculty and fellows.
 - Then only if any: disputed readings, pages nothing could read, enrichments queued, coverage
   gaps, steps that failed or were skipped, and whether the browser path worked.
