@@ -15943,7 +15943,7 @@
   },
   {
    "id": "sabcs-scholar-awards",
-   "decision": "pending",
+   "decision": "reject",
    "provides": "funding (travel and registration)",
    "provenance": {
     "lens": "fellow-travel",
@@ -15957,8 +15957,8 @@
     "active": true,
     "eligible_plausible": false,
     "fellow_eligible_plausible": true,
-    "duplicate_of": null,
-    "reason": "I read the primary page directly with curl. It confirms the award categories, the trainee-only eligibility, and the opt-in at abstract submission, and it lists 2025 recipients. No 2027 deadline is posted, and the page itself gives no date for the 2026 abstract deadline. The July 13, 2026 date the finder cited was not confirmed on the primary page, so I left every date null and recorded July as the typical month. The page states no amount for the Coltman, Clinical Science, Basic Science, or Hurria awards. The only stated per-award amount is $500 for the Store awards, so award_usd records that lower bound. No record in grants.json mentions SABCS, so this is not a duplicate. Faculty are excluded by the in-training requirement, so the verdict for the PI is ruled-out."
+    "duplicate_of": "sabcs-scholar-awards-trainee-presenters",
+    "reason": "Same award as sabcs-scholar-awards-trainee-presenters, added to grants.json by hand on 2026-12-15 from a primary-source read; rejected here so a later run does not promote it twice. I read the primary page directly with curl. It confirms the award categories, the trainee-only eligibility, and the opt-in at abstract submission, and it lists 2025 recipients. No 2027 deadline is posted, and the page itself gives no date for the 2026 abstract deadline. The July 13, 2026 date the finder cited was not confirmed on the primary page, so I left every date null and recorded July as the typical month. The page states no amount for the Coltman, Clinical Science, Basic Science, or Hurria awards. The only stated per-award amount is $500 for the Store awards, so award_usd records that lower bound. No record in grants.json mentions SABCS, so this is not a duplicate. Faculty are excluded by the in-training requirement, so the verdict for the PI is ruled-out."
    },
    "record": {
     "id": "sabcs-scholar-awards",
@@ -16016,7 +16016,7 @@
   },
   {
    "id": "esmo-merit-award-breast-cancer-annual-congress",
-   "decision": "pending",
+   "decision": "reject",
    "provides": "funding (travel, accommodation, registration)",
    "provenance": {
     "lens": "fellow-travel",
@@ -16030,8 +16030,8 @@
     "active": true,
     "eligible_plausible": true,
     "fellow_eligible_plausible": true,
-    "duplicate_of": null,
-    "reason": "The primary PDF covers the 2026 cycle and was read in full with pdftotext. The 2027 abstracts page on esmo.org, rendered in headless Chromium, confirms the award continues and gives the 2 February 2027 deadline. The verdict is needs-check because of the under-40 age cap: the PI's age cannot be confirmed, and someone who finished fellowship in 2019-2020 could be on either side of 40. No track gate or clinical-duty bar applies. The subsidy amount is not stated anywhere. The 2027 membership-timing clause comes from the 2026 regulations; the full 2027 regulations PDF was not opened. No held ESMO record covers this mechanism; the held ESMO records are fellowships, unit visits and a leadership award."
+    "duplicate_of": "esmo-breast-cancer-2027-merit-award",
+    "reason": "Same award as esmo-breast-cancer-2027-merit-award, added to grants.json by hand on 2026-12-15 from a primary-source read; rejected here so a later run does not promote it twice. The primary PDF covers the 2026 cycle and was read in full with pdftotext. The 2027 abstracts page on esmo.org, rendered in headless Chromium, confirms the award continues and gives the 2 February 2027 deadline. The verdict is needs-check because of the under-40 age cap: the PI's age cannot be confirmed, and someone who finished fellowship in 2019-2020 could be on either side of 40. No track gate or clinical-duty bar applies. The subsidy amount is not stated anywhere. The 2027 membership-timing clause comes from the 2026 regulations; the full 2027 regulations PDF was not opened. No held ESMO record covers this mechanism; the held ESMO records are fellowships, unit visits and a leadership award."
    },
    "record": {
     "id": "esmo-merit-award-breast-cancer-annual-congress",
@@ -16088,7 +16088,7 @@
   },
   {
    "id": "ash-abstract-achievement-awards-outstanding",
-   "decision": "pending",
+   "decision": "reject",
    "provides": "funding (travel)",
    "provenance": {
     "lens": "fellow-travel",
@@ -16102,8 +16102,8 @@
     "active": true,
     "eligible_plausible": false,
     "fellow_eligible_plausible": true,
-    "duplicate_of": null,
-    "reason": "I fetched the primary page with curl on 2026-12-14. The page confirms that the awards are trainee-only, the amounts, the application route, and an early-August deadline, but it gives no exact 2027 date, so deadline_status is not-posted. I did not verify the finder's claim that the 2026 abstract deadline was August 4. The page has an asterisk on travel reimbursement, which may mean reimbursement depends on presenting in person, but the footnote text was not in the extracted content, so that condition is unconfirmed. The page states no citizenship rule. No held record matches: the only ASH hits in grants.json are Mary Kay Ash Foundation records, which are unrelated. The award is ruled out for the PI because faculty are not among the trainee categories."
+    "duplicate_of": "ash-abstract-achievement-awards",
+    "reason": "Same award as ash-abstract-achievement-awards, added to grants.json by hand on 2026-12-15 from a primary-source read; rejected here so a later run does not promote it twice. I fetched the primary page with curl on 2026-12-14. The page confirms that the awards are trainee-only, the amounts, the application route, and an early-August deadline, but it gives no exact 2027 date, so deadline_status is not-posted. I did not verify the finder's claim that the 2026 abstract deadline was August 4. The page has an asterisk on travel reimbursement, which may mean reimbursement depends on presenting in person, but the footnote text was not in the extracted content, so that condition is unconfirmed. The page states no citizenship rule. No held record matches: the only ASH hits in grants.json are Mary Kay Ash Foundation records, which are unrelated. The award is ruled out for the PI because faculty are not among the trainee categories."
    },
    "record": {
     "id": "ash-abstract-achievement-awards-outstanding",
@@ -16156,7 +16156,7 @@
   },
   {
    "id": "ash-clinical-research-training-institute",
-   "decision": "pending",
+   "decision": "reject",
    "provides": "training workshop + travel/lodging",
    "provenance": {
     "lens": "fellow-travel",
@@ -16170,8 +16170,8 @@
     "active": true,
     "eligible_plausible": false,
     "fellow_eligible_plausible": true,
-    "duplicate_of": null,
-    "reason": "I fetched the apply page and its parent program page with curl on 2026-12-15, and both had full text. Today's LOI deadline, the eligibility rules, the travel coverage, and the one-per-institution cap come from the apply page. The full-application date of 2027-03-04 and the workshop dates come from the parent page's Key Dates section. The finder said finalists are notified in June, which the apply page also states, but the Key Dates list gives the award decision as end of May 2027. The PI is ruled out by the 3-year post-fellowship cap and the hematology-only project scope. No citizenship rule appears. grants.json has no matching CRTI record."
+    "duplicate_of": "ash-clinical-research-training-institute",
+    "reason": "Same award as ash-clinical-research-training-institute, added to grants.json by hand on 2026-12-15 from a primary-source read; rejected here so a later run does not promote it twice. I fetched the apply page and its parent program page with curl on 2026-12-15, and both had full text. Today's LOI deadline, the eligibility rules, the travel coverage, and the one-per-institution cap come from the apply page. The full-application date of 2027-03-04 and the workshop dates come from the parent page's Key Dates section. The finder said finalists are notified in June, which the apply page also states, but the Key Dates list gives the award decision as end of May 2027. The PI is ruled out by the 3-year post-fellowship cap and the hematology-only project scope. No citizenship rule appears. grants.json has no matching CRTI record."
    },
    "record": {
     "id": "ash-clinical-research-training-institute",
@@ -16230,7 +16230,7 @@
   },
   {
    "id": "sitc-early-career-investigator-abstract-travel-awards",
-   "decision": "pending",
+   "decision": "reject",
    "provides": "funding (travel)",
    "provenance": {
     "lens": "fellow-travel",
@@ -16244,8 +16244,8 @@
     "active": true,
     "eligible_plausible": false,
     "fellow_eligible_plausible": true,
-    "duplicate_of": null,
-    "reason": "I fetched the page with curl and read it in full. It confirms 41 awards (37 Abstract Travel plus 4 Presidential Travel), the stipend amounts, the eligibility categories and the 2026 dates. The finder's summary was slightly off. The $1,000 honorarium and $1,000 stipend belong to the single Presidential Award winner, while Presidential Travel Award recipients get up to $750. The page gives the meeting as Nov. 6–8, 2026, not Nov. 4–8. The award recurs every year, but 2027 dates are not posted, so I recorded no deadlines. None of the four held SITC records (two fellowships, the Rosenberg Scholars award and the Lunit program) is this travel mechanism, so it is not a duplicate. I did not separately check the awardee list page."
+    "duplicate_of": "sitc-early-career-investigator-travel-awards",
+    "reason": "Same award as sitc-early-career-investigator-travel-awards, added to grants.json by hand on 2026-12-15 from a primary-source read; rejected here so a later run does not promote it twice. I fetched the page with curl and read it in full. It confirms 41 awards (37 Abstract Travel plus 4 Presidential Travel), the stipend amounts, the eligibility categories and the 2026 dates. The finder's summary was slightly off. The $1,000 honorarium and $1,000 stipend belong to the single Presidential Award winner, while Presidential Travel Award recipients get up to $750. The page gives the meeting as Nov. 6–8, 2026, not Nov. 4–8. The award recurs every year, but 2027 dates are not posted, so I recorded no deadlines. None of the four held SITC records (two fellowships, the Rosenberg Scholars award and the Lunit program) is this travel mechanism, so it is not a duplicate. I did not separately check the awardee list page."
    },
    "record": {
     "id": "sitc-early-career-investigator-abstract-travel-awards",
@@ -16374,7 +16374,7 @@
   },
   {
    "id": "ash-research-training-award-fellows",
-   "decision": "pending",
+   "decision": "reject",
    "provides": "funding",
    "provenance": {
     "lens": "fellow-research",
@@ -16388,8 +16388,8 @@
     "active": true,
     "eligible_plausible": false,
     "fellow_eligible_plausible": true,
-    "duplicate_of": null,
-    "reason": "Both ASH pages were fetched directly with curl on 2026-12-15. The exact January 18, 2027 deadline is confirmed on ASH's own parent program page, not only by the aggregator. The finder's summary left out a material restriction: solid-tumor projects are ineligible, which limits the trainee audience to hematology projects and rules out any breast angle. The PI is barred twice, by the assistant-professor exclusion and by the career-stage cap. Neither page states a citizenship or visa rule, only the US/Canada institution requirement. There is no matching held record in grants.json."
+    "duplicate_of": "ash-research-training-award-for-fellows",
+    "reason": "Same award as ash-research-training-award-for-fellows, added to grants.json by hand on 2026-12-15 from a primary-source read; rejected here so a later run does not promote it twice. Both ASH pages were fetched directly with curl on 2026-12-15. The exact January 18, 2027 deadline is confirmed on ASH's own parent program page, not only by the aggregator. The finder's summary left out a material restriction: solid-tumor projects are ineligible, which limits the trainee audience to hematology projects and rules out any breast angle. The PI is barred twice, by the assistant-professor exclusion and by the career-stage cap. Neither page states a citizenship or visa rule, only the US/Canada institution requirement. There is no matching held record in grants.json."
    },
    "record": {
     "id": "ash-research-training-award-fellows",
@@ -16448,7 +16448,7 @@
   },
   {
    "id": "american-cancer-society-acs-postdoctoral-fellowship",
-   "decision": "pending",
+   "decision": "reject",
    "provides": "funding",
    "provenance": {
     "lens": "fellow-research",
@@ -16462,8 +16462,8 @@
     "active": true,
     "eligible_plausible": false,
     "fellow_eligible_plausible": true,
-    "duplicate_of": null,
-    "reason": "curl returned 406, so I read the primary ACS page with the headless renderer on 2026-12-14/15. Every claimed field matched the page. The page states recurring June 1 and December 1 deadlines with no year. December 1, 2026 has passed, so 2027-06-01 is a projection. award_usd is the 3-year total of stipends and allowances. The page does not address indirects. No held record covers the PF: the held ACS records are RSG, CSDG, Mission Boost, Discovery Boost, Health Research Centers and the Flatiron award. The held RSG notes say the PF falls under ACS's one-mechanism-per-cycle rule. I did not confirm that rule on this page."
+    "duplicate_of": "acs-postdoctoral-fellowship",
+    "reason": "Same award as acs-postdoctoral-fellowship, added to grants.json by hand on 2026-12-15 from a primary-source read; rejected here so a later run does not promote it twice. curl returned 406, so I read the primary ACS page with the headless renderer on 2026-12-14/15. Every claimed field matched the page. The page states recurring June 1 and December 1 deadlines with no year. December 1, 2026 has passed, so 2027-06-01 is a projection. award_usd is the 3-year total of stipends and allowances. The page does not address indirects. No held record covers the PF: the held ACS records are RSG, CSDG, Mission Boost, Discovery Boost, Health Research Centers and the Flatiron award. The held RSG notes say the PF falls under ACS's one-mechanism-per-cycle rule. I did not confirm that rule on this page."
    },
    "record": {
     "id": "american-cancer-society-acs-postdoctoral-fellowship",
@@ -16521,7 +16521,7 @@
   },
   {
    "id": "damon-runyon-fellowship-award",
-   "decision": "pending",
+   "decision": "reject",
    "provides": "funding",
    "provenance": {
     "lens": "fellow-research",
@@ -16535,8 +16535,8 @@
     "active": true,
     "eligible_plausible": false,
     "fellow_eligible_plausible": true,
-    "duplicate_of": null,
-    "reason": "I fetched the primary page with curl on 2026-12-15, and it confirms the claimed stipend, eligibility and the August 14, 2026 deadline. No 2027 date is posted, so the date fields are null. The PI already holds an assistant professorship, which the career cap excludes, so the verdict is ruled-out. grants.json holds the Damon Runyon Physician-Scientist Training, Clinical Investigator and Rachleff Innovation awards but not this fellowship, so it is not a duplicate. award_usd counts stipends plus expense allowances ($300,000) and leaves out the debt repayment and child allowances."
+    "duplicate_of": "damon-runyon-fellowship-award",
+    "reason": "Same award as damon-runyon-fellowship-award, added to grants.json by hand on 2026-12-15 from a primary-source read; rejected here so a later run does not promote it twice. I fetched the primary page with curl on 2026-12-15, and it confirms the claimed stipend, eligibility and the August 14, 2026 deadline. No 2027 date is posted, so the date fields are null. The PI already holds an assistant professorship, which the career cap excludes, so the verdict is ruled-out. grants.json holds the Damon Runyon Physician-Scientist Training, Clinical Investigator and Rachleff Innovation awards but not this fellowship, so it is not a duplicate. award_usd counts stipends plus expense allowances ($300,000) and leaves out the debt repayment and child allowances."
    },
    "record": {
     "id": "damon-runyon-fellowship-award",
@@ -16593,7 +16593,7 @@
   },
   {
    "id": "ash-scholar-award",
-   "decision": "pending",
+   "decision": "reject",
    "provides": "funding",
    "provenance": {
     "lens": "fellow-research",
@@ -16607,8 +16607,8 @@
     "active": true,
     "eligible_plausible": false,
     "fellow_eligible_plausible": true,
-    "duplicate_of": null,
-    "reason": "I read the primary ASH page with curl on 2026-12-15. It confirms the tiers, amounts, eligibility windows, the faculty bar on the Fellow tier, the hematology-only scope, the 75% effort rule and that no citizenship bar applies. The only LOI date it names is May 1, 2026, and it posts no 2027 LOI date, so deadlines are null and marked not-posted with a typical month of May. The PI holds an independent assistant professor post, which forces the Junior Faculty tier, and breast oncology is not hematology research, so the verdict is ruled-out. I found no matching held record in grants.json; the only ASH-like hits are Mary Kay Ash Foundation records, which are unrelated. Indirect-cost policy is not stated. I scored the audience as [\"fellow\"] because this candidate is the Fellow Scholar route, even though other tiers of the same program admit faculty."
+    "duplicate_of": "ash-scholar-award",
+    "reason": "Same award as ash-scholar-award, added to grants.json by hand on 2026-12-15 from a primary-source read; rejected here so a later run does not promote it twice. I read the primary ASH page with curl on 2026-12-15. It confirms the tiers, amounts, eligibility windows, the faculty bar on the Fellow tier, the hematology-only scope, the 75% effort rule and that no citizenship bar applies. The only LOI date it names is May 1, 2026, and it posts no 2027 LOI date, so deadlines are null and marked not-posted with a typical month of May. The PI holds an independent assistant professor post, which forces the Junior Faculty tier, and breast oncology is not hematology research, so the verdict is ruled-out. I found no matching held record in grants.json; the only ASH-like hits are Mary Kay Ash Foundation records, which are unrelated. Indirect-cost policy is not stated. I scored the audience as [\"fellow\"] because this candidate is the Fellow Scholar route, even though other tiers of the same program admit faculty."
    },
    "record": {
     "id": "ash-scholar-award",
@@ -16666,7 +16666,7 @@
   },
   {
    "id": "ash-hip-fellow-award",
-   "decision": "pending",
+   "decision": "reject",
    "provides": "funding",
    "provenance": {
     "lens": "fellow-research",
@@ -16680,8 +16680,8 @@
     "active": true,
     "eligible_plausible": false,
     "fellow_eligible_plausible": true,
-    "duplicate_of": null,
-    "reason": "I fetched the primary page and its linked Key Information page today with curl. The dates and the amount match the candidate summary. Two key restrictions were missing from the summary: the research must be in blood science or a hematologic condition, and assistant professors are explicitly barred. Together these rule out the PI. No held record matches; grants.json has no ASH records. The pages do not say whether the Minority Hematology Fellow Award was merged into HIP, and I did not open the past-recipients list. The geography line on the eligibility page contains a typo (\"United States, Canada, or Canada\"); the main page says US, Canada and Mexico."
+    "duplicate_of": "ash-hip-fellow-award",
+    "reason": "Same award as ash-hip-fellow-award, added to grants.json by hand on 2026-12-15 from a primary-source read; rejected here so a later run does not promote it twice. I fetched the primary page and its linked Key Information page today with curl. The dates and the amount match the candidate summary. Two key restrictions were missing from the summary: the research must be in blood science or a hematologic condition, and assistant professors are explicitly barred. Together these rule out the PI. No held record matches; grants.json has no ASH records. The pages do not say whether the Minority Hematology Fellow Award was merged into HIP, and I did not open the past-recipients list. The geography line on the eligibility page contains a typo (\"United States, Canada, or Canada\"); the main page says US, Canada and Mexico."
    },
    "record": {
     "id": "ash-hip-fellow-award",
@@ -17025,7 +17025,7 @@
   },
   {
    "id": "aacr-astrazeneca-start-grant",
-   "decision": "pending",
+   "decision": "reject",
    "provides": "funding",
    "provenance": {
     "lens": "fellow-critic",
@@ -17039,8 +17039,8 @@
     "active": true,
     "eligible_plausible": false,
     "fellow_eligible_plausible": true,
-    "duplicate_of": null,
-    "reason": "The main page and the 2027 Program Guidelines PDF (wp-content/uploads/2026/12/2027-AZ-START-Program-Guidelines.pdf) both confirm the claimed dates, amount, and eligibility rules. The candidate left out one key fact: the 2027 call is limited to cell therapy or radiotherapy, which pushes breast fit down to low and limits which fellows can use it. The PI is ruled out by rank (assistant professor) and by the three-year limit after residency. The held record aacr-astrazeneca-cda-physician-scientists-baselga is a separate faculty career-development award, not the same mechanism, so this is not a duplicate. Funded-research pages listing past grantees were not checked. AACR runs the program as a recurring annual call, but I did not check whether the topic area changes from year to year."
+    "duplicate_of": "aacr-astrazeneca-start-grant",
+    "reason": "Same award as aacr-astrazeneca-start-grant, added to grants.json by hand on 2026-12-15 from a primary-source read; rejected here so a later run does not promote it twice. The main page and the 2027 Program Guidelines PDF (wp-content/uploads/2026/12/2027-AZ-START-Program-Guidelines.pdf) both confirm the claimed dates, amount, and eligibility rules. The candidate left out one key fact: the 2027 call is limited to cell therapy or radiotherapy, which pushes breast fit down to low and limits which fellows can use it. The PI is ruled out by rank (assistant professor) and by the three-year limit after residency. The held record aacr-astrazeneca-cda-physician-scientists-baselga is a separate faculty career-development award, not the same mechanism, so this is not a duplicate. Funded-research pages listing past grantees were not checked. AACR runs the program as a recurring annual call, but I did not check whether the topic area changes from year to year."
    },
    "record": {
     "id": "aacr-astrazeneca-start-grant",
