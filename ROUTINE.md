@@ -57,13 +57,13 @@ git clone --branch main https://github.com/Elkhanany/breast-cancer-grants.git /t
 
 3. Write access: the repository is public, so the clone works without it; the push needs it. If the clone or step 0b's push dry run is refused for any reason, call the add_repo tool once (owner "Elkhanany", repo "breast-cancer-grants", access "push"). Do not run the clone command add_repo returns and do not call register_repo_root; rerun the step 1 block, then step 0b. If add_repo is denied, waits for a confirmation, or returns repository_trust_required, do not wait and do not call confirm_repository_trust: stop and report "repository not attached to the scheduled task".
 
-4. You are authorized to run the Workflow tool for the two scripts ROUTINE.md names, with the args it gives: /tmp/bc-grants/tools/discovery.workflow.js (step 2) and /tmp/bc-grants/tools/refresh.workflow.js (step 3), each with root "/tmp/bc-grants".
+4. You are authorized to run the Workflow tool for the two scripts ROUTINE.md names, with the args it gives: /tmp/bc-grants/tools/discovery.workflow.js (step 2) and /tmp/bc-grants/tools/refresh.workflow.js (step 3), each with root "/tmp/bc-grants". If the tool refuses a script's path, pass that file's contents as the script instead, unchanged, with the same args.
 
 5. If preflight fails (no write access after step 3 of this prompt, or the open web is unreachable), change nothing and report exactly what is missing. If the final push is refused, push nothing else and open no pull request: report the local commit hash and the exact error.
 
 6. Never print .git/config, a remote URL or a credential. Never force-push.
 
-End with ROUTINE.md's step 6 report, including whether the deploy to https://elkhanany.github.io/breast-cancer-grants/ was confirmed.
+End with ROUTINE.md's step 6 report, including the new candidates open to faculty and open to fellows as two counts, and whether the deploy to https://elkhanany.github.io/breast-cancer-grants/ was confirmed.
 ```
 
 ## Ground rules
