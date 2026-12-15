@@ -1,43 +1,8 @@
 {
- "generated": "2026-12-14",
+ "generated": "2026-12-15",
  "seeded": false,
- "pages_watched": 138,
+ "pages_watched": 145,
  "signals": [
-  {
-   "kind": "blocked",
-   "ids": [
-    "beone-medicines-investigator-initiated-trial-program"
-   ],
-   "url": "https://beonemedicines.com/science/clinical-trials/investigator-initiated-trial/",
-   "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 2 run(s) in a row."
-  },
-  {
-   "kind": "now_readable",
-   "ids": [
-    "dod-bcrp-breakthrough-l1-l2-fy26-round1",
-    "dod-bcrp-clinical-research-extension-fy26-round1",
-    "dod-bcrp-era-of-hope-scholar-fy26",
-    "dod-bcrp-transformative-consortium-development-fy26"
-   ],
-   "url": "https://cdmrp.health.mil/funding/archive/BCRPArchive.aspx",
-   "dates": [],
-   "detail": "readable again after 1 failed run(s); 0 dates on the page, no baseline to compare."
-  },
-  {
-   "kind": "dates_changed",
-   "ids": [
-    "myriad-precise-mrd-research-collaboration"
-   ],
-   "url": "https://investor.myriad.com/news-releases/news-release-detail/25596/",
-   "dates_added": [
-    "2026-12-14"
-   ],
-   "dates_removed": [
-    "2026-12-11"
-   ],
-   "detail": "+1 / -1 dates since 2026-12-13"
-  },
   {
    "kind": "blocked",
    "ids": [
@@ -45,19 +10,7 @@
    ],
    "url": "https://ir.arvinas.com/",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 25 run(s) in a row."
-  },
-  {
-   "kind": "dates_changed",
-   "ids": [
-    "uthealth-tx-apcd-research-data-access"
-   ],
-   "url": "https://sph.uth.edu/research/centers/center-for-health-care-data/texas-all-payor-claims-database",
-   "dates_added": [
-    "2027-01-13"
-   ],
-   "dates_removed": [],
-   "detail": "+1 / -0 dates since 2026-12-13"
+   "detail": "blocked (403); a model must read this page. Failed 26 run(s) in a row."
   },
   {
    "kind": "unreachable",
@@ -66,7 +19,7 @@
    ],
    "url": "https://standuptocancer.org/science/grant-opportunities/",
    "http": 502,
-   "detail": "unreachable (502); a model must read this page. Failed 13 run(s) in a row."
+   "detail": "unreachable (502); a model must read this page. Failed 14 run(s) in a row."
   },
   {
    "kind": "unreachable",
@@ -75,30 +28,16 @@
    ],
    "url": "https://standuptocancer.org/what-we-do/scientific-initiatives/",
    "http": 502,
-   "detail": "unreachable (502); a model must read this page. Failed 13 run(s) in a row."
+   "detail": "unreachable (502); a model must read this page. Failed 14 run(s) in a row."
   },
   {
-   "kind": "now_readable",
+   "kind": "blocked",
    "ids": [
     "abbvie-investigator-initiated-studies"
    ],
    "url": "https://www.abbvie.com/science/clinical-trials/investigator-initiated-studies.html",
-   "dates": [],
-   "detail": "readable again after 53 failed run(s); 0 dates on the page, no baseline to compare."
-  },
-  {
-   "kind": "dates_changed",
-   "ids": [
-    "aim-ahead-schare-training-program-cohort-2"
-   ],
-   "url": "https://www.aim-ahead.net/complete-feed/call-for-applications-released-aim-ahead-schare-training-program-cohort-2/",
-   "dates_added": [
-    "2026-12-14"
-   ],
-   "dates_removed": [
-    "2026-11-19"
-   ],
-   "detail": "+1 / -1 dates since 2026-12-13"
+   "http": 403,
+   "detail": "blocked (403); a model must read this page. Failed 1 run(s) in a row."
   },
   {
    "kind": "blocked",
@@ -107,37 +46,20 @@
    ],
    "url": "https://www.allianceforclinicaltrialsinoncology.org/clinical-trials-research/trial-pathways/alliance-foundation-trials-aft/",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 6 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 7 run(s) in a row."
   },
   {
    "kind": "rfp_changed",
    "ids": [
-    "cprit-rei",
-    "cprit-rft",
-    "cprit-rrs"
+    "exact-sciences-research-grants"
    ],
-   "url": "https://www.cprit.texas.gov/funding-opportunities",
+   "url": "https://www.exactsciences.com/grants",
    "lines_added": [
-    "ss GMP Resource Page Apply for Funding CPRIT offers several funding opportunities for promising cancer research, product development, and prevention programs. All funding"
+    "Liver test Oncotype DX Breast DCIS Score® test Oncotype DX Breast Recurrence Score® test Oncotype DX Colon Recurrence Score® test Riskguard® test Science S",
+    "ect™ test OncoExTra® test Oncoguard® Liver test Oncotype DX Breast DCIS Score® test Oncotype DX Breast Recurrence Score® test Oncotype DX Colon Recurrence S"
    ],
-   "lines_removed": [
-    "y Now Grants Process Apply for Funding CPRIT offers several funding opportunities for promising cancer research, product development, and prevention programs. All funding"
-   ],
-   "detail": "+1 / -1 RFP-related passages since 2026-12-13"
-  },
-  {
-   "kind": "dates_changed",
-   "ids": [
-    "daiichi-sankyo-esr-iis"
-   ],
-   "url": "https://www.daiichisankyo-esr.com/",
-   "dates_added": [
-    "2026-12-15"
-   ],
-   "dates_removed": [
-    "2026-12-13"
-   ],
-   "detail": "+1 / -1 dates since 2026-12-13"
+   "lines_removed": [],
+   "detail": "+2 / -0 RFP-related passages since 2026-12-14"
   },
   {
    "kind": "blocked",
@@ -146,7 +68,7 @@
    ],
    "url": "https://www.grants-contributions.bayer.com/home/investigator-institution-initiated-research/pharmaceuticals-investigator-institution-initiated-research/",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 28 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 29 run(s) in a row."
   },
   {
    "kind": "blocked",
@@ -155,7 +77,7 @@
    ],
    "url": "https://www.komen.org/breast-cancer-research/grants/opportunities/",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 5 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 6 run(s) in a row."
   },
   {
    "kind": "blocked",
@@ -164,7 +86,7 @@
    ],
    "url": "https://www.lilly.com/science/partners/research-award-program",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 2 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 3 run(s) in a row."
   },
   {
    "kind": "blocked",
@@ -173,24 +95,7 @@
    ],
    "url": "https://www.lillyinvestigatorresearch.com/",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 54 run(s) in a row."
-  },
-  {
-   "kind": "rfp_changed",
-   "ids": [
-    "novartis-investigator-initiated-trials"
-   ],
-   "url": "https://www.novartis.com/healthcare-professionals/investigator-initiated-trials-studies-clinical-and-investigator-initiated-research-non-clinical",
-   "lines_added": [
-    "autoimmune diseases on patients; comorbidities; studies of real-world treatment patterns (incl. e.g. overuse of corticosteroids, delays in systemic therapies i",
-    "ew clinical outcome measures or PROs for clinical trials or real-world practice use across autoimmune diseases Studies employing digital or AI based technologie",
-    "fferent dosing regimens as currently investigated Iptacopan Areas of interest by product: Studies evaluating factors associated with or predictive of treatment outcome"
-   ],
-   "lines_removed": [
-    "ope: Use of asciminib in ABL-independent diseases Iptacopan Areas of interest by product: Studies evaluating factors associated with or predictive of treatment outcome",
-    "unology Ianalumab Disease: ITP and B cell mediated diseases Areas of interest by product Proposals related to the combination of Ianalumab and other Thrombopoietin-Rec"
-   ],
-   "detail": "+3 / -2 RFP-related passages since 2026-12-13"
+   "detail": "blocked (403); a model must read this page. Failed 55 run(s) in a row."
   },
   {
    "kind": "blocked",
@@ -199,22 +104,25 @@
    ],
    "url": "https://www.pcori.org/funding-opportunities/announcement/improving-methods-conducting-patient-centered-comparative-clinical-effectiveness-research-pcori-funding-announcement-cycle-1-2027",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 1 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 2 run(s) in a row."
   },
   {
-   "kind": "now_readable",
+   "kind": "blocked",
    "ids": [
     "pcori-improving-methods-cycle3-2026"
    ],
    "url": "https://www.pcori.org/funding-opportunities/announcement/improving-methods-conducting-patient-centered-comparative-clinical-effectiveness-research-pcori-funding-announcement-cycle-3-2026",
-   "dates": [
-    "2026-08-04",
-    "2026-08-19",
-    "2026-09-09",
-    "2026-10-14",
-    "2027-01-12"
+   "http": 403,
+   "detail": "blocked (403); a model must read this page. Failed 1 run(s) in a row."
+  },
+  {
+   "kind": "blocked",
+   "ids": [
+    "pcori-open-competition-implementation-findings-from-pcori-s"
    ],
-   "detail": "readable again after 1 failed run(s); 5 dates on the page, no baseline to compare."
+   "url": "https://www.pcori.org/funding-opportunities/announcement/open-competition-implementation-findings-pcoris-research-investments-pcori-funding-announcement-cycle-1-2027",
+   "http": 403,
+   "detail": "blocked (403); a model must read this page. Failed 1 run(s) in a row."
   },
   {
    "kind": "blocked",
@@ -224,7 +132,7 @@
    ],
    "url": "https://www.pfizer.com/about/programs-policies/grants/competitive-grants",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 5 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 6 run(s) in a row."
   },
   {
    "kind": "blocked",
@@ -233,27 +141,7 @@
    ],
    "url": "https://www.pfizer.com/about/programs-policies/grants/investigator-sponsored-research",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 5 run(s) in a row."
-  },
-  {
-   "kind": "now_readable",
-   "ids": [
-    "zymeworks-investigator-research"
-   ],
-   "url": "https://www.zymeworks.com/partners/",
-   "dates": [],
-   "detail": "readable again after 1 failed run(s); 0 dates on the page, no baseline to compare."
-  },
-  {
-   "kind": "new_federal_opportunity",
-   "ids": [],
-   "url": "https://www.grants.gov/search-results-detail/361439",
-   "opportunity": "PAR-28-044",
-   "agency": "HHS-NIH11",
-   "title": "Cancer Center Support Grants (CCSGs) for NCI-designated Cancer Centers (P30 Clinical Trial Optional)",
-   "close": "09/25/2029",
-   "status": "posted",
-   "detail": "PAR-28-044 (HHS-NIH11, posted) not previously seen"
+   "detail": "blocked (403); a model must read this page. Failed 6 run(s) in a row."
   }
  ]
 }
