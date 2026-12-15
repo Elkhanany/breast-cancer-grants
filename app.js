@@ -216,6 +216,58 @@ function runway(){
   document.getElementById('rw').classList.add('rw');
 }
 
+/* ---------- masthead art ---------- */
+/* A runway in perspective whose approach lights are the real deadlines in view: the soonest near
+   the threshold, a year out at the horizon, coloured by urgency band and sized by award. It
+   follows the view, the filters and the search, like everything else on the page. */
+function hero(){
+  const el=document.getElementById('mastart'); if(!el) return;
+  const W=540, VH=186, HY=34, YB=VH-2, VX=372, NCX=292, NHW=210, DAYS_PER_Z=22, ZMAX=1+365/DAYS_PER_Z;
+  const y=z=>HY+(YB-HY)/z, cx=z=>VX+(NCX-VX)/z, hw=z=>NHW/z, zOf=d=>1+d/DAYS_PER_Z;
+  const f=n=>n.toFixed(1);
+  const steps=[]; for(let z=1; z<=ZMAX+1e-9; z+=0.25) steps.push(z);
+  const L=steps.map(z=>`${f(cx(z)-hw(z))},${f(y(z))}`), R=steps.map(z=>`${f(cx(z)+hw(z))},${f(y(z))}`);
+  let g=`<defs><linearGradient id="tarmacfade" x1="0" y1="1" x2=".25" y2="0">
+      <stop offset="0" style="stop-color:var(--tarmac);stop-opacity:.95"/>
+      <stop offset="1" style="stop-color:var(--tarmac);stop-opacity:0"/></linearGradient>
+    <filter id="lampglow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="2.2"/></filter></defs>`;
+  g+=`<polygon class="tarmac" points="${L.join(' ')} ${R.slice().reverse().join(' ')}"/>`;
+  g+=`<polyline class="edge" points="${L.join(' ')}"/><polyline class="edge" points="${R.join(' ')}"/>`;
+  // threshold bars, then the centreline dashes shrinking into the distance
+  for(let i=-5;i<=5;i++){ if(!i) continue; const fr=i/6*0.86, z0=1.02, z1=1.2;
+    g+=`<line class="bar" x1="${f(cx(z0)+fr*hw(z0))}" y1="${f(y(z0))}" x2="${f(cx(z1)+fr*hw(z1))}" y2="${f(y(z1))}" stroke-width="3.4"/>`; }
+  for(let d=0.3; d<ZMAX-1; d+=0.5){ const z0=1+d, z1=z0+0.22;
+    g+=`<line class="dash" x1="${f(cx(z0))}" y1="${f(y(z0))}" x2="${f(cx(z1))}" y2="${f(y(z1))}" stroke-width="${f(1.8/Math.sqrt(z0))}"/>`; }
+  // unlit edge lamps every two weeks, so the empty stretches still read as a runway
+  const gap=z=>hw(z)+9/z;
+  for(let d=0; d<=364; d+=14){ const z=zOf(d), r=f(2/Math.sqrt(z));
+    g+=`<circle class="lamp-off" cx="${f(cx(z)-gap(z))}" cy="${f(y(z))}" r="${r}"/><circle class="lamp-off" cx="${f(cx(z)+gap(z))}" cy="${f(y(z))}" r="${r}"/>`; }
+  // month marks on the right
+  [[0,'today'],[30,'1 mo'],[90,'3 mo'],[365,'12 mo']].forEach(([d,t])=>{ const z=zOf(d), x=cx(z)+gap(z)+6/Math.sqrt(z);
+    g+=`<line class="tick-l" x1="${f(x)}" y1="${f(y(z))}" x2="${f(x+7)}" y2="${f(y(z))}"/><text class="tick" x="${f(x+10)}" y="${f(y(z)+3)}">${t}</text>`; });
+  // the lit lamps: each week's deadlines form one bar of lights across the runway, like approach lights
+  const rows=pool().filter(r=>r.d && r.do>=0 && r.do<=365).sort((a,b)=>a.do-b.do);
+  const maxA=Math.max(1,...rows.map(r=>r.amt||0));
+  const COL={crit:'var(--crit)',soon:'var(--soon)',range:'var(--range)',later:'var(--accent-soft)'};
+  const weeks={}; rows.forEach(r=>{ (weeks[Math.floor(r.do/7)] ||= []).push(r); });
+  const placed=[];
+  Object.keys(weeks).forEach(w=>{ const grp=weeks[w], m=grp.length, z=zOf(+w*7+3.5);
+    const step=Math.min(0.24, 1.7/Math.max(m-1,1));
+    grp.forEach((r,j)=>placed.push({r, z, fr:Math.max(-0.92,Math.min(0.92,(j-(m-1)/2)*step))})); });
+  placed.forEach(({r,z,fr},i)=>{
+    const x=cx(z)+fr*hw(z), yy=y(z);
+    const rad=(2.2+3.2*Math.sqrt((r.amt||0)/maxA))/Math.pow(z,0.6), c=COL[band(r.do)]||'var(--accent-soft)';
+    g+=`<g class="lamp" data-i="${r.idx}" style="--d:${(i*0.075).toFixed(2)}s"><title>${esc(r.s)} — ${esc(r.p)} · ${fmt(r.d)}${
+        r.do===0?' (today)':` (in ${r.do} days)`}</title>
+      <circle class="halo" cx="${f(x)}" cy="${f(yy)}" r="${f(rad*2.8)}" fill="${c}" filter="url(#lampglow)"/>
+      <circle class="core" cx="${f(x)}" cy="${f(yy)}" r="${f(rad)}" fill="${c}"/></g>`;
+  });
+  const n=rows.length;
+  g+=`<text class="cap" x="0" y="10">${n ? `${n} deadline${n===1?'':'s'} on the runway` : 'no posted deadlines in view'}</text>`;
+  g+=`<text class="cap" x="0" y="24" style="letter-spacing:.06em;text-transform:none">next twelve months${q?' · matching your search':''}</text>`;
+  el.innerHTML=`<svg viewBox="0 0 ${W} ${VH}" preserveAspectRatio="xMaxYMax meet" role="img" aria-label="${n} upcoming deadlines drawn as runway lights, nearest first">${g}</svg>`;
+}
+
 /* ---------- chips ---------- */
 function chips(){
   const forCats=pool('cat'), forFoci=pool('focus');
@@ -350,7 +402,7 @@ function setAudience(a){
   document.getElementById('tier').value='';
   audienceChrome(); syncSort(); syncURL(); redraw();
 }
-function redraw(){ strip(); chips(); runway(); wireRunway(); render(); newly(); }
+function redraw(){ strip(); chips(); runway(); wireRunway(); hero(); render(); newly(); }
 
 /* What the search found, and where the matches it is not showing went. An empty table must
    never hide that the fellows view, a filter, or the newly surfaced list has the answer. */
@@ -463,9 +515,12 @@ document.addEventListener('click', e=>{
   const row=e.target.closest('tr.row');
   if(row && !e.target.closest('a')){ const i=+row.dataset.i; open.has(i)?open.delete(i):open.add(i); render(); return; }
   const st=e.target.closest('.st');
-  if(st){ urg = urg===st.dataset.urg ? null : st.dataset.urg; strip(); render(); return; }
+  if(st){ urg = urg===st.dataset.urg ? null : st.dataset.urg; redraw(); return; }
   const ch=e.target.closest('[data-cat]');
-  if(ch){ cats.has(ch.dataset.cat)?cats.delete(ch.dataset.cat):cats.add(ch.dataset.cat); chips(); render(); return; }
+  if(ch){ cats.has(ch.dataset.cat)?cats.delete(ch.dataset.cat):cats.add(ch.dataset.cat); redraw(); return; }
+  const lamp=e.target.closest('.mast-art .lamp');
+  if(lamp){ const r=DATA[+lamp.dataset.i]; if(r&&r.d){ month=r.d.slice(0,7); redraw();
+    document.querySelector('.tablewrap').scrollIntoView({behavior:'smooth',block:'start'}); } return; }
   const ty=e.target.closest('[data-type]');
   if(ty){ const k=ty.dataset.type; types.has(k)?types.delete(k):types.add(k); redraw(); return; }
   if(e.target.closest('[data-bs]')){ bsOnly=!bsOnly; redraw(); return; }
@@ -480,13 +535,13 @@ document.addEventListener('click', e=>{
       document.getElementById('newbar').scrollIntoView({behavior:'smooth',block:'start'}); }
     return; }
   const cf=e.target.closest('[data-focus]');
-  if(cf){ foci.has(cf.dataset.focus)?foci.delete(cf.dataset.focus):foci.add(cf.dataset.focus); chips(); render(); return; }
+  if(cf){ foci.has(cf.dataset.focus)?foci.delete(cf.dataset.focus):foci.add(cf.dataset.focus); redraw(); return; }
   const av=e.target.closest('[data-aud]');
   if(av){ setAudience(av.dataset.aud); return; }
   const tk=e.target.closest('[data-track]');
   if(tk){ track=tk.dataset.track; PROFILE.track=track; saveProfile(PROFILE);
     document.querySelectorAll('[data-track]').forEach(b=>b.setAttribute('aria-pressed', String(b===tk)));
-    strip(); chips(); runway(); wireRunway(); render(); return; }
+    redraw(); return; }
   const cl=e.target.closest('#changetoggle');
   if(cl){ const pane=document.getElementById('changepane');
     pane.hidden=!pane.hidden; cl.setAttribute('aria-expanded', String(!pane.hidden)); return; }
@@ -536,8 +591,8 @@ qin.addEventListener('keydown', e=>{
     document.querySelector('.tablewrap').scrollIntoView({behavior:'smooth',block:'start'}); }
 });
 document.getElementById('sort').addEventListener('change', e=>{ sortBy=e.target.value; syncSort(); render(); });
-document.getElementById('verd').addEventListener('change', e=>{ verd=e.target.value; render(); });
-document.getElementById('tier').addEventListener('change', e=>{ tier=e.target.value; render(); });
+document.getElementById('verd').addEventListener('change', e=>{ verd=e.target.value; redraw(); });
+document.getElementById('tier').addEventListener('change', e=>{ tier=e.target.value; redraw(); });
 
 const tip=document.getElementById('tip');
 function wireRunway(){
