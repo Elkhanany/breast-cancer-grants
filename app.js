@@ -370,7 +370,10 @@ function audienceChrome(){
   const fellows = aud==='fellow';
   document.querySelectorAll('[data-aud]').forEach(b=>
     b.setAttribute('aria-pressed', String(b.dataset.aud===aud)));
-  document.querySelectorAll('.pf-faculty').forEach(n=>{ n.hidden = fellows; });
+  /* Profile-bar items keep their space when hidden (pf-hold), so the bar does not reflow. */
+  document.querySelectorAll('.pf-faculty').forEach(n=>{
+    if(n.classList.contains('pf-hold')){ n.hidden=false; n.style.visibility = fellows ? 'hidden' : ''; }
+    else n.hidden = fellows; });
   document.querySelectorAll('.pf-fellow').forEach(n=>{ n.hidden = !fellows; });
   const tw=document.querySelector('.tablewrap'); if(tw) tw.classList.toggle('fellows', fellows);
   const eh=document.getElementById('eligHead');
@@ -438,7 +441,9 @@ function render(){
   const rows=sortRows(pool());
   const universe=DATA.filter(r=>r.au.includes(aud)).length;
   document.getElementById('count').textContent = rows.length+' of '+universe;
-  const sub=document.getElementById('sub'); if(sub) sub.innerHTML=SUB[aud](universe);
+  AUDS.forEach(([a])=>{ const el=document.getElementById('sub-'+a); if(!el) return;
+    el.innerHTML=SUB[a](DATA.filter(r=>r.au.includes(a)).length);
+    el.classList.toggle('off', a!==aud); el.setAttribute('aria-hidden', String(a!==aud)); });
   const tb=document.getElementById('tb');
   document.getElementById('empty').hidden = rows.length>0;
   searchSummary(rows.length);

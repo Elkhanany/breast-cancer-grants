@@ -146,6 +146,11 @@ h1{font-family:var(--serif);font-weight:400;font-size:clamp(30px,4.2vw,46px);lin
   margin:0 0 6px;color:var(--ink);text-wrap:balance;letter-spacing:-.005em}
 h1 em{font-style:italic;color:var(--accent)}
 .sub{color:var(--muted);font-size:14.5px;max-width:70ch;margin:0 0 20px}
+/* Both views' subtitles share one cell, so the cell is always as tall as the longer one and the
+   View bar below never moves when the view switches. */
+.subs{display:grid}
+.subs>.sub{grid-area:1/1}
+.subs>.sub.off{visibility:hidden}
 .sub b{color:var(--body);font-weight:600}
 
 /* ---------- profile bar ---------- */
@@ -334,7 +339,10 @@ code{font-family:var(--mono);font-size:.92em;background:var(--panel-3);padding:1
     <div class="mast-hero">
       <div>
         <h1>Breast cancer grant <em>runway</em></h1>
-        <p class="sub" id="sub">Loading…</p>
+        <div class="subs">
+          <p class="sub" id="sub-faculty">Loading…</p>
+          <p class="sub off" id="sub-fellow" aria-hidden="true"></p>
+        </div>
       </div>
       <div class="mast-art" id="mastart"></div>
     </div>
@@ -345,7 +353,7 @@ code{font-family:var(--mono);font-size:.92em;background:var(--panel-3);padding:1
           <button data-aud="fellow" aria-pressed="false">Fellows &amp; trainees</button>
         </span>
       </div>
-      <div class="pf pf-faculty"><span class="k">BCM track</span>
+      <div class="pf pf-faculty pf-hold"><span class="k">BCM track</span>
         <span class="trackpick" role="group" aria-label="Appointment track">
           <button data-track="unknown" aria-pressed="true">Unconfirmed</button>
           <button data-track="tenure" aria-pressed="false">Tenure-track</button>
@@ -353,7 +361,7 @@ code{font-family:var(--mono);font-size:.92em;background:var(--panel-3);padding:1
         </span>
       </div>
       <div class="pf"><span class="k">Showing</span><span class="v" id="count">—</span></div>
-      <div class="pf pf-faculty" style="color:var(--faint);font-size:11px">track saved in this browser only</div>
+      <div class="pf pf-faculty pf-hold" style="color:var(--faint);font-size:11px">track saved in this browser only</div>
     </div>
     <div class="searchbar" role="search">
       <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg>
