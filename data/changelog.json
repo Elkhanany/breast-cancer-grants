@@ -1,6 +1,27 @@
 {
  "entries": [
   {
+   "date": "2026-12-15",
+   "kind": "update",
+   "summary": "32 records re-verified; no deadline moved. 5 added (Helis 2027 BCM limited-submission call, LOI 2027-01-15, plus 4 promotions); K99/R00 and LRP L30 tagged for fellows; award_type backfilled on 29 fellow records; 25 candidates surfaced, 20 open to fellows.",
+   "added": 5,
+   "changed": 38,
+   "retired": 0,
+   "details": [
+    "zymeworks-investigator-research: confidence unverified -> verified",
+    "beone-medicines-investigator-initiated-trial-program: url moved to beoneclinicaltrials.com (301); support stated as study drug and/or funding; solid-tumor areas of interest \"coming in 2027\"",
+    "nci-k99-r00: audience -> fellow (trainee-only), verdict eligible -> ruled-out, award_type career",
+    "nih-lrp-clinical-research-l30-fy2027: audience -> faculty+fellow (F32/T32 trainees eligible; citizenship rule), L60/L32 folded into L30",
+    "rice-synthx-duncan-ccc-synthx-dldccc-cancer-seed-grant: 2026 round went to Rice-Houston Methodist (note)",
+    "helis-foundation-bcm-cancer-research-2027: new posted-cycle record (internal LOI 2027-01-15, full 2027-03-26, up to $250K/yr x 3, limited submission)",
+    "asco-aacr-methods-clinical-cancer-research-workshop: promoted from candidates (faculty+fellow)",
+    "tmc-innovation-accelerator-cancer-medical-devices: promoted from candidates (faculty)",
+    "bcsc-collaborative-research-projects-custom-datasets-scc: promoted from candidates (faculty)",
+    "m-d-anderson-foundation-medical-health-grants-texas-center: promoted from candidates (faculty)",
+    "award_type backfilled on 29 fellow-eligible records"
+   ]
+  },
+  {
    "date": "2026-12-13",
    "kind": "update",
    "summary": "102 records re-verified; Gateway's shared LOI moved to 2027-05-07; five CPRIT Cycle 2 closing dates corrected to 2026-11-18; 4 added (PCORI Methods Cycle 1 2027 plus 3 promotions); 4 candidates surfaced.",
