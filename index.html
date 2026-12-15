@@ -26,6 +26,7 @@ try{var t=localStorage.getItem('bcgr.theme.v1');if(t==='light'||t==='dark')docum
   --range:#2B4A8A; --range-bg:#EDF1F9; --later:#5F6775; --later-bg:#F1F3F6;
   --ok:#1F5C3A; --ok-bg:#EAF3EE;
   --on-accent:#FFFFFF; --thead:#002060; --thead-fg:#FFFFFF; --thead-hover:#2B4A8A; --mark:#FBE3A1;
+  --glow:rgba(43,74,138,.09); --tarmac:#E9EDF5; --tarmac-edge:#B9C3D6; --lamp-off:#C9D1DF;
   --shadow:0 1px 2px rgba(20,26,38,.05), 0 4px 14px rgba(20,26,38,.05);
   --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
   --sans:"Instrument Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
@@ -40,6 +41,7 @@ try{var t=localStorage.getItem('bcgr.theme.v1');if(t==='light'||t==='dark')docum
   --range:#8FAEE0; --range-bg:#16223A; --later:#9BA6B8; --later-bg:#182030;
   --ok:#79C79B; --ok-bg:#12241B;
   --on-accent:#0C1220; --thead:#1B2740; --thead-fg:#EEF2F8; --thead-hover:#26324B; --mark:#5C4714;
+  --glow:rgba(127,160,216,.14); --tarmac:#18223A; --tarmac-edge:#3A4A6B; --lamp-off:#2E3B57;
   --shadow:0 1px 2px rgba(0,0,0,.3), 0 4px 14px rgba(0,0,0,.25);
 }}
 :root[data-theme="dark"]{
@@ -51,6 +53,7 @@ try{var t=localStorage.getItem('bcgr.theme.v1');if(t==='light'||t==='dark')docum
   --range:#8FAEE0; --range-bg:#16223A; --later:#9BA6B8; --later-bg:#182030;
   --ok:#79C79B; --ok-bg:#12241B;
   --on-accent:#0C1220; --thead:#1B2740; --thead-fg:#EEF2F8; --thead-hover:#26324B; --mark:#5C4714;
+  --glow:rgba(127,160,216,.14); --tarmac:#18223A; --tarmac-edge:#3A4A6B; --lamp-off:#2E3B57;
   --shadow:0 1px 2px rgba(0,0,0,.3), 0 4px 14px rgba(0,0,0,.25);
 }
 *{box-sizing:border-box}
@@ -108,8 +111,33 @@ body{margin:0;background:var(--ground);color:var(--body);font-family:var(--sans)
 mark{background:var(--mark);color:inherit;border-radius:2px;padding:0 1px}
 @media (max-width:700px){.searchbar kbd{display:none}.searchbar input{padding-right:12px}}
 
+/* ---------- masthead art: the runway, lit by real deadlines ---------- */
+.mast-hero{display:grid;grid-template-columns:minmax(0,1fr) clamp(320px,36vw,540px);gap:28px;align-items:end}
+.mast-art{position:relative;height:186px;margin:-10px 0 12px}
+.mast-art::before{content:"";position:absolute;inset:-8px -8px 0 -8px;pointer-events:none;
+  background:radial-gradient(var(--line) 1px, transparent 1.3px) 0 0/14px 14px;
+  -webkit-mask-image:radial-gradient(70% 90% at 70% 20%, #000 0%, transparent 75%);
+          mask-image:radial-gradient(70% 90% at 70% 20%, #000 0%, transparent 75%)}
+.mast-art svg{position:relative;display:block;width:100%;height:100%;overflow:visible}
+.mast-art .tarmac{fill:url(#tarmacfade)}
+.mast-art .edge{stroke:var(--tarmac-edge);stroke-width:1.1;fill:none}
+.mast-art .dash{stroke:var(--accent-soft);stroke-linecap:round;opacity:.45}
+.mast-art .bar{stroke:var(--tarmac-edge);stroke-linecap:butt}
+.mast-art .lamp-off{fill:var(--lamp-off)}
+.mast-art .lamp{cursor:default}
+.mast-art .lamp circle.halo{opacity:.22}
+.mast-art .lamp circle.core{animation:lamp 3.6s ease-in-out infinite;animation-delay:var(--d,0s)}
+@keyframes lamp{0%,100%{opacity:.78}12%{opacity:1}}
+.mast-art .tick{font-family:var(--mono);font-size:9px;fill:var(--faint);letter-spacing:.04em}
+.mast-art .tick-l{stroke:var(--line-strong);stroke-width:1}
+.mast-art .cap{font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;fill:var(--faint)}
+@media (max-width:1100px){.mast-hero{grid-template-columns:1fr;gap:0}.mast-art{height:140px;max-width:560px;margin:0 0 16px}}
+@media (max-width:620px){.mast-art{display:none}}
+@media (prefers-reduced-motion:reduce){.mast-art .lamp circle.core{animation:none}}
+
 /* ---------- masthead ---------- */
-header.mast{border-bottom:1px solid var(--line);background:var(--panel);
+header.mast{border-bottom:1px solid var(--line);
+  background:radial-gradient(900px 280px at 88% -40px, var(--glow), transparent 70%), var(--panel);
   padding:26px 0 0;margin-bottom:22px}
 .mast-in{max-width:1500px;margin:0 auto;padding:0 24px}
 .eyebrow{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;
@@ -303,8 +331,13 @@ code{font-family:var(--mono);font-size:.92em;background:var(--panel-3);padding:1
         <span>Dark mode</span>
       </button>
     </div>
-    <h1>Breast cancer grant <em>runway</em></h1>
-    <p class="sub" id="sub">Loading…</p>
+    <div class="mast-hero">
+      <div>
+        <h1>Breast cancer grant <em>runway</em></h1>
+        <p class="sub" id="sub">Loading…</p>
+      </div>
+      <div class="mast-art" id="mastart"></div>
+    </div>
     <div class="profile">
       <div class="pf"><span class="k">View</span>
         <span class="audpick" role="group" aria-label="Who this view is for">
