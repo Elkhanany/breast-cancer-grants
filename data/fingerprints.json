@@ -7,7 +7,7 @@
     "dod-bcrp-era-of-hope-scholar-fy26",
     "dod-bcrp-transformative-consortium-development-fy26"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -41,7 +41,7 @@
     "dod-bcrp-fy27-outlook",
     "dod-bcrp-transformative-consortium-award-fy26"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-11-19"
@@ -73,7 +73,7 @@
    "ids": [
     "cprit-iira"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "sha": "ecfad0caa70417f2",
@@ -85,7 +85,7 @@
     "cprit-iiracca",
     "cprit-iirap"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "sha": "b13a739541abd8ab",
@@ -96,7 +96,7 @@
    "ids": [
     "cprit-iiract"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "sha": "9012ce2aee0fd1fa",
@@ -107,7 +107,7 @@
    "ids": [
     "cprit-iiracsbc"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "sha": "bcc29147874ae0f4",
@@ -120,7 +120,7 @@
     "gateway-nci-spore-p20-program",
     "gateway-traditional-grant-program"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2027-05-07"
@@ -133,7 +133,7 @@
    "ids": [
     "nih-parent-k08"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-01-07",
@@ -191,7 +191,7 @@
    "ids": [
     "nih-parent-k23"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-01-07",
@@ -248,7 +248,7 @@
    "ids": [
     "nci-modular-r01-ccps"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-02-05",
@@ -348,7 +348,7 @@
    "ids": [
     "nih-parent-r01"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-01-07",
@@ -402,7 +402,7 @@
    "ids": [
     "nih-parent-r03"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-01-07",
@@ -465,7 +465,7 @@
    "ids": [
     "nih-parent-r21"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-01-07",
@@ -573,7 +573,7 @@
    "ids": [
     "ncats-ctsa-um1"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-01-28",
@@ -622,7 +622,7 @@
    "ids": [
     "nimhd-older-adults-disparities-r01"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-01-07",
@@ -891,7 +891,7 @@
    "ids": [
     "nci-cpc-planning-r34"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-02-25",
@@ -931,7 +931,7 @@
    "ids": [
     "nci-k99-r00"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-02-13",
@@ -1022,7 +1022,7 @@
    "ids": [
     "nci-imaging-fluid-tumor-monitoring-r01"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-01-07",
@@ -1071,7 +1071,7 @@
    "ids": [
     "nci-basic-cancer-health-disparities-r01"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-02-05",
@@ -1118,7 +1118,7 @@
    "ids": [
     "nci-basic-cancer-health-disparities-r21"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-02-16",
@@ -1165,7 +1165,7 @@
    "ids": [
     "nci-merit-r37-extension"
    ],
-   "checked": "2026-12-07T01:51:29",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2028-09-08"
@@ -1201,7 +1201,7 @@
    "ids": [
     "nci-biospecimen-assay-u01"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-02-04",
@@ -1331,7 +1331,7 @@
    "ids": [
     "nci-spore-p50-2027-2029"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-10-14",
@@ -1480,7 +1480,7 @@
    "ids": [
     "nci-r50-research-specialist"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-05-04",
@@ -1501,7 +1501,7 @@
    "ids": [
     "cri-technology-impact-award"
    ],
-   "checked": "2026-11-13T01:52:58",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-11-15",
@@ -1521,7 +1521,7 @@
     "cprit-rft",
     "cprit-rrs"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-06-23",
@@ -1633,7 +1633,7 @@
    "ids": [
     "nlm-clinical-informatics-r01"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-02-11",
@@ -1770,7 +1770,7 @@
    "ids": [
     "nih-parent-p01"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-10-14",
@@ -1787,7 +1787,7 @@
    "ids": [
     "hope-funds-postdoctoral-fellowship"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-09-24",
@@ -1806,7 +1806,7 @@
     "pcori-engagement-capacity-building-fall-2026",
     "pcori-placer-cycle1-2027"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-09-01",
@@ -1840,7 +1840,7 @@
    "ids": [
     "pcori-broad-pragmatic-studies-cycle3-2026"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-08-04",
@@ -1879,8 +1879,8 @@
    "ids": [
     "pcori-improving-methods-cycle3-2026"
    ],
-   "checked": "2026-12-15T01:51:15",
-   "status": 403,
+   "checked": "2026-12-17T01:51:19",
+   "status": 200,
    "dates": [
     "2026-08-04",
     "2026-08-19",
@@ -1888,25 +1888,48 @@
     "2026-10-14",
     "2027-01-12"
    ],
-   "fail_streak": 1
+   "rfp": [
+    "A and FAQs Use the Application Readiness Checklist Submit a Letter of Intent (LOI) through PCORI Connect . All new and returning applicants will use the new PCORI Con",
+    "Agenda comprises a set of Topic Themes that inform focused funding opportunities for patient-centered comparative clinical effectiveness research (CER) through a series o",
+    "Applicant Town Hall Aug. 19, 2026; 1 - 2 pm (ET) View Event Letter of Intent Deadline Sept. 9, 2026, 5 pm (ET) Letter of Intent Status Notification Oct. 14, 2026 Appl",
+    "CORI has launched a new portal, PCORI Connect, to apply for funding opportunities. Apply Here With this PCORI Funding Announcement (PFA), PCORI aims to fund studies that a",
+    "Funding Announcement -- Cycle 3 2026 Research Cycle 3 2026 Funding Opportunities All Funding Opportunities What &amp; Who We Fund Research Project Agenda Topic Themes Inf",
+    "Search Site Submit Close Search PCORI Funding Opportunities Funding Opportunities All Funding Opportunities What &amp; Who We Fund PCORI&#039;s Research Funding Process Wh",
+    "Us Events Explore Our Portfolio Frequently Asked Questions Funding Opportunities PCORI Archive PCORI News Hub Topics Sign up for updates X Facebook Instagram LinkedIn You",
+    "We Fund Research Project Agenda Topic Themes Inform Focused Funding Opportunities 2027 Research Project Agenda Topic Themes 2026 Research Project Agenda Topic Themes PCORn",
+    "conditions faced by the U.S. population that inform focused funding opportunities for patient-centered comparative clinical effectiveness research (CER) through a series o",
+    "earch PCORI Funding Opportunities Funding Opportunities All Funding Opportunities What &amp; Who We Fund PCORI&#039;s Research Funding Process What You Need to Know to App",
+    "ement in Patient-Centered CER Methods To Support the Use of Real-World Data (RWD) in Multi-Site Patient-Centered CER Methods To Improve the Use of Artificial In",
+    "ers Contact Us Search Search Site Submit Close Search PCORI Funding Opportunities Funding Opportunities All Funding Opportunities What &amp; Who We Fund PCORI&#039;s Resea",
+    "ess FAQs General Awardee FAQs Hybrid Studies Invoicing FAQs Letter of Intent FAQs Letters of Support FAQs Merit Review FAQs PCORI Online FAQs Peer Review Budget and D",
+    "ess Procurement Opportunities Provide Input Leadership Home Funding Opportunities Improving Methods for Conducting Patient-Centered Comparative Clinical Effectiveness Rese",
+    "ew Event Letter of Intent Deadline Sept. 9, 2026, 5 pm (ET) Letter of Intent Status Notification Oct. 14, 2026 Application Deadline Jan. 12, 2027, 5 pm (ET) Merit Rev",
+    "l Policy This policy allows applicants who have submitted a Letter of Intent (LOI) and are invited to submit a full application to defer their application submission",
+    "ns Aug. 4, 2026 Applicant Town Hall Aug. 19, 2026; 1pm (ET) Letter of Intent (LOI) Deadline Sept. 9, 2026; 5 pm (ET) LOI Status Notification Oct. 14, 2026 Application",
+    "oundational Expectations Benefits of Engagement in Research Real-World Examples by Foundational Expectation Frequently Asked Questions Promotional Toolkit Why P",
+    "s in Research PCORI’s Portfolio of Funded Research Upcoming Funding Opportunities Population Insights Reports Powered by PCORnet ® Download Full Announcement Key Dates Onl",
+    "ycle 3 2026 Research Cycle 3 2026 Funding Opportunities All Funding Opportunities What &amp; Who We Fund Research Project Agenda Topic Themes Inform Focused Funding Opport"
+   ],
+   "rfp_v": 2,
+   "fail_streak": 0
   },
   "https://ir.arvinas.com/": {
    "ids": [
     "arvinas-investigator-sponsored-research"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 403,
    "dates": [
     "2026-09-16",
     "2026-10-07"
    ],
-   "fail_streak": 26
+   "fail_streak": 27
   },
   "https://medical.menarinistemline.com/": {
    "ids": [
     "menarini-stemline-iss"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -1974,7 +1997,7 @@
    "ids": [
     "merck-investigator-studies-program"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -1991,7 +2014,7 @@
    "ids": [
     "olema-oncology-iss"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -2016,7 +2039,7 @@
    "ids": [
     "boehringer-ingelheim-iis"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [],
@@ -2036,7 +2059,7 @@
    "ids": [
     "sermonix-pharmaceuticals-collaboration"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -2049,25 +2072,25 @@
    "ids": [
     "stand-up-to-cancer-team-and-catalyst"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 502,
    "dates": [],
-   "fail_streak": 14
+   "fail_streak": 15
   },
   "https://standuptocancer.org/what-we-do/scientific-initiatives/": {
    "ids": [
     "su2c-catalyst"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 502,
    "dates": [],
-   "fail_streak": 14
+   "fail_streak": 15
   },
   "https://thehopefoundation.org/funding-opportunities/": {
    "ids": [
     "hope-foundation-swog-trial-support"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [],
@@ -2078,11 +2101,9 @@
    "ids": [
     "hope-foundation-swog-seed-fund"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
-   "dates": [
-    "2026-07-01"
-   ],
+   "dates": [],
    "rfp": [],
    "rfp_v": 2,
    "fail_streak": 0
@@ -2091,12 +2112,12 @@
    "ids": [
     "hope-foundation-swog-impact-award"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [
-    "issions that were assigned an Impact Score of less than 40. Letter of Intent Instructions STEP 2: If invited, submit a full application Not required for resubmissions",
-    "urements. Key Dates LOI due date: January 15 at 5pm ET Full application due date will be communicated upon invitation to submit Application Procedure STEP 1: Complet"
+    "Application currently closed; please check back later Full application due date will be communicated upon invitation to submit Application Procedure STEP 1: Complet",
+    "issions that were assigned an Impact Score of less than 40. Letter of Intent Instructions STEP 2: If invited, submit a full application Not required for resubmissions"
    ],
    "rfp_v": 2,
    "fail_streak": 0
@@ -2105,16 +2126,16 @@
    "ids": [
     "abbvie-investigator-initiated-studies"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 403,
    "dates": [],
-   "fail_streak": 1
+   "fail_streak": 2
   },
   "https://www.astrazeneca.com/partnering/externally-sponsored-scientific-research.html": {
    "ids": [
     "astrazeneca-esr"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -2205,7 +2226,7 @@
    "ids": [
     "cri-clinical-innovator"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-12-01",
@@ -2219,10 +2240,10 @@
    "ids": [
     "daiichi-sankyo-esr-iis"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
-    "2026-12-15"
+    "2026-12-17"
    ],
    "rfp": [],
    "rfp_v": 2,
@@ -2233,7 +2254,7 @@
     "genentech-investigator-initiated-studies",
     "genentech-roche-iss"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [],
@@ -2244,7 +2265,7 @@
    "ids": [
     "gilead-external-sponsored-research"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -2263,24 +2284,24 @@
    "ids": [
     "lilly-investigator-initiated-research"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 403,
    "dates": [],
-   "fail_streak": 55
+   "fail_streak": 56
   },
   "https://www.novartis.com/healthcare-professionals/investigator-initiated-trials-studies-clinical-and-investigator-initiated-research-non-clinical": {
    "ids": [
     "novartis-investigator-initiated-trials"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [
     "(126 KB) IIT guidance for investigators (719 KB) Strategic areas of interest We welcome unsolicited research proposals from qualified investigators in our strategic a",
     ", and PFMD.org to enhance your project. Global – Strategic areas of interest US – Strategic areas of interest IIT Global Areas of Interest Cardiovascular, Renal &amp;",
-    "Areas of Interest Oncology Ribociclib HR+/HER2- Studies in Breast Cancer Exploring ribociclib with novel/emergent compounds Utilizing real-world data (RWD)",
+    "Areas of Interest Oncology Ribociclib HR+/HER2- Studies in Breast Cancer Supporting studies of novel/emergent compounds Utilizing real-world data (RWD) and",
     "HRQoL and Long-term safety of 177Lu-PSMA-617 Ribociclib HR+/HER2- studies in breast cancer Exploring data on CDK4/6 inhibitor rechallenge Exploring riboci",
-    "Print PDF IIT US Areas of Interest Oncology Ribociclib HR+/HER2- Studies in Breast Cancer Exploring ribociclib with novel/emergent compounds Utilizing re",
+    "Print PDF IIT US Areas of Interest Oncology Ribociclib HR+/HER2- Studies in Breast Cancer Supporting studies of novel/emergent compounds Utilizing real-w",
     "Remibrutinib in RMS Disease : Relapsing Multiple Sclerosis Areas of interest by product Follow the science Impact on the immune system in and outside the CNS – clinic",
     "and management of Iptacopan in PNH patients treated in the real-world setting, across PNH populations. Out of scope: Pediatric studies Clinical trials explorin",
     "at request use of OAV101 Onasemnogene abeparvovec-brve (IT) Areas of interest by product Interventional Studies of OAV IT in patients not included in clinical trials (",
@@ -2289,20 +2310,19 @@
     "eas of interest US – Strategic areas of interest IIT Global Areas of Interest Cardiovascular, Renal &amp; Metabolism Atrasentan Without drug (IgAN, FSGS) Diagnosis and",
     "ent lines, investigating: Clinical efficacy and safety in a real-world setting PROs and QoL Treatment sequencing and treatment approaches post-asciminib (includ",
     "er Exploring data on CDK4/6 inhibitor rechallenge Exploring ribociclib with novel/emergent compounds Utilizing real world data and/or digital health technologie",
-    "erience of patients Out of Scope Any area outside HR+/HER2- breast cancer Any study in overlap with ongoing Novartis-sponsored/supported studies 177LuDOTATA",
+    "er Supporting studies of novel/emergent compounds Utilizing real-world data (RWD) and/or digital health technologies Enhances the treatment experience of patien",
+    "erience of patients Out of Scope Any area outside HR+/HER2- breast cancer Any study in overlap with ongoing Novartis – sponsored/supported studies 177LuDOTA",
     "erization Gene Therapies Onasemnogene abeparvovec-xioi (IV) Areas of interest by product Demonstrating or validating care needs for SMA populations post OAV101 Treatme",
     "ew clinical outcome measures or PROs for clinical trials or real-world practice use across autoimmune diseases Studies employing digital or AI based technologie",
     "fferent dosing regimens as currently investigated Iptacopan Areas of interest by product: Studies evaluating factors associated with or predictive of treatment outcome",
-    "going Novartis-sponsored/supported studies Print PDF IIT US Areas of Interest Oncology Ribociclib HR+/HER2- Studies in Breast Cancer Exploring ribociclib with novel/em",
+    "going Novartis-sponsored/supported studies Print PDF IIT US Areas of Interest Oncology Ribociclib HR+/HER2- Studies in Breast Cancer Supporting studies of novel/emerge",
     "impact of urticaria on patients; comorbidities; studies of real-world treatment patterns (incl. e.g. overuse of corticosteroids, impact on sleep) Studies inves",
     "ing the impact of HS on patients; comorbidities; studies of real-world treatment patterns (including antibiotic cycling, treatment escalation/ de-escalation pat",
     "m Remibrutinib in HS Disease: Hidradenitis suppurativa (HS) Areas of interest by product Disease Related Research: Studies focusing on population-based epidemiology, h",
-    "n changes Differentiation of inclisiran vs. other LLTs in a real-world setting (e.g., adherence, implementation) Pelacarsen / Lp(a) Non-drug IITs Epidemiology a",
-    "nt experience of patients Out of Scope Any area outside HR+/HER2- breast cancer Any study in overlap with ongoing Novartis-sponsored/supported studies 177",
+    "nt experience of patients Out of Scope Any area outside HR+/HER2- breast cancer Any study in overlap with ongoing Novartis – sponsored/supported studies 1",
     "ntaneous urticaria) and CIndU (chronic inducible urticaria) Areas of interest by product Disease Related Research: Population-based epidemiology studies; studies inves",
-    "ogy Ribociclib HR+/HER2- Studies in Breast Cancer Exploring ribociclib with novel/emergent compounds Utilizing real-world data (RWD) and/or digital health techn",
-    "p; 2L) Sequencing of TKIs, clinical efficacy, and safety in real-world settings Patient-reported outcomes (PROs) and quality-of-life issues with current CML the",
-    "pported studies Print PDF IIT US Areas of Interest Oncology Ribociclib HR+/HER2- Studies in Breast Cancer Exploring ribociclib with novel/emergent compounds Uti",
+    "p; 2L) Sequencing of TKIs, clinical efficacy, and safety in real-world setting Patient reported outcomes (PROs) and Quality of life issues with current CML ther",
+    "pported studies Print PDF IIT US Areas of Interest Oncology Ribociclib HR+/HER2- Studies in Breast Cancer Supporting studies of novel/emergent compounds Utilizi",
     "rch proposals from qualified investigators in our strategic areas of interest which we list below. Well-thought through studies that enhance our delivery of innovative",
     "reported outcomes (PRO) Out of scope: Any area outside HR+/HER2- breast cancer Any study in overlap with ongoing Novartis-sponsored/supported studies Pri",
     "ressed [mHSPC] HRQoL and Long-term safety of 177Lu-PSMA-617 Ribociclib HR+/HER2- studies in breast cancer Exploring data on CDK4/6 inhibitor rechallenge Explori",
@@ -2312,8 +2332,7 @@
     "t request use of OAV101 Global Health Crizanlizumab, SEG101 Areas of interest by product: Predicators of response to crizanlizumab SCD biomarker endpoints Hematologic",
     "ted outcomes (PRO) Out of scope: Any area outside HR+/HER2- breast cancer Any study in overlap with ongoing Novartis-sponsored/supported studies Print PDF I",
     "ting retreatment or extended treatment with 177 Lu-PSMA-617 Real-world evidence in prostate cancer for 177 Lu-PSMA-617 Health disparities in advanced prostate c",
-    "vestigating the impact of urticaria on patients; studies of real-world treatment patterns (including, for example, overuse of corticosteroids and impact on slee",
-    "xploring ribociclib with novel/emergent compounds Utilizing real-world data (RWD) and/or digital health technologies Enhances the treatment experience of patien"
+    "vestigating the impact of urticaria on patients; studies of real-world treatment patterns (incl. e.g. overuse of corticosteroids, impact on sleep); studies of p"
    ],
    "rfp_v": 2,
    "fail_streak": 0
@@ -2323,7 +2342,7 @@
     "pfizer-competitive-grants-program",
     "pfizer-atirmociclib-breast-cancer-rfp-2027"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 403,
    "dates": [
     "2026-10-01",
@@ -2344,22 +2363,22 @@
     "2027-01-28",
     "2027-02-03"
    ],
-   "fail_streak": 6
+   "fail_streak": 7
   },
   "https://www.pfizer.com/about/programs-policies/grants/investigator-sponsored-research": {
    "ids": [
     "pfizer-investigator-sponsored-research"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 403,
    "dates": [],
-   "fail_streak": 6
+   "fail_streak": 7
   },
   "https://misp-investigator-studies.com/areas-of-interest": {
    "ids": [
     "merck-investigator-studies-program"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -2372,7 +2391,7 @@
    "ids": [
     "gilead-external-sponsored-research"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -2386,7 +2405,7 @@
     "merck-investigator-studies-program",
     "merck-misp-sac-tmt-iisp-2026"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -2404,7 +2423,7 @@
    "ids": [
     "agendia-flex-registry-substudies"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -2449,7 +2468,7 @@
    "ids": [
     "merck-misp-sac-tmt-iisp-2026"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-11-30"
@@ -2508,7 +2527,7 @@
    "ids": [
     "bms-independent-research-isr"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -2528,7 +2547,7 @@
    "ids": [
     "eisai-investigator-initiated-studies"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -2631,7 +2650,7 @@
    "ids": [
     "puma-biotechnology-ist"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -2665,7 +2684,7 @@
    "ids": [
     "nih-dissemination-implementation-r01-par-25-144"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-01-07",
@@ -2727,7 +2746,7 @@
    "ids": [
     "nih-katz-esi-r01-par-25-322"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2025-12-29",
@@ -2783,7 +2802,7 @@
    "ids": [
     "hologic-grant-program"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -2805,7 +2824,7 @@
    "ids": [
     "bslmc-macdonald-research-fund"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-11-09",
@@ -2848,7 +2867,7 @@
    "ids": [
     "nih-pragmatic-trials-health-care-systems-par-28-010"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-12-04",
@@ -2867,12 +2886,10 @@
    "ids": [
     "hope-foundation-swog-career-engagement-award"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
-   "rfp": [
-    "otected for research in the clinic or laboratory. Key Dates Applications due March 15 Application Procedure 2026 Request for Applications Hope Grant Budget Template A"
-   ],
+   "rfp": [],
    "rfp_v": 2,
    "fail_streak": 0
   },
@@ -2880,7 +2897,7 @@
    "ids": [
     "hope-foundation-coltman-fellowship"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -2939,7 +2956,7 @@
    "ids": [
     "cri-clip-grant"
    ],
-   "checked": "2026-12-01T01:51:14",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-12-01",
@@ -2972,7 +2989,7 @@
    "ids": [
     "nci-therapy-induced-adverse-sequelae-r01-par-25-145"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2028-01-07",
@@ -2988,7 +3005,7 @@
    "ids": [
     "jazz-investigator-sponsored-trials"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -3018,7 +3035,7 @@
    "ids": [
     "neogenomics-investigator-initiated-collaborations"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -3044,7 +3061,7 @@
    "ids": [
     "cprit-texas-regional-training-award-r272-trta"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "sha": "e2ad3018a41b0ae6",
@@ -3055,7 +3072,7 @@
    "ids": [
     "cprit-trec"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "sha": "05fee5630e2db591",
@@ -3066,7 +3083,7 @@
    "ids": [
     "cprit-cia"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "sha": "cf1501007c23fb98",
@@ -3077,7 +3094,7 @@
    "ids": [
     "cprit-cpra"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "sha": "85d0171a745f8ea6",
@@ -3088,7 +3105,7 @@
    "ids": [
     "cprit-iira-eoc"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "sha": "88597fe00eefa61a",
@@ -3099,7 +3116,7 @@
    "ids": [
     "cprit-rtawd"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "sha": "57d3f549f3b030ea",
@@ -3110,7 +3127,7 @@
    "ids": [
     "cprit-ctna"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "sha": "355c3a73c4e3eb61",
@@ -3121,7 +3138,7 @@
    "ids": [
     "cprit-rrcta"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "sha": "a36cf6397104dfa3",
@@ -3132,7 +3149,7 @@
    "ids": [
     "cprit-cfsa"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "sha": "f5ed11de96c70604",
@@ -3143,7 +3160,7 @@
    "ids": [
     "nih-standard-due-dates-reference"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-03-24"
@@ -3219,7 +3236,7 @@
    "ids": [
     "nlm-bioinformatics-r01-par-26-040"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-02-11",
@@ -3234,7 +3251,7 @@
    "ids": [
     "nci-egrp-cohort-studies-par-27-073"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-05-04",
@@ -3269,7 +3286,7 @@
    "ids": [
     "nci-early-onset-cancers-par-26-150"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-10-14",
@@ -3308,7 +3325,7 @@
    "ids": [
     "natera-signatera-iit-collaboration"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-10-07"
@@ -3340,7 +3357,7 @@
    "ids": [
     "nci-academic-industrial-partnerships-r01-par-25-337"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-02-05",
@@ -3387,10 +3404,10 @@
    "ids": [
     "myriad-precise-mrd-research-collaboration"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
-    "2026-12-14"
+    "2026-12-16"
    ],
    "rfp": [
     "CREA) to evaluate the maintenance of complete response with trastuzumab deruxtecan (T-DXd) in HER2-positive advanced or metastatic breast cancer patients and whether ctDNA",
@@ -3427,7 +3444,7 @@
    "ids": [
     "nih-bridge2ai-stage2-u24-rfa-rm-28-010"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-07-08",
@@ -3445,14 +3462,12 @@
    "ids": [
     "exact-sciences-research-grants"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [
     "DX &reg; products in early-stage hormone-receptor positive breast cancer and research using the Oncomap&trade; extra test in advanced solid tumors with a p",
-    "Liver test Oncotype DX Breast DCIS Score® test Oncotype DX Breast Recurrence Score® test Oncotype DX Colon Recurrence Score® test Riskguard® test Science S",
     "OncoExTra&#174; test Oncoguard&#174; Liver test Oncotype DX Breast DCIS Score&#174; test Oncotype DX Breast Recurrence Score&#174; test Oncotype DX Colon Re",
-    "ect™ test OncoExTra® test Oncoguard® Liver test Oncotype DX Breast DCIS Score® test Oncotype DX Breast Recurrence Score® test Oncotype DX Colon Recurrence S",
     "it, operational feasibility, alignment with Exact Sciences' areas of research interests, and availability of budget and resources. Support may include funding, required logisti",
     "m International Intlgrants@exactsciences.com Areas of Focus Areas of Interest From new ideas to well-studied areas of research: Colorectal Cancer Multi-cancer early de",
     "navigate to the application portal. When asked if this is a Request for Proposal, select yes. The dropdown menu will allow you to select the proposal title and number fro",
@@ -3469,7 +3484,7 @@
    "ids": [
     "guardant-health-research-collaborations"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -3482,7 +3497,7 @@
    "ids": [
     "astrazeneca-open-innovation"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [],
@@ -3493,7 +3508,7 @@
    "ids": [
     "tersera-investigator-initiated-research"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -3506,7 +3521,7 @@
    "ids": [
     "foundation-medicine-research-collaborations"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -3533,16 +3548,16 @@
    "ids": [
     "bayer-investigator-institution-initiated-research"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 403,
    "dates": [],
-   "fail_streak": 29
+   "fail_streak": 30
   },
   "https://www.nrgoncology.org/Home/News/Post/ncorp-pilot-project-awardees/": {
    "ids": [
     "nrg-ncorp-pilot-grant"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -3557,7 +3572,7 @@
    "ids": [
     "zymeworks-investigator-research"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -3572,7 +3587,7 @@
    "ids": [
     "nci-ctep-career-development-loi-crdl"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-07-26"
@@ -3588,7 +3603,7 @@
    "ids": [
     "hcrn-concept-submission-support"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -3601,7 +3616,7 @@
    "ids": [
     "nih-parent-r35-investigator-focused-par-28-037"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-07-30",
@@ -3621,7 +3636,7 @@
    "ids": [
     "ecog-acrin-combomatch-substudy-concept"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -3636,7 +3651,7 @@
    "ids": [
     "aim-ahead-clinicians-leading-ingenuity-ai-quality-fellowship"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-02-03",
@@ -3669,10 +3684,9 @@
    "ids": [
     "uthealth-tx-apcd-research-data-access"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
-    "2026-12-15",
     "2026-12-17",
     "2027-01-13",
     "2027-01-14"
@@ -3685,7 +3699,7 @@
    "ids": [
     "thermo-fisher-oncomine-clinical-research-grant"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -3721,7 +3735,7 @@
    "ids": [
     "abta-metastatic-brain-tumor-collaborative-cns-metastasis"
    ],
-   "checked": "2026-11-01T01:51:20",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-10-01"
@@ -3734,7 +3748,7 @@
    "ids": [
     "conquer-cancer-global-oncology-yia"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [],
@@ -3745,7 +3759,7 @@
    "ids": [
     "cri-lloyd-old-star-program"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2027-01-15"
@@ -4120,7 +4134,7 @@
    "ids": [
     "conquer-cancer-acra-breast-cancer"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-10-27",
@@ -4177,7 +4191,7 @@
    "ids": [
     "conquer-cancer-advanced-clinical-research-award"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [],
@@ -4188,7 +4202,7 @@
    "ids": [
     "damon-runyon-clinical-investigator-award"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2027-01-19"
@@ -4201,7 +4215,7 @@
    "ids": [
     "nci-capri-u54-par-28-062"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-08-31",
@@ -4219,7 +4233,7 @@
    "ids": [
     "mary-kay-ash-foundation-cancer-research"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -4236,7 +4250,7 @@
    "ids": [
     "conquer-cancer-cda-special-competitions"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [],
@@ -4247,7 +4261,7 @@
    "ids": [
     "earlier-org-medical-research-grant"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -4280,7 +4294,7 @@
    "ids": [
     "hope-foundation-swog-ncorp-pilot"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [],
@@ -4291,16 +4305,16 @@
    "ids": [
     "alliance-foundation-trials-pathway-non-nci-funded-run"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 403,
    "dates": [],
-   "fail_streak": 7
+   "fail_streak": 8
   },
   "https://www.fda.gov/about-fda/oncology-center-excellence/fda-broad-agency-announcement-frequently-asked-questions-oncology-researchers": {
    "ids": [
     "fda-oce-broad-agency-announcement"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-11-10",
@@ -4314,7 +4328,7 @@
    "ids": [
     "nih-nci-opportunities-collaborative-research-at-clinical"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2027-03-06",
@@ -4328,7 +4342,7 @@
    "ids": [
     "nih-common-fund-partnership-data-ecosystem-resources"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-08-06",
@@ -4346,7 +4360,7 @@
    "ids": [
     "houston-norc-pilot-feasibility"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-11-10",
@@ -4360,7 +4374,7 @@
    "ids": [
     "pcori-advancing-science-engagement-research-funding"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-11-17",
@@ -4394,7 +4408,7 @@
    "ids": [
     "nci-r50-clinician-scientist-par-28-063-bcm-internal-loi"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [],
@@ -4405,7 +4419,7 @@
    "ids": [
     "mary-kay-ash-foundation-2027-bcm-internal-pre-application"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [],
@@ -4416,7 +4430,7 @@
    "ids": [
     "nam-scholars-diagnostic-excellence"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -4430,7 +4444,7 @@
    "ids": [
     "aim-ahead-schare-training-program-cohort-2"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-11-20",
@@ -4454,7 +4468,7 @@
    "ids": [
     "nci-assay-validation-uh2-uh3-par-28-042"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-11-03",
@@ -4471,7 +4485,7 @@
    "ids": [
     "nih-multi-site-iit-ug3-uh3-par-27-125"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-07-01",
@@ -4490,7 +4504,7 @@
    "ids": [
     "nci-itcr-u24-rfa-ca-28-003-forecast"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-07-28",
@@ -4508,10 +4522,10 @@
    "ids": [
     "komen-inflammatory-breast-cancer-research-grant-biological"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 403,
    "dates": [],
-   "fail_streak": 6
+   "fail_streak": 7
   },
   "https://binaytara.org/implementation-science-research-awards": {
    "ids": [
@@ -4533,7 +4547,7 @@
    "ids": [
     "nih-schare-whole-person-data-grand-challenge"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-09-21",
@@ -4560,7 +4574,7 @@
    "ids": [
     "nih-network-clinical-trials-ug3-uh3-par-28-087"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-12-04",
@@ -4577,7 +4591,7 @@
    "ids": [
     "nci-translational-centers-clinical-proteomic-tumor-analysis"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-12-03",
@@ -4595,7 +4609,7 @@
    "ids": [
     "aacr-mbcga-male-breast-cancer-grant"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2027-01-12",
@@ -4632,7 +4646,7 @@
    "ids": [
     "conquer-cancer-early-faculty-cda-breast-cancer"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [],
@@ -4643,7 +4657,7 @@
    "ids": [
     "bwf-innovation-regulatory-science"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2027-02-11",
@@ -4667,16 +4681,16 @@
    "ids": [
     "lilly-research-award-program-pre-competitive-collaborative"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 403,
    "dates": [],
-   "fail_streak": 3
+   "fail_streak": 4
   },
   "https://www.nrgoncology.org/ancillary-projects-and-data-sharing-application/": {
    "ids": [
     "nrg-oncology-ancillary-projects-data-sharing-application"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-10-01",
@@ -4696,30 +4710,49 @@
    "ids": [
     "pcori-improving-methods-cycle1-2027"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 403,
    "dates": [],
-   "fail_streak": 2
+   "fail_streak": 3
   },
   "https://www.pcori.org/funding-opportunities/announcement/open-competition-implementation-findings-pcoris-research-investments-pcori-funding-announcement-cycle-1-2027": {
    "ids": [
     "pcori-open-competition-implementation-findings-from-pcori-s"
    ],
-   "checked": "2026-12-15T01:51:15",
-   "status": 403,
+   "checked": "2026-12-17T01:51:19",
+   "status": 200,
    "dates": [
     "2026-11-17",
     "2027-01-06",
     "2027-02-16",
     "2027-05-04"
    ],
-   "fail_streak": 1
+   "rfp": [
+    "9 am (ET) Letter of Intent Deadline Jan. 6, 2027, 5 pm (ET) Letter of Intent Status Notification Feb. 16, 2027 Application Deadline May 4, 2027, 5 pm (ET) Merit Revie",
+    "Funding Announcement -- Cycle 1 2027 Research Cycle 1 2027 Funding Opportunities All Funding Opportunities What &amp; Who We Fund Research Project Agenda Topic Themes Inf",
+    "Search Site Submit Close Search PCORI Funding Opportunities Funding Opportunities All Funding Opportunities What &amp; Who We Fund PCORI&#039;s Research Funding Process Wh",
+    "Us Events Explore Our Portfolio Frequently Asked Questions Funding Opportunities PCORI Archive PCORI News Hub Topics Sign up for updates X Facebook Instagram LinkedIn You",
+    "We Fund Research Project Agenda Topic Themes Inform Focused Funding Opportunities 2027 Research Project Agenda Topic Themes 2026 Research Project Agenda Topic Themes PCORn",
+    "and FAQs Use the Application Readiness Checklist . Submit a Letter of Intent (LOI) through PCORI Connect . All new and returning applicants will use the new PCORI Con",
+    "earch PCORI Funding Opportunities Funding Opportunities All Funding Opportunities What &amp; Who We Fund PCORI&#039;s Research Funding Process What You Need to Know to App",
+    "ers Contact Us Search Search Site Submit Close Search PCORI Funding Opportunities Funding Opportunities All Funding Opportunities What &amp; Who We Fund PCORI&#039;s Resea",
+    "ess FAQs General Awardee FAQs Hybrid Studies Invoicing FAQs Letter of Intent FAQs Letters of Support FAQs Merit Review FAQs PCORI Online FAQs Peer Review Budget and D",
+    "ess Procurement Opportunities Provide Input Leadership Home Funding Opportunities Open Competition: Implementation of Findings From PCORI&#039;s Research Investments PCORI",
+    "ject scope. Eligible Applicants This is an Open Competition funding opportunity that seeks to draw on the expertise, creativity and capacity of a broad applicant pool, i",
+    "ment Key Dates Online System Opens Nov. 17, 2026, 9 am (ET) Letter of Intent Deadline Jan. 6, 2027, 5 pm (ET) Letter of Intent Status Notification Feb. 16, 2027 Appli",
+    "ogram Merit Reviewer FAQs Key Dates PFA Opens Nov. 17, 2026 Letter of Intent (LOI) Deadline Jan. 6, 2027; 5 pm (ET) LOI Status Notification Feb. 16, 2027 Application",
+    "oundational Expectations Benefits of Engagement in Research Real-World Examples by Foundational Expectation Frequently Asked Questions Promotional Toolkit Why P",
+    "pm (ET) Applicants will now use PCORI Connect to apply for funding opportunities. Apply Here This PCORI Funding Announcement (PFA) seeks to fund implementation projects t",
+    "ycle 1 2027 Research Cycle 1 2027 Funding Opportunities All Funding Opportunities What &amp; Who We Fund Research Project Agenda Topic Themes Inform Focused Funding Opport"
+   ],
+   "rfp_v": 2,
+   "fail_streak": 0
   },
   "https://bcm.infoready4.com/#competitionDetail/2075933": {
    "ids": [
     "helis-foundation-bcm-cancer-research-2027"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [],
@@ -4730,7 +4763,7 @@
    "ids": [
     "beone-medicines-investigator-initiated-trial-program"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -4745,7 +4778,7 @@
    "ids": [
     "aacr-astrazeneca-start-grant"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2027-02-10",
@@ -4765,7 +4798,7 @@
    "ids": [
     "esmo-breast-cancer-2027-merit-award"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [],
    "rfp": [
@@ -4778,7 +4811,7 @@
    "ids": [
     "ash-malignant-careers-in-hematology-mentorship-m-champ"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-10-07",
@@ -4804,7 +4837,7 @@
    "ids": [
     "ash-clinical-research-training-institute"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-12-17"
@@ -4822,7 +4855,7 @@
    "ids": [
     "ash-research-training-award-for-fellows"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-05-01",
@@ -4837,13 +4870,158 @@
    "ids": [
     "ash-hip-fellow-award"
    ],
-   "checked": "2026-12-15T01:51:15",
+   "checked": "2026-12-17T01:51:19",
    "status": 200,
    "dates": [
     "2026-08-14",
     "2027-02-01"
    ],
    "rfp": [],
+   "rfp_v": 2,
+   "fail_streak": 0
+  },
+  "https://grants.nih.gov/grants/guide/pa-files/PAR-25-292.html": {
+   "ids": [
+    "nih-role-of-work-health-disparities-par-25-292"
+   ],
+   "checked": "2026-12-17T01:51:19",
+   "status": 200,
+   "dates": [
+    "2026-01-07",
+    "2026-01-28",
+    "2026-02-05",
+    "2026-03-05",
+    "2026-05-07",
+    "2026-06-05",
+    "2026-07-05",
+    "2026-10-05",
+    "2026-11-05",
+    "2027-02-05",
+    "2027-03-05",
+    "2027-06-05",
+    "2027-07-05",
+    "2027-10-05",
+    "2027-11-05",
+    "2028-01-08"
+   ],
+   "rfp": [
+    ") January 07, 2024 - Participation added ( NOT-NR-25-010 ) Funding Opportunity Title The Role of Work in Health Disparities in the U.S. (R01 Clinical Trials Optional) A",
+    "1 Funding Opportunity Purpose The purpose of this Notice of Funding Opportunity (NOFO) is to support innovative population-based research that can contribute to identify",
+    "189 . Funding Opportunity Number (FON) PAR-25-292 Companion Funding Opportunity None Number of Applications See Section III. 3. Additional Information on Eligibility . A",
+    "307, 93.242, 93.279, 93.393, 93.396, 93.399, 93.866, 93.361 Funding Opportunity Purpose The purpose of this Notice of Funding Opportunity (NOFO) is to support innovative",
+    "52 and 2 CFR Part 200. Weekly TOC for this Announcement NIH Funding Opportunities and Notices Department of Health and Human Services (HHS) NIH... Turning Discovery Into H",
+    "Application Guide except where instructed in this notice of funding opportunity to do otherwise. Conformance to the requirements in the Application Guide is required and",
+    "VII. Agency Contacts We encourage inquiries concerning this funding opportunity and welcome the opportunity to answer questions from potential applicants. Application Su",
+    "a Management and Sharing Policy. See Notice NOT-OD-22-189 . Funding Opportunity Number (FON) PAR-25-292 Companion Funding Opportunity None Number of Applications See Sec",
+    "anisms through which work contributes to these disparities. Areas of Research Interest National Institute on Minority Health and Health Disparities (NIMHD): NIMHD is interested",
+    "ates Part 2. Full Text of Announcement Section I. Notice of Funding Opportunity Description Section II. Award Information Section III. Eligibility Information Section IV",
+    "is funding opportunity January 28, 2026 - NIH Removing AIDS Application Due Dates from NOFOs. See Notice NOT-OD-26-029 . March 31, 2025 - This funding opportunity wa",
+    "le includes NIH standard due dates marked with an asterisk. Application Due Dates Review and Award Cycles New Renewal / Resubmission / Revision (as allowed) AIDS - N",
+    "licants must complete all required registrations before the application due date. Section III. Eligibility Information contains information about registration. For a",
+    "ong populations with health and/or health care disparities. Funding Opportunity Goal(s) The National Institute on Minority Health and Health Disparities (NIMHD) mission",
+    "otices See Notices of Special Interest associated with this funding opportunity January 28, 2026 - NIH Removing AIDS Application Due Dates from NOFOs. See Notice NOT-OD-",
+    "pplication must be submitted to Grants.gov on or before the application due date and time. If a Changed/Corrected application is submitted after the deadline, the ap",
+    "rom NOFOs. See Notice NOT-OD-26-029 . March 31, 2025 - This funding opportunity was updated to align with agency priorities. Carefully reread the full funding opportunit",
+    "tation Changes for Genomic Data Sharing Plans Included with Applications Due on or after January 25, 2023. See Notice NOT-OD-22-198 . August 5, 2022 - Implementation",
+    "the U.S. (R01 Clinical Trials Optional) March 31, 2025 This funding opportunity was updated to align with agency priorities. Carefully reread the full funding opportunit",
+    "tion Part 2. Full Text of Announcement Section I. Notice of Funding Opportunity Description Background Although scientific and technological discoveries have improved th",
+    "to align with agency priorities. Carefully reread the full funding opportunity and make any needed adjustments to your application prior to submission. Department of He",
+    "to align with agency priorities. Carefully reread the full funding opportunity and make any needed adjustments to your application prior to submission. January 7, 2025"
+   ],
+   "rfp_v": 2,
+   "fail_streak": 0
+  },
+  "https://mascc.org/about-mascc/recognition/awards-and-scholarships/young-investigator-award-policy/": {
+   "ids": [
+    "mascc-young-investigator-award"
+   ],
+   "checked": "2026-12-17T01:51:19",
+   "status": 200,
+   "dates": [],
+   "rfp": [],
+   "rfp_v": 2,
+   "fail_streak": 0
+  },
+  "https://simpler.grants.gov/opportunity/aae1388d-369b-4899-be47-2b34c587b623": {
+   "ids": [
+    "nih-all-of-us-biospecimens-x01-par-27-069"
+   ],
+   "checked": "2026-12-17T01:51:19",
+   "status": 200,
+   "dates": [
+    "2026-05-19",
+    "2027-03-01",
+    "2027-04-30"
+   ],
+   "rfp": [
+    "specified Award min. Not specified Award max. Not specified Funding opportunity number : PAR-27-069 Cost sharing or matching requirement : No Funding instrument type : O"
+   ],
+   "rfp_v": 2,
+   "fail_streak": 0
+  },
+  "https://www.grants.gov/search-results-detail/360675": {
+   "ids": [
+    "nih-palliative-care-research-across-lifespan-leveraging"
+   ],
+   "checked": "2026-12-17T01:51:19",
+   "status": 200,
+   "dates": [
+    "2026-10-14",
+    "2029-11-05",
+    "2030-01-08"
+   ],
+   "rfp": [
+    "alliativeCareResearch@nih.gov The purpose of this Notice of Funding Opportunity (NOFO) is to invite R01 applications proposing research on palliative care across the lif",
+    "ne-defined palliative care traditional efficacy (Stage II), real-world efficacy (Stage III), effectiveness (Stage IV), and/or dissemination and implementation ("
+   ],
+   "rfp_v": 2,
+   "fail_streak": 0
+  },
+  "https://www.precogllc.org/about": {
+   "ids": [
+    "precog-non-nci-funded-trial-pathway-ecog-acrin-investigators"
+   ],
+   "checked": "2026-12-17T01:51:19",
+   "status": 200,
+   "dates": [],
+   "rfp": [
+    "nai. His research focuses on developmental therapeutics for breast cancer and HIV-associated cancers, as well as the clinical application of biomarkers in b",
+    "ncers, as well as the clinical application of biomarkers in breast cancer. At ECOG-ACRIN, he serves on the Executive Committee as deputy chair of the AIDS M"
+   ],
+   "rfp_v": 2,
+   "fail_streak": 0
+  },
+  "https://www.risingtide-foundation.org/access-award/": {
+   "ids": [
+    "rising-tide-access-award-2027"
+   ],
+   "checked": "2026-12-17T01:51:19",
+   "status": 200,
+   "dates": [
+    "2027-03-01",
+    "2027-04-30"
+   ],
+   "rfp": [
+    "ners, and biostatisticians. Applicants can apply for RTFCCR funding opportunities through the online grant management system Smart Simple. The portal manages the entire gr",
+    "obust methodology and clear milestones. Application Process Letter of Intent (LOI): Submit via the online portal by March 01, 2027. Full Proposal: Invited applicants"
+   ],
+   "rfp_v": 2,
+   "fail_streak": 0
+  },
+  "https://www.swogctp.org/": {
+   "ids": [
+    "swog-ctp-industry-funded-trials-pathway"
+   ],
+   "checked": "2026-12-17T01:51:19",
+   "status": 200,
+   "dates": [],
+   "rfp": [
+    "... Read More SWOG CTP Partners with AstraZeneca on TROPION-Breast03 Trial SWOG Cancer Research Network Clinical Trials Partnerships (SWOG CTP) is collabora",
+    "ONITOR: A New Clinical Trial for Patients with HR-Positive, HER2-Negative Metastatic Breas... Read More Foundation Medicine and SWOG CTP Announce Collabor",
+    "ONITOR: A New Clinical Trial for Patients with HR-Positive, HER2-Negative Metastatic Breast Cancer MONITOR: A New Clinical Trial for Patients with HR-Posi",
+    "P Leadership &#038; Staff News Meeting Updates Trials 21CTP.BREAST01 21CTP.HN01 21CTP.LEUK01 26CTP.LEUK02 Contact Menu Partner with a team Dedicated To CANC",
+    "ial for Patients with HR-Positive, HER2-Negative Metastatic Breast Cancer MONITOR: A New Clinical Trial for Patients with HR-Positive, HER2-Negative Metasta"
+   ],
    "rfp_v": 2,
    "fail_streak": 0
   }
@@ -6560,6 +6738,6 @@
    "url": "https://www.grants.gov/search-results-detail/361439"
   }
  },
- "updated": "2026-12-15T01:51:15",
+ "updated": "2026-12-17T01:51:19",
  "coverage_reported": {}
 }
