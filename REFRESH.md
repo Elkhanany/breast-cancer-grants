@@ -81,6 +81,23 @@ Sponsor quirks worth knowing before you conclude a page is empty:
   the signal that an oncology RFP has been posted.
 - **Pfizer Competitive Grants** lists calls in a paginated table on the page itself; the ISR page
   carries only areas of interest and an alert sign-up.
+- **CPRIT is mid-migration, and its grants portal cannot be read.** The funding-opportunities
+  listing renders in the in-app browser, but `grants.cprit.texas.gov/Grants/FundingOpportunity/...`
+  answers "Something went wrong" without a sign-in, so a revised RFA's per-cycle table stays
+  unconfirmed - say so on the record rather than inferring a date. **System freeze 2027-01-18 to
+  2027-01-31**: CGMS goes dark after 2027-01-17, the GMP is unavailable for those two weeks, and
+  access returns 2027-02-01. Contract changes and no-cost extensions are due 2027-01-05, and a
+  contract terminating inside the window without an approved extension terminates for good. All
+  FY27 applications go through the GMP, so the recruitment cycle 27.4 close of 2027-01-20 falls
+  inside a dead system; a January run should check whether CPRIT moved it before trusting it.
+
+Some calls have no page at all. The Mass General KF-CCR Rising Star Lecture is published as a
+Google document circulated to cancer centers, which the document itself asks recipients to post
+and share; the centre's own site carries the centre but not the call. That document is the
+programme announcement, so it is a primary source and belongs in `url` - the rule bars
+aggregators, not a sponsor's own circulated announcement. Read the document rather than the
+centre's home page when the next cycle comes round, and record in `notes` that the call lives
+there, because a future run will otherwise conclude the record has a broken URL.
 
 Set `last_verified` on every record you actually checked, whether or not it changed.
 

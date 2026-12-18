@@ -1,6 +1,27 @@
 {
  "entries": [
   {
+   "date": "2026-12-18",
+   "kind": "update",
+   "summary": "Screened the BCM Duncan Cancer Center newsletter of 2026-12-18: eight of its nine calls were already held or out of scope, one trainee award was new, and CPRIT's two-week system freeze is now on the record.",
+   "added": 1,
+   "changed": 7,
+   "retired": 0,
+   "details": [
+    "mass-general-kf-ccr-rising-star-lecture: added. Nominations for the 2027 Mass General KF-CCR Rising Star Lecture close 2027-01-04. A faculty member nominates a PhD or MD/PhD postdoctoral researcher; up to two awardees give a 45-minute talk in the KF-CCR Seminar Series in May or June 2027, with a $400 honorarium and travel to Boston covered. Tagged audience faculty and fellow because the research advisor submits, award_type travel, verdict ruled-out for the PI.",
+    "mass-general-kf-ccr-rising-star-lecture: the call is published only as a circulated Google document, not as a page on the Mass General site; REFRESH.md section 3 now records that a sponsor's own circulated announcement counts as a primary source and why the URL looks odd.",
+    "mass-general-kf-ccr-rising-star-lecture: filed under organization rather than institutional. The site badges the institutional bucket 'Institutional / BCM' and holds BCM, Rice, UTHealth, MD Anderson and Baylor St. Luke's programmes, so an outside academic centre there would read as a BCM internal award. README now says what the bucket means.",
+    "cancer-research-institute-cri-ignite-award: indirects 'Not stated on the program page' -> no indirect costs, settled against CRI's programme FAQ, which names IGNITE with the fellowships as an exception to the 10% paid on top for other CRI programmes. The BCM newsletter said the same.",
+    "cancer-research-institute-cri-ignite-award: two Phase 2 conditions added that the record was missing - the host institution must protect at least 65% effort for research, and the tenure-track offer may not be contingent on the award continuing. last_verified 2026-12-17 -> 2026-12-18.",
+    "cprit-rei, cprit-rft, cprit-rrs: CPRIT system freeze 2027-01-18 to 2027-01-31 recorded from CPRIT's own notice of 2026-11-30. The cycle 27.4 close of 2027-01-20 falls inside the freeze; CPRIT has published no moved date and the revised RFA PDF is still unreadable, so the dates on these records are unchanged and the collision is flagged instead.",
+    "cprit-rrcta: same freeze note; its own next cycle close of 2027-03-22 is clear of the window, and the funding-opportunities listing read today still shows FY27 cycle 2 receiving applications 2026-09-16 to 2027-05-20.",
+    "cprit (all four open records): during the freeze nobody can open grant records, sign contracts, file reports or request no-cost extensions. Contract changes and extensions are due 2027-01-05, and a contract terminating inside the window without an approved extension terminates for good.",
+    "cri-lloyd-old-star-program: the 10% indirect allowance held here is corroborated by the CRI FAQ read today; the newsletter's 2027-01-15 deadline and $1.25M terms match the record, so no date changed.",
+    "ash-clinical-research-training-institute: next_deadline 2026-12-17 -> 2027-03-04 (the LOI closed yesterday; REFRESH.md step 6 bars a lapsed date in next_deadline). The March date is invitation-only, so the real next step for a new applicant is the LOI that opens 2027-10-01. fit 22 -> 20 on the proximity term.",
+    "Out of scope, checked and not added: the Kinder Children's Cancer Center collaborative pilot, the Leukemia Research Foundation New Investigator grant, the Children's Cancer Research Fund Catalyst grant and the SU2C Pediatric Cancer Dream Team are pediatric or leukemia mechanisms a breast medical oncologist and a hematology/oncology fellow on a breast project cannot use."
+   ]
+  },
+  {
    "date": "2026-12-17",
    "kind": "update",
    "summary": "Routine run: 115 records re-verified, one deadline moved (NCI ITCR U01 next receipt 2027-06-11); 20 candidates promoted (7 eligible for the PI, 17 open to fellows) plus the SU2C Ziskin Prize recorded, 46 records updated, and 19 new candidates surfaced.",

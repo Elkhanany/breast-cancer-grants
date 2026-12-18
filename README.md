@@ -10,8 +10,11 @@ awards a hematology/oncology trainee can hold, breast-specific and pan-cancer.
 For fellows, this link opens straight to their view:
 [elkhanany.github.io/breast-cancer-grants/?view=fellows](https://elkhanany.github.io/breast-cancer-grants/?view=fellows)
 
-439 mechanisms across six funder buckets: government, state, institutional, foundation,
-trial funding, and professional organizations.
+440 mechanisms across six funder buckets: government, state, institutional, foundation,
+trial funding, and professional organizations. The institutional bucket means this institution
+and the Texas Medical Center around it - BCM, Rice, UTHealth, MD Anderson, Baylor St. Luke's -
+because the site badges it `Institutional / BCM`. An award run by an academic centre elsewhere
+goes under `organization` instead.
 
 The site opens on the **faculty view**, scored for one breast medical oncologist's profile. A
 second view, **Fellows & trainees**, holds what a trainee may apply for: travel and meeting
