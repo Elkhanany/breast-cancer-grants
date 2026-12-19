@@ -1,6 +1,31 @@
 {
  "entries": [
   {
+   "date": "2026-12-19",
+   "kind": "update",
+   "summary": "17 candidates promoted (10 for the PI, 7 on the fellows route), 11 new candidates surfaced, and 67 due records re-verified; the AACR Scholar-in-Training 2027 deadline (2026-11-18) is now recorded and the AIM-AHEAD SCHARE Cohort 2 date lapsed.",
+   "added": 17,
+   "changed": 38,
+   "retired": 0,
+   "details": [
+    "Crawl: three dates_changed signals were page noise and moved nothing (UTHealth TX-APCD event calendar, Myriad stock-ticker date, Daiichi Sankyo page date stamp).",
+    "aacr-scholar-in-training-awards: full_deadline None -> 2026-11-18 (AACR Annual Meeting 2027 SIT call read one level down; closed), deadline_status not-posted -> closed-projected, confidence projected -> verified",
+    "aim-ahead-schare-training-program-cohort-2: deadline_status open -> closed-projected",
+    "aim-ahead-schare-training-program-cohort-2: next_deadline 2026-12-18 -> None",
+    "aim-ahead-schare-training-program-cohort-2: lapsed 2026-12-18; no extension posted, next_deadline -> null, closed-projected, fit 30 -> 20",
+    "nih-schare-whole-person-data-grand-challenge: url moved (old page 404s); new NIH challenge page still open until 2027-01-22",
+    "dod-bcrp-transformative-consortium-development-fy26: eligibility corrected, the 'Associate Professor or above' gate is not in the FY26 PA (cycle closed; verdict left for the FY27 cycle)",
+    "pfizer-atirmociclib-breast-cancer-rfp-2027: confidence verified -> unverified (pfizer.com refused every read for 8 runs in a row)",
+    "pfizer-competitive-grants-program: confidence verified -> unverified (pfizer.com refused every read for 8 runs in a row)",
+    "pfizer-investigator-sponsored-research: confidence projected -> unverified (pfizer.com refused every read for 8 runs in a row)",
+    "gateway-ecog-acrin-joint-program, gateway-nci-spore-p20-program, gateway-traditional-grant-program: the SM Apply portal now shows 'Deadline 6 Mar 2027' while the LOI line still says May 7 2027; held LOI date kept, conflict noted on each record.",
+    "merck-misp-sac-tmt-iisp-2026: sponsor page now says it is not currently accepting submissions; dates unchanged (call closed 2026-11-30).",
+    "Promoted from candidates (found 2026-12-17): nih-early-stage-investigator-visionary-award-par-28-066, halt-cancer-at-x-national-research-grant, rice-ihri-enrich-faculty-seed-grants-program-2026-27, aws-health-impact-initiative-cloud-ai-credits-projects, asco-leadership-development-program-u-s-track, nairr-pilot-resource-requests-advance-ai-research, cdc-pilot-testing-implementation-evaluation-cervical-breast, cancer-grand-challenges-team-awards-3, aacr-early-career-scholar-field-cancer-research-awards, nrg-oncology-early-career-investigator-travel-award-machtay, hope-foundation-nicholas-vogelzang-swog-gu-scholarship, ims-young-investigator-award, cbcrp-postdoctoral-fellowship, prostate-cancer-foundation-pcf-young-investigator-award, nci-academic-career-excellence-award-par-27-062, ash-medical-educators-institute, aacr-nextgen-stars.",
+    "Discovery: +14 candidates appended; 3 of them (IMS YIA, CBCRP postdoctoral fellowship, NRG travel awards) repeated Dec 17 candidates and were set to reject as duplicates, as were two Dec 17 candidates that duplicated held records (PCORI Engagement Award readiness, ASTCT Tandem attendance grants) and today's PCF YIA, folded into the Dec 17 PCF candidate.",
+    "Pages nothing could read this run: CPRIT funding listing, Komen, Pfizer, Novartis, Lilly IIR, Tempus; BCM Interim Fund and Junior Faculty Seed pages return 404 (first time for the seed award; no successor found yet)."
+   ]
+  },
+  {
    "date": "2026-12-18",
    "kind": "update",
    "summary": "Screened the BCM Duncan Cancer Center newsletter of 2026-12-18: eight of its nine calls were already held or out of scope, one trainee award was new, and CPRIT's two-week system freeze is now on the record.",
