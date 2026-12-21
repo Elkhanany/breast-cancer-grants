@@ -1,36 +1,8 @@
 {
- "generated": "2026-12-19",
+ "generated": "2026-12-21",
  "seeded": false,
- "pages_watched": 163,
+ "pages_watched": 171,
  "signals": [
-  {
-   "kind": "dates_changed",
-   "ids": [
-    "gateway-ecog-acrin-joint-program",
-    "gateway-nci-spore-p20-program",
-    "gateway-traditional-grant-program"
-   ],
-   "url": "https://gatewaycr.smapply.org/prog/gfcr_all_grant_programs/",
-   "dates_added": [
-    "2027-03-06"
-   ],
-   "dates_removed": [],
-   "detail": "+1 / -0 dates since 2026-12-17"
-  },
-  {
-   "kind": "dates_changed",
-   "ids": [
-    "myriad-precise-mrd-research-collaboration"
-   ],
-   "url": "https://investor.myriad.com/news-releases/news-release-detail/25596/",
-   "dates_added": [
-    "2026-12-18"
-   ],
-   "dates_removed": [
-    "2026-12-16"
-   ],
-   "detail": "+1 / -1 dates since 2026-12-17"
-  },
   {
    "kind": "blocked",
    "ids": [
@@ -38,64 +10,7 @@
    ],
    "url": "https://ir.arvinas.com/",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 28 run(s) in a row."
-  },
-  {
-   "kind": "dates_changed",
-   "ids": [
-    "merck-misp-sac-tmt-iisp-2026"
-   ],
-   "url": "https://misp-investigator-studies.com/areas-of-interest/solid-tumor/sacituzumab-tirumotecan-sac-tmt-mk-2870",
-   "dates_added": [],
-   "dates_removed": [
-    "2026-11-30"
-   ],
-   "detail": "+0 / -1 dates since 2026-12-17"
-  },
-  {
-   "kind": "rfp_changed",
-   "ids": [
-    "merck-misp-sac-tmt-iisp-2026"
-   ],
-   "url": "https://misp-investigator-studies.com/areas-of-interest/solid-tumor/sacituzumab-tirumotecan-sac-tmt-mk-2870",
-   "lines_added": [
-    "084) Opevesostat (MK-5684) Sacituzumab Tirumotecan (sac-TMT/MK-2870) Loading content… Thank you for your interest. We are not currently accepting submissions",
-    "482) Calderasib (MK-1084) Opevesostat (MK-5684) Sacituzumab Tirumotecan (sac-TMT/MK-2870) Loading content… Thank you for your interest. We are not currently acce",
-    "content… Thank you for your interest. We are not currently accepting submissions for this program. Please continue to check back for updated AOIs and deadlines. Privacy T",
-    "ib (MK-1084) Opevesostat (MK-5684) Sacituzumab Tirumotecan (sac-TMT/MK-2870) Loading content… Thank you for your interest. We are not currently accepting sub",
-    "utifan (MK-6482) Calderasib (MK-1084) Opevesostat (MK-5684) Sacituzumab Tirumotecan (sac-TMT/MK-2870) Loading content… Thank you for your interest. We are not cu"
-   ],
-   "lines_removed": [
-    "084) Opevesostat (MK-5684) Sacituzumab Tirumotecan (sac-TMT/MK-2870) Loading content… Areas of Interest for Sacituzumab Tirumotecan (sac-TMT/MK-2870) We are",
-    "482) Calderasib (MK-1084) Opevesostat (MK-5684) Sacituzumab Tirumotecan (sac-TMT/MK-2870) Loading content… Areas of Interest for Sacituzumab Tirumotecan (sac-TMT",
-    "A analysis should be conducted with a validated, commercial ctDNA assay vendor (can also be research-use only (RUO). ctDNA can be used to detect mutations",
-    "A assays run in CLIA/CAP (or equivalent) facilities. Use of ctDNA for clinical decision making must have a regulatory path forward and the investigator ass",
-    "A to predict or confirm surgical outcomes Studies utilizing ctDNA to support clinical data to guide initiation or adjust treatment in alignment with one of",
-    "MK-2870) Loading content… Areas of Interest for Sacituzumab Tirumotecan (sac-TMT/MK-2870) We are currently accepting proposals for the sac-TMT Investigator-Initi",
-    "Sacituzumab Tirumotecan (sac-TMT/MK-2870) Loading content… Areas of Interest for Sacituzumab Tirumotecan (sac-TMT/MK-2870) We are currently accepting proposals for th",
-    "Therefore, we will not be able to accept MISP proposals for sac-TMT from these regions. US Submission: Please comply with the timelines outlined below when s",
-    "al ctDNA assay vendor (can also be research-use only (RUO). ctDNA can be used to detect mutations or other relevant biomarker (e.g. gene amplification, MRD",
-    "an (sac-TMT/MK-2870) Loading content… Areas of Interest for Sacituzumab Tirumotecan (sac-TMT/MK-2870) We are currently accepting proposals for the sac-TMT Invest",
-    "and/or signals of ADC response/resistance Studies utilizing ctDNA to predict or confirm surgical outcomes Studies utilizing ctDNA to support clinical data",
-    "arcinoma (UC) after pembrolizumab + enfortumab vedotin (EV) Breast Studies of monotherapy or combination therapy with pembrolizumab in early disease Studies"
-   ],
-   "detail": "+5 / -43 RFP-related passages since 2026-12-17"
-  },
-  {
-   "kind": "dates_changed",
-   "ids": [
-    "uthealth-tx-apcd-research-data-access"
-   ],
-   "url": "https://sph.uth.edu/research/centers/center-for-health-care-data/texas-all-payor-claims-database",
-   "dates_added": [
-    "2027-01-12",
-    "2027-01-25",
-    "2027-01-28"
-   ],
-   "dates_removed": [
-    "2026-12-17"
-   ],
-   "detail": "+3 / -1 dates since 2026-12-17"
+   "detail": "blocked (403); a model must read this page. Failed 29 run(s) in a row."
   },
   {
    "kind": "unreachable",
@@ -104,7 +19,7 @@
    ],
    "url": "https://standuptocancer.org/science/grant-opportunities/",
    "http": 502,
-   "detail": "unreachable (502); a model must read this page. Failed 16 run(s) in a row."
+   "detail": "unreachable (502); a model must read this page. Failed 17 run(s) in a row."
   },
   {
    "kind": "unreachable",
@@ -113,16 +28,7 @@
    ],
    "url": "https://standuptocancer.org/what-we-do/scientific-initiatives/",
    "http": 502,
-   "detail": "unreachable (502); a model must read this page. Failed 16 run(s) in a row."
-  },
-  {
-   "kind": "now_readable",
-   "ids": [
-    "abbvie-investigator-initiated-studies"
-   ],
-   "url": "https://www.abbvie.com/science/clinical-trials/investigator-initiated-studies.html",
-   "dates": [],
-   "detail": "readable again after 2 failed run(s); 0 dates on the page, no baseline to compare."
+   "detail": "unreachable (502); a model must read this page. Failed 17 run(s) in a row."
   },
   {
    "kind": "blocked",
@@ -131,7 +37,7 @@
    ],
    "url": "https://www.allianceforclinicaltrialsinoncology.org/clinical-trials-research/trial-pathways/alliance-foundation-trials-aft/",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 9 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 10 run(s) in a row."
   },
   {
    "kind": "blocked",
@@ -142,7 +48,7 @@
    ],
    "url": "https://www.cprit.texas.gov/funding-opportunities",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 1 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 2 run(s) in a row."
   },
   {
    "kind": "dates_changed",
@@ -151,12 +57,12 @@
    ],
    "url": "https://www.daiichisankyo-esr.com/",
    "dates_added": [
-    "2026-12-19"
+    "2026-12-21"
    ],
    "dates_removed": [
-    "2026-12-17"
+    "2026-12-19"
    ],
-   "detail": "+1 / -1 dates since 2026-12-17"
+   "detail": "+1 / -1 dates since 2026-12-19"
   },
   {
    "kind": "blocked",
@@ -165,7 +71,7 @@
    ],
    "url": "https://www.grants-contributions.bayer.com/home/investigator-institution-initiated-research/pharmaceuticals-investigator-institution-initiated-research/",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 31 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 32 run(s) in a row."
   },
   {
    "kind": "blocked",
@@ -174,7 +80,7 @@
    ],
    "url": "https://www.komen.org/breast-cancer-research/grants/opportunities/",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 8 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 9 run(s) in a row."
   },
   {
    "kind": "blocked",
@@ -183,7 +89,7 @@
    ],
    "url": "https://www.lilly.com/science/partners/research-award-program",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 5 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 6 run(s) in a row."
   },
   {
    "kind": "blocked",
@@ -192,16 +98,7 @@
    ],
    "url": "https://www.lillyinvestigatorresearch.com/",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 57 run(s) in a row."
-  },
-  {
-   "kind": "not_found",
-   "ids": [
-    "nih-schare-whole-person-data-grand-challenge"
-   ],
-   "url": "https://www.nih.gov/challenges/advance-whole-person-data-integration-reimagine-data-science-computations-analytics-address-chronic-disease-disparity-grand-challenge",
-   "http": 404,
-   "detail": "not_found (404); a model must read this page. Failed 1 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 58 run(s) in a row."
   },
   {
    "kind": "blocked",
@@ -210,25 +107,37 @@
    ],
    "url": "https://www.novartis.com/healthcare-professionals/investigator-initiated-trials-studies-clinical-and-investigator-initiated-research-non-clinical",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 1 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 2 run(s) in a row."
   },
   {
-   "kind": "blocked",
+   "kind": "now_readable",
    "ids": [
     "pcori-broad-pragmatic-studies-cycle3-2026"
    ],
    "url": "https://www.pcori.org/funding-opportunities/announcement/broad-pragmatic-studies-pcori-funding-announcement-cycle-3-2026",
-   "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 1 run(s) in a row."
+   "dates": [
+    "2026-08-04",
+    "2026-08-13",
+    "2026-09-09",
+    "2026-10-14",
+    "2027-01-12"
+   ],
+   "detail": "readable again after 1 failed run(s); 5 dates on the page, no baseline to compare."
   },
   {
-   "kind": "blocked",
+   "kind": "now_readable",
    "ids": [
     "pcori-improving-methods-cycle1-2027"
    ],
    "url": "https://www.pcori.org/funding-opportunities/announcement/improving-methods-conducting-patient-centered-comparative-clinical-effectiveness-research-pcori-funding-announcement-cycle-1-2027",
-   "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 4 run(s) in a row."
+   "dates": [
+    "2026-11-17",
+    "2026-12-03",
+    "2027-01-06",
+    "2027-02-16",
+    "2027-05-04"
+   ],
+   "detail": "readable again after 4 failed run(s); 5 dates on the page, no baseline to compare."
   },
   {
    "kind": "blocked",
@@ -237,7 +146,7 @@
    ],
    "url": "https://www.pcori.org/funding-opportunities/announcement/open-competition-implementation-findings-pcoris-research-investments-pcori-funding-announcement-cycle-1-2027",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 1 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 2 run(s) in a row."
   },
   {
    "kind": "blocked",
@@ -247,7 +156,7 @@
    ],
    "url": "https://www.pfizer.com/about/programs-policies/grants/competitive-grants",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 8 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 9 run(s) in a row."
   },
   {
    "kind": "blocked",
@@ -256,7 +165,7 @@
    ],
    "url": "https://www.pfizer.com/about/programs-policies/grants/investigator-sponsored-research",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 8 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 9 run(s) in a row."
   },
   {
    "kind": "unreachable",
@@ -265,18 +174,7 @@
    ],
    "url": "https://www.zymeworks.com/partners/",
    "http": 0,
-   "detail": "unreachable (0); a model must read this page. Failed 1 run(s) in a row."
-  },
-  {
-   "kind": "new_federal_opportunity",
-   "ids": [],
-   "url": "https://www.grants.gov/search-results-detail/364433",
-   "opportunity": "RFA-FD-27-005",
-   "agency": "HHS-FDA",
-   "title": "Applied Regulatory Science Research to Improve Outcomes for Older Adults with Cancer",
-   "close": "",
-   "status": "forecasted",
-   "detail": "RFA-FD-27-005 (HHS-FDA, forecasted) not previously seen"
+   "detail": "unreachable (0); a model must read this page. Failed 2 run(s) in a row."
   }
  ]
 }

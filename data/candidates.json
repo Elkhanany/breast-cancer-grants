@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19",
+ "generated": "2026-12-21",
  "candidates": [
   {
    "id": "bslmc-macdonald-research-fund",
@@ -11706,7 +11706,7 @@
   },
   {
    "id": "aacr-victoria-s-secret-global-fund-women-s-cancers-career",
-   "decision": "pending",
+   "decision": "promoted",
    "provides": "funding",
    "provenance": {
     "lens": "physician-scientist",
@@ -11719,8 +11719,9 @@
     "real": true,
     "active": true,
     "eligible_plausible": false,
+    "fellow_eligible_plausible": true,
     "duplicate_of": null,
-    "reason": "The primary page loaded and confirms every claimed figure: amount, term, the September 3, 2026 deadline, no indirects, the 6-year cap, 75% effort and independent lab space. I also read the 2026 guidelines PDF linked from the page.\n\n- **Verdict (ruled-out):** the 6-year window is counted from the first independent faculty position to the grant start. With a first appointment in 2020 or earlier, the PI is already outside it for the closed 2026 cycle and would be further outside for a 2027 one. The 75% research-effort requirement and the female-investigator framing add to this.\n- **Residual uncertainty on the cap:** if the PI's first independent position began later than the first appointment, or documented leave applies, AACR could rule differently.\n- **Gender:** the page and PDF describe the program as for female scientists, but neither lists sex or gender as a bulleted eligibility criterion. I recorded it as a flag, not a formal gate; the PI's gender is unknown to me.\n- **Track gate:** none; the text does not mention tenure track.\n- **Limited submission:** false; the only limit is one application per investigator.\n- **Recurrence:** I marked it active and annual on the finder's claim of 2025 and 2026 cycles, but the page I read shows only the 2026 cycle. I did not verify the 2025 cycle, and the page does not announce a 2027 one, so no future dates are given.\n- **Duplicates:** none among the held AACR records in /tmp/bc-grants/data/grants.json; a search for \"Victoria\" and \"Pelotonia\" returned nothing.\n- **Number of awards:** not confirmed."
+    "reason": "I read the AACR page with curl and cross-checked the linked 2026 guidelines PDF. The 2026 deadline (September 3, 2026) has passed, and no 2027 date is posted, so next_deadline is null. The program's annual cycles support recurrence, but I did not check the guidelines from earlier years myself. The PI's faculty start of 2020 or earlier is outside the 6-year window, and the 75% research effort is very unlikely alongside clinical duties, so the verdict is ruled-out. The page frames the program as for female researchers but does not list sex among its formal eligibility criteria, so I recorded it as a flag rather than a hard rule. A search of grants.json for \"Victoria\" and \"Pelotonia\" found no held record, so this is not a duplicate. I could not confirm whether AACR keeps the same 6-year window for the 2027 cycle."
    },
    "record": {
     "id": "aacr-victoria-s-secret-global-fund-women-s-cancers-career",
@@ -11730,7 +11731,7 @@
     "url": "https://www.aacr.org/grants/victorias-secret-global-fund-career-development-award-pelotonia-aacr/",
     "status": "active",
     "first_seen": "2026-11-13",
-    "last_verified": "2026-11-13",
+    "last_verified": "2026-12-21",
     "retired_on": null,
     "retired_reason": null,
     "category": "foundation",
@@ -11738,43 +11739,47 @@
     "focus": [
      "career-development",
      "translational",
-     "clinical",
-     "basic",
-     "equity"
+     "equity",
+     "clinical"
     ],
     "breast_specific": true,
-    "er_her2_fit": "medium",
+    "er_her2_fit": "high",
     "award_usd": 206000,
-    "award_text": "$206,000 total over two years; may cover PI salary and benefits, staff, supplies, equipment and publication charges",
+    "award_text": "$206,000 over 2 years for project costs: recipient salary and benefits, collaborators, postdoctoral or clinical research fellows, graduate students, research assistants, supplies, equipment and publication charges. Indirect costs are not allowed.",
     "duration_years": 2,
-    "indirects": "Not allowed (\"Indirect expenses are not allowed.\")",
+    "indirects": "Not allowed",
     "loi_deadline": null,
-    "full_deadline": null,
+    "full_deadline": "2026-09-03",
     "next_deadline": null,
     "deadline_status": "closed-projected",
     "cycle": "annual",
-    "typical_month": "September (2026 deadline was September 3; guidelines posted July)",
+    "typical_month": "September (application); December 1 start",
     "verdict": "ruled-out",
     "flags": [
-     "career-cap-6yr-from-first-independent-faculty-position",
-     "75pct-research-effort-required",
-     "independent-lab-space-required",
-     "intended-for-female-investigators",
-     "no-indirects",
-     "aacr-active-membership-required",
-     "no-prior-R01-equivalent",
-     "2026-cycle-closed",
-     "2027-cycle-not-posted"
+     "career-window: first faculty appointment must be within 6 years of grant start; PI appointed 2020 or earlier is outside by a 2027 cycle",
+     "effort: at least 75% of total effort on breast/gyn research conflicts with PI clinical duties",
+     "women-only program: described as funding female researchers",
+     "independent lab space required",
+     "AACR Active membership required",
+     "no indirects",
+     "2026 cycle closed; 2027 dates not posted"
     ],
     "track_gate": null,
-    "career_cap": "First independent faculty position started within the past 6 years from the start of the grant term (2026 cycle: December 1, 2026); up to 12 months extension for parental or justified personal/family leave, by prior contact with AACR. No prior R01-equivalent PI award.",
+    "career_cap": "Within 6 years of starting the first independent faculty position, counted at the start of the grant term",
     "limited_submission": false,
-    "eligibility": "Applicants need a doctoral degree (PhD, MD, MD/PhD or equivalent) and a faculty title of assistant professor, instructor, research assistant professor or equivalent at an academic, medical or research institution anywhere in the world; no tenure-track requirement is stated. The first independent faculty position must have started within 6 years of the grant start, with exceptions limited to up to 12 months of parental or justified personal/family leave and requiring contact with AACR before submission. The applicant must devote at least 75% of total effort to breast or gynecologic cancer research, have institution-confirmed independent laboratory space, be an AACR Active member, hold no concurrent AACR grant, and never have been PI of an R01-equivalent award (at least $250,000 direct per year for more than three years). The program is described as intended for female early-stage scientists, although sex or gender does not appear in the bulleted eligibility criteria.",
-    "notes": "This is an AACR-administered career development award funded by the Victoria's Secret Global Fund for Women's Cancers with Pelotonia, paying $206,000 over two years with no indirects for breast or gynecologic cancer research in basic, translational, clinical or population science. Disease fit is good and disparities proposals are \"especially encouraged\", which matches the PI's equity angle. The 2026 cycle closed on September 3, 2026 (grant start December 1, 2026) and no 2027 cycle is posted yet. The decisive problem is the career cap: the first independent faculty position must have started within 6 years of the grant start, so a 2027 cycle would likely require a start of about December 2021 or later, and the PI's first appointment was 2020 or earlier. The only stated exception is up to 12 months of parental or personal/family leave, cleared with AACR in advance. Two further gates apply: at least 75% of total effort on research, which is hard to reconcile with clinical duties, and the program's framing as support for female early-stage scientists. The trap is to treat this as a live breast-specific opportunity because the title and assistant-professor language fit; it should be recorded as ruled out. It is worth reopening only if the PI's first independent position (as opposed to an instructor or non-independent appointment) began later than assumed, or if documented leave applies; in that case email grants@aacr.org before any 2027 submission.",
+    "eligibility": "When the grant term starts, the applicant must hold a doctoral degree (MD, PhD, MD/PhD or equivalent) and a faculty post titled assistant professor, instructor, research assistant professor or equivalent. A future post counts only if it is confirmed at submission. The applicant must have started a first independent faculty position within the past 6 years (up to 12 months of leave can be excepted), devote at least 75% of total effort to breast or gynecologic cancer research, and have independent lab space. Applicants may not hold another AACR grant, have been PI on an R01-level award, be pursuing a further doctorate, or work for the US federal government or industry. AACR Active membership is required by the deadline. There is no citizenship rule, and the program is described as funding female researchers.",
+    "notes": "This is AACR's annual two-year, $206,000 career development award for breast and gynecologic cancer research, funded by the Victoria's Secret Global Fund for Women's Cancers with Pelotonia. Its focus on breast cancer, health equity and early-career women fits the PI's science well, but the eligibility rules exclude the PI. A first independent faculty appointment in 2020 or earlier falls outside the 6-year window for any 2027 grant start, and the 75% research-effort floor does not fit the PI's clinical duties. The trap is reading \"instructor\" as a trainee title: a fellow qualifies only once an instructor or assistant professor post is confirmed in writing at submission. For the fellows view, this is a strong first AACR award for a final-year breast oncology fellow with a confirmed faculty appointment, lab space and a protected-research job. There is no citizenship rule, so fellows on visas qualify. The PI could serve as a mentor or collaborator for such an applicant. The 2027 call should appear around mid-2027, with a deadline expected in early September, so check the AACR page then.",
     "confidence": "verified",
-    "evidence": "From the AACR program page, read 2026-11-13 through the headless-browser reader.\n\nAmount and term: \"Grant Amount $206,000 USD\", \"Grant Term 2 Years\", \"Start of Grant Term December 1, 2026\", \"Application Deadline September 3, 2026 1:00 PM\", \"Decision Date November 2026\".\n\nIndirects and effort: \"The grant provides $206,000 over two years for expenses related to the research project, which may include salary and benefits of the grant recipient (who must devote at least 75% of their total effort to research in breast or a gynecologic cancer) ... Indirect expenses are not allowed.\"\n\nCareer cap: \"Have started their first independent faculty position within the past 6 years from the start of the grant term (as indicated on the employment offer letter). Exceptions to the 6-year window may be granted for up to 12 months of parental or justified personal/family leave. Applicants exceeding the 6-year limit who believe they are eligible must contact the AACR's RGA before submitting their application.\"\n\nRank: \"Hold a faculty position with the title of assistant professor, instructor, research assistant professor, or the equivalent.\"\n\nLab space: \"Have independent laboratory space as confirmed by their institution.\"\n\nIntended population: \"a series of grants programs for female researchers and clinicians\" and \"to invest in the next generation of female early-stage scientists domestically and globally.\"\n\nEquity: \"Proposals focused on research into the causes of cancer health disparities and approaches to achieve equity in outcomes are especially encouraged.\"\n\nPrior funding bar: \"a substantial independent research award is defined as a grant that offers at least $250,000 (direct) per year for more than three years\".\n\nFrom the 2026 Program Guidelines PDF (https://www.aacr.org/wp-content/uploads/2026/07/2026-VS-CDA-Program-Guidelines_Final.pdf): \"Investigators may submit only one application for this funding opportunity\" — a per-investigator limit, not an institutional one.",
-    "fit": 30
-   }
+    "evidence": "\"Grant Amount $206,000 USD ... Grant Term 2 Years ... Start of Grant Term December 1, 2026 ... Application Deadline September 3, 2026 1:00 PM\" (2026 cycle dates and award). \"Hold a faculty position with the title of assistant professor, instructor, research assistant professor, or the equivalent. If eligibility is based on a future position, the position must be confirmed at the time of submission\" (faculty title; route for a fellow with a confirmed post). \"Have started their first independent faculty position within the past 6 years from the start of the grant term\" (rules out the PI). \"Devote at least 75% of their total effort to research in breast or a gynecologic cancer\" (effort floor). \"Indirect expenses are not allowed.\" \"There are no citizenship or geographic requirements.\" \"grants programs for female researchers and clinicians\" and \"invest in the next generation of female early-stage scientists\" (women-focused).",
+    "fit": 30,
+    "audience": [
+     "faculty",
+     "fellow"
+    ],
+    "audience_note": "The applicant must hold an assistant professor, instructor or equivalent faculty title when the grant term starts, but a future position counts if it is confirmed at submission and does not depend on the grant. A final-year fellow with a confirmed instructor appointment can therefore apply, while a fellow without one cannot. The page states no citizenship or geographic requirement; applicants who are not citizens or permanent residents only confirm that their work status covers the grant term.",
+    "award_type": "career"
+   },
+   "promoted_on": "2026-12-21"
   },
   {
    "id": "aacr-victoria-s-secret-global-fund-women-s-cancers-rising",
@@ -17616,7 +17621,7 @@
   },
   {
    "id": "nih-midcareer-investigator-award-patient-oriented-research",
-   "decision": "pending",
+   "decision": "promoted",
    "provides": "funding",
    "provenance": {
     "lens": "physician-scientist",
@@ -17628,10 +17633,10 @@
    "verification": {
     "real": true,
     "active": true,
-    "eligible_plausible": false,
+    "eligible_plausible": true,
     "fellow_eligible_plausible": false,
     "duplicate_of": null,
-    "reason": "Shares its URL with candidate(s) nih-parent-k24-pa-24-188 under a different program name; step 3 checks it is a distinct call before promoting. I fetched the PA-24-188 page with curl on 2026-12-15 and confirmed the extension notice, the due dates, the participating ICs (no NCI), the eligibility, effort and budget terms, and the citizenship rule. I did not open the companion PA-24-187 (CT Required) separately. Its terms are assumed parallel. The PI is an assistant professor, and the record does not confirm any independent peer-reviewed POR funding. That makes the PI not plausibly eligible today, so the verdict is needs-check rather than ruled-out, since the rank rule is \"typically\" and not absolute. I did not check the F&A rate on the page and assumed the NIH K-award standard of 8%. Trainees are not eligible because the award is midcareer only. The held K08/K23/KC1 records are different mechanisms, so this is not a duplicate."
+    "reason": "Fetched PA-24-188 directly with curl on 2026-12-21; all fields re-derived from the page. Claims in the candidate summary are confirmed, including NOT-OD-27-008 extension and absence of NCI. Next new due date 2027-02-12 per the table. No tenure-track language found. The PI's current independent funding status is unknown, so eligibility is needs-check rather than ruled-out; mid-career framing and NCI absence keep fit low. The award is for established investigators; fellows cannot apply and it does not fund a trainee directly. No K24 record found in grants.json."
    },
    "record": {
     "id": "nih-midcareer-investigator-award-patient-oriented-research",
@@ -17641,7 +17646,7 @@
     "url": "https://grants.nih.gov/grants/guide/pa-files/PA-24-188.html",
     "status": "active",
     "first_seen": "2026-12-15",
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-21",
     "retired_on": null,
     "retired_reason": null,
     "category": "government",
@@ -17649,39 +17654,40 @@
     "focus": [
      "career-development",
      "clinical",
-     "equity",
-     "iit"
+     "equity"
     ],
     "breast_specific": false,
     "er_her2_fit": "low",
     "award_usd": 50000,
-    "award_text": "Salary for 3-6 person-months (25-50% effort) up to the legislated salary cap, plus up to $50,000 per year for research and mentoring-related expenses; project period up to 5 years; one-time renewal of 3-5 years possible depending on IC policy. award_usd reflects only the $50,000/yr research allowance.",
+    "award_text": "Salary for 3-6 person-months (25-50% effort), up to the legislated salary cap, plus up to $50,000 per year in program-related expenses (research, travel, statistics, etc.). F&A reimbursed at 8% of MTDC. Project period up to 5 years; renewable.",
     "duration_years": 5,
-    "indirects": "8% F&A (NIH career award standard)",
+    "indirects": "8% of modified total direct costs",
     "loi_deadline": null,
     "full_deadline": "2027-02-12",
     "next_deadline": "2027-02-12",
     "deadline_status": "open",
     "cycle": "semiannual",
-    "typical_month": "February, June, October (12th; renewals/resubmissions the 12th of March, July, November)",
+    "typical_month": "February, June, October (12th, new applications); renewals/resubmissions March, July, November (12th)",
     "verdict": "needs-check",
     "flags": [
-     "requires current independent peer-reviewed POR funding",
-     "typically associate professor rank",
-     "NCI not a participating IC",
-     "must fit participating IC mission (e.g., NIMHD, NIA)",
-     "US citizen/permanent resident required",
-     "no other PHS career award pending"
+     "requires independent peer-reviewed patient-oriented research funding at application",
+     "NCI not a participating IC: must fit NIMHD, NIA or another listed IC",
+     "typically Associate Professor level",
+     "US citizen/national/permanent resident by award",
+     "no concurrent or pending PHS career award",
+     "PA-24-188 clinical trial not allowed; PA-24-187 for independent trials",
+     "8% F&A"
     ],
     "track_gate": null,
-    "career_cap": "No fixed year cap; typically Associate Professor level (midcareer) with current independent peer-reviewed patient-oriented research funding.",
+    "career_cap": null,
     "limited_submission": false,
-    "eligibility": "Candidates must hold a health-professional doctoral degree (MD qualifies) and should typically be midcareer (Associate Professor or functioning at that rank), with an established record of independent, peer-reviewed patient-oriented research funding at the time of application and a record of mentoring. They must commit 3-6 person-months of protected time; the institution must describe how clinical duties will be covered. Candidates may not concurrently apply for or have pending another PHS career award. US citizenship, non-citizen national, or permanent residency is required by time of award. Only the 12 listed ICs participate (NHLBI, NIA, NIAAA, NIAID, NIAMS, NIDCD, NIDA, NIEHS, NIMH, NINR, NIMHD, NCCIH); NCI does not.",
-    "notes": "The Parent K24 is NIH's midcareer patient-oriented research award. It buys 25-50% protected time plus up to $50,000 a year so that established clinical investigators can mentor junior POR investigators. For the PI it is a later-stage target and not one for the upcoming cycles. It requires current independent, peer-reviewed patient-oriented research funding and normally Associate Professor rank. NCI does not participate, so a breast oncology K24 would have to fit a participating IC's mission. NIMHD for health-equity POR (angle 4) or NIA for older women with breast cancer are the most plausible homes. The trap is assuming an NCI-funded or industry-funded portfolio qualifies: the review asks for independent peer-reviewed POR funding and a mentoring track record. Next step: once the PI holds an R01-level patient-oriented grant (ideally from NIMHD or NIA) and has mentees, contact that IC's K24 program officer about fit. The NOFO now runs to 2027-11-13 under NOT-OD-27-008, and a reissued parent will likely follow.",
+    "eligibility": "Applicants must hold a health-professional doctoral degree and typically be mid-career (Associate Professor level or functioning at that rank), with an established record of independent, peer-reviewed patient-oriented research grant funding at the time of application, plus a mentoring record. They may not concurrently apply for or have pending another PHS career award. By the time of award the individual must be a US citizen, non-citizen national, or permanent resident. Applications must fall within the mission of a participating IC (NHLBI, NIA, NIAAA, NIAID, NIAMS, NIDCD, NIDA, NIEHS, NIMH, NINR, NIMHD, NCCIH); NCI does not participate.",
+    "notes": "The Parent K24 is NIH's midcareer award that buys 25-50% protected effort for patient-oriented research and mentoring of junior clinical investigators, with up to $50,000 per year for research costs. It is compatible with clinical duties; the institution must describe how relieved clinical work will be covered. The trap is twofold: NCI does not participate, so a breast cancer application must sit squarely in the mission of NIMHD (disparities) or NIA (older women with ER+ disease), and the PI must already hold independent, peer-reviewed patient-oriented research funding at the time of application. An assistant professor is not barred, but the award is pitched at the Associate Professor level and reviewers will expect an R01-equivalent portfolio and a mentoring record. Next new-application dates are 2027-02-12, 2027-06-12 and 2027-10-12, before the NOFO expires 2027-11-13 (a reissue is likely). The PI should treat this as a post-R01 target: once independent funding lands, contact NIMHD or NIA program staff to confirm mission fit before preparing an application.",
     "confidence": "verified",
-    "evidence": "\"Expiration Date New Date: November 13, 2027 (Original Date: May 08, 2027) per issuance of NOT-OD-27-008\" (active). The due-date table lists \"February 12, 2027 *\", \"June 12, 2027 *\", \"October 12, 2027 *\" (next deadlines). \"Candidates should typically be in the midcareer stage (e.g., at the Associate Professor level ...) and must have an established record of independent, peer-reviewed patient-oriented research grant funding including at the time of application\" (career gate). \"salary for levels of effort between 3-6 person-months\" and \"The NIH will provide up to $50,000 per year\" (award). \"if clinical duties the institution should describe specific steps that will be taken to cover these duties\" (clinical work allowed outside protected time). \"By the time of award, the individual must be a citizen or a non-citizen national of the United States or have been lawfully admitted for permanent residence\" (citizenship). The participating ICs list NHLBI through NCCIH with no NCI, and \"ICs that do not participate in this announcement will not consider applications for funding.\"",
-    "fit": 45
-   }
+    "evidence": "\"Components of Participating Organizations ... NHLBI, NIA, NIAAA, NIAID, NIAMS, NIDCD, NIDA, NIEHS, NIMH, NINR, NIMHD, NCCIH\" (no NCI). \"Candidates should typically be in the midcareer stage (e.g., at the Associate Professor level...) and must have an established record of independent, peer-reviewed patient-oriented research grant funding including at the time of application.\" \"will provide salary for levels of effort between 3-6 person-months (or 25 and 50% full-time professional effort).\" \"The NIH will provide up to $50,000 per year.\" \"reimbursed at 8% of modified total direct costs.\" \"The total project period may not exceed 5 years.\" \"By the time of award, the individual must be a citizen or a non-citizen national of the United States or have been lawfully admitted for permanent residence.\" \"Expiration Date New Date: November 13, 2027 (Original Date: May 08, 2027) per issuance of NOT-OD-27-008.\" Due-date table lists February 12, 2027, June 12, 2027, October 12, 2027 for new applications. \"Letter of Intent Due Date(s) Not Applicable.\"",
+    "fit": 38
+   },
+   "promoted_on": "2026-12-21"
   },
   {
    "id": "nih-odss-it-s-about-time-temporal-reasoning-biomedical",
@@ -18988,7 +18994,7 @@
   },
   {
    "id": "ash-honors-award",
-   "decision": "pending",
+   "decision": "promoted",
    "provides": "funding",
    "provenance": {
     "lens": "fellow-critic",
@@ -19001,9 +19007,9 @@
     "real": true,
     "active": true,
     "eligible_plausible": false,
-    "fellow_eligible_plausible": false,
+    "fellow_eligible_plausible": true,
     "duplicate_of": null,
-    "reason": "I read the primary page and its Apply page's eligibility section with curl. All dates, amounts, and eligibility rules come straight from those pages. The candidate claimed first- through third-year medical students and first- and second-year residents. The page doesn't name class years. It says a student needs at least one academic year left and a resident needs 12 continuous months left on July 1. Fellows and faculty are not eligible, so this is ruled out for the PI. fellow_eligible_plausible is false because the award admits only residents and students, not fellows. The trainee profile counts residents only when an award admits them alongside fellows. grants.json holds no HONORS record. The page's past-winners link oddly says \"ASH Graduate Hematology Award\" (likely a template mislabel); I did not open it."
+    "reason": "I read the summary page and the /Apply page with curl. Both confirm the amount, the dates, the resident-level rules (IM, pathology, or pediatric residency with 12 or more months left), the ASH mentor requirement, payment to the awardee, and the visa language. The page does not explicitly bar faculty, but because only students and residents are admitted, a faculty member is excluded, so the award is ruled out for the PI. I could not confirm the claim that the resident level is restricted to first- and second-year residents, but the 12-month rule has that effect. grants.json holds several ASH records (Research Training Award for Fellows, HIP fellow award, M-CHAMP, and others) but no HONORS record, so this is not a duplicate. Duration is recorded as one award year (July 1 to June 30). The travel allowance runs two years."
    },
    "record": {
     "id": "ash-honors-award",
@@ -19013,20 +19019,23 @@
     "url": "https://www.hematology.org/Career-Advancement/Awards-and-Training-Programs/Medical-Student/Honors-Award",
     "status": "active",
     "first_seen": "2026-12-15",
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-21",
     "retired_on": null,
     "retired_reason": null,
     "category": "organization",
     "tier": "early-career",
     "focus": [
-     "career-development"
+     "career-development",
+     "basic",
+     "translational",
+     "clinical"
     ],
     "breast_specific": false,
     "er_her2_fit": "low",
     "award_usd": 5000,
-    "award_text": "$5,000 honorarium for a hematology research project (2 to 12 months), plus a $1,000 travel allowance each year for two years to attend the ASH Annual Meeting. The award runs July 1 to June 30.",
+    "award_text": "$5,000 honorarium for a hematology research project lasting 2 to 12 months, plus a $1,000 travel allowance each year for two years to attend the ASH annual meeting. Paid directly to the awardee. The institution can be paid by exception for visa or institutional rules.",
     "duration_years": 1,
-    "indirects": "None; this is an honorarium paid directly to the awardee (an exception lets it go to the institution).",
+    "indirects": "None. The page states the honorarium is paid to the awardee.",
     "loi_deadline": null,
     "full_deadline": "2027-02-01",
     "next_deadline": "2027-02-01",
@@ -19036,24 +19045,25 @@
     "verdict": "ruled-out",
     "flags": [
      "trainee-only: faculty may not apply",
-     "medical students and residents only: hem/onc fellows not eligible",
-     "hematology projects only",
-     "ASH membership required"
+     "residents and medical students only: hem/onc fellows ineligible",
+     "hematology (blood sciences) scope only",
+     "ASH membership required for applicant and mentor"
     ],
     "track_gate": null,
-    "career_cap": "Medical students and residents only, with at least 12 months of training left on July 1; one award per level",
+    "career_cap": "Medical student or resident with at least 12 months remaining in residency at activation (July 1); fellows and faculty not eligible",
     "limited_submission": false,
-    "eligibility": "Applicants must be ASH members (or have a membership application pending). They must be either medical students in MD/DO or MD/DO-PhD programs, or residents in internal medicine, pathology, or pediatrics residencies in the US, Canada, or Mexico. The project must be in hematology (adult hematology, pediatric hematology/oncology, hematopathology, or transfusion medicine), either laboratory or clinical, with a mentor at the research site who is an ASH member in good standing. On July 1, a student needs at least one academic year left and a resident needs at least 12 continuous months left. Visa, citizenship, and work-authorization restrictions are the applicant's responsibility; no citizenship bar is stated.",
-    "notes": "The ASH HONORS Award gives medical students and residents a $5,000 honorarium for a short hematology research project, plus two years of ASH meeting travel. It does not apply to the PI: faculty are not eligible, the money is small, and the project must be in hematology, not breast oncology. It also does not reach the core fellows audience. Only medical students and internal medicine, pathology, or pediatrics residents with at least 12 months left on July 1 can apply, so a hem/onc fellow already in fellowship is out. The trap is listing it as a fellow award. At most, a PGY-1 or PGY-2 internal medicine resident headed for hematology/oncology, working on a hematologic-malignancy project with an ASH-member mentor, could use it. If the fellows view keeps resident-level awards, list it there as a resident pipeline award due February 1, 2027. Otherwise, leave it out.",
+    "eligibility": "Open to ASH members (or applicants with a pending membership) who are medical students in an MD/DO or MD/DO-PhD program, or residents with an MD/DO in an internal medicine, pathology, or pediatric residency in the US, Canada, or Mexico. On July 1 a resident must have at least 12 continuous months left in residency. The applicant needs a hematology project (lab or clinical) and a mentor who is an ASH member at the research institution. The award can be held once as a student and once as a resident, may not be held alongside other ASH awards, and visa or work-authorization restrictions are the applicant's responsibility.",
+    "notes": "The ASH HONORS Award gives a medical student or a resident a $5,000 honorarium for a hematology research project of 2 to 12 months, plus $1,000 a year for two years to travel to the ASH annual meeting. It is trainee-only, so the PI cannot apply and the PI's breast cancer work falls outside its blood-sciences scope. It belongs in the fellows view as an early-pipeline award for internal medicine residents headed for hematology/oncology. The trap is that hem/onc fellows themselves are not eligible: the applicant must be enrolled in an internal medicine, pathology, or pediatric residency with at least 12 months left on July 1, which in practice means a PGY-1 or PGY-2 resident. The project must be hematology (malignant hematology qualifies), and the mentor must be an ASH member. A breast-only project would not fit. The PI could serve as a co-mentor if an ASH-member hematologist is the primary mentor. Applications close February 1, 2027 through the ASH universal application.",
     "confidence": "verified",
-    "evidence": "Main page: \"providing research funding for talented medical students and residents who have about 12 months remaining in their program when the award begins (July 1)\"; \"$5,000 honorarium to support work on a hematology-related research project, program participants receive a $1,000 travel allowance each year for two years\"; \"Application Available August 14, 2026 Application Deadline February 1, 2027 Award Notification May 2027\"; \"All awards will be activated on July 1 and will conclude on June 30 of the following year\"; \"If the funding needs to be sent to your institution for visa or institutional rules, an exception can be requested.\" Apply page: \"If applying as a medical resident, have an MD/DO ... and be actively enrolled in an internal medicine, pathology, or pediatric residency program in the United States, Canada, or Mexico\"; \"For residency, have at least 12 continuous months left before completion\"; \"Any visa, citizenship and/or U.S. work authorization restrictions applicable to receiving the ASH Award are the responsibility of the applicant.\"",
-    "fit": 5,
+    "evidence": "\"providing research funding for talented medical students and residents who have about 12 months remaining in their program when the award begins (July 1)\" (trainee-only). \"If applying as a medical resident, have an MD/DO or MD/DO-PhD or equivalent and be actively enrolled in an internal medicine, pathology, or pediatric residency program in the United States, Canada, or Mexico\" (stage and geography). \"a $5,000 honorarium ... a $1,000 travel allowance each year for two years to attend the ASH annual meeting\" (award). \"Application Available August 14, 2026 Application Deadline February 1, 2027 Award Notification May 2027\" (dates). \"Any visa, citizenship and/or U.S. work authorization restrictions applicable to receiving the ASH Award are the responsibility of the applicant\" (citizenship). \"Applicants must submit proposals to conduct research in blood sciences\" (scope).",
+    "fit": 8,
     "audience": [
      "fellow"
     ],
-    "audience_note": "Trainee-only award, but at an earlier stage than fellowship: it admits medical students in MD/DO programs and residents in internal medicine, pathology, or pediatrics residencies in the US, Canada, or Mexico, with at least 12 continuous months of residency left on July 1, so a hematology/oncology fellow already in fellowship does not qualify. There is no citizenship bar; the page says visa, citizenship, and US work-authorization restrictions are the applicant's responsibility, and funds can go to the institution as an exception when visa rules require it.",
+    "audience_note": "Trainee-only: a medical student or a resident enrolled in an internal medicine, pathology, or pediatric residency in the US, Canada, or Mexico with at least 12 continuous months left on July 1 may apply, so an internal medicine resident bound for hematology/oncology qualifies but a fellow already in a hem/onc fellowship does not. No citizenship rule, but the page says any visa, citizenship, or US work authorization restrictions on receiving the award are the applicant's responsibility.",
     "award_type": "training"
-   }
+   },
+   "promoted_on": "2026-12-21"
   },
   {
    "id": "ash-hematology-inclusion-pathway-resident-award",
@@ -20480,7 +20490,7 @@
   },
   {
    "id": "ascent-consortium-research-scholar-award-pilot-exploratory",
-   "decision": "pending",
+   "decision": "promoted",
    "provides": "funding",
    "provenance": {
     "lens": "consortia",
@@ -20552,11 +20562,12 @@
     ],
     "audience_note": "Both RFAs require a full-time faculty (or research scientist) position with PI status only \"by the time of the award start date\" (May 1), so a final-year fellow with a confirmed US faculty appointment could submit the August LOI. Current trainees without that appointment cannot hold the award. Applicants must be US citizens or permanent residents, so a fellow on a visa is not eligible.",
     "award_type": "research"
-   }
+   },
+   "promoted_on": "2026-12-21"
   },
   {
    "id": "doris-duke-foundation-nejm-challenge-rethinking-race",
-   "decision": "pending",
+   "decision": "promoted",
    "provides": "funding (cash prize awards)",
    "provenance": {
     "lens": "physician-scientist",
@@ -20625,11 +20636,12 @@
     ],
     "audience_note": "The Doris Duke page invites \"researchers\" and states no degree, rank, career-stage or citizenship limits, so a fellow seems able to enter. The official NEJM rules page (nejm.org/nejm-challenge) is behind a Cloudflare block and could not be read, so a fellow should confirm stage and any residency rules there before investing effort.",
     "award_type": "research"
-   }
+   },
+   "promoted_on": "2026-12-21"
   },
   {
    "id": "fda-oce-applied-regulatory-science-research-improve-outcomes",
-   "decision": "pending",
+   "decision": "promoted",
    "provides": "funding",
    "provenance": {
     "lens": "federal-adjacent",
@@ -20692,7 +20704,8 @@
     "confidence": "verified",
     "evidence": "Grants.gov API record for opportunity 364433: \"opportunityNumber\":\"RFA-FD-27-005\", \"Applied Regulatory Science Research to Improve Outcomes for Older Adults with Cancer\", docType \"forecast\", postingDate \"Dec 17, 2026\", fiscalYear 2027, \"awardCeiling\":\"500000\", \"awardFloor\":\"0\", \"estimatedFunding\":\"1500000\", \"numberOfAwards\":\"3\", \"costSharing\":false, funding instrument \"Cooperative Agreement\", applicant type \"Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled 'Additional Information on Eligibility'\"; estApplicationResponseDateDesc empty. Description: \"This work could involve analyses of registries and/or other real world data sources\"; interest areas include eligibility criteria and generalizability, endpoint validation, dose optimization, decentralized approaches, and \"improve access for older adults in underserved or rural settings\".",
     "fit": 88
-   }
+   },
+   "promoted_on": "2026-12-21"
   },
   {
    "id": "nrg-oncology-early-career-investigator-travel-award-machtay-2",
@@ -20838,7 +20851,7 @@
   },
   {
    "id": "ash-hip-resident-award",
-   "decision": "pending",
+   "decision": "promoted",
    "provides": "funding",
    "provenance": {
     "lens": "fellow-travel",
@@ -20905,7 +20918,8 @@
     ],
     "audience_note": "Residents only: the applicant must be an MD/DO (or MD/DO-PhD) actively enrolled in an internal medicine, pathology or pediatric residency in the US, Canada or Mexico, with at least 12 continuous months of residency left when the award activates on July 1, so it serves an internal medicine resident bound for hematology/oncology, not a current hem/onc fellow. ASH sets no citizenship bar and says visa, citizenship and U.S. work authorization restrictions are the applicant's responsibility.",
     "award_type": "training"
-   }
+   },
+   "promoted_on": "2026-12-21"
   },
   {
    "id": "pcf-young-investigator-award",
@@ -20980,7 +20994,7 @@
   },
   {
    "id": "aacr-aacr-quadw-foundation-sarcoma-research-fellowship",
-   "decision": "pending",
+   "decision": "promoted",
    "provides": "funding",
    "provenance": {
     "lens": "fellow-research",
@@ -21048,11 +21062,12 @@
     ],
     "audience_note": "The page admits only those who at grant start hold a mentored postdoctoral or clinical research fellow position and have never held the rank of instructor or assistant professor (an MD fellow who holds an instructor title only to see patients may qualify after checking with AACR). The doctorate or residency must be completed on or after July 1, 2022. The page states \"There are no citizenship or geographic requirements\", and applicants on visas must confirm the visa covers the grant term.",
     "award_type": "training"
-   }
+   },
+   "promoted_on": "2026-12-21"
   },
   {
    "id": "bcan-young-investigator-award",
-   "decision": "pending",
+   "decision": "promoted",
    "provides": "funding",
    "provenance": {
     "lens": "fellow-research",
@@ -21122,11 +21137,12 @@
     ],
     "audience_note": "Trainees may apply: an applicant within six years of an MD or of residency or fellowship training who holds a title such as Senior Postdoctoral Fellow, Instructor, Research Associate or Assistant Professor is eligible. A mentor is required, and the project must address bladder or upper tract urothelial cancer. The sponsoring institution must be in the US or Canada. The finder reported that the 2026 guidelines accept non-US/Canadian citizens who show permanent residency or a valid work visa. The award page itself does not state a citizenship rule, so this is not verified here.",
     "award_type": "career"
-   }
+   },
+   "promoted_on": "2026-12-21"
   },
   {
    "id": "cholangiocarcinoma-foundation-ccf-research-fellowship",
-   "decision": "pending",
+   "decision": "promoted",
    "provides": "funding",
    "provenance": {
     "lens": "fellow-research",
@@ -21194,11 +21210,12 @@
     ],
     "audience_note": "The academic level is limited to \"Postdoctoral Fellows and Clinical Fellows\", so a heme/onc clinical fellow (MD) with an assigned mentor may apply for a cholangiocarcinoma project. The page states there are no restrictions on national origin or residence, so visa holders are eligible.",
     "award_type": "research"
-   }
+   },
+   "promoted_on": "2026-12-21"
   },
   {
    "id": "lungevity-health-equity-inclusiveness-research-fellow-award",
-   "decision": "pending",
+   "decision": "promoted",
    "provides": "funding",
    "provenance": {
     "lens": "fellow-research",
@@ -21265,11 +21282,12 @@
     ],
     "audience_note": "Open only to doctoral-degree holders who are pursuing a postdoctoral fellowship, belong to a group underrepresented in STEM, and plan a lung cancer career. A heme/onc fellow in that position with a lung cancer project qualifies. No citizenship or residency rule appears on the fetched pages; confirm it in the 2027 RFA.",
     "award_type": "training"
-   }
+   },
+   "promoted_on": "2026-12-21"
   },
   {
    "id": "lcrf-research-grants-open-clinical-fellows",
-   "decision": "pending",
+   "decision": "promoted",
    "provides": "funding",
    "provenance": {
     "lens": "fellow-research",
@@ -21341,7 +21359,8 @@
     ],
     "audience_note": "Clinical fellows and postdoctoral researchers may apply as sole PI alongside faculty with fewer than seven years since first faculty appointment. The 2026 RFP admits applicants from US and international institutions \"of any residency/citizenship status\", so a fellow on a visa is eligible.",
     "award_type": "research"
-   }
+   },
+   "promoted_on": "2026-12-21"
   },
   {
    "id": "cbcrp-fellowship-award-postdoctoral",
@@ -21417,7 +21436,7 @@
   },
   {
    "id": "aacr-integrative-molecular-epidemiology-workshop-bridging",
-   "decision": "pending",
+   "decision": "promoted",
    "provides": "training",
    "provenance": {
     "lens": "fellow-critic",
@@ -21486,6 +21505,1004 @@
      "fellow"
     ],
     "audience_note": "The page targets early-career researchers, explicitly including clinicians, and a past attendee describes meeting other fellows there, so a hem/onc fellow with a population-science or biomarker project fits. The page states no numeric stage rule and no citizenship rule, and the 2027 guidelines are not yet posted.",
+    "award_type": "training"
+   },
+   "promoted_on": "2026-12-21"
+  },
+  {
+   "id": "summit-therapeutics-investigator-sponsored-trial-program",
+   "decision": "pending",
+   "provides": "funding+drug",
+   "provenance": {
+    "lens": "industry-data",
+    "found_on": "2026-12-21",
+    "run": "discovery",
+    "finder_summary": "This is an industry IIT route that names HR+ breast cancer and is not in the held set. It suits an investigator-initiated combination trial in endocrine-resistant HR+ disease, for example with an ADC or endocrine backbone, and the Houston link through MD Anderson's ivonescimab collaboration may help with partnering.",
+    "proven": "Only partly. Summit names this as a standing IST program with dated annual windows. MD Anderson and Summit announced a five-year strategic collaboration on ivonescimab in July 2024 that lists breast cancer among early indications. I found no public list of IST awardees."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": true,
+    "fellow_eligible_plausible": false,
+    "duplicate_of": null,
+    "reason": "curl hit a Cloudflare JavaScript challenge, so I rendered the page in headless Chromium. It redirected to /science/ist-program/default.aspx and returned the full text. The program, the 2026 window dates, the support type and the breast area of interest are all confirmed there. The window closed on 2026-12-11. The 2027 window is not posted, so no next deadline is recorded. No dollar amount, award duration or indirect-cost policy is published. The page sets no degree or career-stage limit, so an assistant professor who can act as sponsor-investigator qualifies on either track. Fellows cannot realistically act as IND sponsors with a proven trial record, so audience is faculty only. The PI's own entry is the route, and a fellow could at most join the trial team. The page does not say whether the \"following PD-(L)1 treatment\" qualifier applies to HR+ disease or only to TNBC. I did not check the MD Anderson collaboration or any awardee list. grants.json holds no Summit or ivonescimab record; the \"SUMMIT\" matches there refer to a neratinib trial and a disparities summit, not this program."
+   },
+   "record": {
+    "id": "summit-therapeutics-investigator-sponsored-trial-program",
+    "sponsor": "Summit Therapeutics",
+    "sponsor_full": "Summit Therapeutics Inc. (US and EU partner of Akeso for ivonescimab)",
+    "program": "Investigator Sponsored Trial (IST) Program - ivonescimab (PD-1/VEGF bispecific)",
+    "url": "https://smmttx.com/clinical-trials/ist-program/default.aspx",
+    "status": "active",
+    "first_seen": "2026-12-21",
+    "last_verified": "2026-12-21",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "trial-funding",
+    "tier": "mid-size",
+    "focus": [
+     "iit",
+     "clinical",
+     "translational",
+     "drug-supply"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "medium",
+    "award_usd": null,
+    "award_text": "Monetary funding and/or Summit materials (ivonescimab drug supply); no dollar amount stated; no operational support (protocol authorship, statistics, study report, publication, monitoring); \"funding is limited\".",
+    "duration_years": null,
+    "indirects": "Not stated; negotiated in the IST contract.",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "not-posted",
+    "cycle": "annual",
+    "typical_month": "Clinical IST window late October to mid-December (2026: Oct 30 - Dec 11); non-clinical ISTs rolling",
+    "verdict": "eligible",
+    "flags": [
+     "industry-IST: drug and/or funding, no dollar amount stated",
+     "2026 clinical window closed 2026-12-11; 2027 window not posted",
+     "sponsor-investigator must hold the IND and run all operations",
+     "breast interest limited to novel combinations in HR+ or TNBC following PD-(L)1 treatment"
+    ],
+    "track_gate": null,
+    "career_cap": null,
+    "limited_submission": false,
+    "eligibility": "Open to qualified researchers, investigators or entities who design, implement and sponsor the study themselves; Summit may not be the sponsor and gives no operational support. A cross-functional Scientific Review Committee judges research merit, fit with the Areas of Scientific Interest, and the sponsor's therapeutic-area experience, record in running clinical trials, and resources. The page sets no degree, career-stage, track or citizenship limit. Clinical ISTs are accepted only in an annual window. Non-clinical ISTs are rolling.",
+    "notes": "Summit Therapeutics runs a standing Investigator Sponsored Trial program for ivonescimab, its PD-1/VEGF bispecific. It may provide drug, funding or both to investigators who hold the IND and run the study. Its Areas of Scientific Interest list one breast item: \"Novel combinations in HR+ breast cancer or triple negative breast cancer following PD-(L)1 treatment.\" That gives the PI's second angle (investigator-initiated trials) a route for an ivonescimab combination in endocrine-resistant HR+ disease, possibly with an ADC backbone. The trap is the \"following PD-(L)1 treatment\" wording. Few HR+ patients have had a checkpoint inhibitor, so a concept outside that frame may count only under the \"other tumor types\" clause, which offers drug-only support. Summit gives no operational support and no stated dollar amount, so the protocol, statistics, monitoring and IND work must come from BCM's own IIT infrastructure. The 2026 clinical window (October 30 to December 11, 2026) has closed. Next steps: the PI should draft a concept now for the expected late-2027 window, ask Summit medical affairs whether HR+ concepts without prior PD-(L)1 exposure are in scope, and look into partnering through MD Anderson's ivonescimab collaboration.",
+    "confidence": "verified",
+    "evidence": "Primary page (rendered 2026-12-21, served at smmttx.com/science/ist-program/default.aspx): \"Summit Therapeutics Inc. (\"Summit\") may provide support for independent research such as Investigator Sponsored Trials\" (program exists). \"requested monetary funding and / or Summit materials (e.g., drug)\" (award form). \"Summit may not serve as the sponsor of an IST.\" \"Summit does not provide operational support (e.g., authorship of a protocol, statistical analysis, study report, publication, site monitoring)\". \"Please be aware that funding is limited\". \"Clinical IST: Applications are accepted and reviewed during a defined open submission period. For 2026, the submission window will be open from October 30 through December 11, 2026.\" \"Non-Clinical IST: Applications are accepted and reviewed on a rolling basis.\" Breast interest: \"Novel combinations in HR+ breast cancer or triple negative breast cancer following PD-(L)1 treatment.\" \"Other tumor types with high unmet medical need and strong scientific rationale will be considered for drug only support.\" Reviewers consider \"the expertise of the proposed sponsor, including their experience in the relevant therapeutic area, demonstrated ability to successfully conduct clinical trials, and available resources.\"",
+    "fit": 58
+   }
+  },
+  {
+   "id": "iaslc-adi-f-gazdar-fellowship-grant",
+   "decision": "pending",
+   "provides": "funding",
+   "provenance": {
+    "lens": "fellow-travel",
+    "found_on": "2026-12-21",
+    "run": "discovery",
+    "finder_summary": "This is a $50K research grant only for people still in fellowship, open worldwide with no visa rule, due January 14, 2027. It fits a heme/onc fellow with a lung or thoracic project. It is not breast-specific, and its funds can also pay for conference travel.",
+    "proven": "The IASLC research-grant-recipients page lists the 2025 Adi F. Gazdar Fellowship Grant recipients, and recipients are recognized each year at WCLC."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": false,
+    "fellow_eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "On 2026-12-21 I rendered both the guidelines page and the linked timeline page in headless Chromium, and both confirm every claimed field. The rule that the candidate must be in fellowship training for the whole grant period bars faculty, which rules out the PI, an assistant professor in year 7 or later. The thoracic-only scope rules it out for the PI's breast work as well. grants.json holds no record for IASLC or Gazdar. Two things are not stated: whether a clinical instructor counts as being in \"fellowship training equivalent\", and any limit on years since the doctoral degree."
+   },
+   "record": {
+    "id": "iaslc-adi-f-gazdar-fellowship-grant",
+    "sponsor": "IASLC",
+    "sponsor_full": "International Association for the Study of Lung Cancer (IASLC) / IASLC Foundation",
+    "program": "IASLC Adi F. Gazdar Fellowship Grant",
+    "url": "https://iaslc.secure-platform.com/researchgrants/page/Grant_Guidelines/IASLC_Fellowship",
+    "status": "active",
+    "first_seen": "2026-12-21",
+    "last_verified": "2026-12-21",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "organization",
+    "tier": "early-career",
+    "focus": [
+     "career-development",
+     "translational",
+     "clinical"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": 50000,
+    "award_text": "USD 50,000 for a one-year project, paid as one lump sum to the institution. It may pay for salary, fringe, conference registration, travel, consumables and other research costs. It may not pay for indirect costs, institutional overhead or permanent equipment.",
+    "duration_years": 1,
+    "indirects": "None allowed (no indirect costs or institutional overhead)",
+    "loi_deadline": null,
+    "full_deadline": "2027-01-14",
+    "next_deadline": "2027-01-14",
+    "deadline_status": "open",
+    "cycle": "annual",
+    "typical_month": "January (portal opens mid-October)",
+    "verdict": "ruled-out",
+    "flags": [
+     "trainee-only: faculty may not apply",
+     "thoracic malignancies only, not breast",
+     "IASLC membership required for candidate and mentor",
+     "one candidate per mentor per cycle",
+     "no indirects"
+    ],
+    "track_gate": null,
+    "career_cap": "Must be in fellowship training (post-doctoral) for the full grant period, July 2027 to June 2028",
+    "limited_submission": false,
+    "eligibility": "The grant is open worldwide to post-doctoral MD, DO, PhD or PharmD (or equivalent) candidates who are in fellowship training or its equivalent for the whole grant period, at non-profit academic or governmental institutions. The candidate needs a mentoring Principal Investigator who supervises the project at the PI's own institution. A mentor may support only one candidate per cycle. The candidate and the mentor must both be IASLC members, and the project must address lung cancer or another thoracic malignancy. No citizenship rule is stated.",
+    "notes": "The IASLC Adi F. Gazdar Fellowship Grant gives USD 50,000 for one year to a post-doctoral fellow doing lung cancer or other thoracic-malignancy research under a mentoring PI. The current cycle closes January 14, 2027 at noon MST, and funding starts July 1, 2027. The PI cannot apply. The candidate must be in fellowship training for the whole grant period, and the disease scope is thoracic, not breast. The award matters for the fellows view. A US heme/onc fellow with a thoracic project is eligible whatever their visa status, as long as they will still be in training through June 2028. The trap is timing: a fellow who finishes training in June 2027 would not meet the \"for the duration of the grant funding\" rule. Another trap is membership: the candidate and the mentor must both be IASLC members before they apply. A fellow should line up a thoracic-oncology mentor, join IASLC, and line up three letters before the January deadline.",
+    "confidence": "verified",
+    "evidence": "Guidelines page: \"The Fellowship is open to candidates worldwide.\" \"The candidate must be a MD, DO, PhD, or PharmD (or equivalent) in fellowship training or its equivalent for the duration of the grant funding.\" \"Both the Fellowship Grant Candidate and the Principal Investigator must be members of the IASLC.\" \"The Principal Investigator may support only one candidate per application cycle.\" \"IASLC Fellowships are in the amount of USD 50,000 and are intended to fund projects that can be completed in a one-year timeframe.\" \"Funds may not be used for indirect costs, institutional overhead, or the purchase of permanent equipment.\" Funding priorities: \"lung cancer and thoracic malignancies.\" Timeline page (IASLC Grant (Fellowship, YI) Timeline): \"October 15, 2026 Application Portal Opens; January 14, 2027 (noon MST) Application Deadline; May 15, 2027 Applicants Notified; July 1, 2027 Funding & Project Start Date; September 2027 Recipients recognized at WCLC.\"",
+    "fit": 8,
+    "audience": [
+     "fellow"
+    ],
+    "audience_note": "The candidate must be at the post-doctoral level and remain \"in fellowship training or its equivalent for the duration of the grant funding\" (July 1, 2027 to about June 30, 2028), so a US heme/onc fellow in year 1 or 2 in 2027-28, or in a postdoctoral research year, qualifies with a thoracic-malignancy project. It is \"open to candidates worldwide\" and states no citizenship or residency rule, but the candidate and the mentor must both be IASLC members.",
+    "award_type": "training"
+   }
+  },
+  {
+   "id": "esmo-merit-awards-at-specialty-congresses",
+   "decision": "pending",
+   "provides": "funding",
+   "provenance": {
+    "lens": "fellow-travel",
+    "found_on": "2026-12-21",
+    "run": "discovery",
+    "finder_summary": "These are pan-tumor travel awards that a US fellow under 40 with ESMO membership can win by presenting at the ESMO specialty congresses. The lung congress (ELCC 2027) takes abstracts until January 12, 2027. The held records cover only ESMO Congress and ESMO Breast.",
+    "proven": "ESMO runs Merit Awards at every congress (e.g., the ESMO TAT 2025 Merit Awards). The ESMO 'Travel Grants for ESMO Young Oncologists' page describes the YO Merit Award program as recurring 'throughout the year'."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": true,
+    "fellow_eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "I rendered the ELCC 2027 abstracts page and the ESMO Gynaecological Cancers Congress 2027 abstracts page and confirmed the Merit Award wording and the ELCC deadlines. I could not confirm the Gynae deadline of 30 March 2027, because the deadline table did not show in the extract. No page states an award amount. This is not a duplicate: the held ESMO records cover only ESMO Congress 2027 and ESMO Breast Cancer 2027. The PI's age is unknown, so the under-40 rule leaves the PI's verdict at needs-check. The congresses are not breast meetings, so fit is low."
+   },
+   "record": {
+    "id": "esmo-merit-awards-at-specialty-congresses",
+    "sponsor": "ESMO",
+    "sponsor_full": "European Society for Medical Oncology",
+    "program": "ESMO Merit Awards at ESMO specialty congresses (ELCC 2027, ESMO Gynaecological Cancers 2027, ESMO Targeted Anticancer Therapies 2027)",
+    "url": "https://www.esmo.org/meeting-calendar/european-lung-cancer-congress-2027/abstracts",
+    "status": "active",
+    "first_seen": "2026-12-21",
+    "last_verified": "2026-12-21",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "organization",
+    "tier": "early-career",
+    "focus": [
+     "clinical",
+     "translational"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": null,
+    "award_text": "'A restricted number of ELCC Merit Awards'; the page states no amount. Other ESMO congresses describe the award as a fixed travel and accommodation subsidy plus registration.",
+    "duration_years": null,
+    "indirects": "not applicable - a travel award",
+    "loi_deadline": null,
+    "full_deadline": "2027-01-12",
+    "next_deadline": "2027-01-12",
+    "deadline_status": "open",
+    "cycle": "annual",
+    "typical_month": "At abstract submission for each specialty congress: ELCC in mid-January (2027: 12 January, 14:00 UTC); ESMO Gynaecological Cancers in spring (2027 submission not yet open)",
+    "verdict": "needs-check",
+    "flags": [
+     "age cap: ESMO members under 40 (the PI's age is unconfirmed)",
+     "first and presenting author only",
+     "tumor-specific congresses (lung, gynaecological); no breast route",
+     "ESMO membership required"
+    ],
+    "track_gate": null,
+    "career_cap": "ESMO members under age 40; no training-status requirement",
+    "limited_submission": false,
+    "eligibility": "The award goes to first authors (presenters) of abstracts to ELCC 2027 that are judged deserving of recognition. Candidates must be ESMO members under 40 and must ask to be considered when they submit the abstract. The Scientific Committee selects recipients competitively on the scientific merit of the abstract. The page states no nationality or training-stage rule. ESMO Gynaecological Cancers 2027 has the same rule.",
+    "notes": "ESMO gives Merit Awards at its tumor-specific congresses. This record covers ELCC 2027 (lung), which is open now with abstracts due 12 January 2027, and ESMO Gynaecological Cancers 2027, whose submission system has not opened. For the PI the fit is poor: these meetings take lung and gynaecological abstracts, and the breast route is the held ESMO Breast Cancer 2027 Merit Award. The PI also qualifies only if under 40. These awards matter most to a US fellow with a lung or gynaecological oncology abstract. That fellow can win travel support by presenting, but must be an ESMO member under 40 and must opt in when submitting. The trap is joining ESMO too late: at other ESMO congresses, membership must be active about ten working days before the abstract deadline. ESMO TAT 2027 closed on 1 December 2026. Fellows should be pointed to ELCC now and told to watch the Gynae page.",
+    "confidence": "verified",
+    "evidence": "ELCC 2027 abstracts page: 'The submission is now open'. Abstract / Trial in Progress / Intent to submit LBA: 'Tuesday, 12 January 2027, 14:00 UTC'. Late-breaking: 'Tuesday, 16 February 2027, 14:00 UTC'. 'A restricted number of ELCC Merit Awards for the ELCC 2027 are available, upon application, to first authors (= presenters) who submit abstracts considered to be deserving of recognition. Candidates must be ESMO Members under the age of 40 and indicate that they wish to be considered for a Merit Award at the time of submitting the abstract.' ESMO Gynaecological Cancers Congress 2027 abstracts page: 'The abstract submission system will open soon.' It uses the same Merit Award wording.",
+    "fit": 15,
+    "audience": [
+     "faculty",
+     "fellow"
+    ],
+    "audience_note": "The test is age and membership rather than rank: any ESMO member under 40 who is the first and presenting author of an abstract and opts in at submission may be considered, so a US fellow qualifies after joining ESMO. No citizenship or residency rule is stated.",
+    "award_type": "travel"
+   }
+  },
+  {
+   "id": "lcfa-iaslc-translational-thoracic-oncology-research-grants",
+   "decision": "pending",
+   "provides": "funding",
+   "provenance": {
+    "lens": "fellow-travel",
+    "found_on": "2026-12-21",
+    "run": "discovery",
+    "finder_summary": "A fellow cannot apply during training. This suits a clinical instructor or a fellow about to finish who has a thoracic oncology project: $200K over two years, no visa rule, due January 14, 2027. It is not breast-specific.",
+    "proven": "IASLC lists LCFA/IASLC grants among its funded research programs and posts recipients on its research-grant-recipients page."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": false,
+    "fellow_eligible_plausible": false,
+    "duplicate_of": null,
+    "reason": "I rendered the primary IASLC portal page in headless Chromium on 2026-12-21. It confirms the 2026-2027 RFA, the January 14, 2027 deadline, the award amount, the 50% salary cap, the absence of indirect costs, and the rank, seven-year and prior-funding rules. The page states no citizenship rule. The disease scope is lung or thoracic cancer only, so the grant does not fit the PI's breast work. The trainee does not qualify either, because the sponsor requires Instructor rank or above and independent status. I set the audience to faculty because the sponsor admits only faculty ranks starting at Instructor. I found no held record for LCFA or IASLC in grants.json. I did not open the separate timeline page or the RFA PDF."
+   },
+   "record": {
+    "id": "lcfa-iaslc-translational-thoracic-oncology-research-grants",
+    "sponsor": "LCFA / IASLC",
+    "sponsor_full": "Lung Cancer Foundation of America and International Association for the Study of Lung Cancer",
+    "program": "LCFA/IASLC Translational Thoracic Oncology Research Grants",
+    "url": "https://iaslc.secure-platform.com/researchgrants/page/Grant_Guidelines/Partner_Grants/LCFA-IASLC-Research-Grants",
+    "status": "active",
+    "first_seen": "2026-12-21",
+    "last_verified": "2026-12-21",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "foundation",
+    "tier": "early-career",
+    "focus": [
+     "translational",
+     "clinical",
+     "career-development"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": 200000,
+    "award_text": "$100,000 per year for up to two years ($200,000 total). Year 2 depends on satisfactory progress and LCFA/IASLC funding. At most 50% of the budget may go to salary and fringe. No indirect costs or permanent equipment.",
+    "duration_years": 2,
+    "indirects": "None provided",
+    "loi_deadline": null,
+    "full_deadline": "2027-01-14",
+    "next_deadline": "2027-01-14",
+    "deadline_status": "open",
+    "cycle": "annual",
+    "typical_month": "January",
+    "verdict": "ruled-out",
+    "flags": [
+     "disease-mismatch: lung/thoracic oncology only",
+     "seven-year window borderline: fellowship completed 2019-2020",
+     "IASLC membership required",
+     "no indirects",
+     "trainee rank not admitted: Instructor or above required"
+    ],
+    "track_gate": null,
+    "career_cap": "Within 7 years of completing residency or fellowship; rank Instructor to Associate Professor",
+    "limited_submission": false,
+    "eligibility": "Applicants must be IASLC members, hold a doctoral degree, and hold the rank of Instructor, Assistant Professor or Associate Professor (full professors are excluded). Physicians must be within seven years of finishing residency or fellowship; exceptions to that limit need prior approval from IASLC. Applicants may not hold R01, R21, DoD, SPORE project-leader or P01 funding, may not have been prior LCFA grantees, and may not have been PI on a peer-reviewed grant of $125,000 or more in direct costs per year for 3 years. K awardees and ASCO career development grantees may apply. The work must be translational lung or thoracic cancer research using patient biospecimens, and applicants must be independent investigators with independent space. No citizenship rule is stated.",
+    "notes": "The LCFA/IASLC Translational Thoracic Oncology Research Grant funds early-career investigators doing translational clinical research in lung cancer. It pays $100,000 per year for up to two years, with no indirect costs. The 2026-2027 cycle is open, and applications are due at noon MST on January 14, 2027. The PI's assistant professor rank qualifies, but the PI works only on breast cancer and the grant requires a lung-cancer project that uses patient biospecimens. The PI also finished fellowship in 2019-2020, which puts the PI at or past the seven-year limit. The grant is therefore ruled out for the PI. It also does not suit trainees. The sponsor requires the rank of Instructor or above and an independent investigator with institutional space, so a fellow in training cannot apply. Only a fellow who has moved to an Instructor appointment and has a thoracic project could apply. The fellows view should file it as a thoracic-only award for newly appointed instructors, not as a fellow award.",
+    "confidence": "verified",
+    "evidence": "\"Academic rank should be at the Instructor, Assistant Professor, or Associate Professor or equivalent level. Full professors (or equivalent) are not eligible.\" \"For physicians: be within seven years of completion of residency or fellowship.\" \"The Grant will be $100,000 per year for up to each of two years.\" \"No indirect costs are provided.\" \"must be submitted by 12:00 pm (noon) MST on Thursday, January 14, 2027.\" \"support research in translational clinical-oncology ... that aims to improve the care and treatment of individuals with lung cancers.\" \"Applicants must be independent, self-directed researchers for whom their institution must provide independent space and independent resources.\"",
+    "fit": 12
+   }
+  },
+  {
+   "id": "current-oncology-travel-award",
+   "decision": "pending",
+   "provides": "funding",
+   "provenance": {
+    "lens": "fellow-travel",
+    "found_on": "2026-12-21",
+    "run": "discovery",
+    "finder_summary": "A small pan-cancer travel award that any heme/onc fellow presenting at an international meeting can apply for, with no visa rule. Low priority because it pays only CHF 500.",
+    "proven": "2026 winners are listed on the page (Istituto Nazionale Tumori Regina Elena, Italy; CHU de Quebec, Canada)."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": false,
+    "fellow_eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "I rendered both the candidate page and the journal's awards listing in headless Chromium. The listing links a 2027-cycle page (awards/4162) with a 28 Feb 2027 announcement date but no explicit application deadline. Because no date is posted, I did not record the claimed 15 December 2026 deadline, and deadline_status is not-posted. The career cap of 3 years in practice excludes the PI. Audience is faculty plus fellow because early-career clinical staff are admitted alongside trainees. No held record matches. The USD figure is an approximate conversion of CHF 500."
+   },
+   "record": {
+    "id": "current-oncology-travel-award",
+    "sponsor": "Current Oncology (MDPI)",
+    "sponsor_full": "Current Oncology journal, MDPI",
+    "program": "Current Oncology Travel Award",
+    "url": "https://mdpi.com/journal/curroncol/awards/3400",
+    "status": "active",
+    "first_seen": "2026-12-21",
+    "last_verified": "2026-12-21",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "organization",
+    "tier": "early-career",
+    "focus": [
+     "career-development"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": 560,
+    "award_text": "CHF 500 plus a certificate; 2 winners per year",
+    "duration_years": null,
+    "indirects": "none (individual travel prize)",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "not-posted",
+    "cycle": "annual",
+    "typical_month": "December (applications open May to December; 2026 cycle extended to 15 January; winners announced by end of February)",
+    "verdict": "ruled-out",
+    "flags": [
+     "career-cap: first 3 years of practice; PI is 7+ years",
+     "small award (CHF 500)",
+     "deadline date not stated on 2027 page",
+     "journal-sponsored (MDPI)"
+    ],
+    "track_gate": null,
+    "career_cap": "Trainees or clinical medical staff within first 3 years of practice",
+    "limited_submission": false,
+    "eligibility": "Applicants must be postdoctoral fellows, PhD students, MD students, research fellows, or clinical medical staff in their first 3 years of practice. They must plan to attend an international conference in 2027 with an oral or poster presentation. The application needs conference details and the abstract, a CV and publication list, a justification letter (max 800 words), and a supervisor or department-head letter confirming status. No citizenship rule is stated.",
+    "notes": "The Current Oncology Travel Award is an annual MDPI journal prize of CHF 500 and a certificate, given to two junior scientists who present at an international clinical oncology conference. The PI is ruled out: eligibility stops at clinical staff in their first 3 years of practice, and the PI is in faculty year 7 or later. For the fellows view it is a low-stakes, no-visa-rule option that any hematology/oncology fellow with an accepted or planned international abstract can use. The trap is the timing: the 2027-cycle page (awards/4162) gives no closing date, saying only that applications run May to December, and the 2026 cycle was extended to 15 January. The URL the finder gave (awards/3400) is the old 2026-cycle page. A fellow should check the 4162 page now, because the window probably closes around the end of December 2026. The fellow then submits the abstract, CV, an 800-word justification, and a supervisor letter. The award is too small to weigh much against society travel awards.",
+    "confidence": "verified",
+    "evidence": "2026 page (awards/3400): \"The application deadline of the Current Oncology Travel Award is extended. Entries will be accepted until 15 January 2026.\" 2027 page (awards/4162): \"The application process is open from May to December every year and winners are announced by the end of February the following year.\" \"The Prize: – CHF 500; – A certificate. Number of Winners: 2\". \"Winner announcement date: 28 February 2027\". \"Postdoctoral fellows, PhD students, MD students, or research fellows and clinical medical staff in their first 3 years of practice; Plans to attend an international conference in 2027 (oral presentation or poster).\" The 2026 winners listed are from Istituto Nazionale Tumori Regina Elena (Italy) and CHU de Quebec (Canada).",
+    "fit": 8,
+    "audience": [
+     "faculty",
+     "fellow"
+    ],
+    "audience_note": "Open to postdoctoral fellows, PhD or MD students, research fellows, and clinical medical staff in their first 3 years of practice, so a US hematology/oncology fellow presenting at an international conference qualifies. No citizenship or residency rule is stated.",
+    "award_type": "travel"
+   }
+  },
+  {
+   "id": "aacr-lbca-aacr-lobular-breast-cancer-alliance-invasive",
+   "decision": "pending",
+   "provides": "funding",
+   "provenance": {
+    "lens": "fellow-research",
+    "found_on": "2026-12-21",
+    "run": "discovery",
+    "finder_summary": "A breast-specific fellowship (lobular breast cancer) written for postdoctoral and clinical research fellows, with no citizenship rule, so a breast-focused hem/onc fellow on a visa can hold it during research years.",
+    "proven": "AACR funded-research page lists 2026 grantees (e.g., Stephen Connor Purdy, PhD, University of Pittsburgh; Lounes Djerroudi, MD, PhD, Institut Curie); program has run since 2021."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": false,
+    "fellow_eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "A plain curl fetch came back with another program's text. It looked like a cached EMD Serono bladder fellowship and contained no lobular content, so the page was rendered with read_page.py, which confirmed the correct ILC fellowship content. The amount, term, dates, eligibility and citizenship statements match the finder's claims. The web page does not literally include the \"not eligible if instructor/assistant professor\" line the finder quoted, which may come from the guidelines PDF; the required mentored fellow title and the five-year residency window exclude the PI either way. No 2027 cycle is posted as of 2026-12-21. The 2026 grantees and the claim that the program has run since 2021 were not checked. No held record is the same mechanism. The held ILC records are the Innovation and Discovery grants, the Research Challenge grants and the BCRF-LBCA career development award, all of which are different mechanisms. Indirects were not confirmed."
+   },
+   "record": {
+    "id": "aacr-lbca-aacr-lobular-breast-cancer-alliance-invasive",
+    "sponsor": "AACR-LBCA",
+    "sponsor_full": "American Association for Cancer Research and Lobular Breast Cancer Alliance",
+    "program": "AACR-Lobular Breast Cancer Alliance Invasive Lobular Carcinoma Research Fellowship",
+    "url": "https://www.aacr.org/grants/aacr-lbca-invasive-lobular-carcinoma-research-fellowship/",
+    "status": "active",
+    "first_seen": "2026-12-21",
+    "last_verified": "2026-12-21",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "organization",
+    "tier": "early-career",
+    "focus": [
+     "translational",
+     "basic",
+     "clinical",
+     "career-development"
+    ],
+    "breast_specific": true,
+    "er_her2_fit": "medium",
+    "award_usd": 130000,
+    "award_text": "$130,000 over 2 years for the fellow's salary and benefits. Part of it may go to supplies, equipment, publication charges and other research costs.",
+    "duration_years": 2,
+    "indirects": "The program page does not state an indirect-cost rate. The guidelines PDF was not checked. AACR fellowships usually pay no indirects, but that is unconfirmed here.",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "not-posted",
+    "cycle": "annual",
+    "typical_month": "April (2026 cycle: 2026-04-09, 1 PM ET; decision June; start July 1)",
+    "verdict": "ruled-out",
+    "flags": [
+     "trainee-only: faculty may not apply",
+     "mentored postdoctoral/clinical research fellow position required",
+     "residency within past 5 years",
+     "ILC-specific project required",
+     "AACR Active membership required",
+     "2027 deadline not posted",
+     "no citizenship requirement"
+    ],
+    "track_gate": null,
+    "career_cap": "Mentored postdoctoral or clinical research fellow at grant start. MD: most recent doctoral degree or residency (whichever is later) within 5 years.",
+    "limited_submission": false,
+    "eligibility": "The applicant must hold a doctoral degree (PhD, MD, MD/PhD or equivalent) and must not be a candidate for a further doctoral degree. At the July 1 start, the applicant must hold a mentored research position titled postdoctoral fellow, clinical research fellow or equivalent, and must work under a mentor at an academic, medical or research institution anywhere in the world. MD applicants must have finished their most recent doctoral degree or residency, whichever is later, within the past five years. There is no citizenship or geographic rule, but visa holders must attest that their visa covers the grant term. AACR Active membership is required by the deadline, and the project must be directly relevant to invasive lobular carcinoma.",
+    "notes": "This is a two-year, $130,000 AACR and Lobular Breast Cancer Alliance fellowship. It pays the salary of a postdoctoral or clinical research fellow doing a mentored project on invasive lobular carcinoma. The PI cannot apply. The award requires a mentored fellow position at grant start, and an MD's residency must have ended within the past five years. The PI holds an assistant professor appointment and finished training years ago, so both rules exclude the PI. For a breast-focused hematology/oncology fellow, it is one of the few breast-specific salary awards with no citizenship rule, and it can be held during research years. ILC is mostly ER-positive, so endocrine-resistance, ctDNA or real-world-data projects on ILC fit well. The trap is the scope. A general ER-positive project will not qualify, because the proposal must have direct applicability to ILC. The PI's best role is mentor: help a fellow build an ILC project with Smith Breast Center data. Watch the AACR site for the 2027 call. The 2026 deadline was April 9, so a deadline around the same time in 2027 is likely. The fellow should secure AACR Active membership before then.",
+    "confidence": "verified",
+    "evidence": "The rendered program page says: \"Grant Amount $130,000 USD | Grant Term 2 Years | Start of Grant Term July 1, 2026 | Application Deadline April 9, 2026 1:00 PM | Decision Date June 2026\". It describes the fellowship as \"a two-year grant of $130,000 to support the salary and benefits of postdoctoral or clinical research fellows working on mentored ILC research projects\". Applicants must \"Hold a mentored research position with the title of postdoctoral fellow, clinical research fellow, or equivalent.\" The page also says: \"Applicants with a medical degree must have completed their most recent doctoral degree or medical residency - whichever date is later - within the past five years.\" On citizenship: \"There are no citizenship or geographic requirements.\" On scope: \"must have direct applicability and relevance to invasive lobular carcinoma (ILC).\" Applications go through ProposalCentral by \"1 p.m. U.S. Eastern Time on Thursday, April 9, 2026\".",
+    "fit": 25,
+    "audience": [
+     "fellow"
+    ],
+    "audience_note": "A trainee may apply if, at the July 1 start, they hold a mentored research position titled postdoctoral fellow, clinical research fellow or equivalent, and an MD finished their most recent doctoral degree or residency (whichever is later) within the past five years. There is no citizenship or geographic rule; an applicant on a visa only has to attest that the visa covers the full two-year grant term.",
+    "award_type": "training"
+   }
+  },
+  {
+   "id": "aacr-clinical-oncology-research-training-fellowship",
+   "decision": "pending",
+   "provides": "funding",
+   "provenance": {
+    "lens": "fellow-research",
+    "found_on": "2026-12-21",
+    "run": "discovery",
+    "finder_summary": "Pan-cancer, and written specifically for US hem/onc fellows: a funded year of industry drug-development training for a fellow aiming at early-phase trials.",
+    "proven": "2025 AACR-Johnson & Johnson CORE Fellow Yu Fujiwara, MD, Hematology/Oncology Fellow, Roswell Park; earlier cycles ran with Bayer and other partners."
+   },
+   "verification": {
+    "real": true,
+    "active": false,
+    "eligible_plausible": false,
+    "fellow_eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "The candidate URL is a funded-research awardee page, not an open call. It confirms that the program exists and that a 2025 J&J-partnered fellow was funded. Award, eligibility and citizenship terms come from AACR's March 2024 guidelines and September 2024 FAQ PDFs. These match the finder's claims, apart from the deadline stated in the version I read (May 31, 2024 rather than November 30, 2024). Neither AACR's Current nor Upcoming Funding Opportunities page lists CORE today, so no 2026-27 cycle or deadline could be confirmed. I marked active false and deadline not-posted. I could not find guidelines newer than September 2024 or confirm a future partner. The faculty bar follows from the requirement that applicants be enrolled in a fellowship. No held record matches; the BCRF core investigator grant and the UTHealth CGC core incentives are unrelated mechanisms."
+   },
+   "record": {
+    "id": "aacr-clinical-oncology-research-training-fellowship",
+    "sponsor": "AACR",
+    "sponsor_full": "American Association for Cancer Research (with industry partners, e.g., Johnson & Johnson)",
+    "program": "AACR Clinical Oncology Research (CORE) Training Fellowship",
+    "url": "https://www.aacr.org/professionals/research-funding/funded-research/research-training-and-fellowships/aacr-johnson-and-johnson-core-training-fellowships/",
+    "status": "active",
+    "first_seen": "2026-12-21",
+    "last_verified": "2026-12-21",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "organization",
+    "tier": "early-career",
+    "focus": [
+     "clinical",
+     "iit",
+     "career-development"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": 100000,
+    "award_text": "$100,000 for one year (salary and benefits, up to $2,000 for the grantee recognition event, and up to 20% indirects), plus a separate travel stipend of up to $7,500. The year is spent on site at a US pharmaceutical partner facility (Johnson & Johnson in 2025). Terms are from the 2024 guidelines.",
+    "duration_years": 1,
+    "indirects": "Up to 20% of total direct costs (2024 guidelines)",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "not-posted",
+    "cycle": "rolling",
+    "typical_month": "Rolling with quarterly review cutoffs (Aug 31, Nov 30, end of Feb, May 31) in past cycles; no 2026-27 cycle posted",
+    "verdict": "ruled-out",
+    "flags": [
+     "trainee-only: faculty may not apply",
+     "no 2026-27 cycle posted",
+     "not on AACR current or upcoming funding lists as of 2026-12-21",
+     "one year on site at industry partner",
+     "industry partner rotates (Bayer, AstraZeneca, J&J)",
+     "AACR membership required"
+    ],
+    "track_gate": null,
+    "career_cap": "Must be enrolled in an accredited US hematology/oncology fellowship at the start of the grant term",
+    "limited_submission": false,
+    "eligibility": "At the start of the grant term, applicants must hold an MD, DO or MD/PhD, must not be candidates for a further doctoral degree, and must be enrolled in an accredited hematology/oncology fellowship at a US academic, medical or research institution. There is no citizenship requirement. A non-citizen must attest that the visa covers the term and allows on-site work at the industry partner. Applicants must be AACR members, must not be US government or for-profit employees, and must plan to spend one year at the industry site. A fellow who needs continuity-clinic arrangements must contact AACR first.",
+    "notes": "The AACR CORE Training Fellowship pays a US hematology/oncology fellow $100,000 for one year of hands-on drug-development training at a pharmaceutical partner's US site, plus up to $7,500 for travel. The industry partner changes between cycles, and Johnson & Johnson hosted the 2025 fellow. The PI is ruled out because applicants must be enrolled in an accredited hem/onc fellowship. The award belongs in the fellows view, where it suits a fellow headed for early-phase and ADC trials. The PI could serve as the institutional mentor who writes the letter of reference. The catch is that no 2026-27 cycle is posted. CORE is not on AACR's current or upcoming funding pages as of 2026-12-21, so the rolling quarterly deadlines in old guidelines should not be treated as live. The next step is to email grants@aacr.org to ask whether a new partner cycle is planned. A fellow on a visa should confirm that it permits off-site industry work.",
+    "confidence": "projected",
+    "evidence": "Funded-research page (rendered 2026-12-21): \"The AACR Clinical Oncology Research (CORE) Training Fellowship Program is designed to provide an industry-academic clinical practicum with a unique opportunity for academic clinicians to train in drug development. Selected clinical researchers will be provided with real-world experience in clinical development at a Johnson & Johnson facility in the United States.\" It names a \"2025 AACR-Johnson & Johnson ... (CORE) Training Fellowship\" awardee, who is a hem/onc fellow. March 2024 guidelines PDF: \"Each fellowship provides $100,000 over one year for the fellow to work on site at the facility of one of AACR's pharmaceutical industry partners\"; \"indirect costs for up to a maximum of 20% of total direct costs\"; \"A limited stipend of up to $7,500\"; \"have enrolled in an accredited hematology/oncology fellowship program at an academic, medical, or research institution within the United States\"; \"There are no citizenship requirements.\" September 2024 FAQ: \"submission deadlines are set quarterly: August 31, November 30; February 29, and May 31.\" The Current Funding Opportunities page on 2026-12-21 lists only three open grants: Male Breast Cancer, VS Rising Innovator and AZ START. The Upcoming page does not list CORE either.",
+    "fit": 12,
+    "audience": [
+     "fellow"
+    ],
+    "audience_note": "Only MD, DO or MD/PhD physicians enrolled in an accredited US hematology/oncology fellowship at the start of the grant term may apply. There is no citizenship requirement, but a non-citizen must attest that the visa covers the full term and permits on-site work at the industry partner while employment stays with the home institution.",
+    "award_type": "training"
+   }
+  },
+  {
+   "id": "aacr-alk-positive-lung-cancer-research-fellowship",
+   "decision": "pending",
+   "provides": "funding",
+   "provenance": {
+    "lens": "fellow-research",
+    "found_on": "2026-12-21",
+    "run": "discovery",
+    "finder_summary": "A disease-specific (thoracic) fellowship whose first award went to a medical oncology fellow, so a hem/onc fellow with an ALK-positive lung cancer project fits it directly.",
+    "proven": "2025 grantee Alice Tzeng, MD, PhD, Medical Oncology Fellow, Dana-Farber Cancer Institute."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": false,
+    "fellow_eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "I rendered the program page in headless Chromium. It confirms the program, its fellow-only purpose and the 2025 medical oncology fellow grantee. The under-development page confirms a next cycle is planned, with no dates. The page gives no dollar amount, duration, deadline, career-stage cap, membership rule or citizenship rule. Those come from the finder's 2025 summary, and I could not re-verify them against live guidelines. Confidence is therefore \"projected.\" No record in grants.json is the same mechanism."
+   },
+   "record": {
+    "id": "aacr-alk-positive-lung-cancer-research-fellowship",
+    "sponsor": "AACR-ALK Positive",
+    "sponsor_full": "American Association for Cancer Research and ALK Positive, Inc.",
+    "program": "AACR-ALK Positive Lung Cancer Research Fellowship",
+    "url": "https://www.aacr.org/professionals/research-funding/funded-research/research-training-and-fellowships/aacr-alk-positive-lung-cancer-research-fellowship/",
+    "status": "active",
+    "first_seen": "2026-12-21",
+    "last_verified": "2026-12-21",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "organization",
+    "tier": "early-career",
+    "focus": [
+     "translational",
+     "basic",
+     "career-development"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": 130000,
+    "award_text": "Two-year fellowship of about $130,000 for the fellow's salary and benefits (2025 terms per finder; not shown on the reachable pages)",
+    "duration_years": 2,
+    "indirects": "None expected (AACR fellowships typically pay salary and benefits only); unconfirmed",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "not-posted",
+    "cycle": "annual",
+    "typical_month": "May (2025 cycle deadline per finder; not confirmed on a live page)",
+    "verdict": "ruled-out",
+    "flags": [
+     "trainee-only: faculty may not apply",
+     "disease-restricted: ALK-positive lung cancer",
+     "next cycle under development; no 2027 dates posted",
+     "award terms from 2025 cycle, not re-verified"
+    ],
+    "track_gate": null,
+    "career_cap": "Within 5 years of doctoral degree or residency completion; must be in a mentored fellow position (2025 terms, unconfirmed)",
+    "limited_submission": false,
+    "eligibility": "The fellowship supports a postdoctoral or clinical research fellow doing ALK-positive lung cancer research. The 2025 guidelines, as the finder reports them, required a mentored postdoctoral or clinical research fellow position, a doctoral degree or medical residency completed within the past 5 years, and AACR membership. The same guidelines excluded employees of US federal agencies and for-profit companies. The finder reports no citizenship requirement. None of these terms is shown on the pages reachable today.",
+    "notes": "The AACR-ALK Positive Lung Cancer Research Fellowship is a two-year salary award for a postdoctoral or clinical research fellow working on ALK-positive lung cancer. The first grantee, in 2025, was a medical oncology fellow. It is ruled out for the PI, an assistant professor who is past the training stage, and its disease scope is outside breast cancer. It matters for the fellows view: a hem/onc fellow with a thoracic, ALK-focused project and a mentor fits it directly. The trap is the deadline. AACR lists the program under \"Funding Opportunities Under Development,\" and no 2027 dates or guidelines are posted, so the 2025 terms ($130,000; 5-year limit; AACR membership) are a projection only. A fellow should get AACR membership early and watch the AACR current-opportunities page. The 2025 deadline fell in mid-May.",
+    "confidence": "projected",
+    "evidence": "Program page: \"The AACR-ALK Positive Lung Cancer Research Fellowship represents a joint effort designed to encourage and support a postdoctoral or clinical research fellow in conducting ALK-positive lung cancer research\" (establishes the trainee-only audience and the disease scope). \"2025 GRANTEE ALICE TZENG, MD, PHD Medical Oncology Fellow Dana-Farber Cancer Institute\" (establishes that a medical oncology fellow can hold it). AACR \"Funding Opportunities Under Development\" page lists under RESEARCH TRAINING AND FELLOWSHIPS: \"AACR-ALK Positive Lung Cancer Research Fellowship\" (establishes that the next cycle is planned but not open). The current-opportunities page does not list it.",
+    "fit": 8,
+    "audience": [
+     "fellow"
+    ],
+    "audience_note": "The sponsor funds \"a postdoctoral or clinical research fellow\" in ALK-positive lung cancer research, and the 2025 grantee was a medical oncology fellow. The finder reports a 5-year limit since the doctoral degree or residency and no citizenship requirement (visa attestation). Neither rule appears on the page reachable today, so a fellow on a visa should confirm both in the next guidelines.",
+    "award_type": "training"
+   }
+  },
+  {
+   "id": "aacr-emd-serono-i-m-oncodisparity-fellowship",
+   "decision": "pending",
+   "provides": "funding",
+   "provenance": {
+    "lens": "fellow-research",
+    "found_on": "2026-12-21",
+    "run": "discovery",
+    "finder_summary": "A fellow-level award for a disparities or access-to-care project in lung or urothelial cancer, open to clinical research fellows in medical oncology.",
+    "proven": "2025 lung/urothelial grantees include Dena P. Rhinehart, MD, and Mohamed Osman, MD (Weill Cornell); the 2026 bladder cycle was funded."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": false,
+    "fellow_eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "I read the primary AACR page with curl. It still shows the 2026 cycle (deadline 2026-02-24, now closed), and AACR's funding-opportunities-under-development page lists the lung and bladder fellowships as upcoming. I therefore marked the award active with a forecast deadline and set no dates. The award is trainee-only with a 5-year cap from residency, so it is ruled out for the PI and plausible for a hem/onc fellow. I did not open the Program Guidelines PDF, so the indirect-cost policy is unconfirmed. No held record in grants.json mentions EMD Serono or Oncodisparity."
+   },
+   "record": {
+    "id": "aacr-emd-serono-i-m-oncodisparity-fellowship",
+    "sponsor": "AACR-EMD Serono",
+    "sponsor_full": "American Association for Cancer Research and EMD Serono",
+    "program": "AACR-EMD Serono \"I'M IN\" Oncodisparity Fellowship (Lung and Urothelial / Bladder Cancer)",
+    "url": "https://www.aacr.org/grants/aacr-emd-serono-oncodisparity-fellowship-for-bladder-cancer/",
+    "status": "active",
+    "first_seen": "2026-12-21",
+    "last_verified": "2026-12-21",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "organization",
+    "tier": "early-career",
+    "focus": [
+     "equity",
+     "career-development"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": 65000,
+    "award_text": "$65,000 for 1 year to support the fellow's salary and benefits; part may go to non-personnel research expenses. EMD Serono also offers visibility opportunities such as conference panels and press.",
+    "duration_years": 1,
+    "indirects": "Not stated on the program page; see the Program Guidelines PDF (AACR fellowships usually allow no indirect costs)",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "forecast",
+    "cycle": "annual",
+    "typical_month": "February (2026 deadline was Feb 24, 1:00 PM ET; decisions May; term starts July 1)",
+    "verdict": "ruled-out",
+    "flags": [
+     "trainee-only: faculty may not apply",
+     "career-stage cap: within 5 years of degree/residency",
+     "disease-restricted: bladder (companion lung) cancer disparities only",
+     "AACR membership required",
+     "2027 cycle forecast, dates not posted"
+    ],
+    "track_gate": null,
+    "career_cap": "Mentored postdoctoral or clinical research fellow, within 5 years of the later of the most recent doctoral degree or residency",
+    "limited_submission": false,
+    "eligibility": "Applicants need a doctoral degree (PhD, MD, MD/PhD or equivalent) and must not be a candidate for a further doctoral degree. At the start of the grant term they must hold a mentored research position titled postdoctoral fellow, clinical research fellow or equivalent, and must work under a mentor at an academic, medical or research institution anywhere in the world. MD applicants must have finished the later of their most recent doctoral degree or residency within the past five years. There is no citizenship requirement, but a non-citizen must attest that their visa covers the grant term. AACR membership is required by the deadline.",
+    "notes": "This AACR and EMD Serono fellowship pays $65,000 for one year to support a mentored postdoctoral or clinical research fellow doing cancer disparities research. Projects must address bladder cancer, and a companion award covers lung cancer. The PI cannot apply: the award is for trainees in mentored fellow positions within five years of residency, and the PI is a faculty member in year 7 or later with no lung or bladder focus. For the fellows view it is a real option for a hematology/oncology fellow with a GU or thoracic disparities project, mainly on access to care, awareness or outcomes, and visa holders are eligible. The trap is the disease restriction: a breast cancer equity project does not qualify. The page still shows the closed 2026 cycle, and AACR's Upcoming Funding Opportunities page lists the lung and bladder fellowships for the next cycle. Fellows should watch for the 2027 announcement, likely with a February deadline, and should join AACR before applying.",
+    "confidence": "verified",
+    "evidence": "Program page: \"Grant Amount $65,000 USD Grant Term 1 Year Start of Grant Term July 1, 2026 Application Deadline February 24, 2026 1:00 PM Decision Date May 2026\" (last cycle, now closed). \"support a postdoctoral or clinical research fellow to conduct cancer disparities research ... should specifically address disparities in oncology care in the area of bladder cancer\" (scope). \"Hold a mentored research position with the title of postdoctoral fellow, clinical research fellow, or the equivalent\" and \"Applicants with a medical degree must have completed their most recent doctoral degree or medical residency - whichever date is later - within the past five years\" (trainee-only, stage cap). \"There are no citizenship or geographic requirements\" (visa holders eligible). \"Applicants must be AACR members in good standing.\" The Upcoming Funding Opportunities page lists \"AACR-EMD Serono 'I'M IN' Oncodisparity Fellowships in Lung and Bladder Cancers\" (recurring).",
+    "fit": 10,
+    "audience": [
+     "fellow"
+    ],
+    "audience_note": "Open only to an applicant holding a mentored postdoctoral or clinical research fellow position at the July 1 grant start, within five years of the later of the MD or residency, so a hematology/oncology fellow qualifies for a bladder cancer disparities project; there are no citizenship requirements, only an attestation that visa status covers the grant term.",
+    "award_type": "training"
+   }
+  },
+  {
+   "id": "aamdsif-research-grant-program",
+   "decision": "pending",
+   "provides": "funding",
+   "provenance": {
+    "lens": "fellow-research",
+    "found_on": "2026-12-21",
+    "run": "discovery",
+    "finder_summary": "A hematologic-malignancy (MDS) research grant that names postdoctoral fellows as eligible and has no nationality rule, so a hem/onc fellow on a visa can apply.",
+    "proven": "Funded since 1989; recipients announced every year (e.g., 2021 research grant recipients press release)."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": false,
+    "fellow_eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "I downloaded and read the full 8-page 2026 guidelines PDF with curl and pdftotext. The eligibility, award amount, indirects and dates all match the finder's claims. The PI is ruled out on career stage, not on track, because the cap is fewer than five years as assistant professor. The disease scope is also off-target. All 2026 deadlines are past. I found no 2027 call, so the next dates are not posted, and the typical months come from the 2026 cycle. No held record in grants.json mentions AAMDS, aplastic anemia or MDS, so this is not a duplicate. I could not confirm whether instructors or postdocs at a fellowship stage need a minimum year of training. The page sets no such rule."
+   },
+   "record": {
+    "id": "aamdsif-research-grant-program",
+    "sponsor": "AAMDSIF",
+    "sponsor_full": "Aplastic Anemia and MDS International Foundation",
+    "program": "AAMDSIF Research Grant Program (New Investigators)",
+    "url": "https://assets.aamds.org/pdfs/2026_AAMDSIF_Research_Grant_Program_Guidelines_FINAL.pdf",
+    "status": "active",
+    "first_seen": "2026-12-21",
+    "last_verified": "2026-12-21",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "foundation",
+    "tier": "early-career",
+    "focus": [
+     "translational",
+     "clinical",
+     "basic",
+     "career-development"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": 80000,
+    "award_text": "$80,000 over two years ($40,000 per year; year 2 depends on approved progress). Indirects capped at 10%. In 2026: two awards for aplastic anemia, MDS or PNH, and one for aplastic anemia only.",
+    "duration_years": 2,
+    "indirects": "Up to 10% of the grant",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "not-posted",
+    "cycle": "annual",
+    "typical_month": "LOI late June (portal opens April); invited full application late October; funding starts January",
+    "verdict": "ruled-out",
+    "flags": [
+     "career-stage cap: assistant professors under 5 years only; the PI is 7+ years in rank",
+     "disease scope: aplastic anemia, MDS, PNH only (no breast cancer)",
+     "2026 cycle closed; 2027 guidelines not yet posted",
+     "LOI-gated: full application by invitation",
+     "mentor/sponsor information required"
+    ],
+    "track_gate": null,
+    "career_cap": "Fewer than 5 years as assistant professor (postdocs and instructors also eligible)",
+    "limited_submission": false,
+    "eligibility": "Open to New Investigators only: postdoctoral fellows, instructors, and those who have been assistant professors for fewer than five years. Preference goes to applicants without a prior individual research award from a major funder. There are no nationality restrictions; research cannot be at a for-profit lab. The project must be the applicant's own independent research on aplastic anemia, MDS or PNH, and a mentor sponsors the applicant.",
+    "notes": "The AAMDSIF Research Grant is a two-year, $80,000 new-investigator grant for research on aplastic anemia, MDS and PNH, funded every year since 1989. It does not suit the PI. The PI has been in rank for 7+ years, past the five-year cap for assistant professors, and the disease scope leaves out breast cancer. It belongs in the fellows view. A hem/onc fellow or postdoctoral research fellow with an MDS or marrow-failure project and a mentor can apply, and there is no nationality rule. One trap: the 2026 dates (LOI June 30, application October 31, 2026) have passed, and the 2027 guidelines are not posted yet. A fellow should watch for the portal to open around April 2027 and draft a three-page LOI before the late-June deadline.",
+    "confidence": "verified",
+    "evidence": "\"The AAMDSIF Research Grant Program is open to New Investigators only. New Investigators are post-doctoral fellows, instructors, and those who have been assistant professors for fewer than five (5) years.\" (sets the career-stage cap that excludes the PI and admits fellows). \"There are no nationality restrictions.\" (no citizenship rule). \"$80,000 over two years ($40,000 per year)\" and \"indirect costs of up to 10% of the grant\" (award size and indirects). \"Grant Portal Open: April 10, 2026 / Letters of Intent Submission Deadline: June 30, 2026 / Applications Due: October 31, 2026 / Funding Begins: January 1, 2027\" (2026 cycle dates, all passed). \"Since 1989, AAMDSIF has provided financial support for research\" (the program recurs).",
+    "fit": 8,
+    "audience": [
+     "faculty",
+     "fellow"
+    ],
+    "audience_note": "The guidelines define New Investigators as postdoctoral fellows, instructors, and assistant professors with fewer than five years in rank, so a hem/onc fellow or postdoctoral research-year fellow may apply as PI with a named mentor. The page states \"There are no nationality restrictions,\" so fellows on visas are eligible.",
+    "award_type": "research"
+   }
+  },
+  {
+   "id": "aacr-hematologic-malignancies-research-fellowship",
+   "decision": "pending",
+   "provides": "funding",
+   "provenance": {
+    "lens": "fellow-research",
+    "found_on": "2026-12-21",
+    "run": "discovery",
+    "finder_summary": "A society-wide hematologic-malignancy fellowship whose 2025 grantee was a hem/onc fellow. Watch for it to return.",
+    "proven": "2025 grantee Sean E. Healton, MD, PhD, Fellow in Hematology and Medical Oncology, Memorial Sloan Kettering."
+   },
+   "verification": {
+    "real": true,
+    "active": false,
+    "eligible_plausible": false,
+    "fellow_eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "I rendered the primary page and AACR's current and upcoming funding lists with headless Chromium on 2026-12-21. The primary page confirms the program exists, its scope, its audience, and the 2025 grantee. It gives no amount, duration, deadline, or eligibility guidelines, so the finder's $130,000 over 2 years and the January 21, 2025 deadline are not confirmed and were left null. The program is on neither the current nor the upcoming list, so it is marked inactive and not-posted. No held record in grants.json covers this mechanism. The PI is ruled out because the award is trainee-only and limited to heme malignancies."
+   },
+   "record": {
+    "id": "aacr-hematologic-malignancies-research-fellowship",
+    "sponsor": "AACR",
+    "sponsor_full": "American Association for Cancer Research",
+    "program": "AACR Hematologic Malignancies Research Fellowship",
+    "url": "https://www.aacr.org/professionals/research-funding/funded-research/research-training-and-fellowships/aacr-hematologic-malignancies-research-fellowship/",
+    "status": "active",
+    "first_seen": "2026-12-21",
+    "last_verified": "2026-12-21",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "organization",
+    "tier": "early-career",
+    "focus": [
+     "basic",
+     "translational",
+     "clinical",
+     "career-development"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": null,
+    "award_text": "Not stated on the primary page, which lists only the grantee. The finder reports $130,000 over 2 years for the 2025 terms, but this could not be confirmed.",
+    "duration_years": null,
+    "indirects": "Not stated; AACR fellowships typically allow no indirect costs (unconfirmed)",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "not-posted",
+    "cycle": "one-time",
+    "typical_month": "January (2025 cycle, per finder; not stated on page)",
+    "verdict": "ruled-out",
+    "flags": [
+     "trainee-only: faculty may not apply",
+     "disease mismatch: hematologic malignancies only",
+     "no 2026-27 call: absent from AACR current and upcoming lists",
+     "intermittent/one-time cycle",
+     "funded-research page only; terms unverified"
+    ],
+    "track_gate": null,
+    "career_cap": "Postdoctoral or clinical research fellow; AACR fellowships typically bar instructor rank or above (not confirmed on this page)",
+    "limited_submission": false,
+    "eligibility": "The award supports a postdoctoral or clinical research fellow doing basic, translational, clinical, or population sciences research on hematologic malignancies. The primary page is a funded-research page that shows only the 2025 grantee, a hematology/medical oncology fellow. It gives no guidelines, amount, or deadline. Standard AACR fellowship rules (recent doctorate or residency, below instructor rank, AACR membership) are expected but are not confirmed here.",
+    "notes": "The AACR Hematologic Malignancies Research Fellowship funded one postdoctoral or clinical research fellow in 2025 for hematologic-malignancy research. Its primary page is now a grantee listing, not an open call. It does not help the PI. It is limited to trainees, the PI has been an assistant professor for 7 or more years, and the disease scope of hematologic malignancies excludes breast cancer. For the fellows view it is a good model of a society-wide award a hem/onc fellow can win: the 2025 grantee was a second-year medical oncology and hematology fellow. The trap is to treat it as recurring. As of 2026-12-21 it is not on AACR's Current Funding Opportunities page or its Upcoming (under development) page, and the page shows no amount or deadline. A fellow with a heme-malignancy project should watch AACR's current and upcoming lists each fall, since most AACR calls open then. Meanwhile, fellows should use the open AACR mechanisms that suit them.",
+    "confidence": "verified",
+    "evidence": "Primary page: \"The AACR Hematologic Malignancies Research Fellowship represents an effort to encourage and support a postdoctoral or clinical research fellow to conduct basic, translational, clinical, or population sciences research projects focused on hematologic malignancies.\" (establishes the trainee-only audience and the heme scope). \"2025 GRANTEE SEAN E. HEALTON, MD, PHD Fellow, Hematology and Medical Oncology Memorial Sloan Kettering Cancer Center ... began a fellowship in Medical Oncology and Hematology ... in 2023.\" (a hem/onc fellow won it). Current Funding Opportunities lists only the Male Breast Cancer Global Alliance grant (due 2027-01-12), the VS Global Fund Rising Innovator grant (LOI 2027-02-03), and the AstraZeneca START grant (due 2027-02-10). The Upcoming page lists only the ALK Positive Lung, EMD Serono Oncodisparity, MONARCA, BIG Cat, KidneyCAN, and TNBCF grants. The Hematologic Malignancies fellowship is on neither list.",
+    "fit": 5,
+    "audience": [
+     "fellow"
+    ],
+    "audience_note": "The page describes the award as support for \"a postdoctoral or clinical research fellow\", and the 2025 grantee was a second-year hematology/medical oncology fellow. The usual AACR fellowship rules (doctorate or residency within about 5 years, no instructor rank or above, AACR membership, legal right to work in the host country, no citizenship requirement) come from the finder and AACR's general fellowship practice. They are not on this page, so a fellow on a visa should check the guidelines if the call reopens.",
+    "award_type": "training"
+   }
+  },
+  {
+   "id": "hchd-foundation-small-grants-fund",
+   "decision": "pending",
+   "provides": "funding",
+   "provenance": {
+    "lens": "critic",
+    "found_on": "2026-12-21",
+    "run": "discovery",
+    "finder_summary": "For the PI's equity angle, this is a small, low-competition seed fund for a pilot at Harris Health's safety-net oncology sites, such as navigation, endocrine-therapy adherence or ctDNA-access work in underserved breast cancer patients. It could generate preliminary data for larger equity grants, provided the PI has clinical duties at a Harris Health site (unconfirmed).",
+    "proven": "The page lists past recipients, including cancer projects: '2018 Pink Out-Breast Cancer Survivors Celebration', 'Community for Better Health Cancer Screening, Prevention & Awareness', 'FIT Test - Colorectal Cancer Screening' and 'Panties For Paps'. Cumulative awards exceed $469,650."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": true,
+    "fellow_eligible_plausible": false,
+    "duplicate_of": null,
+    "reason": "I read the page with curl and parsed the linked 2026 application .doc. The page posts no deadline, and the application describes monthly review with quarterly awards, so the program is rolling and active (the 2026 form was saved June 2026). I found no held record for HCHD or Harris Health small grants in grants.json. The award does not fund individuals: a Harris Health department applies with administrative sign-off. That makes the PI's standing depend on a Harris Health clinical affiliation, which is unconfirmed, so the verdict is needs-check. I marked it as a limited submission because of the one-award-per-department-per-year rule. The sponsor names no career-stage or trainee route. It is a local departmental fund with no national use for the fellows view, so the audience is faculty only and fellow_eligible_plausible is false, although a fellow at Ben Taub could in practice help with a department's project. The page states no indirect cost policy beyond \"if applicable\" on the template."
+   },
+   "record": {
+    "id": "hchd-foundation-small-grants-fund",
+    "sponsor": "HCHD Foundation",
+    "sponsor_full": "Harris County Hospital District Foundation (philanthropic arm of Harris Health System, Houston)",
+    "program": "HCHD Foundation Small Grants Fund (pilot projects that benefit Harris Health patients)",
+    "url": "https://hchdfoundation.org/?p=10651",
+    "status": "active",
+    "first_seen": "2026-12-21",
+    "last_verified": "2026-12-21",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "foundation",
+    "tier": "early-career",
+    "focus": [
+     "equity",
+     "pilot",
+     "clinical"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": 10000,
+    "award_text": "Up to $10,000, one-time seed funds for a pilot project of no more than 12 months; salaries, benefits and food may not be charged.",
+    "duration_years": 1,
+    "indirects": "Not stated as allowed; the budget template lists indirect cost only \"if applicable\". Salaries and benefits may not be charged.",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "rolling",
+    "cycle": "rolling",
+    "typical_month": "Rolling; applications reviewed monthly, awards made quarterly",
+    "verdict": "needs-check",
+    "flags": [
+     "applicant is a Harris Health department, not an individual",
+     "requires Harris Health Associate Administrator and EVP signatures",
+     "one award per department per fiscal year",
+     "no salary or benefits",
+     "patient-care and quality-improvement pilot, not hypothesis research",
+     "PI's Harris Health clinical site unconfirmed"
+    ],
+    "track_gate": null,
+    "career_cap": null,
+    "limited_submission": true,
+    "eligibility": "All Harris Health pavilions, clinics and departments may apply, and the project must benefit Harris Health patient services or programs. Applications need signatures from the pavilion's Associate Administrator and the Harris Health Executive Vice President. Only one award goes to each department per fiscal year. Individuals do not apply; a BCM physician would lead through the Harris Health department where they practice, such as Ben Taub or the Smith Clinic oncology service. There is no citizenship rule.",
+    "notes": "The HCHD Foundation Small Grants Fund is the Harris Health philanthropic arm's rolling seed fund: up to $10,000, one time, for a pilot of 12 months or less that improves care for Harris Health patients. Applications are reviewed monthly and awarded quarterly, so there is no deadline to miss. For the PI it fits only the health-equity angle. A plausible use is a patient-facing pilot in the Harris Health breast oncology clinics, for example navigation, endocrine-therapy adherence support or patient education for underserved patients, with outcomes that could become preliminary data. The trap is that the applicant is a Harris Health department, not the PI or BCM. The application needs the pavilion's Associate Administrator and the Executive Vice President to sign, and each department gets only one award per fiscal year. The budget cannot pay salaries, benefits or food, so the money covers materials, supplies and small contracted services, not research effort. The PI should first confirm a clinical appointment at a Harris Health site such as Ben Taub or the Smith Clinic. Then the PI should ask the oncology service's administrator whether the department's award for this fiscal year is still unused before drafting the three-page application.",
+    "confidence": "verified",
+    "evidence": "Program page: \"Small Grants are now available for up to $10,000! These one-time awards are designed to spark fresh, impactful pilot projects that improve patient care\" (amount and purpose). \"Every pavilion, clinic, and department across Harris Health is invited to apply ... secure the required signatures from your pavilion's Associate Administrator and the Executive Vice President before submitting\" (eligibility and sign-off). Linked 2026 application (2026-SGF-RFP-Application.doc, saved June 2026): \"Grants are awarded quarterly\"; \"Applications are reviewed on a monthly basis and will be awarded on a one time, one term basis. Only one grant award per department will be given each fiscal year\"; \"seed monies for short-term projects no more than twelve months\"; \"Salaries and benefits should not be charged to the SGF\"; \"The Foundation does not fund food-related expenses.\" Past recipients include \"2018 Pink Out-Breast Cancer Survivors Celebration\" and \"FIT Test - Colorectal Cancer Screening\"; cumulative awards exceed $469,650.",
+    "fit": 40
+   }
+  },
+  {
+   "id": "sitc-clinical-immuno-oncology-network-workshop-martin-mac",
+   "decision": "pending",
+   "provides": "funding",
+   "provenance": {
+    "lens": "fellow-critic",
+    "found_on": "2026-12-21",
+    "run": "discovery",
+    "finder_summary": "It is pan-cancer and names clinical fellows as eligible. A hematology/oncology fellow can turn an immunotherapy or cell-therapy trial idea, including in breast cancer, into a mentored protocol, with a chance at a travel award.",
+    "proven": "The page names the 2026 Mac Cheever travel award winners (established 2022) and quotes past participants from Moffitt, Roswell Park and Dana-Farber, one of whom reports an approved and enrolling CAR-T trial."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": true,
+    "fellow_eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "I rendered the page in headless Chromium and confirmed every claim in the candidate. It states no application deadline, dollar amount, fee, or citizenship rule, so those fields are null or not-posted. \"Junior faculty\" has no definition, so the PI's eligibility at 7+ years needs checking, and the verdict is needs-check. No held record in grants.json mentions SCION or Cheever, so it is not a duplicate. The award is typed as training because it is a workshop, and the travel awards come only after admission."
+   },
+   "record": {
+    "id": "sitc-clinical-immuno-oncology-network-workshop-martin-mac",
+    "sponsor": "SITC",
+    "sponsor_full": "Society for Immunotherapy of Cancer",
+    "program": "SITC Clinical Immuno-Oncology Network (SCION) Workshop, with Martin 'Mac' Cheever Excellence in Clinical Trial Design Travel Awards",
+    "url": "https://www.sitcancer.org/career-development/scion-workshop",
+    "status": "active",
+    "first_seen": "2026-12-21",
+    "last_verified": "2026-12-21",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "organization",
+    "tier": "early-career",
+    "focus": [
+     "iit",
+     "clinical",
+     "career-development"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": null,
+    "award_text": "A mentored, longitudinal hybrid workshop in writing an immunotherapy clinical trial protocol, in three phases: asynchronous foundational learning, virtual mentored protocol development, and an in-person capstone. Two Martin \"Mac\" Cheever Excellence in Clinical Trial Design Travel Awards are given to participants each year, one for the most elegant protocol and one for primary immunoprevention or immune interception. The page states no dollar amounts and no participation fee.",
+    "duration_years": null,
+    "indirects": "Not applicable. This is a training workshop, not a grant.",
+    "loi_deadline": null,
+    "full_deadline": null,
+    "next_deadline": null,
+    "deadline_status": "not-posted",
+    "cycle": "annual",
+    "typical_month": "Applications open end of March; deadline not stated",
+    "verdict": "needs-check",
+    "flags": [
+     "immunotherapy-trial-only",
+     "junior-faculty: undefined, PI at 7+ yrs may be at the edge",
+     "no-dollar-amount",
+     "application-window-opens-late-March-2027",
+     "training-workshop-not-grant"
+    ],
+    "track_gate": null,
+    "career_cap": "\"Junior faculty/attendings\"; no year limit stated. The travel awards go to \"early career investigators.\"",
+    "limited_submission": false,
+    "eligibility": "Applicants must work in cancer immunotherapy and want to develop their own immunotherapy clinical trial protocol synopsis, with the aim of an approved protocol and consent. Eligible applicants include, but are not limited to, clinical fellows and junior faculty/attendings with medical, surgical, radiation, urologic, gynecologic, or pediatric oncology training, and advanced-degree scientists. Applicants may come from academic, non-profit, or for-profit organizations. The page states no citizenship rule and no numeric limit on career stage.",
+    "notes": "The SITC SCION Workshop is an annual mentored program that takes a participant from an immunotherapy trial idea to a drafted protocol and consent, with faculty and patient-advocate input. Two Mac Cheever travel awards go to participants each year. It touches the PI's investigator-initiated trial angle, but only for an immunotherapy protocol. That fits HER2+ or triple-positive breast cancer only if the PI builds a trial around immune combinations, such as an ADC with a checkpoint inhibitor. The trap is \"junior faculty\": the page sets no year limit, but an assistant professor in year 7 or later may be judged too senior, and the workshop brings no research money. It is a stronger fit for the fellows view, since it names clinical fellows outright, states no citizenship rule, and has admitted international participants. Next step: sign up for the email alert, and when the 2027 call opens at the end of March, check the deadline, the fee, and any career-stage definition.",
+    "confidence": "verified",
+    "evidence": "\"2027 SCION Workshop / Applications Will Open End of March 2027\" (2027 cycle; no deadline posted). \"a longitudinal, hybrid educational and mentorship program designed to guide participants through the development of an immunotherapy clinical trial protocol\" (what it is). \"Eligible applicants are those working in the field of cancer immunotherapy who want to develop their own immunotherapy clinical trial protocol synopsis ... This includes but is not limited to clinical fellows and junior faculty/attendings with medical, surgical, radiation, urologic, gynecologic, or pediatric oncology training\" (fellows and junior faculty both eligible). \"Established in 2022 ... providing travel awards to deserving early career investigators ... One award will be given to the participant deemed to have the most elegant protocol. The second award will be focused on primary immunoprevention and immune interception.\" (travel awards). The 2026 winners are listed from Tata Memorial Centre and the University of Arkansas for Medical Sciences.",
+    "fit": 52,
+    "audience": [
+     "faculty",
+     "fellow"
+    ],
+    "audience_note": "The page names \"clinical fellows\" alongside junior faculty/attendings with medical oncology training as eligible, so a hematology/oncology fellow with an immunotherapy trial idea in any cancer may apply. The page states no citizenship or residency rule, and past participants and travel award winners include investigators from Thailand and India.",
+    "award_type": "training"
+   }
+  },
+  {
+   "id": "ash-quality-improvement-training-institute-2027-2028-cohort",
+   "decision": "pending",
+   "provides": "training + travel support (no cash award)",
+   "provenance": {
+    "lens": "fellow-critic",
+    "found_on": "2026-12-21",
+    "run": "discovery",
+    "finder_summary": "A hematology/oncology fellow on a malignant-hematology clinic team gets funded, coached training in quality improvement and a publishable QI project. The program is open to all levels, so it suits a fellow's scholarly-activity requirement.",
+    "proven": "The program is in its third year, and the page lists 2024-2025 past participants and faculty."
+   },
+   "verification": {
+    "real": true,
+    "active": true,
+    "eligible_plausible": true,
+    "fellow_eligible_plausible": true,
+    "duplicate_of": null,
+    "reason": "I read the primary ASH page with curl. It confirms every claimed date, the team structure, the ASH membership rule, the all-levels wording, and the free participation with travel sponsored. It states no citizenship rule, no career-stage cap and no track requirement. The PI is marked needs-check rather than eligible for two reasons: the project must sit in a hematology practice setting, and the PI's ASH membership is unknown. I could not view the linked application materials or terms and conditions, so I could not confirm whether institutional letters are needed. No held record in grants.json is the same mechanism. The only QI-related record found is an unrelated BCM data accelerator."
+   },
+   "record": {
+    "id": "ash-quality-improvement-training-institute-2027-2028-cohort",
+    "sponsor": "ASH",
+    "sponsor_full": "American Society of Hematology",
+    "program": "ASH Quality Improvement Training Institute (QITI), 2027-2028 cohort",
+    "url": "https://www.hematology.org/Career-Advancement/Awards-and-Training-Programs/QITI",
+    "status": "active",
+    "first_seen": "2026-12-21",
+    "last_verified": "2026-12-21",
+    "retired_on": null,
+    "retired_reason": null,
+    "category": "organization",
+    "tier": "early-career",
+    "focus": [
+     "clinical",
+     "equity",
+     "career-development"
+    ],
+    "breast_specific": false,
+    "er_her2_fit": "low",
+    "award_usd": null,
+    "award_text": "No cash award. The program is free to apply for and take part in. ASH sponsors travel and participation costs for up to 5 team members, and each team works for 12 months with an experienced QI coach.",
+    "duration_years": 1,
+    "indirects": "Not applicable. No funds go to the institution.",
+    "loi_deadline": null,
+    "full_deadline": "2027-02-01",
+    "next_deadline": "2027-02-01",
+    "deadline_status": "open",
+    "cycle": "annual",
+    "typical_month": "February",
+    "verdict": "needs-check",
+    "flags": [
+     "hematology-practice QI only: project must address a gap in hematologic care",
+     "team application (3-5 members); requires an ASH member on the team",
+     "no cash award: in-kind training, travel and coaching",
+     "six mandatory workshops June 2027 to June 2028"
+    ],
+    "track_gate": null,
+    "career_cap": null,
+    "limited_submission": false,
+    "eligibility": "Applicants must be located in the US or Canada and apply as an interdisciplinary team of 3 to 5 members. All members must commit to every in-person and virtual workshop, monthly coaching calls, and carrying out the project at their home institution. At least one member must be a current ASH member in good standing who attends all workshops. Clinicians and other care team members at all levels may apply, physicians or not, and the institution must fully support the team's time and resources. The page states no citizenship rule.",
+    "notes": "The ASH Quality Improvement Training Institute is a free, 12-month hybrid program in its third year. ASH pays travel for interdisciplinary teams of 3 to 5 and pairs each team with a QI coach for a structured project at its home institution. Applications for the 2027-2028 cohort close February 1, 2027, and the kickoff is in person on June 14-15, 2027. For the PI the fit is weak, because the project must address a gap in hematologic care and the program carries no research funds. The PI's breast and real-world-data angles do not map onto it, except perhaps a team project on a hematology-adjacent gap in breast oncology, such as cancer-associated thrombosis or chemotherapy-induced cytopenias, with an equity angle. The PI would need an ASH member on the team and institutional backing for all six mandatory workshops. The program matters more for the fellows view: a hematology/oncology fellow can join a malignant-hematology or benign-hematology team, gain QI training, and produce a publishable project. That project also meets ACGME QI and scholarly-activity requirements.",
+    "confidence": "verified",
+    "evidence": "\"The application window for the 2027-2028 QITI program is now open through February 1, 2027. North American (US and Canada) based applications are eligible.\" (deadline and location). \"Teams must include a minimum of 3 and a maximum of 5 team members ... Teams selected to participate will be invited to join the program at no cost for up to 5 individuals; ASH will sponsor travel and participation costs for those team members.\" (team structure and in-kind award). \"At least one member of each participating team must be a current ASH member in good standing\" (membership rule). \"Applications are encouraged from teams including clinicians and/or other care team members at all levels, in both academic and community settings. Applicants are not required to be physicians or hematologists.\" (open to fellows and faculty). \"designs, implements and evaluates a quality improvement activity in a hematology practice setting\" (scope). Schedule: \"In-person Workshop #1: Kickoff June 14-15, 2027 ... In-person Workshop #6 June 12, 2028\".",
+    "fit": 30,
+    "audience": [
+     "faculty",
+     "fellow"
+    ],
+    "audience_note": "ASH encourages teams that include \"clinicians and/or other care team members at all levels\", so a fellow can join a 3-5 person team based in the US or Canada. The fellow joins as a team member and does not apply alone. At least one team member must be a current ASH member, and the page states no citizenship or residency rule beyond location in the US or Canada.",
     "award_type": "training"
    }
   }

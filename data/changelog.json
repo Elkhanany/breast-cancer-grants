@@ -1,6 +1,26 @@
 {
  "entries": [
   {
+   "date": "2026-12-21",
+   "kind": "update",
+   "summary": "14 records added (5 promoted for the PI, 8 on the fellows route, plus the PCORI Engagement Capacity Building Spring 2027 cycle), 14 new candidates surfaced, and 99 due records re-verified; no deadline moved.",
+   "added": 14,
+   "changed": 22,
+   "retired": 0,
+   "details": [
+    "Crawl: one dates_changed signal (Daiichi Sankyo ESR page date stamp 2026-12-19 -> 2026-12-21) was page noise and moved nothing.",
+    "cprit-iiracca: confidence projected -> verified",
+    "cprit-iirap: confidence projected -> verified",
+    "lilly-investigator-initiated-research: confidence unverified -> verified",
+    "CPRIT CPRA: the 9/16/26 RFA PDF says 2026-11-18 while earlier notes record an extension to 2026-12-08; unresolved (CPRIT's listing and grants platform unreadable today), record unchanged.",
+    "alliance-ccdr-pilot-project-award: url moved to the new canonical Alliance page (old xhtml path retired)",
+    "New record from discovery: pcori-engagement-capacity-building-spring-2027 (LOI 2027-04-01, invited application 2027-07-12, forecast; successor to the Fall 2026 cycle).",
+    "Promoted for the PI (5): nih-midcareer-investigator-award-patient-oriented-research, ascent-consortium-research-scholar-award-pilot-exploratory, doris-duke-foundation-nejm-challenge-rethinking-race, fda-oce-applied-regulatory-science-research-improve-outcomes, aacr-integrative-molecular-epidemiology-workshop-bridging",
+    "Promoted on the fellows route (8): aacr-victoria-s-secret-global-fund-women-s-cancers-career, ash-honors-award, ash-hip-resident-award, aacr-aacr-quadw-foundation-sarcoma-research-fellowship, bcan-young-investigator-award, cholangiocarcinoma-foundation-ccf-research-fellowship, lungevity-health-equity-inclusiveness-research-fellow-award, lcrf-research-grants-open-clinical-fellows",
+    "Unreadable today, unchanged: bcm-interim-funding-program, bcm-junior-faculty-seed-award, komen-inflammatory-breast-cancer-research-grant-biological, komen-aspire-supplement, komen-career-transition-award, novartis-investigator-initiated-trials, pfizer-atirmociclib-breast-cancer-rfp-2027, pfizer-competitive-grants-program, pfizer-investigator-sponsored-research, tempus-precision-challenge"
+   ]
+  },
+  {
    "date": "2026-12-19",
    "kind": "update",
    "summary": "17 candidates promoted (10 for the PI, 7 on the fellows route), 11 new candidates surfaced, and 67 due records re-verified; the AACR Scholar-in-Training 2027 deadline (2026-11-18) is now recorded and the AIM-AHEAD SCHARE Cohort 2 date lapsed.",
