@@ -1,8 +1,34 @@
 {
- "generated": "2026-12-21",
+ "generated": "2026-12-23",
  "seeded": false,
- "pages_watched": 171,
+ "pages_watched": 176,
  "signals": [
+  {
+   "kind": "unreachable",
+   "ids": [
+    "dod-bcrp-breakthrough-l1-l2-fy26-round1",
+    "dod-bcrp-clinical-research-extension-fy26-round1",
+    "dod-bcrp-era-of-hope-scholar-fy26",
+    "dod-bcrp-transformative-consortium-development-fy26"
+   ],
+   "url": "https://cdmrp.health.mil/funding/archive/BCRPArchive.aspx",
+   "http": 0,
+   "detail": "unreachable (0); a model must read this page. Failed 1 run(s) in a row."
+  },
+  {
+   "kind": "dates_changed",
+   "ids": [
+    "myriad-precise-mrd-research-collaboration"
+   ],
+   "url": "https://investor.myriad.com/news-releases/news-release-detail/25596/",
+   "dates_added": [
+    "2026-12-22"
+   ],
+   "dates_removed": [
+    "2026-12-18"
+   ],
+   "detail": "+1 / -1 dates since 2026-12-21"
+  },
   {
    "kind": "blocked",
    "ids": [
@@ -10,7 +36,32 @@
    ],
    "url": "https://ir.arvinas.com/",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 29 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 30 run(s) in a row."
+  },
+  {
+   "kind": "rfp_changed",
+   "ids": [
+    "puma-biotechnology-ist"
+   ],
+   "url": "https://pumabiotechnology.com/clinical-trials/clinical-trials.html",
+   "lines_added": [],
+   "lines_removed": [
+    "ALISCA&reg; ALISCA&reg;-Lung1 ALISCA&reg;-Lung2 ALISCA&reg;-Breast1 Clinical Data Sharing Extended Access Program News Latest News Release Archives Investor",
+    "ALISCA&reg; ALISCA&reg;-Lung1 ALISCA&reg;-Lung2 ALISCA&reg;-Breast1 Clinical Trial Data Sharing Extended Access Program Sponsored Trials By clicking on the"
+   ],
+   "detail": "+0 / -2 RFP-related passages since 2026-12-21"
+  },
+  {
+   "kind": "dates_changed",
+   "ids": [
+    "uthealth-tx-apcd-research-data-access"
+   ],
+   "url": "https://sph.uth.edu/research/centers/center-for-health-care-data/texas-all-payor-claims-database",
+   "dates_added": [
+    "2026-10-28"
+   ],
+   "dates_removed": [],
+   "detail": "+1 / -0 dates since 2026-12-21"
   },
   {
    "kind": "unreachable",
@@ -19,7 +70,7 @@
    ],
    "url": "https://standuptocancer.org/science/grant-opportunities/",
    "http": 502,
-   "detail": "unreachable (502); a model must read this page. Failed 17 run(s) in a row."
+   "detail": "unreachable (502); a model must read this page. Failed 18 run(s) in a row."
   },
   {
    "kind": "unreachable",
@@ -28,7 +79,7 @@
    ],
    "url": "https://standuptocancer.org/what-we-do/scientific-initiatives/",
    "http": 502,
-   "detail": "unreachable (502); a model must read this page. Failed 17 run(s) in a row."
+   "detail": "unreachable (502); a model must read this page. Failed 18 run(s) in a row."
   },
   {
    "kind": "blocked",
@@ -37,7 +88,19 @@
    ],
    "url": "https://www.allianceforclinicaltrialsinoncology.org/clinical-trials-research/trial-pathways/alliance-foundation-trials-aft/",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 10 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 11 run(s) in a row."
+  },
+  {
+   "kind": "dates_changed",
+   "ids": [
+    "nci-r50-research-specialist"
+   ],
+   "url": "https://www.cancer.gov/grants-training/grants-funding/funding-opportunities/r50",
+   "dates_added": [
+    "2027-01-14"
+   ],
+   "dates_removed": [],
+   "detail": "+1 / -0 dates since 2026-12-21"
   },
   {
    "kind": "blocked",
@@ -48,7 +111,7 @@
    ],
    "url": "https://www.cprit.texas.gov/funding-opportunities",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 2 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 3 run(s) in a row."
   },
   {
    "kind": "dates_changed",
@@ -57,12 +120,12 @@
    ],
    "url": "https://www.daiichisankyo-esr.com/",
    "dates_added": [
-    "2026-12-21"
+    "2026-12-23"
    ],
    "dates_removed": [
-    "2026-12-19"
+    "2026-12-21"
    ],
-   "detail": "+1 / -1 dates since 2026-12-19"
+   "detail": "+1 / -1 dates since 2026-12-21"
   },
   {
    "kind": "blocked",
@@ -71,7 +134,7 @@
    ],
    "url": "https://www.grants-contributions.bayer.com/home/investigator-institution-initiated-research/pharmaceuticals-investigator-institution-initiated-research/",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 32 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 33 run(s) in a row."
   },
   {
    "kind": "blocked",
@@ -80,7 +143,7 @@
    ],
    "url": "https://www.komen.org/breast-cancer-research/grants/opportunities/",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 9 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 10 run(s) in a row."
   },
   {
    "kind": "blocked",
@@ -89,7 +152,7 @@
    ],
    "url": "https://www.lilly.com/science/partners/research-award-program",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 6 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 7 run(s) in a row."
   },
   {
    "kind": "blocked",
@@ -98,7 +161,7 @@
    ],
    "url": "https://www.lillyinvestigatorresearch.com/",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 58 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 59 run(s) in a row."
   },
   {
    "kind": "blocked",
@@ -107,46 +170,68 @@
    ],
    "url": "https://www.novartis.com/healthcare-professionals/investigator-initiated-trials-studies-clinical-and-investigator-initiated-research-non-clinical",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 2 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 3 run(s) in a row."
   },
   {
-   "kind": "now_readable",
+   "kind": "dates_changed",
    "ids": [
-    "pcori-broad-pragmatic-studies-cycle3-2026"
+    "nrg-oncology-ancillary-projects-data-sharing-application"
    ],
-   "url": "https://www.pcori.org/funding-opportunities/announcement/broad-pragmatic-studies-pcori-funding-announcement-cycle-3-2026",
-   "dates": [
-    "2026-08-04",
-    "2026-08-13",
-    "2026-09-09",
-    "2026-10-14",
-    "2027-01-12"
+   "url": "https://www.nrgoncology.org/ancillary-projects-and-data-sharing-application/",
+   "dates_added": [],
+   "dates_removed": [
+    "2026-10-01",
+    "2027-01-01",
+    "2027-04-01",
+    "2027-07-01"
    ],
-   "detail": "readable again after 1 failed run(s); 5 dates on the page, no baseline to compare."
+   "detail": "+0 / -4 dates since 2026-12-21"
   },
   {
-   "kind": "now_readable",
+   "kind": "rfp_changed",
    "ids": [
-    "pcori-improving-methods-cycle1-2027"
+    "nrg-oncology-ancillary-projects-data-sharing-application"
    ],
-   "url": "https://www.pcori.org/funding-opportunities/announcement/improving-methods-conducting-patient-centered-comparative-clinical-effectiveness-research-pcori-funding-announcement-cycle-1-2027",
-   "dates": [
-    "2026-11-17",
-    "2026-12-03",
-    "2027-01-06",
-    "2027-02-16",
-    "2027-05-04"
+   "url": "https://www.nrgoncology.org/ancillary-projects-and-data-sharing-application/",
+   "lines_added": [],
+   "lines_removed": [
+    "Committees Disease Specific Committees Overview Brain Tumor Breast Cancer Gastrointestinal Cancer Genitourinary Cancer Gynecologic Cancer Gynecologic Cancer",
+    "primary and secondary tumors of the central nervous system. Breast Cancer Focused on research aimed at improving the management and outcomes of breast cance",
+    "research aimed at improving the management and outcomes of breast cancer. Gastrointestinal Cancer Comprised of colorectal and non-colorectal cancer sectors"
    ],
-   "detail": "readable again after 4 failed run(s); 5 dates on the page, no baseline to compare."
+   "detail": "+0 / -3 RFP-related passages since 2026-12-21"
   },
   {
    "kind": "blocked",
    "ids": [
+    "pcori-broad-pragmatic-studies-cycle3-2026"
+   ],
+   "url": "https://www.pcori.org/funding-opportunities/announcement/broad-pragmatic-studies-pcori-funding-announcement-cycle-3-2026",
+   "http": 403,
+   "detail": "blocked (403); a model must read this page. Failed 1 run(s) in a row."
+  },
+  {
+   "kind": "blocked",
+   "ids": [
+    "pcori-improving-methods-cycle3-2026"
+   ],
+   "url": "https://www.pcori.org/funding-opportunities/announcement/improving-methods-conducting-patient-centered-comparative-clinical-effectiveness-research-pcori-funding-announcement-cycle-3-2026",
+   "http": 403,
+   "detail": "blocked (403); a model must read this page. Failed 1 run(s) in a row."
+  },
+  {
+   "kind": "now_readable",
+   "ids": [
     "pcori-open-competition-implementation-findings-from-pcori-s"
    ],
    "url": "https://www.pcori.org/funding-opportunities/announcement/open-competition-implementation-findings-pcoris-research-investments-pcori-funding-announcement-cycle-1-2027",
-   "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 2 run(s) in a row."
+   "dates": [
+    "2026-11-17",
+    "2027-01-06",
+    "2027-02-16",
+    "2027-05-04"
+   ],
+   "detail": "readable again after 2 failed run(s); 4 dates on the page, no baseline to compare."
   },
   {
    "kind": "blocked",
@@ -156,7 +241,7 @@
    ],
    "url": "https://www.pfizer.com/about/programs-policies/grants/competitive-grants",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 9 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 10 run(s) in a row."
   },
   {
    "kind": "blocked",
@@ -165,16 +250,42 @@
    ],
    "url": "https://www.pfizer.com/about/programs-policies/grants/investigator-sponsored-research",
    "http": 403,
-   "detail": "blocked (403); a model must read this page. Failed 9 run(s) in a row."
+   "detail": "blocked (403); a model must read this page. Failed 10 run(s) in a row."
   },
   {
-   "kind": "unreachable",
+   "kind": "dates_changed",
+   "ids": [
+    "rising-tide-ccr-open-call"
+   ],
+   "url": "https://www.risingtide-foundation.org/clinical-cancer-research-how-to-apply/",
+   "dates_added": [],
+   "dates_removed": [
+    "2026-11-23",
+    "2027-03-07",
+    "2027-06-25"
+   ],
+   "detail": "+0 / -3 dates since 2026-11-13"
+  },
+  {
+   "kind": "rfp_changed",
+   "ids": [
+    "rising-tide-ccr-open-call"
+   ],
+   "url": "https://www.risingtide-foundation.org/clinical-cancer-research-how-to-apply/",
+   "lines_added": [],
+   "lines_removed": [
+    "agement System: SmartSimple Applicants can apply for RTFCCR funding opportunities through the online grant management system. The portal manages the entire grant process,"
+   ],
+   "detail": "+0 / -1 RFP-related passages since 2026-11-13"
+  },
+  {
+   "kind": "now_readable",
    "ids": [
     "zymeworks-investigator-research"
    ],
    "url": "https://www.zymeworks.com/partners/",
-   "http": 0,
-   "detail": "unreachable (0); a model must read this page. Failed 2 run(s) in a row."
+   "dates": [],
+   "detail": "readable again after 2 failed run(s); 0 dates on the page, no baseline to compare."
   }
  ]
 }

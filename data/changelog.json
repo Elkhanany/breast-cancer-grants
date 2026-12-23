@@ -1,6 +1,30 @@
 {
  "entries": [
   {
+   "date": "2026-12-23",
+   "kind": "update",
+   "summary": "11 records added (5 promoted for the PI, 6 on the fellows route), 31 new candidates surfaced, and 65 due records re-verified; no deadline moved.",
+   "added": 11,
+   "changed": 26,
+   "retired": 0,
+   "details": [
+    "Crawl: six dates_changed signals (Myriad and Daiichi Sankyo page date stamps, a UTHealth news date, an NCI R50 webinar date of 2027-01-14, and NRG Oncology and Rising Tide pages whose dates are unchanged when rendered) moved no deadline.",
+    "komen-inflammatory-breast-cancer-research-grant-biological: confidence unverified -> verified",
+    "pfizer-atirmociclib-breast-cancer-rfp-2027: confidence unverified -> verified",
+    "pfizer-competitive-grants-program: confidence unverified -> verified",
+    "pfizer-investigator-sponsored-research: confidence unverified -> projected",
+    "tbcrc-concept-submission: confidence unverified -> verified",
+    "tempus-precision-challenge: confidence projected -> verified",
+    "prostate-cancer-foundation-pcf-young-investigator-award: url moved from the 2026 RFA PDF to the 2027 RFA PDF (deadline 2027-01-22 unchanged)",
+    "bcm-interim-funding-program: award_text 'Not published publicly' -> up to $100,000 for up to 12 months (read on the BCM Awards Hub); its orit page still 404, dates and confidence unchanged",
+    "New notes or sponsor-posted contacts and award counts on 26 records, including a BCM Awards Hub snapshot, TBCRC (BCM confirmed as a member site), the Lilly IIR Request for Proposal tab (no oncology call) and NIH Highlighted Topic 8 on the parent R01.",
+    "Promoted for the PI (5): summit-therapeutics-investigator-sponsored-trial-program, esmo-merit-awards-at-specialty-congresses, hchd-foundation-small-grants-fund, sitc-clinical-immuno-oncology-network-workshop-martin-mac, ash-quality-improvement-training-institute-2027-2028-cohort",
+    "Promoted on the fellows route (6): iaslc-adi-f-gazdar-fellowship-grant, current-oncology-travel-award, aacr-lbca-aacr-lobular-breast-cancer-alliance-invasive, aacr-alk-positive-lung-cancer-research-fellowship, aacr-emd-serono-i-m-oncodisparity-fellowship, aamdsif-research-grant-program",
+    "Candidates: 31 appended (22 open to fellows). ctph-k12-scholars-program-3 rejected as a repeat of ctph-k12-scholars; aacr-victoria-s-secret-global-fund-women-s-cancers-rising superseded by aacr-victorias-secret-rising-innovator-research-grants-2027 (2027 cycle posted, deadline 2027-02-03).",
+    "Unreadable today, unchanged: bcm-interim-funding-program and bcm-junior-faculty-seed-award (orit.research.bcm.edu pages return 404), komen-aspire-supplement and komen-career-transition-award (RFA PDFs return 403). CPRIT's grants portal still answers 'Something went wrong', so the recruitment RFAs' per-cycle close table (including the 2027-01-20 cycle 27.4 close) stays unconfirmed."
+   ]
+  },
+  {
    "date": "2026-12-21",
    "kind": "update",
    "summary": "14 records added (5 promoted for the PI, 8 on the fellows route, plus the PCORI Engagement Capacity Building Spring 2027 cycle), 14 new candidates surfaced, and 99 due records re-verified; no deadline moved.",
