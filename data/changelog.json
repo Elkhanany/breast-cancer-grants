@@ -1,6 +1,29 @@
 {
  "entries": [
   {
+   "date": "2026-12-25",
+   "kind": "update",
+   "summary": "20 records added (10 promoted for the PI, 9 on the fellows route, 1 recorded from a discovery find), 19 new candidates surfaced, and 118 due records re-verified; one deadline posted (TAMEST O'Donnell Award, nominations close 2027-03-31).",
+   "added": 20,
+   "changed": 29,
+   "retired": 0,
+   "details": [
+    "Crawl: six dates_changed signals (Myriad and Daiichi Sankyo page date stamps; ASH CRTI, whose LOI closed 2026-12-17 as already held, with invited full applications opening 2027-01-11; NRG Oncology and Rising Tide pages whose dates are unchanged when rendered; a PCORI listing that loaded empty for the crawler and reads as held in a browser) moved no deadline.",
+    "ncats-ctsa-um1: award_text 'Institutional hub award; budget set by institution size (typically $5-8M/yr total costs)' -> 'Institutional hub award; maximum direct-cost request set by hub tier (A $6.5M, C $5.0M, T $3.6M, G $2.6M); maximum project period 7 years' (read from the NOFO, PAR-24-272; dates unchanged)",
+    "cri-lloyd-old-star-program: associate professor cut-off 'after 2024-07-01' -> 'on or after 2024-07-01', as the page words it (deadline 2027-01-15 unchanged)",
+    "tamest-edith-peter-o-donnell-award-medicine: full_deadline null -> 2027-03-31 (2028-cycle nominations open 2027-01-12, close 2027-03-31 6:00 p.m. CT; two reads agree); deadline_status not-posted -> forecast; fit 34 -> 38; eligibility cutoff year 2011 -> 2012",
+    "Discovery enrichments applied as notes: helis-foundation-bcm-cancer-research-2027 (selection 2027-02-01, finalists 2027-04-16, presentation 2027-05-12), nih-lrp-clinical-research-l30-fy2027 and nih-lrp-focus-l70-fy2027 (NIMHD pre-submission abstract review). gilead-external-sponsored-research and merck-misp-sac-tmt-iisp-2026 were status confirmations only (no open oncology RFP; sac-TMT window still closed).",
+    "Recorded from discovery (1): nih-ks1-established-clinician-investigator-mentoring-pa-28-049 (Grants.gov forecast PA-28-049, estimated first due date 2027-10-12; the Parent K24 record keeps its own dates).",
+    "New notes or sponsor-posted contacts and award counts on 29 records.",
+    "Promoted for the PI (10): texas-rcmar-pilot-project-program-2027-2028, carolina-breast-cancer-study-cbcs-data-sharing-ancillary, black-women-s-health-study-bwhs-data-requests-research, komen-tissue-bank-sample-requests-virtual-data, ecog-acrin-young-investigator-award, wake-forest-ncorp-rb-new-investigator-clinical-trials, nih-nimhd-highlighted-topic-112-advancing-data-science, nih-all-us-researcher-workbench-data-access-initial, ncats-n3c-data-enclave-access, nih-early-definitive-clinical-trials-par-28-074",
+    "Promoted on the fellows route (9): astct-clinical-research-training-course-2027, astct-translational-science-training-course-2027, melanoma-research-foundation-mrf-resident-fellow-awards-2027, ocra-mentored-investigator-grant, cll-society-young-investigator-award-2027, astct-new-investigator-award, sitc-women-cancer-immunotherapy-network-leadership-institute, sitc-sparkathon, jane-coffin-childs-fund-postdoctoral-fellowship",
+    "Candidates: 19 appended; 6 of them rejected as repeats of existing candidates (nvidia-academic-grant-program-2 = nvidia-academic-grant-program, ecog-acrin-young-investigator-award-2 = ecog-acrin-young-investigator-award, wake-forest-ncorp-rb-new-investigator-clinical-trials-2 = wake-forest-ncorp-rb-new-investigator-clinical-trials, sitc-sparkathon-2 = sitc-sparkathon, ocra-mentored-investigator-grant-2 = ocra-mentored-investigator-grant, iaslc-early-career-education-awards = iaslc-early-career-education-awards-2027-world-conference). 13 stay pending: 11 open to faculty, 9 open to fellows. Four pending candidates re-verified in place (rice-synthx-rice-bcm-rising-star-translational-cancer, nih-early-definitive-clinical-trials-par-28-074, sitc-cancer-immunotherapy-winter-school-travel-awards, jane-coffin-childs-fund-postdoctoral-fellowship).",
+    "Held back from promotion because their pages refused every read today: women-s-health-initiative-whi-manuscript-proposals-virtual (Vercel checkpoint, 403) and asgct-annual-meeting-trainee-abstract-awards (verification gate).",
+    "Disputed, nothing written: arpah-active-programs-fit-check (one read gives ASCENT-3 solution summary 2027-01-21 and proposal 2027-02-18, the other 2026-10-15 for ASCENT-IBO; FASTPASS, the source of the held dates, now reads 'Submissions Under Review'). Unconfirmed, nothing written: nrg-ncorp-pilot-grant (first read found an LOI date of 2026-10-30, already past, and an RFA forecast for spring 2027; the second read met a bot check).",
+    "Unreadable today, unchanged: bcm-interim-funding-program and bcm-junior-faculty-seed-award (orit.research.bcm.edu pages return 404), komen-inflammatory-breast-cancer-research-grant-biological, komen-aspire-supplement and komen-career-transition-award (komen.org 403), novartis-investigator-initiated-trials (403). The Komen IBC and Novartis records were read on 2026-12-23 and keep 'verified'. CPRIT's closed-RFA listing and grants portal were blocked, so cprit-texas-regional-training-award-r272-trta and cprit-iirap keep their held confidence and the recruitment RFAs' per-cycle close table (including the 2027-01-20 cycle 27.4 close) stays unconfirmed."
+   ]
+  },
+  {
    "date": "2026-12-23",
    "kind": "update",
    "summary": "11 records added (5 promoted for the PI, 6 on the fellows route), 31 new candidates surfaced, and 65 due records re-verified; no deadline moved.",
